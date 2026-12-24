@@ -1,0 +1,6 @@
+{
+  "schema": 1,
+  "notices": [
+    {"id": "not_medical_advice", "text": "This is a game. Treatments are simplified, and many historical methods were harmful. Nothing here is medical advice. If you need help, talk to a health professional.", "shownAt": ["first_start", "discoveries", "settings"]}
+  ]
+}

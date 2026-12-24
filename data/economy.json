@@ -1,0 +1,503 @@
+{
+ "_about": "Startverdier for docs/03-OKONOMI.md. Alle tall er forslag og må testes. Kjør: node tools/sim-economy.mjs",
+ "version": 1,
+ "formulas": { "load": 0.9, "playerAssist": 1.25, "machineEffect": 1.12, "machineGrowth": 1.4, "feeEffect": 1.045, "feeGrowth": 1.35, "courseSpeed": 0.5, "trustPerStar": 0.05, "incomeFloorAtNewEra": true },
+ "offline": { "startHours": 2, "startShare": 0.1, "minStaff": 2, "minSeconds": 60 },
+ "prestige": {
+  "opensAfterEra": 6,
+  "K": 180000,
+  "incomePerPoint": 0.5,
+  "keeps": [ "knowledge", "trust", "discoveries", "purchases" ]
+ },
+ "staff": {
+  "countFactor": [ 0.85, 1, 1.3, 1.55 ],
+  "unstaffedAway": 0.4,
+  "hireEraOffset": [ 0, 0, 1 ],
+  "rankEraOffset": [ 0, 0, 0, 1 ],
+  "caseMix": [ 1, 1, 1.2, 1.5 ],
+  "dentistBonus": { "perHire": 0.06, "perRank": 0.05 },
+  "ranks": [
+   { "id": "helper", "fromEra": 1, "speed": 1, "firstTry": 0.7 },
+   { "id": "trained", "fromEra": 1, "speed": 1.25, "firstTry": 0.8, "cost": 160 },
+   { "id": "qualified", "fromEra": 3, "speed": 1.25, "firstTry": 0.92, "cost": 450 },
+   { "id": "specialist", "fromEra": 6, "speed": 1.6, "firstTry": 0.97, "cost": 1100 }
+  ],
+  "roles": [
+   {
+    "id": "healer",
+    "fromEra": 1,
+    "hire": [ 25, 120, 350 ],
+    "train": { "trained": 65 }
+   },
+   {
+    "id": "porter",
+    "fromEra": 1,
+    "hire": [ 60, 170, 300 ]
+   },
+   {
+    "id": "cleaner",
+    "fromEra": 2,
+    "hire": [ 90, 300, 500 ]
+   },
+   {
+    "id": "maker",
+    "fromEra": 2,
+    "hire": [ 110, 320, 500 ]
+   },
+   {
+    "id": "dentist",
+    "fromEra": 3,
+    "hire": [ 150, 400, 600 ]
+   },
+   {
+    "id": "carer",
+    "fromEra": 4,
+    "hire": [ 150, 400, 700 ]
+   },
+   {
+    "id": "surgeon",
+    "fromEra": 7,
+    "hire": [ 200, 500, 900 ]
+   },
+   {
+    "id": "tech",
+    "fromEra": 8,
+    "hire": [ 200, 500, 900 ]
+   }
+  ]
+ },
+ "tracks": {
+  "carry": {
+   "weight": 1,
+   "step": "supply",
+   "supplyPerLevel": 0.06,
+   "levels": [
+    { "era": 1, "cost": 70 },
+    { "era": 2, "cost": 120 },
+    { "era": 4, "cost": 250 },
+    { "era": 6, "cost": 350 },
+    { "era": 9, "cost": 450 },
+    { "era": 12, "cost": 500 }
+   ]
+  },
+  "walk": {
+   "weight": 1,
+   "step": "supply",
+   "supplyPerLevel": 0.04,
+   "levels": [
+    { "era": 1, "cost": 90 },
+    { "era": 3, "cost": 200 },
+    { "era": 5, "cost": 300 },
+    { "era": 8, "cost": 400 },
+    { "era": 11, "cost": 450 }
+   ]
+  },
+  "bench": {
+   "weight": 1,
+   "levels": [
+    { "era": 2, "cost": 100 },
+    { "era": 4, "cost": 300 },
+    { "era": 7, "cost": 400 },
+    { "era": 10, "cost": 500 }
+   ]
+  },
+  "away_share": {
+   "weight": 2,
+   "levels": [
+    { "era": 5, "cost": 450, "value": 0.2 },
+    { "era": 8, "cost": 800, "value": 0.25 },
+    { "era": 11, "cost": 900, "value": 0.3 }
+   ]
+  }
+ },
+ "eras": [
+  {
+   "id": "stone_age",
+   "no": 1,
+   "coinIcon": "shell",
+   "displayUnit": 1,
+   "prestigeRate": 1,
+   "fee": 5,
+   "priceUnit": 1,
+   "feeCost": 60,
+   "feeMax": 4,
+   "courseCost": 0,
+   "goalTreated": 90,
+   "nextEraCost": 550,
+   "guide": [ "hire_healer_1", "treatment_1", "teaching_fire", "train_healer_trained", "hire_porter_1" ],
+   "firstMissAfter": "teaching_fire",
+   "keyBuildings": [
+    { "id": "teaching_fire", "afterTreated": 0, "cost": 40, "feeMult": 1 },
+    { "id": "wax_pot", "afterTreated": 60, "cost": 240, "feeMult": 1.2 }
+   ],
+   "steps": [
+    { "id": "treatment", "department": "treatment", "station": "healing_mat", "basePerMin": 9.8, "cost": 30, "maxLevel": 2, "role": "healer" },
+    { "id": "supply", "department": "pharmacy", "station": null, "basePerMin": 11.5, "cost": 55, "maxLevel": 2, "role": "porter" }
+   ]
+  },
+  {
+   "id": "first_clinics",
+   "no": 2,
+   "coinIcon": "shell",
+   "displayUnit": 1,
+   "prestigeRate": 0.3,
+   "fee": 30,
+   "priceUnit": 5.1,
+   "feeCost": 110,
+   "feeMax": 7,
+   "courseCost": 50,
+   "goalTreated": 375,
+   "nextEraCost": 1400,
+   "keyBuildings": [
+    { "id": "water_place", "afterTreated": 75, "cost": 600, "feeMult": 1.1 },
+    { "id": "house_of_life", "afterTreated": 225, "cost": 1000, "feeMult": 1.1 }
+   ],
+   "steps": [
+    { "id": "reception", "department": "reception", "station": "triage_mat", "basePerMin": 15, "cost": 90, "maxLevel": 4 },
+    { "id": "treatment", "department": "treatment", "station": "healing_mat", "basePerMin": 8.5, "cost": 110, "maxLevel": 4, "role": "healer" },
+    { "id": "making", "department": "pharmacy", "station": "mortar_table", "basePerMin": 17, "cost": 110, "maxLevel": 2, "role": "maker" },
+    { "id": "hygiene", "department": "hygiene", "station": "water_place", "basePerMin": 17, "cost": 100, "maxLevel": 2, "role": "cleaner", "build": "water_place", "softFloor": 0.75 }
+   ]
+  },
+  {
+   "id": "classical_world",
+   "no": 3,
+   "coinIcon": "silver",
+   "displayUnit": 10,
+   "prestigeRate": 0.09,
+   "fee": 180,
+   "priceUnit": 47,
+   "feeCost": 110,
+   "feeMax": 9,
+   "courseCost": 50,
+   "goalTreated": 600,
+   "nextEraCost": 1100,
+   "keyBuildings": [
+    { "id": "tooth_stall", "afterTreated": 120, "cost": 600, "feeMult": 1.1 },
+    { "id": "melon_school", "afterTreated": 360, "cost": 1000, "feeMult": 1.1 }
+   ],
+   "steps": [
+    { "id": "hygiene", "department": "hygiene", "station": "instrument_rack", "basePerMin": 6.5, "cost": 90, "maxLevel": 6, "role": "cleaner", "softFloor": 0.7 },
+    { "id": "treatment", "department": "treatment", "station": "treatment_couch", "basePerMin": 8.4, "cost": 110, "maxLevel": 6, "role": "healer" },
+    { "id": "making", "department": "pharmacy", "station": "mortar_table", "basePerMin": 8.8, "cost": 110, "maxLevel": 6, "role": "maker" },
+    { "id": "supply", "department": "pharmacy", "station": null, "basePerMin": 7.7, "cost": 120, "maxLevel": 6, "role": "porter" }
+   ]
+  },
+  {
+   "id": "healing_houses",
+   "no": 4,
+   "coinIcon": "silver",
+   "displayUnit": 10,
+   "prestigeRate": 0.021,
+   "fee": 1400,
+   "priceUnit": 560,
+   "feeCost": 110,
+   "feeMax": 10,
+   "courseCost": 0,
+   "goalTreated": 600,
+   "nextEraCost": 1100,
+   "keyBuildings": [
+    { "id": "laundry_house", "afterTreated": 120, "cost": 600, "feeMult": 1.1 },
+    { "id": "bedside_school", "afterTreated": 360, "cost": 1000, "feeMult": 1.1 }
+   ],
+   "steps": [
+    { "id": "ward", "department": "ward", "station": "ward_hall", "basePerMin": 9.5, "cost": 90, "maxLevel": 3, "role": "carer" },
+    { "id": "treatment", "department": "treatment", "station": "treatment_couch", "basePerMin": 7.5, "cost": 110, "maxLevel": 7, "role": "healer" },
+    { "id": "making", "department": "pharmacy", "station": "hospital_pharmacy", "basePerMin": 7.9, "cost": 110, "maxLevel": 7, "role": "maker" },
+    { "id": "hygiene", "department": "hygiene", "station": "instrument_rack", "basePerMin": 8.3, "cost": 120, "maxLevel": 7, "role": "cleaner", "softFloor": 0.7 }
+   ]
+  },
+  {
+   "id": "plague_port",
+   "no": 5,
+   "coinIcon": "silver",
+   "displayUnit": 10,
+   "prestigeRate": 0.0037,
+   "fee": 14000,
+   "priceUnit": 6500,
+   "feeCost": 110,
+   "feeMax": 10,
+   "courseCost": 50,
+   "goalTreated": 600,
+   "nextEraCost": 1100,
+   "keyBuildings": [
+    { "id": "barber_chair", "afterTreated": 120, "cost": 900, "feeMult": 1.21 }
+   ],
+   "steps": [
+    { "id": "isolation", "department": "isolation", "station": "quarantine_yard", "basePerMin": 5.4, "cost": 90, "maxLevel": 7, "role": "carer" },
+    { "id": "ward", "department": "ward", "station": "ward_hall", "basePerMin": 7.5, "cost": 110, "maxLevel": 7, "role": "carer" },
+    { "id": "treatment", "department": "treatment", "station": "treatment_couch", "basePerMin": 7.9, "cost": 110, "maxLevel": 7, "role": "healer" },
+    { "id": "supply", "department": "pharmacy", "station": null, "basePerMin": 6.4, "cost": 120, "maxLevel": 7, "role": "porter" }
+   ]
+  },
+  {
+   "id": "anatomy_age",
+   "no": 6,
+   "coinIcon": "silver",
+   "displayUnit": 10,
+   "prestigeRate": 0.00067,
+   "fee": 140000,
+   "priceUnit": 52000,
+   "feeCost": 110,
+   "feeMax": 10,
+   "courseCost": 50,
+   "goalTreated": 600,
+   "nextEraCost": 1100,
+   "keyBuildings": [
+    { "id": "anatomy_theatre", "afterTreated": 120, "cost": 600, "feeMult": 1.1 },
+    { "id": "fauchard_chair", "afterTreated": 360, "cost": 1000, "feeMult": 1.1 }
+   ],
+   "steps": [
+    { "id": "prevention", "department": "prevention", "station": "vaccine_table", "basePerMin": 4.5, "cost": 90, "maxLevel": 7, "role": "healer" },
+    { "id": "treatment", "department": "treatment", "station": "wound_table", "basePerMin": 5.6, "cost": 110, "maxLevel": 7, "role": "healer" },
+    { "id": "making", "department": "pharmacy", "station": "apothecary", "basePerMin": 5.9, "cost": 110, "maxLevel": 7, "role": "maker" },
+    { "id": "ward", "department": "ward", "station": "ward_hall", "basePerMin": 6.1, "cost": 120, "maxLevel": 7, "role": "carer" }
+   ]
+  },
+  {
+   "id": "ether_soap",
+   "no": 7,
+   "coinIcon": "coin",
+   "displayUnit": 100000,
+   "prestigeRate": 0.00013,
+   "fee": 1300000,
+   "priceUnit": 850000,
+   "feeCost": 110,
+   "feeMax": 10,
+   "courseCost": 0,
+   "goalTreated": 675,
+   "nextEraCost": 1100,
+   "keyBuildings": [
+    { "id": "wash_basin", "afterTreated": 135, "cost": 600, "feeMult": 1.1 },
+    { "id": "dental_school", "afterTreated": 405, "cost": 1000, "feeMult": 1.1 }
+   ],
+   "steps": [
+    { "id": "surgery", "department": "surgery", "station": "ether_theatre", "basePerMin": 11, "cost": 90, "maxLevel": 3, "role": "surgeon" },
+    { "id": "hygiene", "department": "hygiene", "station": "carbolic_sprayer", "basePerMin": 6, "cost": 110, "maxLevel": 7, "role": "cleaner", "softFloor": 0.7 },
+    { "id": "ward", "department": "ward", "station": "clean_ward", "basePerMin": 6.4, "cost": 110, "maxLevel": 7, "role": "carer" },
+    { "id": "treatment", "department": "treatment", "station": "treatment_room", "basePerMin": 6.9, "cost": 120, "maxLevel": 7, "role": "healer" }
+   ]
+  },
+  {
+   "id": "germ_lab",
+   "no": 8,
+   "coinIcon": "coin",
+   "displayUnit": 100000,
+   "prestigeRate": 0.000028,
+   "fee": 11000000,
+   "priceUnit": 7700000,
+   "feeCost": 110,
+   "feeMax": 10,
+   "courseCost": 0,
+   "goalTreated": 675,
+   "nextEraCost": 1100,
+   "keyBuildings": [
+    { "id": "autoclave", "afterTreated": 135, "cost": 600, "feeMult": 1.1 },
+    { "id": "xray_room", "afterTreated": 405, "cost": 1000, "feeMult": 1.1 }
+   ],
+   "steps": [
+    { "id": "diagnostics", "department": "diagnostics", "station": "microscope", "basePerMin": 11, "cost": 90, "maxLevel": 3, "role": "tech" },
+    { "id": "treatment", "department": "treatment", "station": "treatment_room", "basePerMin": 5.6, "cost": 110, "maxLevel": 7, "role": "healer" },
+    { "id": "supply", "department": "pharmacy", "station": null, "basePerMin": 4.9, "cost": 110, "maxLevel": 7, "role": "porter" },
+    { "id": "hygiene", "department": "hygiene", "station": "wash_basin", "basePerMin": 6.1, "cost": 120, "maxLevel": 7, "role": "cleaner", "softFloor": 0.7 }
+   ]
+  },
+  {
+   "id": "miracle_drugs",
+   "no": 9,
+   "coinIcon": "coin",
+   "displayUnit": 100000,
+   "prestigeRate": 0.0000057,
+   "fee": 97000000,
+   "priceUnit": 77000000,
+   "feeCost": 110,
+   "feeMax": 10,
+   "courseCost": 50,
+   "goalTreated": 675,
+   "nextEraCost": 1100,
+   "keyBuildings": [
+    { "id": "blood_bank", "afterTreated": 135, "cost": 600, "feeMult": 1.1 },
+    { "id": "iron_lung", "afterTreated": 405, "cost": 1000, "feeMult": 1.1 }
+   ],
+   "steps": [
+    { "id": "making", "department": "pharmacy", "station": "mould_farm", "basePerMin": 4.3, "cost": 90, "maxLevel": 7, "role": "maker" },
+    { "id": "surgery", "department": "surgery", "station": "clean_theatre", "basePerMin": 5.6, "cost": 110, "maxLevel": 7, "role": "surgeon" },
+    { "id": "ward", "department": "ward", "station": "clean_ward", "basePerMin": 5.9, "cost": 110, "maxLevel": 7, "role": "carer" },
+    { "id": "blood", "department": "blood_bank", "station": "blood_bank", "basePerMin": 6.1, "cost": 120, "maxLevel": 7, "role": "carer", "build": "blood_bank" }
+   ]
+  },
+  {
+   "id": "scanner_age",
+   "no": 10,
+   "coinIcon": "coin",
+   "displayUnit": 100000,
+   "prestigeRate": 0.0000012,
+   "fee": 850000000,
+   "priceUnit": 650000000,
+   "feeCost": 110,
+   "feeMax": 10,
+   "courseCost": 50,
+   "goalTreated": 675,
+   "nextEraCost": 1100,
+   "keyBuildings": [
+    { "id": "ventilator", "afterTreated": 135, "cost": 600, "feeMult": 1.1 },
+    { "id": "air_drill_chair", "afterTreated": 405, "cost": 1000, "feeMult": 1.1 }
+   ],
+   "steps": [
+    { "id": "diagnostics", "department": "diagnostics", "station": "ct_scanner", "basePerMin": 4.3, "cost": 90, "maxLevel": 7, "role": "tech" },
+    { "id": "surgery", "department": "surgery", "station": "clean_theatre", "basePerMin": 5.6, "cost": 110, "maxLevel": 7, "role": "surgeon" },
+    { "id": "supply", "department": "pharmacy", "station": null, "basePerMin": 4, "cost": 110, "maxLevel": 7, "role": "porter" },
+    { "id": "intensive", "department": "intensive_care", "station": "ventilator", "basePerMin": 6.1, "cost": 120, "maxLevel": 7, "role": "carer", "build": "ventilator" }
+   ]
+  },
+  {
+   "id": "genome_ai",
+   "no": 11,
+   "coinIcon": "credit",
+   "displayUnit": 1000000000,
+   "prestigeRate": 2.3e-7,
+   "fee": 7700000000,
+   "priceUnit": 6200000000,
+   "feeCost": 110,
+   "feeMax": 10,
+   "courseCost": 50,
+   "goalTreated": 675,
+   "nextEraCost": 1100,
+   "keyBuildings": [
+    { "id": "test_bench", "afterTreated": 135, "cost": 600, "feeMult": 1.1 },
+    { "id": "keyhole_theatre", "afterTreated": 405, "cost": 1000, "feeMult": 1.1 }
+   ],
+   "steps": [
+    { "id": "follow_up", "department": "day_clinic", "station": "telehealth_booth", "basePerMin": 4.3, "cost": 90, "maxLevel": 7, "role": "carer" },
+    { "id": "diagnostics", "department": "diagnostics", "station": "ct_scanner", "basePerMin": 5.6, "cost": 110, "maxLevel": 7, "role": "tech" },
+    { "id": "treatment", "department": "treatment", "station": "treatment_room", "basePerMin": 5.9, "cost": 110, "maxLevel": 7, "role": "healer" },
+    { "id": "hygiene", "department": "hygiene", "station": "sterile_centre", "basePerMin": 6.1, "cost": 120, "maxLevel": 7, "role": "cleaner", "softFloor": 0.7 }
+   ]
+  },
+  {
+   "id": "organ_foundry",
+   "no": 12,
+   "coinIcon": "credit",
+   "displayUnit": 1000000000,
+   "prestigeRate": 4.6e-8,
+   "fee": 70000000000,
+   "priceUnit": 57000000000,
+   "feeCost": 110,
+   "feeMax": 10,
+   "courseCost": 50,
+   "goalTreated": 675,
+   "nextEraCost": 1100,
+   "keyBuildings": [
+    { "id": "tooth_seed_lab", "afterTreated": 135, "cost": 600, "feeMult": 1.1 },
+    { "id": "gene_mixer", "afterTreated": 405, "cost": 1000, "feeMult": 1.1 }
+   ],
+   "steps": [
+    { "id": "growth", "department": "organ_lab", "station": "growth_tank", "basePerMin": 4.3, "cost": 90, "maxLevel": 7, "role": "tech" },
+    { "id": "surgery", "department": "surgery", "station": "keyhole_theatre", "basePerMin": 5.6, "cost": 110, "maxLevel": 7, "role": "surgeon" },
+    { "id": "making", "department": "pharmacy", "station": "pharmacy_counter", "basePerMin": 5.9, "cost": 110, "maxLevel": 7, "role": "maker" },
+    { "id": "ward", "department": "ward", "station": "hospital_ward", "basePerMin": 6.1, "cost": 120, "maxLevel": 7, "role": "carer" }
+   ]
+  },
+  {
+   "id": "nano_clinic",
+   "no": 13,
+   "coinIcon": "credit",
+   "displayUnit": 1000000000,
+   "prestigeRate": 9.2e-9,
+   "fee": 630000000000,
+   "priceUnit": 530000000000,
+   "feeCost": 110,
+   "feeMax": 10,
+   "courseCost": 50,
+   "goalTreated": 675,
+   "nextEraCost": 1100,
+   "keyBuildings": [
+    { "id": "bot_dock", "afterTreated": 135, "cost": 600, "feeMult": 1.1 },
+    { "id": "memory_room", "afterTreated": 405, "cost": 1000, "feeMult": 1.1 }
+   ],
+   "steps": [
+    { "id": "charging", "department": "pharmacy", "station": "capsule_charger", "basePerMin": 4.3, "cost": 90, "maxLevel": 7, "role": "maker" },
+    { "id": "treatment", "department": "treatment", "station": "mind_link_chair", "basePerMin": 5.6, "cost": 110, "maxLevel": 7, "role": "healer" },
+    { "id": "mixing", "department": "organ_lab", "station": "gene_mixer", "basePerMin": 5.9, "cost": 110, "maxLevel": 7, "role": "tech" },
+    { "id": "diagnostics", "department": "diagnostics", "station": "body_scanner", "basePerMin": 6.1, "cost": 120, "maxLevel": 7, "role": "tech" }
+   ]
+  },
+  {
+   "id": "red_clinic",
+   "no": 14,
+   "coinIcon": "credit",
+   "displayUnit": 1000000000,
+   "prestigeRate": 1.9e-9,
+   "fee": 5500000000000,
+   "priceUnit": 4600000000000,
+   "feeCost": 110,
+   "feeMax": 10,
+   "courseCost": 50,
+   "goalTreated": 675,
+   "nextEraCost": 1100,
+   "keyBuildings": [
+    { "id": "tissue_printer", "afterTreated": 135, "cost": 600, "feeMult": 1.1 },
+    { "id": "spin_bed", "afterTreated": 405, "cost": 1000, "feeMult": 1.1 }
+   ],
+   "steps": [
+    { "id": "water", "department": "hygiene", "station": "water_loop", "basePerMin": 4.3, "cost": 90, "maxLevel": 7, "role": "cleaner" },
+    { "id": "treatment", "department": "treatment", "station": "med_dome", "basePerMin": 5.6, "cost": 110, "maxLevel": 7, "role": "healer" },
+    { "id": "supply", "department": "pharmacy", "station": null, "basePerMin": 3.8, "cost": 110, "maxLevel": 7, "role": "porter" },
+    { "id": "making", "department": "pharmacy", "station": "capsule_charger", "basePerMin": 6.1, "cost": 120, "maxLevel": 7, "role": "maker" }
+   ]
+  },
+  {
+   "id": "living_ship",
+   "no": 15,
+   "coinIcon": "credit",
+   "displayUnit": 1000000000,
+   "prestigeRate": 3.9e-10,
+   "fee": 48000000000000,
+   "priceUnit": 38000000000000,
+   "feeCost": 110,
+   "feeMax": 10,
+   "courseCost": 50,
+   "goalTreated": 675,
+   "nextEraCost": 1100,
+   "keyBuildings": [
+    { "id": "germ_library", "afterTreated": 135, "cost": 600, "feeMult": 1.1 },
+    { "id": "wake_up_bay", "afterTreated": 405, "cost": 1000, "feeMult": 1.1 }
+   ],
+   "steps": [
+    { "id": "worlds", "department": "treatment", "station": "world_bridge", "basePerMin": 4.3, "cost": 90, "maxLevel": 7, "role": "healer" },
+    { "id": "diagnostics", "department": "diagnostics", "station": "body_scanner", "basePerMin": 5.6, "cost": 110, "maxLevel": 7, "role": "tech" },
+    { "id": "making", "department": "pharmacy", "station": "capsule_charger", "basePerMin": 5.9, "cost": 110, "maxLevel": 7, "role": "maker" },
+    { "id": "ward", "department": "ward", "station": "rest_pods", "basePerMin": 6.1, "cost": 120, "maxLevel": 7, "role": "carer" }
+   ]
+  }
+ ],
+ "simulation": {
+  "note": "Bare for simulatoren. Spillet leser ikke dette.",
+  "targets": { "eraMinutes": [ [ 15, 20 ], [ 35, 55 ], [ 75, 105 ] ], "maxAwayPart": 0.65 },
+  "player": {
+   "secondsPerBuy": [ 6, 12 ],
+   "wanderChance": 0.15,
+   "baseGrade": 3.5,
+   "gradePerBench": 0.25,
+   "weights": { "build": 5, "bottleneck": 6, "hire": 3, "fee": 3, "newEra": 10 }
+  },
+  "schedules": {
+   "mixed": {
+    "firstMinutes": 12,
+    "sessions": [
+     { "at": 450, "minutes": 8 },
+     { "at": 735, "minutes": 8 },
+     { "at": 1020, "minutes": 8 },
+     { "at": 1290, "minutes": 8 }
+    ]
+   },
+   "light": {
+    "firstMinutes": 12,
+    "sessions": [
+     { "at": 735, "minutes": 7 },
+     { "at": 1230, "minutes": 7 }
+    ]
+   }
+  }
+ }
+}
