@@ -2,7 +2,15 @@
 
 Sist oppdatert 24.12.2026. Nyeste krav vinner over eldre dokumenter.
 
-## Valgt retning 25.12.2026 (nyest, går foran alt under)
+## Tilbakemelding på prøveutgave 2, 25.12.2026 (ALLER NYEST, går foran alt under)
+- **Prøveutgave 2 ble for kjedelig.** Spillet må ligne mer på Molten Mill i måten ting utvikler seg på.
+- **Stedet skal vokse synlig.** Molten Mill starter med en enkel ovn og utvikler seg derfra. Her: et bål, så et hus, et større hus, et enda større, så kanskje flere hus med forskjellige behandlinger, til det er et sykehus.
+- **Rytmen er: oppgrader for hjelp, oppgrader for nytt utstyr, bygg større, og så videre.** Alt blir bedre og bedre, og utstyret fortsetter å utvikle seg, til det er et stort bygg med alt av utstyr.
+- Deretter videre med planen fra før: megabygg, romvesener og romskip.
+- Bål, hus, sykehus og tannlege er **eksempler, ikke en liste**.
+- Behandlingsløp, styring og kart uten avsløringer gjelder fortsatt, men veksten er hovedsaken.
+
+## Valgt retning 25.12.2026 
 Eieren har prøvd de fire utgavene.
 - **A (gå og bygg) med kartet fra D.** B og C er lagt bort.
 - **Kartet skal ikke avsløre noe.** Vis bare det spilleren har oppdaget. Ikke navn, bilder, omriss eller antall for det som kommer.
