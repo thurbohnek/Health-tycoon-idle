@@ -1,5 +1,11 @@
 # Samlet forslag: The Ember Path
 
+> **Delvis erstattet 25.12.2026.** Eieren vil ha produksjonsløp i stedet for store valg. **Gjeldende system: [BEHANDLINGSLOP.md](BEHANDLINGSLOP.md).**
+>
+> - **Gjelder ikke lenger:** ett stort valg per epoke, gloa som bæres til et menneske, valgkort, floker som følge av valget, tråder (`Because you…`), nabobyer og lys i horisonten, hint om det som kommer (`Something Comes`), `Surprise Me` og «to spillere» i del 4. Det gjelder «Kort sagt», del 1 steg 2–3, hele del 2, kolonnen «Valgene og floken» i del 3, og del 4. Balansemålene for valg i del 5 og spørsmål 1–4 i del 9 er også ute.
+> - **Gjelder fortsatt som forslag:** Molten Mill-løkka, de 15 epokene, hendelsene og festene, `The Big Moment`, `We Were Wrong`, idle-delen, romvesenene, romskipet og advarslene om tone og historie.
+> - **Endret:** Epokegrensene er justert litt, og epoke 9 og 10 kommer nå etter hverandre. `One Roof` samler dine egne hus, ikke nabobyer.
+
 Forslag 24.12.2026, satt sammen av de beste delene fra `crisis.md`, `web.md`, `focus.md` og `world.md` og to vurderinger av dem. **Ikke vedtatt, ikke bygd og ikke prøvd av noen spiller.** Alle navn og tall kan endres.
 
 ## Kort sagt

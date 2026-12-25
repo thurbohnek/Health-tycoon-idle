@@ -1,52 +1,51 @@
-# Vis frem: hva idéen er nå, og hva du kan velge
+# Vis frem: hva idéen er nå
 
-Sist oppdatert 25.12.2026. **Ingen mennesker har spilt noe av dette ennå.** Alt er prøvd av skript i nettleser, ikke på telefon.
+Sist oppdatert 25.12.2026. Retningen er valgt: **du går og bygger, og velger hva stedet lager og behandler.** Epokesystemet under er et forslag. Det er ikke bygd og ikke prøvd av noen spiller.
 
 ## Idéen
 
 - **Du starter som én healer ved et bål** og spiller deg gjennom epoker, som i Molten Mill: gå, bær, stå på en pad, finn flaskehalsen, og se stedet forvandle seg.
-- **Ett stort valg per epoke.** Du bærer en glo fra bålet til én av to eller tre mennesker.
-- **Hver kur gir et nytt problem.** Bassenget hjelper mange, men endene flytter inn. Problemet blir neste flaskehals.
-- **Det du ikke valgte, bygger nabobyen.** Det kommer tilbake senere, i mindre utgave.
-- **15 epoker**, fra `First Fire` til romvesener og romskipet `The Living Ship`. To spillere får to ulike byer.
-- **Et atlas med 1307 ideer:** 1178 fra historien og nåtiden, 129 oppdiktede. Sykdommer, redskaper, yrker, kurer, vaksiner og feilgrep. Røntgen og sykehus er to av dem.
+- **Du velger behandlingsløp, slik du velger ståltype.** Oppgraderinger låser opp flere. Skal bålet lage urtete eller honningsalve? Skal salven brukes på pasienter eller selges? Bytt når du vil.
+- **Ingen store enten-eller-valg.** Ingenting går tapt, og ingen løp er alltid best.
+- **Fokuset kommer av seg selv.** Er du god på fødsler, kommer det flere fødende. To spillere får derfor ulike steder.
+- **Ingenting avsløres.** Du ser bare det du har oppdaget. Kartet er tåke der du ikke har vært.
+- **Alt som er helse får plass:** tenner, øyne, fødsel, sinn, eldre, forebygging, kirurgi, medisin, fengsel og dyr, helt til romvesener og romskip.
 
-Hele forslaget: [ideas/00-SAMLET.md](ideas/00-SAMLET.md). Atlaset: [atlas/README.md](atlas/README.md).
+## Slik kan samme sted bli ulikt
 
-## Fire måter å spille det på
+| | En som liker fødsel og hjemmebesøk | En som liker tenner og kirurgi |
+|---|---|---|
+| **Tidlig** | Stor hytte, rent lin, krukker med vann ut til naboene | Borestein, benk og travel bod |
+| **Midt i** | Jordmødre og sykepleiere på veiene | Lang kø inn til blanke saler |
+| **Til slutt** | Bredt romskip med mange små dører | Høyt, lyst verksted under glass |
 
-Samme lille historie i alle fire: bål, valg mellom `Water House` og `Herb House`, problem, ny epoke. Tar 3–4 minutter. Last ned filen og åpne den i nettleseren. `Skip ahead` hopper fremover.
+Begge kan når som helst åpne det den andre har.
 
-| | A: Gå selv | B: 3D | C: Styr stedet | D: Kartet |
-|---|---|---|---|---|
-| | ![A](../prototype/ways/shots/a-walk-3a.png) | ![B](../prototype/ways/shots/b-3d-3a.png) | ![C](../prototype/ways/shots/c-manager-3a.png) | ![D](../prototype/ways/shots/d-web-3a.png) |
-| **Fil** | [a-walk.html](../prototype/ways/a-walk.html) | [b-3d.html](../prototype/ways/b-3d.html) | [c-manager.html](../prototype/ways/c-manager.html) | [d-web.html](../prototype/ways/d-web.html) |
-| **Slik spilles det** | Du går, bærer og står på pads, tegnet i 2D | Det samme, i ekte 3D | Du går ikke. Du drar folk dit de trengs, i et gjennomskåret bilde | Du trykker på lyspunkter i et landskap der veien deler seg |
-| **Best** | Nærmest det du liker i Molten Mill, men med eget utseende | Flottest forvandling fra leir til by | Tydelig oversikt, morsomt å flytte folk | Valgene synes best. Den andre byen lyser i horisonten |
-| **Svakest** | Lite å gjøre rett før valget | Tyngst, og ny 3D-kunst til hver epoke | Mye venting. Trangt med folk | Mest venting. Veien ser friere ut enn den er |
-| **Fart her, uten skjermkort** | Ca. 20–42 bilder/s på telefonstørrelse | 3–8 bilder/s | Ca. 7–37 bilder/s | Ca. 42–52 bilder/s på telefonstørrelse |
+## Les mer
 
-Farten er målt på en maskin uten skjermkort og med annet arbeid i gang. Den sier lite om en ekte telefon.
+- [Behandlingsløpene i alle epokene](ideas/BEHANDLINGSLOP.md). **Avslører hele spillet**, så hopp over den hvis du vil oppdage det selv.
+- [Atlaset](atlas/README.md): 1307 ideer om sykdommer, redskaper, yrker, kurer og feilgrep.
+- [Oppskriften på neste prøveutgave](ideas/SPILLPROVE-2.md).
 
-**Felles svakhet, og den viktigste:** De to veiene *ser* svært ulike ut, men *spilles* nesten likt. Problemet er ofte løst med ett kjøp. Ingenting lagres, og du tjener ikke mens du er borte, så idle-delen er ikke vist.
+## Det vi har prøvd
 
-## Anbefaling
+Du prøvde fire små utgaver. **A, der du går selv, ble valgt, med kartet fra D.** B (3D) og C (styr stedet) er lagt bort.
 
-**Bygg videre på A, og bruk kartet fra D til valgene mellom epokene.**
+| A: Gå selv | D: Kartet |
+|---|---|
+| ![A](../prototype/ways/shots/a-walk-3a.png) | ![D](../prototype/ways/shots/d-web-3a.png) |
+| [a-walk.html](../prototype/ways/a-walk.html) | [d-web.html](../prototype/ways/d-web.html) |
 
-- A bygger på det du sa du liker: måten Molten Mill virker og beveger seg på.
-- D er for passivt alene, men viser best at veien deler seg.
-- Fra C kan vi ta gjennomskåret bilde og flytting av ansatte senere.
-- **B er alternativet hvis utseendet betyr mest for deg.** Prøv den på telefonen din først. Hakker den, bør vi la den ligge.
+Bildene er fra den gamle prøven. Valget mellom to hus er tatt ut, og kartet skal ikke lenger vise det som kommer.
 
-**Neste steg:** Gjør valget merkbart i spillet, ikke bare i bildet. Problemet må vare lenger, og hver vei må få egne pasienter, oppgaver og oppgraderinger. Så prøver fem personer det før vi lager flere epoker.
+## Neste steg
+
+1. **Prøveutgave 2 er bygget:** [prototype/play2/index.html](../prototype/play2/index.html). To epoker, rundt 15–20 minutter. Bare testet av skript så langt.
+2. **Du prøver den på telefonen.** Merkes det i spillet når du bytter løp? Får du lyst til å bytte?
+3. Først når det føles bra, lager vi flere epoker.
 
 ## Dette trenger vi svar på
 
-1. **Hvilken føles best: A, B, C, D eller en blanding?** Vi anbefaler A med kartet fra D.
-2. **Skal epokene følge ekte historie, med valg inne i hver?** Vi anbefaler ja. Ellers kan ting bli oppdaget hundrevis av år for tidlig.
-3. **Skal det du ikke valgte, komme tilbake i mindre utgave?** Vi anbefaler ja, så du kan få med alt uten å starte på nytt.
-4. **Hvor hardt skal et valg merkes?** Vi anbefaler tydelig i arbeid og utseende, mildt i tempo.
-5. **Kan første utgave slutte i 1870-årene, før røntgen?** Vi anbefaler ja, hvis de seks første epokene er gode nok.
-
-Du trenger bare svare på nummer 1 for at vi skal komme videre.
+1. **Skal flere pasienter av samme slag komme når du behandler mange av dem?** Vi anbefaler ja. Det er dette som gir hvert sted sitt fokus.
+2. **Skal det være gratis å bytte løp, alltid?** Vi anbefaler ja. Det eneste som skjer, er at stasjonen gjør ferdig det den holder på med.
+3. **Kan første utgave slutte i 1870-årene, før røntgen?** Vi anbefaler ja, hvis de seks første epokene er gode nok.
