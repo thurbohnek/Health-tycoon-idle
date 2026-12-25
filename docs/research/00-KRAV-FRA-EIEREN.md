@@ -2,6 +2,14 @@
 
 Sist oppdatert 24.12.2026. Nyeste krav vinner over eldre dokumenter.
 
+## Valgt retning 25.12.2026 (nyest, går foran alt under)
+Eieren har prøvd de fire utgavene.
+- **A (gå og bygg) med kartet fra D.** B og C er lagt bort.
+- **Kartet skal ikke avsløre noe.** Vis bare det spilleren har oppdaget. Ikke navn, bilder, omriss eller antall for det som kommer.
+- **Valget mellom to hus/reisende er ute.** Det ble ikke bra. Ingen store enten-eller-valg med kort.
+- **Valg skal være produksjonsløp, som i Molten Mill.** Oppgraderinger låser opp flere løp, og spilleren velger hva stedet skal lage eller behandle, slik man velger ståltype. Kan byttes når som helst.
+- **Styring som i Molten Mill:** figuren går dit man trykker. Sveip flytter bildet, med glid. Knip zoomer. Er figuren utenfor bildet, vises en boble med personen i kanten. Trykk på den, og bildet går tilbake dit den er.
+
 ## Nyeste presisering (går foran alt under)
 - **Dette er brainstorming.** Det eieren nevner (sykehus, røntgen, vaksiner) er **eksempler, ikke en liste**. Det finnes hundrevis av andre redskaper, maskiner, yrker, sykdommer og steder. Forsøk å få med alt som er helse.
 - **Konseptet er utvikling.** Man spiller seg gjennom **epoker**, slik som i Molten Mill. Det er et **idle-spill**.
