@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="nb"><head><meta charset="utf-8"><title>Fire måter å spille på</title>
+<meta name="claude:search" content="Fire små, spillbare prøveutgaver av et idle-spill om helse gjennom historien. Velg en, spill i tre til fire minutter og sammenlign: gå selv, 3D, styr ovenfra eller oppdagelseskart. Varme tegninger av et bål som blir en by.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f6c98f,#2c1a2b);--ink:light-dark(#3a1c17,#ffe9cf);--btn:light-dark(#0f5b6e,#8fe0e6);--bt:light-dark(#fff,#10272d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 system-ui,sans-serif}
+main{max-width:1200px;margin:auto;padding:28px 16px 48px}
+h1{font-size:clamp(32px,7vw,50px);line-height:1.05;margin:0 0 10px}h2{font-size:23px;line-height:1.2;margin:12px 0 2px}p{margin:0 0 12px;max-width:62ch}
+#g{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:32px 20px;margin-top:24px}
+#g img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:50% 45%;border-radius:18px;display:block}
+button{font:600 17px system-ui,sans-serif;min-height:48px;border:0;border-radius:12px;background:var(--btn);color:var(--bt);padding:0 20px;cursor:pointer}
+button:focus-visible{outline:3px solid var(--ink);outline-offset:2px}#g button{width:100%}
+#play{position:fixed;inset:0;display:flex;flex-direction:column;background:var(--bg)}#play[hidden]{display:none}
+#bar{display:flex;align-items:center;gap:12px;padding:4px 8px}#bar button{min-height:44px;padding:0 14px}
+#box{flex:1;display:flex}iframe{border:0;width:100%;flex:1}
+</style></head><body>
+<main><h1>Fire måter å spille på</h1>
+<p>Alle fire viser den samme lille historien: et bål, et valg og en ny epoke. Hver tar 3–4 minutter. «Skip ahead» hopper fremover. Prøv begge valgene.</p>
+<p>Dette er prøver. Ingenting lagres, og du tjener ikke mens du er borte.</p>
+<div id="g"></div></main>
+<div id="play" hidden><div id="bar"><button id="back">Tilbake</button><b id="name"></b></div><div id="box"></div></div>
+<script>{
+const W=[['a-walk','A. Gå og bygg','Du går, bærer og stiller deg på pads. Nærmest følelsen i Molten Mill.'],['b-3d','B. Levende 3D','Det samme, men i ekte 3D. Den tyngste for telefonen. Hakker den, trykk på HD-knappen.'],['c-manager','C. Styr ovenfra','Du går ikke selv. Du ser hele stedet og drar folk dit de trengs.'],['d-web','D. Oppdagelseskartet','Du trykker på lyspunkter og velger vei. Stedet vokser etter valgene.']];
+const $=i=>document.getElementById(i),H=window.claude?.hot;let cur=null;
+$('g').innerHTML=W.map(([f,n,t])=>`<section><img src="shots/${f}.jpg" alt="Bilde fra ${n}"><h2>${n}</h2><p>${t}</p><button data-f="${f}">Spill ${n[0]}</button></section>`).join('');
+const open=f=>{const w=W.find(x=>x[0]===f);if(!w)return;cur=f;$('name').textContent=w[1];$('box').innerHTML=`<iframe title="${w[1]}" src="${f}.html" allow="autoplay; fullscreen"></iframe>`;$('play').hidden=false;$('back').focus()};
+$('g').onclick=e=>e.target.dataset.f&&open(e.target.dataset.f);
+$('back').onclick=()=>{cur=null;$('box').innerHTML='';$('play').hidden=true};
+H?.snapshot?.(()=>({cur}));const start=d=>d?.cur&&open(d.cur);H?.ready?H.ready(start):start(H?.data);
+}</script></body></html>
