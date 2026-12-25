@@ -1,6 +1,8 @@
 # Til agenter
 
-Bare plan og data så langt. Ingen spillkode før `M0-01` er besvart.
+**Start med `docs/00-VIS-FREM.md`.** Eieren velger nå retning. `docs/ideas/00-SAMLET.md` er det nyeste forslaget, og `docs/01-BESLUTNINGER.md` er et eldre. Følg ikke oppgavelista før valget er tatt.
+
+Bare plan, data og prøveutgaver så langt. Ingen spillkode før `M0-01` er besvart.
 
 1. Kjør `node tools/next-tasks.mjs`. Får du en oppgave, kjør `node tools/next-tasks.mjs <id>` og les bare det den nevner.
 2. `docs/01-BESLUTNINGER.md` vinner når dokumenter er uenige. Kart over resten: `README.md`. Arbeidsmåte: `docs/06-PRODUKSJONSPLAN.md`.

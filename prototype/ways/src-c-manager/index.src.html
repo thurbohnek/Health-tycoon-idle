@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#46567f"><title>First Fire: Hands-off Manager (prototype)</title>
+<style>/*CSS*/</style></head><body>
+<canvas id="world" aria-label="A small healing place seen from above. People arrive, are helped and walk away."></canvas>
+<div id="ui">
+ <div id="top"><div id="coins"><canvas id="cIcon" width="72" height="72"></canvas><b id="cNum">0</b><span id="cRate"></span></div>
+  <div id="btns"><button id="bSound" aria-label="Sound off"></button><button id="bRestart">Restart</button></div></div>
+ <div id="era"><b id="eName">First Fire</b><span id="eSub">Long ago</span></div>
+ <div id="toast" role="status"></div>
+ <div id="choice" hidden>
+  <div class="opt w" id="oW"><h3><i class="drop"></i>Water House</h3><p class="q">“I found a spring.”</p><div class="pics"><canvas id="pw1" width="216" height="138"></canvas><canvas id="pw2" width="216" height="138"></canvas></div><p class="g">+ Helps many at once</p><p class="t">! Needs looking after</p></div>
+  <div class="opt h" id="oH"><h3><i class="leaf"></i>Herb House</h3><p class="q">“I know these plants.”</p><div class="pics"><canvas id="ph1" width="216" height="138"></canvas><canvas id="ph2" width="216" height="138"></canvas></div><p class="g">+ Better help for each</p><p class="t">! Everyone will want some</p></div>
+ </div>
+ <div id="hint" hidden><span></span></div><div id="tap" hidden></div>
+ <button id="skip">Skip ahead <i>››</i></button>
+ <button id="card"><i id="fill"></i><canvas id="kIcon" width="168" height="168"></canvas><span id="kText"><b id="kName"></b><small id="kSub"></small></span><span id="kPrice"><canvas id="kCoin" width="60" height="60"></canvas><em id="kCost"></em></span></button>
+</div>
+<div id="eraCard"><b>Clay Town</b><i>3000 BC</i><span>Your fire is now a town.</span></div>
+<div id="end"><div class="sheet"><div class="grab"></div><canvas id="endPic" width="640" height="300"></canvas><b id="endT"></b><p>Over the hills, someone built the other one.</p><button id="eOther" class="main">Try the other path</button><div class="row"><button id="eOver">Start over</button><button id="eKeep">Keep playing</button></div></div></div>
+<div id="title"><div><small>Long ago</small><h1>First Fire</h1><button id="begin" class="main">Begin</button></div></div>
+<script>
+/*JS*/
+</script></body></html>

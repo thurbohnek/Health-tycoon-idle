@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no"><meta name="theme-color" content="#46587F">
+<title>First Fire - Walk &amp; Build</title><link rel="icon" href="data:,">
+<!-- Prototype, way A. Built from src-a-walk/ with build.mjs. Fonts are under the SIL Open Font License:
+/*LICENCE*/
+-->
+<style>
+/*FONTS*/
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}html,body{margin:0;height:100%;overflow:hidden;background:#46587F;overscroll-behavior:none;font:700 15px Atkinson,system-ui,sans-serif;color:#12343B;user-select:none;-webkit-user-select:none}
+#cv{position:fixed;inset:0;width:100%;height:100%;touch-action:none;display:block;cursor:grab}
+.ui{position:fixed;inset:0;pointer-events:none;padding:calc(10px + env(safe-area-inset-top)) calc(12px + env(safe-area-inset-right)) calc(12px + env(safe-area-inset-bottom)) calc(12px + env(safe-area-inset-left))}
+.lin{background:linear-gradient(#FFF9EE,#FBEBD2);border:1.5px solid rgba(154,75,44,.25);box-shadow:0 3px 0 rgba(122,90,72,.45),0 8px 18px rgba(52,22,48,.22);border-radius:15px 15px 15px 5px}
+button{font:700 14px Atkinson,sans-serif;color:#12343B;pointer-events:auto;cursor:pointer;min-height:44px;padding:0 14px;touch-action:manipulation}button:active{transform:translateY(2px)}button:focus-visible{outline:3px solid #FF8F70;outline-offset:2px}
+#top{display:flex;align-items:flex-start;gap:8px}#left{display:flex;flex-direction:column;gap:9px;align-items:flex-start}
+#coin{display:flex;align-items:center;gap:7px;height:44px;padding:0 16px 0 8px;font:700 23px Fraunces,serif;color:#9A4B2C;transform-origin:22px 50%}#coin canvas{width:28px;height:28px}
+#next{position:relative;padding:7px 12px 11px;font-size:14px;display:flex;gap:9px;opacity:0;transform:translateX(-12px);transition:.3s;overflow:hidden}#next.on{opacity:1;transform:none}#nextP{color:#9A4B2C}#next.can{border-color:#FF8F70}#next i{position:absolute;left:0;right:0;bottom:0;height:5px;background:rgba(122,90,72,.2)}#next i b{display:block;height:100%;background:#FF8F70;width:0;transition:width .25s}
+#right{margin-left:auto;display:flex;gap:7px}#right button{padding:0 11px}
+#skip{position:absolute;right:calc(12px + env(safe-area-inset-right));bottom:calc(14px + env(safe-area-inset-bottom));border-radius:15px 15px 5px 15px}
+#hint{position:absolute;left:50%;bottom:calc(74px + env(safe-area-inset-bottom));transform:translate(-50%,14px);opacity:0;transition:.35s;padding:10px 18px;font-size:16px;white-space:nowrap}#hint.on{opacity:1;transform:translate(-50%,0)}
+#toast{position:absolute;left:50%;top:calc(150px + env(safe-area-inset-top));transform:translate(-50%,-10px) scale(.94);opacity:0;transition:.3s;padding:9px 18px;max-width:86vw;text-align:center;font-size:16px;width:max-content}#toast.big{font:700 20px/1.2 Fraunces,serif;padding:12px 20px}#toast.low{top:auto;bottom:calc(78px + env(safe-area-inset-bottom))}#toast.on{opacity:1;transform:translate(-50%,0)}
+#cards{position:absolute;left:8px;right:8px;top:calc(64px + env(safe-area-inset-top));display:flex;gap:8px;justify-content:center;opacity:0;transform:translateY(-5px);transition:.45s}#cards.on{opacity:1;transform:none}
+.card{flex:1;max-width:230px;padding:8px 9px 10px;transition:.25s;transform-origin:50% 0;border-radius:15px}.card h2{font:700 18px Fraunces,serif;margin:0;display:flex;gap:6px;align-items:center}.card q{display:block;font-size:14px;opacity:.85;margin:1px 0 6px;quotes:none}.pics{display:flex;gap:6px}.pics canvas{flex:1;min-width:0;width:50%;height:auto;aspect-ratio:74/46;border-radius:8px;display:block}.card p{margin:6px 0 0;font-size:14px;line-height:1.15}
+.w h2,.w .g{color:#1F6F8B}.h h2,.h .g{color:#4F7A2E}.card .b{color:#A8243C;margin-top:4px}.card.sel{transform:scale(1.03);box-shadow:0 0 0 4px var(--c),0 8px 20px rgba(52,22,48,.3)}.w{--c:#1F6F8B}.h{--c:#4F7A2E}.card.dimm{opacity:.45}
+#title{position:fixed;inset:0;display:none;flex-direction:column;align-items:center;justify-content:flex-start;padding:calc(5vh + env(safe-area-inset-top)) 0 calc(44px + env(safe-area-inset-bottom));text-align:center;color:#FFF4E2}#title.on{display:flex}#title h1{font:700 clamp(50px,15.5vw,82px)/.95 Fraunces,serif;margin:0;text-shadow:0 3px 0 rgba(90,38,40,.55),0 6px 30px rgba(52,22,48,.6);letter-spacing:-.02em}#title p{font-size:20px;margin:6px 0 auto;text-shadow:0 2px 8px rgba(52,22,48,.8)}
+.go{background:linear-gradient(#FFA286,#FF8F70);border:0;box-shadow:0 5px 0 #C65C42,0 12px 26px rgba(52,22,48,.35);border-radius:18px 18px 18px 6px;font:700 22px Fraunces,serif;min-height:58px;padding:0 44px}
+#title.on~.ui{opacity:0}#title.on~.ui *{pointer-events:none}
+#era{position:fixed;left:50%;top:23%;transform:translate(-50%,-20px) scale(.9);opacity:0;transition:.5s;padding:18px 30px 20px;text-align:center;pointer-events:none;width:min(330px,86vw)}#era.on{opacity:1;transform:translate(-50%,0)}#era h2{font:700 38px/1 Fraunces,serif;margin:0}#era span{color:#9A4B2C;font-size:17px;display:block;margin:7px 0 5px}#era p{margin:0;font-size:16px}
+#end{position:fixed;left:50%;bottom:0;transform:translate(-50%,105%);transition:.6s cubic-bezier(.2,.9,.3,1.1);width:min(440px,100vw);padding:22px 20px calc(18px + env(safe-area-inset-bottom));border-radius:24px 24px 0 0;text-align:center;visibility:hidden}#end.on{transform:translate(-50%,0);visibility:visible}#end h2{font:700 25px/1.12 Fraunces,serif;margin:0 0 6px}#end p{margin:0 0 16px;font-size:16px}#end .go{width:100%;font-size:20px;margin-bottom:11px;padding:0}#end div{display:flex;gap:9px}#end div button{flex:1;border-radius:14px}
+@media(max-height:560px){.pics{display:none}#toast{top:70px}#title h1{font-size:46px}#title p{margin:0 0 auto}#title{padding-bottom:12px}#hint{bottom:14px}}@media(max-width:350px){#right button{padding:0 8px}}@media(prefers-reduced-motion:reduce){*{transition-duration:.01s!important}}
+</style></head><body>
+<canvas id="cv" aria-label="The healing place"></canvas>
+<div id="title" class="on"><h1>First Fire</h1><p>Long ago</p><button class="go" id="begin">Begin</button></div>
+<div class="ui"><div id="top"><div id="left"><div id="coin" class="lin"><canvas id="coinI"></canvas><span id="coinN">0</span></div><div id="next" class="lin"><span id="nextL"></span><span id="nextP"></span><i><b id="nextB"></b></i></div></div><div id="right"><button class="lin" id="snd" aria-pressed="false">Sound: off</button><button class="lin" id="restart">Restart</button></div></div>
+<div id="cards"><div class="card lin w" id="cW"><h2>Water House</h2><q>I found a spring.</q><div class="pics"><canvas id="w1"></canvas><canvas id="w2"></canvas></div><p class="g">+ Helps many at once</p><p class="b">! Needs looking after</p></div><div class="card lin h" id="cH"><h2>Herb House</h2><q>I know these plants.</q><div class="pics"><canvas id="h1"></canvas><canvas id="h2"></canvas></div><p class="g">+ Better help for each</p><p class="b">! Everyone will want some</p></div></div>
+<div id="toast" class="lin" role="status"></div><div id="hint" class="lin"></div><button id="skip" class="lin">Skip ahead</button></div>
+<div id="era" class="lin"><h2>Clay Town</h2><span>3000 BC</span><p>Your fire is now a town.</p></div>
+<div id="end" class="lin"><h2 id="endT"></h2><p>Over the hills, someone built the other one.</p><button class="go" id="other">Try the other path</button><div><button class="lin" id="again">Start over</button><button class="lin" id="keep">Keep playing</button></div></div>
+<script>
+"use strict";
+/*JS*/
+</script></body></html>

@@ -2,7 +2,9 @@
 
 - **Dette dokumentet sier hvordan spillet oppfører seg.** Priser, plager og utstyr hører hjemme i datafilene. `01-BESLUTNINGER.md` (kalt B) vinner ved uenighet.
 - **De første ti minuttene:** fire pasienter venter når spillet åpner. Spilleren kurerer den første etter ca. 14 s og ansetter `healer` innen 60 s.
-- **Kartet har 16 faste felt langs en køgate.** Hver avdeling får sitt felt i sin æra og blir der. Bare æra 14 og 15 har nye kart.
+- **Stedet heter `Health Town`.** Sykehuset står midt på og vokser i hver æra. På hver side går en vei med seks tomter til andre hus.
+- **Fire kjernebygg føles ulike:** sykehuset har kø og rom, tannhuset korte stolbesøk, sykehjemmet beboere som blir, og fengselsklinikken runder med bag.
+- **Husene passer seg selv når de er bemannet.** Spilleren besøker dem for å bygge, lære og hjelpe til, aldri for å redde dem.
 - **Spilleren har alltid én jobb ingen ansatt gjør ennå:** bære den nyeste varen, behandle ved en ubemannet plass eller stå på `Assist`.
 - **Køen forteller hva som mangler.** Feil gir ny tur, smitte gir lengre behandling, og ingen dør.
 - **Utdanning åpner nye pasienter**, ikke bare fart. Derfor er `TRAIN` like viktig som `HIRE`.
@@ -16,6 +18,7 @@
 | Æraer og aktive mål | `eras.json` |
 | Plager og behandlinger | `ailments.json`, `treatments.json` |
 | Avdelinger og stasjoner | `stations.json` |
+| Institusjoner og `LINK` | `institutions.json` (lages) |
 | Roller, rang og kurs | `staff.json` |
 | Varer, hygiene | `items.json`, `hygiene.json` |
 | Priser, kø, borte | `economy.json` |
@@ -30,6 +33,8 @@
 | Pad | 45 s – 3 min | Ser flaskehalsen, står på pad, ser neste | Ny person eller ting spretter på plass |
 | Avdeling | 10–40 min | Sparer til bygg, lærer én kjede, utdanner | Nye plager, ny plass på kartet |
 | Æra | 15 min – 3 t | Nøkkelbygg, aktivt mål, `NEW ERA` | Alt skifter drakt, ny regel |
+
+**Byen binder løkkene sammen:** større sykehus gir flere pasienter, et nytt hus letter køen, og pengene går til neste fløy.
 
 Etter æra 6 kommer en femte: `New Clinic` (del 13).
 
@@ -56,9 +61,9 @@ Kjøpstidene og prisene er fra `node tools/sim-economy.mjs --log 1`. Et menneske
 | 5:34–6:05 | Flere urter (55), `Third Mat` (40) | Kjøper, bærer dit selv | – | 7:00 |
 | 6:56–8:28 | Bære mer (70), flere urter (75), `Better Care` (60) | Velger selv blant tre pads | – | 9:30 |
 | 9:40 | `HIRE Healer` 2/3 (120) | Kjøper | – | 11:00 |
-| 10:00 | Omrisset av `Beeswax Pot` (240) vises med pris | Får et mål for resten av æraen | `Next: a wax pot for sore teeth` | Vil spille videre |
+| 10:00 | Kameraet viser en tom tomt over veien i 2 s: omrisset av `Tooth Tent` (240) | Får et mål for resten av æraen | `Next: a tent for sore teeth` | Vil spille videre |
 
-Nøkkelbygg i æra 1 er `Teaching Fire` (tidlig og billig) og `Beeswax Pot` (åpner etter 60 behandlede). De fem første kjøpene vises én om gangen (`guide` i `economy.json`). `NEW ERA` kom etter 19–20 min i alle 21 frø.
+Nøkkelbygg i æra 1 er `Teaching Fire` (tidlig og billig) og `Tooth Tent` (id `wax_pot`, åpner etter 60 behandlede). Simulatoren kjøper teltet ca. 15:13, så spilleren har den andre institusjonen i noen minutter før æraskiftet. De fem første kjøpene vises én om gangen (`guide` i `economy.json`). `NEW ERA` kom etter 19–20 min i alle 21 frø.
 
 **Køen må synes.** En egen, enkel prøvebot (ikke i repoet) hadde bare 0,6–0,9 ventende i snitt etter de to første minuttene ved 90 % belastning. Regelen er derfor: **minst tre venter i æra 1, også mellom rush**. Er det færre, kommer neste pasient straks. Dette er ikke prøvd i et ekte spill.
 
@@ -71,76 +76,116 @@ Nøkkelbygg i æra 1 er `Teaching Fire` (tidlig og billig) og `Beeswax Pot` (åp
 | Vis, så forklar | Regelen skjer én gang før teksten kommer |
 | Spilleren kan ikke gjøre feil | Bare neste pad er synlig til de fem første kjøpene er gjort |
 | Hjelp ved stillstand | Etter 12 s uten framgang kommer pilen tilbake. Den maser ikke mer enn én gang i minuttet **(ny)** |
+| Nytt hus | Tre steg: `BUILD` → gjør jobben selv én gang → `HIRE`. Første gang vises også `This house runs itself now`. `LINK` og `UPGRADE` vises etterpå |
+| Ett nytt om gangen | Nytt hus og ny æraregel læres aldri samtidig. Huset kommer etter at æraregelen er brukt **(ny)** |
 | Ny æra | Ett kort: årstall, nyhet, oppgave. Så ett øvingsoppdrag med den nye regelen, uten tidspress |
 | Tilbakekomst | Mål og flaskehals vises med én gang. Ingen repetisjon |
+
+**Når husene læres bort**
+
+| Æra | Først i sykehuset | Så huset |
+|--:|---|---|
+| 1 | Kø, bæring, `TRAIN` | `Tooth Tent`: gå over veien og behandle selv |
+| 3 | Rene redskaper | `Tooth Stall`: første hus som går selv |
+| 4 | Sengefløy og vaskeri | `Almshouse`: beboere, `Comfort` og første `LINK` for pasienter som flytter |
+| 6 | Vaksiner og `Specialist` | `Prison Clinic`: pakk bagen, gå runden |
+| 7 | Kirurgi | `Dental Clinic`: kjent hus, større |
 
 Bestått når fem nye testere kommer til `HIRE Healer` uten hjelp, og minst fire kan si hva som står fast.
 
 ## 4. Kartet
 
-Køen har egen gate langs venstre side, som i konseptbildene. Rommene står i to rader til høyre, 280 × 240 enheter hver. Hele kartet er 8 × 240 = 1920 høyt og passer i 64 × 96 ruter à 20 **(ny)**. Et rom tar ca. 1,5 s å krysse med 160 enheter i sekundet. Porten er nederst, og bygget vokser oppover. I æra 1 står porten ved rad 2, så gangveien er kort **(ny)**. Tallet er æraen feltet åpner i.
+`Health Town` er ett kart på ca. 1440 × 1920 enheter, altså 72 × 96 ruter à 20 (måles i `M0-08`). Sykehuset er 680 bredt og står i midten: køgate til venstre og to rader rom à 280 × 240. På hver side ligger en vei (120) og seks tomter (260 × 240) **(ny)**. Porten er nederst, og bygget vokser oppover. I æra 1 står porten ved rad 2, så gangveien er kort **(ny)**. Tallet er æraen feltet åpner i.
 
 ```
- kø (120)   A (280)            B (280)
-+-------+------------------+------------------+
-|       | DAY CLINIC    11 | NEW CLINIC     6 |  8
-|       +------------------+------------------+
-|       | ORGAN LAB     12 | BLOOD BANK     9 |  7
-| MUSE- +------------------+------------------+
-| UM  2 | SURGERY        7 | INTENSIVE     10 |  6
-| (vegg)+------------------+------------------+
-|       | WARD           4 | DIAGNOSTICS    8 |  5
-+-------+------------------+------------------+
-|   K   | TREATMENT      1 | DENTAL         3 |==> DENTAL WING 7
-|   Ø   +------------------+------------------+
-|   G   | PHARMACY       1 | HYGIENE        2 |  3
-|   A   +------------------+------------------+
-|   T   | RECEPTION      2 | SCHOOL         2 |  2
-|   A   +------------------+------------------+
-|       | ISOLATION      5 | PREVENTION     6 |  1
-+-------+------------------+------------------+
-   ^ port: pasienter inn
+ WEST       vei   kø (120)   A (280)          B (280)        vei   EAST
+                 +-------+----------------+----------------+
+                 |       | DAY CLINIC  11 | NEW CLINIC   6 |          8
+                 | MUSE- +----------------+----------------+
+                 | UM  2 | ORGAN LAB   12 | BLOOD BANK   9 |          7
++----------+  |  | (vegg)+----------------+----------------+  |  +----------+
+| west_6   |  |  |       | SURGERY      7 | INTENSIVE   10 |  |  | east_6   | 6
++----------+  |  |       +----------------+----------------+  |  +----------+
+| CARE   4 |==+==| dør 4 | WARD         4 | DIAGNOSTICS  8 |  |  | east_5   | 5
++----------+  |  +-------+----------------+----------------+  |  +----------+
+| west_4   |  |  |   K   | TREATMENT    1 | MAIN HALL    1 |==+==| DENTAL 1 | 4
++----------+  |  |   Ø   +----------------+----------------+  |  +----------+
+| west_3   |  |  |   G   | PHARMACY     1 | HYGIENE      2 |  |  | east_3   | 3
++----------+  |  |   A   +----------------+----------------+  |  +----------+
+| west_2   |  |  |   T   | RECEPTION    2 | SCHOOL       2 |  +==| PRISON 6 | 2
++----------+  |  |   A   +----------------+----------------+  |  +----------+
+| west_1   |  |  |       | ISOLATION    5 | PREVENTION   6 |  |  | east_1   | 1
++----------+  +--+-------+----------------+----------------+--+  +----------+
+                    ^ port: pasienter inn
 ```
 
-**Slik føles veksten:**
+`MAIN HALL` er gangvei og første utgang til byen. Den har ingen stasjon. `==` er veien som lyser når huset har `LINK`.
 
-| Æra | Åpne rom |
-|--:|---|
-| 1 | Matter, urter, bål. Alt får plass på én skjerm |
-| 3 | + mottak, vann, skole, én tannstol |
-| 7 | + sengesal, isolat, forebygging, kirurgi og hel tannfløy |
+**Tomter til H1–H9 (ny):** husene bygges i slipprekkefølgen i B del 4, men plassen er fast.
+
+| Vest | Hus | Øst | Hus |
+|---|---|---|---|
+| `west_1` | `ambulance`, ved porten | `east_1` | `field_hospital`, nær isolatet |
+| `west_2` | `gp_clinic`, ved mottaket | `east_3` | `supply_laundry`, ved vasken |
+| `west_3` | `research_institute` | `east_5` | `senses_center` |
+| `west_4` | `maternity` | `east_6` | `mind_care`, lengst fra køen |
+| `west_6` | `rehab_center`, ved kirurgien | | |
+
+**Slik vokser byen**
+
+| Trinn | Sykehuset | Rundt |
+|---|---|---|
+| Æra 1 | Matter, urter og bål på én skjerm, åpen himmel | Gress, sti og `Tooth Tent` |
+| Æra 2–3 | Vegger og tak, mottak, vann, skole. 1 etasje | `Tooth Stall` med eget skilt, brolagt vei |
+| Æra 4–5 | Sengefløy, vaskeri, isolat. 2 etasjer | `Almshouse` med hage i vest |
+| Æra 6 | Anatomisal og vaksinerom. 3 etasjer | `Prison Clinic` i øst |
+| Æra 7–8 | Operasjon, laboratorium, røntgen. 3 → 4 etasjer | `Dental Clinic`, `Care Home`, så H1 og H2 |
+| Æra 9–13 | Blodbank, intensiv, dagklinikk, organlab. 4 → 8 etasjer | H3–H9 i drakt `modern`, så `future` |
+
+**Når sykehuset vokser (`EXPAND`):**
+
+1. Omrisset av fløyen viser pris og hva som kommer, for eksempel `Ward: beds for 4`.
+2. Betalingen reiser veggene. Pasientene fortsetter som før, og ingen rom stenger.
+3. Kameraet zoomer ut i 2 s og viser hele fasaden ved siden av husene. Et trykk hopper over.
+4. Fasaden står bak øverste rad og dekker aldri rom eller pads. Hvert tredje stasjonsnivå gir nytt lys, skilt eller vindu.
+
+Bygg uten egen fløy, som `Teaching Fire` og `House of Life`, får samme zoom. Etasjer per æra står i B del 4.
 
 | Tema | Regel |
 |---|---|
-| Tomme felt | Vises som gress, sand eller grunnmur. Bare neste felt har omriss og pris |
+| Tomme felt | Vises som gress, sand eller grunnmur. Bare neste felt eller tomt har omriss og pris |
 | Bålet | Står mellom matter og urter i æra 1. Fra æra 2 flytter lærestedet til skolefeltet |
 | Pads | Høyst seks stasjoner med pads per MVP-æra (kontrolleres). Andre stasjoner er utstyr uten pad: de følger med rommet |
 | Kø | Går fra porten og opp gata. Maks 12 figurer, resten som `+23`. Køen går aldri over en pad |
+| Veien | Østveien nås fra `MAIN HALL`. Vestveien nås fra døra i rad 5, over køen. En overgang i rad 3 åpner med første hus på `west_1`–`west_4` **(ny)** |
+| Gangtid | Regnet med 160 enheter i sekundet fra `TREATMENT`: tannhuset ca. 4 s, sykehjemmet ca. 5 s, fengselsklinikken ca. 7 s, `east_1` ca. 9 s. Mål i spillet; over 8 s kan gi vogn |
 | Dører | Rent går inn på venstre side av rommet, skittent ut til høyre **(ny)** |
 | Museum | Får én gjenstand per æra. Ingen utgift, ingen riving |
-| Kamera | Følger spilleren. Dobbelttrykk viser hele kartet i oversikt **(ny)** |
-| Æra 13 | Samme kart, snudd: ladestasjoner i midten, pasienter langs veggene. Spilleren går ut med kuren |
+| Kamera | Følger spilleren. Dobbelttrykk viser hele byen med `Queue`, `Ready to build` eller `OK` over hvert hus **(ny)** |
+| Æra 13 | Samme kart, sykehuset snudd: ladestasjoner i midten, pasienter langs veggene. Spilleren går ut med kuren |
 
 **Nye kart**
 
 ```
-Æra 14: Red Clinic                 Æra 15: The Living Ship
- (garden)---(ward)---(lab)         [Voice][Memory][Eyes]
-     |         |        |                 [Spine]
- (water )===(HUB )===(dental)      [Skin][Lungs][Heart][Immune]
-     |         |        |          [Hands][Veins][Stomach][Kidneys]
- (school)---(airlock)-(parts)             [Dock] <- worlds
+Æra 14: Red Clinic                    Æra 15: The Living Ship
+ (garden)---(ward)---(lab)            [Voice][Memory][Eyes]
+     |         |        |                    [Spine]
+ (water )===(HUB )===(Smile Bay)      [Skin][Lungs][Heart][Immune]
+     |         |        |             [Hands][Veins][Stomach][Kidneys]
+ (school)---(airlock)-(parts)                [Dock] <- worlds
 ```
 
-På Mars er `===` vannrøret. Alt som vasker eller dyrker, må ligge langs det. På skipet er hvert felt ett organ.
+På Mars er `===` vannrøret. Alt som vasker eller dyrker, må ligge langs det. På skipet er hvert felt ett organ. Tannhuset blir med. De andre husene blir igjen i byen og sender fortsatt sin andel.
 
 ## 5. Pads
 
 | Type | Utseende | Koster | Gjør | Forsvinner |
 |---|---|---|---|---|
-| `BUILD` | Stor, stiplet omriss | `coins` | Åpner avdeling eller nøkkelbygg | Når bygget står |
+| `EXPAND` | Stor, omriss av fløyen | `coins` | Sykehusets nøkkelbygg: ny del å gå inn i | Når den står |
+| `BUILD` | Stor, stiplet omriss | `coins` | Åpner et hus på egen tomt | Når huset står |
 | `HIRE` | Person med pluss | `coins` | Én ansatt til, maks tre | Etter 3/3, blir liten flis |
 | `TRAIN` | Bok og streker | `coins` | Neste rang for hele rollen | Etter `specialist` |
+| `LINK` | To hus og en vei | `coins`, pris i data | Slår på husets ene virkning i sykehuset | Når veien lyser |
 | `COURSE` | Bok med maskinikon | `coins`, lite | Fjerner halv fart på nye maskiner | Når kurset er tatt |
 | `UPGRADE` | Ikon for hva som blir bedre | `coins` | Ett nivå | Ved maks, blir liten flis |
 | `ASSIST` | Åpen hånd, blå | Gratis | +50 % på én plass mens du står der | Aldri |
@@ -150,9 +195,11 @@ På Mars er `===` vannrøret. Alt som vasker eller dyrker, må ligge langs det. 
 
 **Betaling** følger B del 2. I tillegg:
 
-- **Valg av tre pads:** er flere enn tre klare i et rom, vises de i denne rekkefølgen: løser flaskehalsen, `COURSE`, `BUILD`, `HIRE`/`TRAIN`, billigste `UPGRADE` **(ny)**.
+- **Valg av tre pads:** er flere enn tre klare i et rom, vises de i denne rekkefølgen: løser flaskehalsen, `COURSE`, `EXPAND`/`BUILD`, `HIRE`/`TRAIN`, billigste `UPGRADE` **(ny)**.
 - **Delbetalte pads bytter aldri plass** og skjules aldri.
 - **Vis virkningen før kjøp**, for eksempel `Beds 4 → 5`. Hjelper ikke kjøpet nå, vises en liten `Later` **(ny)**.
+- **Hus har bare fire typer:** `BUILD`, `HIRE`, `UPGRADE` (nivå 1–5) og `LINK`. Unntaket er `TRAIN` for `dentist`. Høyst tre vises samtidig.
+- **Sykehuset først:** er husnivået lik sykehusets etasjer + 1, viser paden `Expand the hospital first`.
 - **Skriv alltid ordene.** `HIRE` betyr flere, `TRAIN` betyr bedre.
 
 ## 6. Pasienten
@@ -163,12 +210,13 @@ arrive -> [isolate] -> queue -> [triage] -> [test] -> treat -> [bed] -> pay -> l
                          +-------- Second Try ----------+
 ```
 
-Klammer betyr at steget åpner i en senere æra. En pasient har høyst fem stopp, også sent i spillet. Enkle plager hopper over prøve og seng.
+Klammer betyr at steget åpner i en senere æra. En pasient har høyst fem stopp i sykehuset, også sent i spillet, og høyst ett hus etterpå (del 9). Enkle plager hopper over prøve og seng.
 
 | Tilstand | Regel |
 |---|---|
 | Ankomst | Følger kapasiteten til hele løypa, ikke bare første stasjon. Minst tre venter i æra 1 |
 | Kø | Pasienten går selv. Ett ikon viser plagen. Bare den fremste viser full bestilling |
+| Riktig dør | Pasienter til et hus går rett dit langs veien og bruker husets korte kø (høyst fire). De tar ikke plass i sykehuskøen |
 | Triage | Æra 1 har ingen merker, og alle venter i 90 s. Fra æra 2 går rød foran gul foran grønn |
 | Behandling | Trenger plass, ansatt og vare. Spilleren er alltid riktig første gang **(ny)** |
 | `Second Try` | Betaling kommer først når pasienten er frisk. Andre forsøk lykkes alltid, så ingen går i ring **(ny)**. Prototypen prøver to varianter: bakerst i køen, eller bli på matta i halv ekstra tid |
@@ -184,6 +232,7 @@ Klammer betyr at steget åpner i en senere æra. En pasient har høyst fem stopp
 
 | Del | Regel |
 |---|---|
+| Ansatte i hus | Ansettes på husets egen pad og blir der. Høyst to per rolle, tre `dentist`. De får samme rang som rollen har i sykehuset |
 | Ansettelse | Hver ansatt hører til én stasjon. Går selv, trenger ikke styres |
 | Kurs | Én går til skolen, resten jobber. Når kurset er ferdig, får hele rollen rangen |
 | Tidspunkt | I æra 1 krever `TRAIN` at `Teaching Fire` står. `HIRE` og `TRAIN` står ved rollens første stasjon. `HIRE` og `TRAIN` skal veksle på å lønne seg best |
@@ -213,28 +262,132 @@ Innføres én om gangen:
 | 11 | Resistens | Tar `sample` før antibiotika | `tech` |
 
 - **Smitteringen** er stiplet og fylles bare hos naboen. Spilleren kan peke på hvem og hvorfor. Den kommer i æra 5, samtidig med isolatet, så spilleren har et svar fra første ring.
+- **Aldri mellom hus:** ringen gjelder bare innenfor samme bygg. Et utbrudd starter aldri i fengselsklinikken eller sykehjemmet.
 - **Blokkert smitte vises:** en liten `Blocked!` når håndvask eller luft stoppet ringen. Ellers merker ingen tiltaket (r12).
 - **Før æra 8** ser spilleren tåke. `Microscope` gjør tåken om til små, runde bakterier og viser naboene. Reglene er de samme, men nå skjønner man dem.
 - **Resistens** går fra 0 til 5. Antibiotika uten prøve gir +1, etter prøve −1. På 5 virker flasken halvt så fort til tallet synker. Skaden er aldri varig.
 - **Smittede betaler likt.** Ellers lønner det seg å smitte folk.
 - **Historien er ærlig:** `Herb Smoke` roer køen, men stopper ingen smitte. Det sier spillet rett ut.
 
-## 9. Tannfløyen
+## 9. Husene i Health Town
+
+Alle hus bruker samme kø, stasjoner, varer og penger. Bare regeltypen er ny. B del 4 har hele lista med 29 institusjoner, også dem som er avdelinger i sykehuset.
+
+### Tannhuset (`dental`, `visit`)
+
+**Følelsen:** korte, blide stolbesøk. Inn, sitt, smil i speilet, ut.
 
 | Æra | Innhold | Ny jobb for spilleren |
 |--:|---|---|
-| 1–2 | Tannpine behandles på vanlig matte | – |
-| 3 | `Tooth Stall`: én stol, egen kort kø, `dentist` | Rene `tool` fra vasken ved siden av |
-| 4–6 | Samme stol. Barberen tar tenner fra ca. år 1000, og første lærebok kommer i 1728 | Enkle oppgraderinger |
-| 7 | **`Dental Wing`**: egen dør, tre stoler, `Dental School` | Trampe på `Treadle Drill` = `Assist` med lyd |
-| 8–9 | Røntgen og bedøvelse | `sample` til bilde |
+| 1–2 | `Tooth Tent`: ett lite telt, én matte, egen kø. Ingen ansatte og ingen `UPGRADE` | Går over med `remedy` og behandler selv. Er ingen der, bruker tannpasientene sykehusets matter |
+| 3 | `Tooth Stall`: én stol og `dentist` | Rene `tool` fra vasken i `HYGIENE` |
+| 4–6 | Samme stol i ny form. Barberen tar tenner fra ca. år 1000, og første lærebok kommer i 1728 [1] | Tannlab i æra 6 |
+| 7 | **`Dental Clinic`**: tre stoler og `Dental School` | Trampe på `Treadle Drill` = `Assist` med lyd |
+| 8–9 | Røntgen og sprøyte som bedøver | `sample` til bilde |
 | 10–11 | Luftbor, implantat, fres | `part` (krone) til stolen |
-| 12+ | Dyrkede tenner, merket som fremtid | `part` fra vekstkaret |
+| 12–13 | Dyrkede tenner, merket som fremtid | `part` fra vekstkaret |
 
-- **Fem linjer:** `Drill` gir fart, `Numbing` gir roligere kø, `Clean Tray` gir rene sett, `Tooth Lab` gir dyrere arbeid og `Prevention` gir faste kontroller.
-- **`Prevention` må lønne seg:** hver kontroll gir jevn inntekt. Friske pasienter er aldri tapt inntekt.
-- **Fløyen er valgfri å fullføre**, men skolen i æra 7 er et fint sted å nå `specialist` på `dentist`.
+- **Fem linjer, én per husnivå (ny):** 1 `Clean Tray` gir rene sett, 2 `Drill` gir fart, 3 `Numbing` gir roligere kø, 4 `Tooth Lab` gir dyrere arbeid, 5 `Prevention` gir flere faste kontroller. Nivåene følger etasjene: høyst 2 i æra 3, 4 i æra 6 og 5 i æra 8.
+- **Kontroller:** en frisk pasient kommer igjen etter en stund med et smil-ikon. Besøket er halvt så langt og gir jevn inntekt. Friske tenner er aldri tapt inntekt.
+- **`dentist`** ansettes først når boden står. Skolen i æra 7 er et fint sted å nå `specialist`.
 - **Tone:** myk borelyd som kan slås av. Ingen nål mot øyet, tang i nærbilde eller vitser om dårlige tenner.
+
+### Sykehjemmet (`nursing_home`, `residents`)
+
+**Følelsen:** et hjem, ikke en kø. Beboerne har navn og en favorittplass, og de blir.
+
+| Del | Regel (startverdi, **ny** der B ikke sier det) |
+|---|---|
+| Bygget | `Almshouse` i æra 4: 4 plasser, felles rom og hage. `Care Home` fra æra 7. Opp til 12 plasser på nivå 5 |
+| Hvem | 10 % av ferdige sengepasienter spør om å flytte inn. De velger selv |
+| `Comfort` | Tre hjerter for hele huset: `Fresh linen` (bær `linen`), `Warm meal` (stå ved gryta i 3 s) og `Garden visit` (sett deg på benken) |
+| Synker | Ett hjerte om gangen, sakte, aldri under ett. Står stille når appen er lukket |
+| Gir | Fulle hjerter gir litt `Trust`. Pengene følger husnivået |
+| Ansatte | `carer` tar tøy og mat, `cleaner` tar rommene. Med én av hver holder huset to hjerter selv. Spillerens besøk gir det tredje |
+| Ledig plass | En beboer kan velge å flytte til familien, som kommer og henter. Beboeren kommer senere på besøk i hagen. Er huset fullt, går pasienten hjem |
+| `LINK` | Seng i sykehuset blir ledig 10 % raskere |
+
+- **Nivåene ses:** flere rom, større hage, hobbybord, terrasse og musikkrom.
+- **Teksten er** `Would you like to move in?` og `Welcome home`. Aldri `free up beds`.
+
+### Fengselsklinikken (`prison_health`, `rounds`)
+
+**Følelsen:** pakk riktig, gå runden. Her kommer klinikken til pasienten.
+
+1. **Se:** en tavle viser hvem som venter i to til fire vanlige behandlingsrom, med ikon for hva hver trenger.
+2. **Pakk:** spilleren fyller bagen fra hylla: `remedy`, `vaccine` og rene `tool`. Bagen er den vanlige stabelen.
+3. **Gå:** rom for rom langs gangen, med samme behandling og ring som på sykehuset.
+4. **Tilbake:** `Round complete`. Fast betaling per runde, og brukte `tool` legges til vask.
+
+| Del | Regel (startverdi, **ny**) |
+|---|---|
+| Runden | Ca. 45 s for spilleren. Ny tavle kommer etterpå, uten nedtelling |
+| Mangler en vare | Pasienten venter til neste runde. Ingen straff |
+| Ansatte | `porter` pakker bagen, `healer` går runden. Spilleren kan ta en egen runde samtidig, som husets `Assist` |
+| Nivåene | Flere rom, større bag, lysere venterom, tannstol på besøk, eget samtalerom |
+| `LINK` | Smitteringen i sykehuskøen fylles 10 % saktere |
+
+- **Samme standard som i byen.** En pasient som trenger mer, bruker sykehuset som alle andre.
+- **Utseende:** en lys klinikk med vinduer og eget skilt. Vanlige klær og navn.
+
+### Utvidelsene
+
+Ett hus per oppdatering, i denne rekkefølgen. Virkningene er forslag **(ny)** og følger grensen på 20 % per steg.
+
+| # | Hus | Spilleren gjør | `LINK` gir sykehuset |
+|---|---|---|---|
+| H1 | Ambulance Station | Velger ett av to oppdrag, blir med og fyller én ring underveis | Røde går rett til riktig rom |
+| H2 | Birth House | Bærer `linen`, blir stående rolig til familien er tre | Litt mer `Trust` |
+| H3 | Recovery Center | Heier ved tre små mål: stå, gå, trapp | Kortere tid i seng |
+| H4 | Laundry & Supply | Bærer skittent inn, sender en rent-vogn til husene | Raskere vask av `tool` |
+| H5 | Family Clinic | Løser lette plager, vinker vanskelige videre | Færre grønne i køen |
+| H6 | Quiet House | Går sakte og sitter sammen med pasienten. Samme ansatt hele veien | Mindre uro i køen |
+| H7 | Sight & Sound Clinic | Prøver to eller tre `part` til bildet eller lyden er klar | Raskere prøver |
+| H8 | Research Institute | Velger ett prosjekt, leverer `sample` | Én valgt fordel om gangen |
+| H9 | Relief Camp | Setter opp telt før `Outbreak`, pakker ned etterpå | Flere plasser i bølgen |
+
+«Senere»-husene får egen beskrivelse når de velges ut. Krokene står i B del 4.
+
+### Pasientnettet
+
+```
+by --> HOSPITAL --(ferdig)--> hjem   eller ett hus: Care Home, Recovery Center
+by --> DENTAL --> hjem
+PRISON CLINIC <--> HOSPITAL
+AMBULANCE --> HOSPITAL
+```
+
+- **Høyst ett hus etter sykehuset.** Er det fullt eller ikke bygd, går pasienten hjem med `Feeling better!`. Sykehuset stopper aldri.
+- **Synlig virkning:** når `LINK` kjøpes, lyser veien, og paden viser før og etter, for eksempel `Bed time 20 s → 18 s`.
+- **Virkningen er fast** så lenge huset er bemannet. Den faller ikke når huset er fullt **(ny)**.
+- **Betaling** skjer én gang per behandling. Å flytte inn koster ikke pasienten noe **(ny)**.
+
+### Når spilleren går dit
+
+| Grunn | Hvor ofte | Hvordan spillet sier det |
+|---|---|---|
+| Nytt hus | Én gang | Omriss og kamera i 2 s |
+| `HIRE`, `UPGRADE` eller `LINK` er råd til | Hvert 5.–10. min **(ny)** | `Ready to build` på bykartet |
+| `Assist` eller tredje hjerte | Når spilleren vil | Åpen hånd på skiltet, uten lyd |
+| Mål i æraen | Av og til | Målbaren |
+
+- **Mål:** 70–80 % av aktiv tid i sykehuset **(ny)**. Er spilleren mer i husene, er de for krevende.
+- **Bare ett ubemannet hus om gangen.** Neste `BUILD` åpner når forrige går selv. `Tooth Tent` teller ikke, fordi det ikke har ansatte.
+- **Pilen peker på et hus** bare når sykehusets flaskehals er løst. Et hus kan aldri være flaskehalsen.
+- **Et hus uten spiller venter.** Ingen går, blir dårligere eller mister hjerter under gulvet på ett.
+
+### Verdighet
+
+| Sted | Gjør | Aldri |
+|---|---|---|
+| Alle hus | Navn, øyekontakt og takk. Humor om metoden | Vits om pasient, alder, diagnose, kropp eller dom |
+| Sykehjem | Egne valg, hobby, besøk | Glemsomhet eller lukt som vits, dødsfall, «tømme» senger |
+| Fengselsklinikk | Samme behandling, fast betaling per runde | Lovbrudd som tekst, lenker, straff, flukt, penger per person |
+| `Quiet House` og andre hus for psykisk helse | Ro, samtale, valg | Skrekk, tvang, «mad» |
+| `Birth House` | Familie sammen, glad og kort | Smerte, blod, dødsfall |
+| `Lantern House` | Ro, ønsker, lys i vinduet. Bare `Trust` | Kø, klokke, teller, penger |
+
+`Lantern House`, `Quiet House`, `Safe Harbor` og `New Start` har aldri reklametilbud. En person med erfaring bør lese tekstene deres før utgivelse. Flere regler: r18 del 4.
 
 ## 10. Hendelser og epidemier
 
@@ -261,7 +414,8 @@ Lukkes appen midt i, avbrytes bølgen uten tap. Navnene er oppdiktede, som `Harb
 |---|---|---|
 | Nå | `Bring clean tools` | Pilen, ingen bonus |
 | Avdeling | `Hire 2 healers`, `Train to Qualified` | Litt `coins` |
-| Æra | Nøkkelbygg + `coins` + aktivt mål | `NEW ERA` |
+| Hus | `Build the Almshouse`, `Complete 3 rounds` | Litt `coins` |
+| Æra | Nøkkelbygg (også kjernehusene) + `coins` + aktivt mål | `NEW ERA` |
 | Langt | Alle kort i en æra, tre stjerner i alle bølger | Pynt i `Museum` |
 
 **Målbaren viser én ting**, valgt i denne rekkefølgen: ny regel → tom vare → råd til bygg → flaskehals i 30 s → anbefalt kjøp → hent mynter.
@@ -306,8 +460,8 @@ Kortene om Onesimus og kinabarken gir æren til dem som visste det først. De sk
 | Krav | Minst to ansatte og over 60 s borte |
 | Tak og andel | Fast tak på 2 t. Andelen er 10 %, og økes til 20, 25 og 30 % i æra 5, 8 og 11 på `Night Fire`, senere `Night Shift` **(ny)** |
 | Snittinntekt | Vanlig drift de siste ti aktive minuttene. Rush, bølger og videobonus teller ikke **(ny)** |
-| Går videre | Kurs og vekstkar |
-| Står stille | Smitte, tålmodighet, bølger og aktive mål |
+| Går videre | Kurs, vekstkar og andelen fra bemannede hus |
+| Står stille | Smitte, tålmodighet, `Comfort`, bølger og aktive mål |
 | Tilbake | Ett kort: tid, beløp, valgfri video for dobbelt. Så rett til flaskehalsen |
 | Klokka er stilt | Negativ tid gir null. Lang tid stopper på taket. Ingen straff |
 
@@ -317,7 +471,7 @@ Mange bygg må ikke kunne kjøpes rett etter en pause. Bygg krever derfor at for
 
 | Beholdes | Nullstilles |
 |---|---|
-| `knowledge`, `trust`, `Discoveries`, `Hall of Health`, kjøp, innstillinger | `coins`, bygg, ansatte, rang, æra |
+| `knowledge`, `trust`, `Discoveries`, `Hall of Health`, kjøp, innstillinger | `coins`, sykehus og hus, ansatte, rang, æra |
 
 - Skjermen viser nøyaktig hva spilleren får og mister før bekreftelse. Paden pulserer aldri før minst 1 poeng er klart.
 - Formelen står i B del 9. Første runde skal gi 1–3 poeng, altså 1,5–2,5 × inntekt.
@@ -353,12 +507,14 @@ Etterpå velger spilleren `New Worlds` (endeløst) eller `Begin Again`. Ingentin
 | Flaskehals | Testeren peker riktig uten å lese tekst |
 | Smitte | Testeren kan si hvem som smitter hvem |
 | Bot | Aktiv bot og bot med pauser fullfører alle æraer uten stopp |
+| Byen | Testeren finner `Tooth Tent` uten hjelp og kan si at sykehuset er størst og viktigst |
+| Hus | Et bemannet hus går 10 min uten besøk, og sykehuset stopper aldri når et hus er fullt |
 | Tone | Ingen død, blod, rødt kors, helseråd eller vits om pasienten |
 
-**Må prøves:** kølengden, om `Second Try` er morsom eller irriterende, om `helper` bør få til 85 % og ikke 70, om spilleren bør velge neste pasient (`Call Next`), og om kurs på 60 s er for lange. Smitteringen prøves i M3.
+**Må prøves:** kølengden, om `Second Try` er morsom eller irriterende, om `helper` bør få til 85 % og ikke 70, om spilleren bør velge neste pasient (`Call Next`), og om kurs på 60 s er for lange. Smitteringen, `Comfort` og fengselsrunden prøves i M3. Gangtiden til husene måles fra M1.
 
 ## Kilder
 
-Kilder til kortene står i `data/facts.json`. Tid og kø bygger på r14, smitte på r12, roller på r13, tann på r10, pads på r03 og finalen på r09, alle i `docs/research/`.
+Kilder til kortene står i `data/facts.json`. Tid og kø bygger på r14, smitte på r12, roller på r13, tann på r10, institusjoner på r18, pads på r03 og finalen på r09, alle i `docs/research/`.
 
 1. Barber som trakk tenner: https://en.wikipedia.org/wiki/Barber_surgeon og Fauchard 1728: https://en.wikipedia.org/wiki/Pierre_Fauchard (via r10)

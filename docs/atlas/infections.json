@@ -1,0 +1,2371 @@
+{
+ "domain": "Infections, epidemics, vaccines, antibiotics, eradication and resistance",
+ "entries": [
+  {
+   "id": "prehistoric_plague",
+   "name_en": "Prehistoric Plague",
+   "kind": "disease",
+   "from": -3300,
+   "to": null,
+   "region": "Eurasia",
+   "what_no": "Gammelt DNA viser at pestbakterien smittet folk i Eurasia for rundt 5000 år siden.",
+   "game_no": "Skjult funn: grav i den eldste epoken og lås opp et bonuskort i smittearkivet.",
+   "leads_to": [
+    "black_death",
+    "pocket_sequencer"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13518886/",
+   "fiction": false
+  },
+  {
+   "id": "plague_of_athens",
+   "name_en": "Plague of Athens",
+   "kind": "event",
+   "from": -430,
+   "to": -426,
+   "region": "Hellas",
+   "what_no": "En ukjent farsott rammet Aten under krigen mot Sparta.",
+   "game_no": "Mysteriekrise: ingen vet årsaken, så spilleren velger flere tiltak på måfå.",
+   "leads_to": [
+    "acquired_immunity",
+    "quarantine"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11698106/",
+   "fiction": false
+  },
+  {
+   "id": "acquired_immunity",
+   "name_en": "They Never Got It Twice",
+   "kind": "discovery",
+   "from": -430,
+   "to": null,
+   "region": "Hellas",
+   "what_no": "Thukydid skrev at de som ble friske, sjelden fikk sykdommen alvorlig på nytt.",
+   "game_no": "Friske pasienter blir hjelpere som tåler smitten.",
+   "leads_to": [
+    "variolation"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3342318/",
+   "fiction": false
+  },
+  {
+   "id": "miasma_theory",
+   "name_en": "Bad Air (Miasma)",
+   "kind": "mistake",
+   "from": -400,
+   "to": 1880,
+   "region": "Europa, India og Kina",
+   "what_no": "Man trodde at vond lukt og dårlig luft laget sykdom.",
+   "game_no": "Feil teori med riktig sidegevinst: søppel og lukt fjernes, og litt smitte forsvinner.",
+   "leads_to": [
+    "great_stink",
+    "germ_theory"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8356732/",
+   "fiction": false
+  },
+  {
+   "id": "theriac",
+   "name_en": "Theriac",
+   "kind": "medicine",
+   "from": 60,
+   "to": 1850,
+   "region": "Middelhavet, Midtøsten og Europa",
+   "what_no": "En dyr blanding av mange stoffer som skulle hjelpe mot nesten alt.",
+   "game_no": "Luksusvare: høy inntekt, liten virkning. Tapes når prøver av medisin blir oppfunnet. Andre ideer: Gullkanten: gir mest penger i sin epoke, men bremser forskningen så lenge den står på hyllen. / Byfest med folkemengde: samle alle råvarer for stor inntekt og nesten ingen helse.",
+   "leads_to": [
+    "scurvy_trial",
+    "laudanum",
+    "polypill",
+    "patent_medicines",
+    "city_formula_book"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10395593/ ; https://en.wikipedia.org/wiki/Theriac (noe detalj eller årstall ikke bekreftet) ; docs/research/06-historie-middelalder-1800.md",
+   "fiction": false
+  },
+  {
+   "id": "antonine_plague",
+   "name_en": "Antonine Plague",
+   "kind": "event",
+   "from": 165,
+   "to": 180,
+   "region": "Romerriket",
+   "what_no": "En stor farsott, kanskje kopper, spredte seg i Romerriket på Galens tid.",
+   "game_no": "Handelsveier gir mer penger, men også flere farsotter.",
+   "leads_to": [
+    "smallpox"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11824979/",
+   "fiction": false
+  },
+  {
+   "id": "plague_of_cyprian",
+   "name_en": "Plague of Cyprian",
+   "kind": "event",
+   "from": 249,
+   "to": 270,
+   "region": "Romerriket",
+   "what_no": "En ny farsott rammet Romerriket på 200-tallet, og årsaken er ukjent.",
+   "game_no": "Velg hvem som får hjelp: bare egne eller alle. Å hjelpe alle gir godt rykte.",
+   "leads_to": [
+    "basil_city"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8633882/",
+   "fiction": false
+  },
+  {
+   "id": "yellow_soup",
+   "name_en": "Yellow Soup & Gut Transplant",
+   "kind": "cure",
+   "from": 350,
+   "to": null,
+   "region": "Kina, senere hele verden",
+   "what_no": "Ge Hong beskrev avføring som middel mot kraftig diaré. I dag brukes renset tarmflora mot noen infeksjoner.",
+   "game_no": "Rar gammel oppskrift som plutselig blir høyteknologi. Holdes ren og morsom, ikke ekkel.",
+   "leads_to": [
+    "microbiome_map"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12405328/",
+   "fiction": false
+  },
+  {
+   "id": "justinian_plague",
+   "name_en": "Plague of Justinian",
+   "kind": "event",
+   "from": 541,
+   "to": 750,
+   "region": "Middelhavet",
+   "what_no": "Første kjente store pestpandemi traff Middelhavsområdet fra 541.",
+   "game_no": "Kornskip gir mat og penger, men tar med rotter.",
+   "leads_to": [
+    "black_death",
+    "rat_catcher"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12388986/",
+   "fiction": false
+  },
+  {
+   "id": "japan_smallpox",
+   "name_en": "Japan's Great Smallpox Epidemic",
+   "kind": "event",
+   "from": 735,
+   "to": 737,
+   "region": "Japan",
+   "what_no": "Kopper drepte en stor del av Japans befolkning på få år.",
+   "game_no": "Etter bølgen kan spilleren bygge landet opp igjen med nye regler og bonuser.",
+   "leads_to": [
+    "smallpox"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9953750/",
+   "fiction": false
+  },
+  {
+   "id": "rhazes_smallpox_measles",
+   "name_en": "Rhazes Tells Smallpox from Measles",
+   "kind": "discovery",
+   "from": 900,
+   "to": null,
+   "region": "Persia og Irak",
+   "what_no": "Legen al-Razi beskrev kopper og meslinger som to ulike sykdommer.",
+   "game_no": "Låser opp sortering: to like pasienter kan nå sendes til riktig kø. Andre ideer: Diagnosepult: to like pasienter må sendes til hver sin dør.",
+   "leads_to": [
+    "scarlet_fever",
+    "measles",
+    "canon_of_medicine",
+    "smallpox_vaccine"
+   ],
+   "source": "https://historyofvaccines.org/history/vaccine-timeline/timeline ; docs/research/06-historie-middelalder-1800.md",
+   "fiction": false
+  },
+  {
+   "id": "variolation",
+   "name_en": "Variolation",
+   "kind": "practice",
+   "from": 1000,
+   "to": 1840,
+   "region": "Kina, India, Afrika og Osmanriket",
+   "what_no": "Folk ble smittet med litt ekte kopper for å få en mildere sykdom og vern.",
+   "game_no": "Risikovalg: sterkt vern tidlig, men noen få blir smittebærere.",
+   "leads_to": [
+    "onesimus",
+    "montagu",
+    "smallpox_vaccine"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13808312/",
+   "fiction": false
+  },
+  {
+   "id": "black_death",
+   "name_en": "Black Death",
+   "kind": "event",
+   "from": 1346,
+   "to": 1353,
+   "region": "Asia, Nord-Afrika og Europa",
+   "what_no": "Pest drepte kanskje halvparten av folket i mange områder.",
+   "game_no": "Epokeskifte: færre folk, men høyere lønn og fart på nye oppfinnelser.",
+   "leads_to": [
+    "quarantine",
+    "plague_doctor",
+    "quarantine_island"
+   ],
+   "source": "https://ourworldindata.org/historical-pandemics",
+   "fiction": false
+  },
+  {
+   "id": "persecution_of_scapegoats",
+   "name_en": "Blaming the Innocent",
+   "kind": "mistake",
+   "from": 1348,
+   "to": 1351,
+   "region": "Europa",
+   "what_no": "Jøder og andre ble uskyldig beskyldt for pesten og forfulgt.",
+   "game_no": "Ikke spillbart. Kort historietekst: rykter senker tilliten, opplysning hever den.",
+   "leads_to": [
+    "village_council"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7513766/",
+   "fiction": false
+  },
+  {
+   "id": "quarantine",
+   "name_en": "Quarantine",
+   "kind": "practice",
+   "from": 1377,
+   "to": null,
+   "region": "Dubrovnik",
+   "what_no": "Dubrovnik lot reisende vente utenfor byen før de fikk komme inn.",
+   "game_no": "Venteøy: tregere inntekt fra skip, men langt færre utbrudd.",
+   "leads_to": [
+    "quarantine_island",
+    "pandemic_agreement"
+   ],
+   "source": "docs/research/12-hygiene-smitte.md",
+   "fiction": false
+  },
+  {
+   "id": "sweating_sickness",
+   "name_en": "English Sweating Sickness",
+   "kind": "disease",
+   "from": 1485,
+   "to": 1551,
+   "region": "England",
+   "what_no": "En rask og dødelig sykdom kom i fem bølger og forsvant uten forklaring.",
+   "game_no": "Mysteriekort som dukker opp, forsvinner og kan løses med laboratorium i fremtiden.",
+   "leads_to": [
+    "pocket_sequencer"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3917436/",
+   "fiction": false
+  },
+  {
+   "id": "columbian_epidemics",
+   "name_en": "Epidemics After 1492",
+   "kind": "event",
+   "from": 1492,
+   "to": 1600,
+   "region": "Amerika",
+   "what_no": "Kopper, meslinger og andre nye sykdommer drepte enorme antall urfolk i Amerika.",
+   "game_no": "Vises med respekt som historie, ikke som seier. Åpner arbeid med lokale helsehjelpere.",
+   "leads_to": [
+    "smallpox",
+    "cocoliztli"
+   ],
+   "source": "https://ourworldindata.org/historical-pandemics",
+   "fiction": false
+  },
+  {
+   "id": "syphilis",
+   "name_en": "Syphilis",
+   "kind": "disease",
+   "from": 1495,
+   "to": null,
+   "region": "Europa, deretter hele verden",
+   "what_no": "Sykdommen ble kjent i Europa på 1490-tallet og fikk mange stygge navn etter nabolandene.",
+   "game_no": "Skam gjør at pasienter venter for lenge. Et diskret rom gir flere tidlige besøk.",
+   "leads_to": [
+    "mercury_cure",
+    "salvarsan"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12041327/",
+   "fiction": false
+  },
+  {
+   "id": "mercury_cure",
+   "name_en": "Mercury Cure",
+   "kind": "mistake",
+   "from": 1500,
+   "to": 1910,
+   "region": "Europa",
+   "what_no": "Kvikksølv ble brukt mot syfilis og kunne forgifte pasienten.",
+   "game_no": "Behandling som gir penger nå, men nye skader i neste epoke.",
+   "leads_to": [
+    "salvarsan"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10926575/",
+   "fiction": false
+  },
+  {
+   "id": "cocoliztli",
+   "name_en": "Cocoliztli",
+   "kind": "event",
+   "from": 1545,
+   "to": 1550,
+   "region": "Mexico",
+   "what_no": "En stor epidemi rammet Mexico, og gammelt DNA peker mot en salmonellabakterie som mulig årsak.",
+   "game_no": "Gammel gåte som løses når spilleren får DNA-laboratorium. Andre ideer: Ukjent sykdom: spilleren må velge tiltak uten å kjenne årsaken.",
+   "leads_to": [
+    "pocket_sequencer",
+    "ebola_vaccine"
+   ],
+   "source": "https://pubmed.ncbi.nlm.nih.gov/29335577/",
+   "fiction": false
+  },
+  {
+   "id": "contagion_seeds",
+   "name_en": "Seeds of Contagion",
+   "kind": "discovery",
+   "from": 1546,
+   "to": null,
+   "region": "Italia",
+   "what_no": "Fracastoro foreslo at små smittefrø kunne overføre sykdom.",
+   "game_no": "Tidlig gren: riktig idé uten bevis. Billig forskning, treg virkning til mikroskopet kommer.",
+   "leads_to": [
+    "germ_theory"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7176178/",
+   "fiction": false
+  },
+  {
+   "id": "plague_doctor",
+   "name_en": "Plague Doctor",
+   "kind": "profession",
+   "from": 1619,
+   "to": null,
+   "region": "Italia og Frankrike",
+   "what_no": "Pestleger brukte lang drakt og nebbmaske fylt med urter.",
+   "game_no": "Ikonisk ansatt: litt vern fra drakten, null fra urtene, stor stilbonus. Andre ideer: Feil teori som kan verne litt: billig drakt med usikker virkning.",
+   "leads_to": [
+    "n95_respirator",
+    "cotton_plague_mask"
+   ],
+   "source": "docs/research/21-teknologikjeder.md ; docs/research/11-medisiner-og-utstyr.md",
+   "fiction": false
+  },
+  {
+   "id": "cinchona_bark",
+   "name_en": "Fever Bark",
+   "kind": "medicine",
+   "from": 1630,
+   "to": null,
+   "region": "Andes og Europa",
+   "what_no": "Bark fra kinatreet i Andes hjalp mot malaria og ble en svært viktig handelsvare.",
+   "game_no": "Handelsgren: plant egne trær eller kjøp dyrt fra andre. Andre ideer: Import med skip: stor virkning, men knapphet og kamp om forsyningen. / Handelsrute med skip: stor lettelse for feberkøen, men tømmer skogen.",
+   "leads_to": [
+    "quinine",
+    "synthetic_malaria_pill",
+    "cinchona_smuggling"
+   ],
+   "source": "docs/research/21-teknologikjeder.md ; docs/research/06-historie-middelalder-1800.md",
+   "fiction": false
+  },
+  {
+   "id": "eyam",
+   "name_en": "Village That Closed Itself",
+   "kind": "event",
+   "from": 1665,
+   "to": 1666,
+   "region": "England",
+   "what_no": "Pestlandsbyen Eyam stengte seg inne for å beskytte naboene.",
+   "game_no": "Moralsk valg: mist inntekt en periode og få varig tillit i hele regionen.",
+   "leads_to": [
+    "ring_vaccination"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4874723/",
+   "fiction": false
+  },
+  {
+   "id": "animalcules",
+   "name_en": "Tiny Animals",
+   "kind": "discovery",
+   "from": 1676,
+   "to": null,
+   "region": "Nederland",
+   "what_no": "Leeuwenhoek så bakterier i mikroskop, men koblet dem ikke til sykdom.",
+   "game_no": "Nytt syn: tåken på kartet blir til små vesener, men kampbonus mangler ennå.",
+   "leads_to": [
+    "germ_theory"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12862032/",
+   "fiction": false
+  },
+  {
+   "id": "marseille_plague",
+   "name_en": "Great Plague of Marseille",
+   "kind": "event",
+   "from": 1720,
+   "to": 1722,
+   "region": "Frankrike",
+   "what_no": "Et skip kom med pest, og mange tusen døde i Marseille og omegn.",
+   "game_no": "Fristelse: slipp inn det rike skipet tidlig, eller vent ut karantenen.",
+   "leads_to": [
+    "pandemic_agreement"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7668095/",
+   "fiction": false
+  },
+  {
+   "id": "onesimus",
+   "name_en": "Onesimus Shares What He Knows",
+   "kind": "event",
+   "from": 1721,
+   "to": null,
+   "region": "Vest-Afrika og Boston",
+   "what_no": "Den slavebundne mannen Onesimus fortalte om afrikansk koppepodning, og den ble brukt i Boston.",
+   "game_no": "Lytt til en oversett kunnskapsbærer og få en stor snarvei. Andre ideer: Historiekort med navn og ære: lytter spilleren, blir utbruddet mindre.",
+   "leads_to": [
+    "smallpox_vaccine"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7335227/ ; https://en.wikipedia.org/wiki/Onesimus_(Bostonian)",
+   "fiction": false
+  },
+  {
+   "id": "montagu",
+   "name_en": "Lady Montagu's Letter",
+   "kind": "event",
+   "from": 1721,
+   "to": null,
+   "region": "Tyrkia og England",
+   "what_no": "Mary Wortley Montagu tok koppepodning fra Tyrkia til England.",
+   "game_no": "Reisekort: et brev hjem åpner en behandling som andre land alt har.",
+   "leads_to": [
+    "smallpox_vaccine"
+   ],
+   "source": "https://www.who.int/news-room/spotlight/history-of-vaccination/a-brief-history-of-vaccination",
+   "fiction": false
+  },
+  {
+   "id": "philadelphia_1793",
+   "name_en": "Philadelphia Yellow Fever",
+   "kind": "event",
+   "from": 1793,
+   "to": 1793,
+   "region": "USA",
+   "what_no": "Gulfeber lammet USAs daværende hovedstad, og leger var uenige om årsak og kur.",
+   "game_no": "To leger gir motsatte råd. Velg én og se hva som skjer.",
+   "leads_to": [
+    "mosquito_yellow_fever"
+   ],
+   "source": "https://pubmed.ncbi.nlm.nih.gov/25608507/",
+   "fiction": false
+  },
+  {
+   "id": "smallpox_vaccine",
+   "name_en": "Smallpox Vaccine",
+   "kind": "vaccine",
+   "from": 1796,
+   "to": 1980,
+   "region": "England, deretter hele verden",
+   "what_no": "Jenner brukte kukopper til å gi vern mot kopper.",
+   "game_no": "Den store vendingen: vernede pasienter forsvinner fra køen for godt.",
+   "leads_to": [
+    "balmis_expedition",
+    "compulsory_vaccination",
+    "smallpox_eradicated"
+   ],
+   "source": "docs/research/12-hygiene-smitte.md",
+   "fiction": false
+  },
+  {
+   "id": "compulsory_vaccination",
+   "name_en": "Compulsory Vaccination",
+   "kind": "practice",
+   "from": 1805,
+   "to": null,
+   "region": "Europa og Amerika",
+   "what_no": "Noen stater gjorde koppevaksine påbudt.",
+   "game_no": "Lovvalg: høy dekning med en gang, men tilliten faller hvis folk ikke får forklaring.",
+   "leads_to": [
+    "anti_vaccination_leagues",
+    "vaccine_revolt"
+   ],
+   "source": "https://historyofvaccines.org/history/vaccine-timeline/timeline",
+   "fiction": false
+  },
+  {
+   "id": "cholera",
+   "name_en": "Cholera",
+   "kind": "disease",
+   "from": 1817,
+   "to": null,
+   "region": "Fra India til hele verden",
+   "what_no": "Sju pandemier siden 1817 har spredt seg med urent vann.",
+   "game_no": "Bølger følger vannrørene på kartet.",
+   "leads_to": [
+    "cholera_map",
+    "london_sewers",
+    "cholera_vaccine",
+    "oral_rehydration"
+   ],
+   "source": "https://ourworldindata.org/historical-pandemics",
+   "fiction": false
+  },
+  {
+   "id": "quinine",
+   "name_en": "Quinine",
+   "kind": "medicine",
+   "from": 1820,
+   "to": null,
+   "region": "Frankrike",
+   "what_no": "To franske kjemikere hentet ut virkestoffet fra kinabark.",
+   "game_no": "Bark blir til piller: samme råvare, jevnere virkning og pakkelinje. Andre ideer: Laboratoriet dobler utbyttet av samme bark, så valget står mellom flere trær og bedre rensing.",
+   "leads_to": [
+    "synthetic_malaria_pill",
+    "cinchona_smuggling",
+    "coal_tar_chemistry"
+   ],
+   "source": "docs/research/21-teknologikjeder.md ; docs/research/11-medisiner-og-utstyr.md",
+   "fiction": false
+  },
+  {
+   "id": "semmelweis",
+   "name_en": "Wash Your Hands!",
+   "kind": "discovery",
+   "from": 1847,
+   "to": null,
+   "region": "Wien",
+   "what_no": "Semmelweis viste at håndvask med klor reddet fødende, men mange leger avviste ham.",
+   "game_no": "Oppgradering som virker straks, men ansatte nekter til de får opplæring.",
+   "leads_to": [
+    "antisepsis"
+   ],
+   "source": "docs/research/12-hygiene-smitte.md",
+   "fiction": false
+  },
+  {
+   "id": "anti_vaccination_leagues",
+   "name_en": "Anti-Vaccination Leagues",
+   "kind": "event",
+   "from": 1853,
+   "to": 1907,
+   "region": "England",
+   "what_no": "Motstanden mot tvungen vaksine vokste til en stor bevegelse, blant annet i Leicester.",
+   "game_no": "Dialog, tvang eller frivillighet: tre veier med ulik fart og tillit.",
+   "leads_to": [
+    "leicester_method",
+    "village_council"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12041328/",
+   "fiction": false
+  },
+  {
+   "id": "cholera_map",
+   "name_en": "The Pump Map",
+   "kind": "discovery",
+   "from": 1854,
+   "to": null,
+   "region": "London",
+   "what_no": "John Snow koblet kolera til én vannpumpe.",
+   "game_no": "Detektivspill: trykk på syke hus og finn pumpa. Andre ideer: Detektivspill på et lite kart: finn pumpa før køen vokser.",
+   "leads_to": [
+    "ward_statistics",
+    "london_sewers",
+    "great_stink",
+    "wastewater_watch"
+   ],
+   "source": "docs/research/12-hygiene-smitte.md ; docs/research/07-historie-1800-1945.md [12][13]",
+   "fiction": false
+  },
+  {
+   "id": "sanatorium",
+   "name_en": "Sanatorium",
+   "kind": "place",
+   "from": 1854,
+   "to": 1960,
+   "region": "Alpene, Norge og mange land",
+   "what_no": "Tuberkulosesyke fikk hvile, mat og frisk luft i egne hus.",
+   "game_no": "Vakkert fjellbygg med trygg, treg inntekt som kan bygges om når medisinen kommer.",
+   "leads_to": [
+    "streptomycin",
+    "tb_combination"
+   ],
+   "source": "docs/research/18-institusjoner.md",
+   "fiction": false
+  },
+  {
+   "id": "germ_theory",
+   "name_en": "Germ Theory",
+   "kind": "discovery",
+   "from": 1861,
+   "to": 1890,
+   "region": "Frankrike og Tyskland",
+   "what_no": "Pasteur og Koch viste at mikrober kan gi sykdom.",
+   "game_no": "Knutepunkt i treet: vaksine-, renholds- og medisingrenen åpner samtidig.",
+   "leads_to": [
+    "agar_plate",
+    "rabies_vaccine",
+    "steam_autoclave"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11617125/",
+   "fiction": false
+  },
+  {
+   "id": "antisepsis",
+   "name_en": "Clean the Wound",
+   "kind": "practice",
+   "from": 1865,
+   "to": 1900,
+   "region": "Skottland",
+   "what_no": "Lister brukte karbol for å hindre infeksjon i sår.",
+   "game_no": "Virker, men lager tåke og sinker rommet til dampvask overtar.",
+   "leads_to": [
+    "steam_autoclave"
+   ],
+   "source": "docs/research/12-hygiene-smitte.md",
+   "fiction": false
+  },
+  {
+   "id": "hansen_bacillus",
+   "name_en": "Leprosy Germ Found",
+   "kind": "discovery",
+   "from": 1873,
+   "to": null,
+   "region": "Bergen, Norge",
+   "what_no": "Armauer Hansen fant leprabakterien i Bergen.",
+   "game_no": "Norsk milepæl: en gammel sykdom får et synlig navn, og forskningen går raskere.",
+   "leads_to": [
+    "leprosy_cure"
+   ],
+   "source": "https://pubmed.ncbi.nlm.nih.gov/11998735/",
+   "fiction": false
+  },
+  {
+   "id": "fiji_measles",
+   "name_en": "Measles Reaches Fiji",
+   "kind": "event",
+   "from": 1875,
+   "to": 1875,
+   "region": "Fiji",
+   "what_no": "Omtrent en tredel av Fijis folk døde da meslinger kom til øyene.",
+   "game_no": "Vernede øyer trenger havnekontroll før de åpner for handel.",
+   "leads_to": [
+    "pandemic_agreement",
+    "measles_vaccine"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11259593/",
+   "fiction": false
+  },
+  {
+   "id": "leicester_method",
+   "name_en": "Leicester Method",
+   "kind": "practice",
+   "from": 1877,
+   "to": 1910,
+   "region": "England",
+   "what_no": "Leicester satset på rask melding, isolering og kontaktvern i stedet for vaksine til alle.",
+   "game_no": "Alternativ gren: sterkt feltteam i stedet for vaksinefabrikk.",
+   "leads_to": [
+    "ring_vaccination"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10826778/",
+   "fiction": false
+  },
+  {
+   "id": "mosquito_yellow_fever",
+   "name_en": "Mosquitoes Carry Yellow Fever",
+   "kind": "discovery",
+   "from": 1881,
+   "to": 1901,
+   "region": "Cuba",
+   "what_no": "Carlos Finlay pekte på myggen i 1881, og Reeds gruppe støttet ham i 1900.",
+   "game_no": "Riktig idé blir ledd av i 19 år. Finansier den tidlig for stor bonus. Andre ideer: Støtt en upopulær teori nå og få stor gevinst en epoke senere.",
+   "leads_to": [
+    "panama_canal",
+    "yellow_fever_vaccine"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10820296/ ; https://www.pbs.org/wgbh/americanexperience/features/fever-carlos-finlay",
+   "fiction": false
+  },
+  {
+   "id": "agar_plate",
+   "name_en": "Agar Plate",
+   "kind": "tool",
+   "from": 1882,
+   "to": null,
+   "region": "Tyskland",
+   "what_no": "Fanny Hesse foreslo agar, så bakterier kunne dyrkes på en fast plate.",
+   "game_no": "Små hager av mikrober som vokser mens spilleren er borte.",
+   "leads_to": [
+    "tuberculosis_germ",
+    "penicillin"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11617125/",
+   "fiction": false
+  },
+  {
+   "id": "tuberculosis_germ",
+   "name_en": "Koch Finds the TB Germ",
+   "kind": "discovery",
+   "from": 1882,
+   "to": null,
+   "region": "Berlin",
+   "what_no": "Koch viste at tuberkulose skyldes en bakterie.",
+   "game_no": "Åpner prøver, røntgenbuss og håpet om en kur.",
+   "leads_to": [
+    "tuberculin_flop",
+    "sanatorium"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5626940/",
+   "fiction": false
+  },
+  {
+   "id": "gram_stain",
+   "name_en": "Gram Stain",
+   "kind": "tool",
+   "from": 1884,
+   "to": null,
+   "region": "Danmark og Tyskland",
+   "what_no": "Hans Christian Gram fant en farging som deler bakterier i to grupper.",
+   "game_no": "Fargesortering: lilla til høyre, rosa til venstre. Andre ideer: Fiolett eller rosa? Rask sortering før riktig medisin.",
+   "leads_to": [
+    "ai_designed_antibiotic",
+    "petri_dish",
+    "gene_test_box"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12916579/ ; docs/research/11-medisiner-og-utstyr.md",
+   "fiction": false
+  },
+  {
+   "id": "rabies_vaccine",
+   "name_en": "Rabies Vaccine",
+   "kind": "vaccine",
+   "from": 1885,
+   "to": null,
+   "region": "Paris",
+   "what_no": "Pasteur ga vaksine etter hundebitt og hindret rabies.",
+   "game_no": "Kappløp: pasienten må rekke fram før tiden går ut.",
+   "leads_to": [
+    "village_council"
+   ],
+   "source": "https://www.who.int/news-room/spotlight/history-of-vaccination/a-brief-history-of-vaccination",
+   "fiction": false
+  },
+  {
+   "id": "russian_flu",
+   "name_en": "Russian Flu",
+   "kind": "event",
+   "from": 1889,
+   "to": 1890,
+   "region": "Russland, deretter hele verden",
+   "what_no": "En influensalignende pandemi gikk fra Russland til resten av verden på kort tid.",
+   "game_no": "Raske tog øker inntekt og smittefart på samme tid.",
+   "leads_to": [
+    "influenza_1918"
+   ],
+   "source": "https://www.history.com/articles/pandemics-timeline",
+   "fiction": false
+  },
+  {
+   "id": "tuberculin_flop",
+   "name_en": "Koch's Miracle Cure Fails",
+   "kind": "mistake",
+   "from": 1890,
+   "to": 1891,
+   "region": "Berlin",
+   "what_no": "Kochs tuberkulin ble solgt som kur, men virket ikke. Senere ble det nyttig som test.",
+   "game_no": "Lanser tidlig for stor omsetning og fall i tillit, eller test først.",
+   "leads_to": [
+    "bcg"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8526900/",
+   "fiction": false
+  },
+  {
+   "id": "diphtheria_antitoxin",
+   "name_en": "Horse Serum",
+   "kind": "cure",
+   "from": 1890,
+   "to": null,
+   "region": "Berlin og Tokyo",
+   "what_no": "Behring og Kitasato brukte serum fra vaksinerte dyr mot difteri og stivkrampe.",
+   "game_no": "Hestestall gir serum over tid. Stallkvalitet bestemmer hvor trygt det er.",
+   "leads_to": [
+    "serum_run",
+    "tetanus_shield",
+    "antibody_drugs"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11365020/",
+   "fiction": false
+  },
+  {
+   "id": "cholera_vaccine",
+   "name_en": "Haffkine's Cholera Vaccine",
+   "kind": "vaccine",
+   "from": 1893,
+   "to": null,
+   "region": "India",
+   "what_no": "Haffkine prøvde koleravaksine i India etter å ha testet den på seg selv.",
+   "game_no": "Feltlaboratorium på hjul. Selvtest gir fart, men øker faren for tilbakeslag.",
+   "leads_to": [
+    "plague_vaccine"
+   ],
+   "source": "https://historyofvaccines.org/history/vaccine-timeline/timeline",
+   "fiction": false
+  },
+  {
+   "id": "third_plague",
+   "name_en": "Third Plague Pandemic",
+   "kind": "event",
+   "from": 1894,
+   "to": 1940,
+   "region": "Kina, India og havnebyer",
+   "what_no": "Pest spredte seg fra Asia til havner i mange verdensdeler.",
+   "game_no": "Havnebølge: hver ny handelsrute trenger rottevern.",
+   "leads_to": [
+    "plague_germ",
+    "plague_fleas",
+    "plague_vaccine"
+   ],
+   "source": "https://ourworldindata.org/historical-pandemics",
+   "fiction": false
+  },
+  {
+   "id": "plague_germ",
+   "name_en": "Plague Germ Found",
+   "kind": "discovery",
+   "from": 1894,
+   "to": null,
+   "region": "Hongkong",
+   "what_no": "Yersin og Kitasato lette etter pestbakterien samtidig i Hongkong.",
+   "game_no": "Kappløp mot rivaler: samarbeid gir mindre ære, men raskere kur.",
+   "leads_to": [
+    "plague_vaccine"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11365020/",
+   "fiction": false
+  },
+  {
+   "id": "typhoid_vaccine",
+   "name_en": "Typhoid Vaccine",
+   "kind": "vaccine",
+   "from": 1896,
+   "to": null,
+   "region": "Storbritannia og Tyskland",
+   "what_no": "Tidlige tyfoidvaksiner kom på 1890-tallet og ble brukt av soldater.",
+   "game_no": "Militærkontrakt gir fast inntekt, men sivile må vente.",
+   "leads_to": [
+    "vaccine_maker_hub"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13808312/",
+   "fiction": false
+  },
+  {
+   "id": "plague_vaccine",
+   "name_en": "Plague Vaccine",
+   "kind": "vaccine",
+   "from": 1897,
+   "to": null,
+   "region": "Bombay, India",
+   "what_no": "Haffkine laget en vaksine mot byllepest under utbruddet i Bombay.",
+   "game_no": "Lag en vaksine midt i krisen: rask, men dårligere enn en grundig utprøvd. Andre ideer: Hasteutvikling mens utbruddet teller ned.",
+   "leads_to": [
+    "mulkowal"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9869101/ ; https://en.wikipedia.org/wiki/Waldemar_Haffkine",
+   "fiction": false
+  },
+  {
+   "id": "mosquito_malaria",
+   "name_en": "Mosquitoes Carry Malaria",
+   "kind": "discovery",
+   "from": 1897,
+   "to": null,
+   "region": "India",
+   "what_no": "Ronald Ross fant malariaparasitten i mygg.",
+   "game_no": "Kartet får et nytt lag: våte områder kan tørkes ut.",
+   "leads_to": [
+    "bed_nets",
+    "ddt"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11366399/",
+   "fiction": false
+  },
+  {
+   "id": "plague_fleas",
+   "name_en": "Rats, Fleas & Plague",
+   "kind": "discovery",
+   "from": 1898,
+   "to": null,
+   "region": "India",
+   "what_no": "Paul-Louis Simond viste at rottelopper kunne overføre pest.",
+   "game_no": "Koblingskort: rottefangeren blir plutselig fem ganger bedre.",
+   "leads_to": [
+    "mosquito_factory"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9869101/",
+   "fiction": false
+  },
+  {
+   "id": "mulkowal",
+   "name_en": "The Mulkowal Mix-Up",
+   "kind": "mistake",
+   "from": 1902,
+   "to": 1907,
+   "region": "India",
+   "what_no": "Nitten døde av stivkrampe etter en forurenset flaske. Haffkine fikk skylden, og hvor feilen skjedde, ble det strid om.",
+   "game_no": "Undersøk årsaken før du gir noen skylden. Feil dom mister en toppforsker. Andre ideer: Etter en feil velger spilleren: finn årsaken eller finn en syndebukk.",
+   "leads_to": [
+    "quality_line",
+    "semmelweis",
+    "signal_radar"
+   ],
+   "source": "https://www.nature.com/articles/075486c0 ; https://www.jameslindlibrary.org/wp-data/uploads/2011/08/HaffkinePublished.pdf",
+   "fiction": false
+  },
+  {
+   "id": "panama_canal",
+   "name_en": "Mosquito Brigades",
+   "kind": "event",
+   "from": 1904,
+   "to": 1914,
+   "region": "Panama",
+   "what_no": "Myggkamp gjorde det mulig å fullføre Panamakanalen med langt mindre gulfeber.",
+   "game_no": "Helsearbeid låser opp et gigantisk byggeprosjekt. Andre ideer: Rydd stillestående vann før du får bygge på kartet.",
+   "leads_to": [
+    "mosquito_factory",
+    "ddt"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8314810/ ; https://en.wikipedia.org/wiki/Health_measures_during_the_construction_of_the_Panama_Canal",
+   "fiction": false
+  },
+  {
+   "id": "vaccine_revolt",
+   "name_en": "Vaccine Revolt",
+   "kind": "event",
+   "from": 1904,
+   "to": null,
+   "region": "Rio de Janeiro",
+   "what_no": "Tvungen koppevaksine utløste opptøyer i Rio.",
+   "game_no": "Tvang gir rask framgang til tillitsmåleren blir rød. Da stopper alt. Andre ideer: Valg mellom tvang og tillit: tvang er rask, men kan gi opprør.",
+   "leads_to": [
+    "village_council"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9131779/ ; https://revista.drclas.harvard.edu/the-vaccine-revolt-in-brazil",
+   "fiction": false
+  },
+  {
+   "id": "healthy_carrier",
+   "name_en": "Healthy Carriers",
+   "kind": "discovery",
+   "from": 1907,
+   "to": null,
+   "region": "USA",
+   "what_no": "Kokka Mary Mallon spredte tyfoid uten selv å være syk.",
+   "game_no": "Skjult smittebærer. Gi henne en ny, trygg jobb i stedet for å stenge henne inne.",
+   "leads_to": [
+    "ring_vaccination"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7738616/",
+   "fiction": false
+  },
+  {
+   "id": "typhus_lice",
+   "name_en": "Lice Carry Typhus",
+   "kind": "discovery",
+   "from": 1909,
+   "to": null,
+   "region": "Tunisia",
+   "what_no": "Nicolle så i Tunis at pasienter sluttet å smitte etter at de var vasket og klærne tatt bort.",
+   "game_no": "Observer inngangen og få vaskeri-oppgradering gratis.",
+   "leads_to": [
+    "laundry_house",
+    "weigl_vaccine"
+   ],
+   "source": "https://www.nobelprize.org/prizes/medicine/1928/nicolle/lecture/",
+   "fiction": false
+  },
+  {
+   "id": "salvarsan",
+   "name_en": "Compound 606",
+   "kind": "medicine",
+   "from": 1909,
+   "to": 1945,
+   "region": "Tyskland og Japan",
+   "what_no": "Stoff nummer 606 ble funnet i 1909 og solgt mot syfilis fra 1910, utviklet av Ehrlich og Hata.",
+   "game_no": "Testlinje: mange bom før ett treff. Hvert bom fyller en måler. Andre ideer: Hylle med hundrevis av rør: hver test er en liten sjanse, og feil gir også kunnskap. / Første målrettede kur: virker, men belaster pasienten til bedre medisin finnes.",
+   "leads_to": [
+    "prontosil",
+    "robot_screening",
+    "penicillin"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5159459/ ; https://en.wikipedia.org/wiki/Arsphenamine",
+   "fiction": false
+  },
+  {
+   "id": "manchurian_plague",
+   "name_en": "Masks Against Plague",
+   "kind": "event",
+   "from": 1910,
+   "to": 1911,
+   "region": "Mandsjuria, Kina",
+   "what_no": "Wu Lien-teh brukte masker, isolering og reisestopp mot lungepest.",
+   "game_no": "Steng toget eller hold det åpent? Maskeverksted gir en mellomvei.",
+   "leads_to": [
+    "cotton_plague_mask",
+    "who_founded"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9448316/",
+   "fiction": false
+  },
+  {
+   "id": "alice_ball",
+   "name_en": "Ball Method for Leprosy",
+   "kind": "medicine",
+   "from": 1915,
+   "to": 1946,
+   "region": "Hawaii",
+   "what_no": "Kjemikeren Alice Ball gjorde en tyktflytende planteolje mulig å gi som sprøyte. Andre fikk lenge æren.",
+   "game_no": "Gi riktig person æren og få en lojal forskerstall. Andre ideer: Velg hvem som får navnet på døra: riktig kreditt gir flere talenter senere.",
+   "leads_to": [
+    "leprosy_cure"
+   ],
+   "source": "https://pubmed.ncbi.nlm.nih.gov/36384187/ ; https://en.wikipedia.org/wiki/Alice_Ball",
+   "fiction": false
+  },
+  {
+   "id": "phage_therapy",
+   "name_en": "Phage Therapy",
+   "kind": "cure",
+   "from": 1917,
+   "to": null,
+   "region": "Paris og Tbilisi",
+   "what_no": "d'Hérelle brukte virus som spiser bakterier. Georgia fortsatte da mange andre valgte antibiotika.",
+   "game_no": "Glemt sidegren: svak nå, sterk når resistensen kommer. Andre ideer: Glemt sidespor som gir lite nå, men blir uvurderlig når antibiotika svikter.",
+   "leads_to": [
+    "designer_phage",
+    "superbug_crisis",
+    "tailored_phage"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7653335/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC90351",
+   "fiction": false
+  },
+  {
+   "id": "fever_therapy",
+   "name_en": "Malaria as Medicine",
+   "kind": "mistake",
+   "from": 1917,
+   "to": 1950,
+   "region": "Østerrike, deretter flere land",
+   "what_no": "Syfilispasienter fikk malaria med vilje for å få feber. Metoden vant Nobelpris og ble senere forlatt.",
+   "game_no": "Vinner pris og penger, men foreldes over natten når penicillin kommer.",
+   "leads_to": [
+    "penicillin"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13237213/",
+   "fiction": false
+  },
+  {
+   "id": "influenza_1918",
+   "name_en": "1918 Influenza",
+   "kind": "event",
+   "from": 1918,
+   "to": 1920,
+   "region": "Hele verden",
+   "what_no": "Influensaen smittet en stor del av verden; anslagene over døde spriker, ofte rundt 50 millioner.",
+   "game_no": "Storkrise: flere enkle tiltak tidlig slår ett dyrt tiltak sent.",
+   "leads_to": [
+    "influenza_vaccine",
+    "pandemic_agreement"
+   ],
+   "source": "https://ourworldindata.org/historical-pandemics",
+   "fiction": false
+  },
+  {
+   "id": "kala_azar_cure",
+   "name_en": "Kala-Azar Cure",
+   "kind": "medicine",
+   "from": 1920,
+   "to": null,
+   "region": "Calcutta, India",
+   "what_no": "Brahmachari laget en medisin mot kala-azar i et enkelt laboratorium.",
+   "game_no": "Lite rom, stort gjennombrudd: billig laboratorium får sjanse til superfunn.",
+   "leads_to": [
+    "river_blindness_drug"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8579769/",
+   "fiction": false
+  },
+  {
+   "id": "weigl_vaccine",
+   "name_en": "Weigl's Lice Laboratory",
+   "kind": "vaccine",
+   "from": 1920,
+   "to": 1945,
+   "region": "Lwów",
+   "what_no": "Weigl laget tyfusvaksine av lus. Arbeidsplasser der hjalp også folk å overleve krigen.",
+   "game_no": "Rart laboratorium som gir vaksine og trygge jobber samtidig.",
+   "leads_to": [
+    "typhus"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4622262/",
+   "fiction": false
+  },
+  {
+   "id": "bcg",
+   "name_en": "BCG Vaccine",
+   "kind": "vaccine",
+   "from": 1921,
+   "to": null,
+   "region": "Frankrike",
+   "what_no": "Calmette og Guérin laget den første brukte vaksinen mot tuberkulose.",
+   "game_no": "Beskytter barn godt og voksne dårligere. Målgruppen er viktig.",
+   "leads_to": [
+    "lubeck",
+    "tb_vaccine_trial"
+   ],
+   "source": "docs/research/21-teknologikjeder.md",
+   "fiction": false
+  },
+  {
+   "id": "serum_run",
+   "name_en": "Great Serum Run",
+   "kind": "event",
+   "from": 1925,
+   "to": null,
+   "region": "Alaska",
+   "what_no": "Hundespann fraktet difteriserum til Nome i vinterkulde.",
+   "game_no": "Minispill med stafett. Hver hundespannstopp er en oppgradering. Andre ideer: Stafett med hundespann på kartet: hver ny post gir raskere levering.",
+   "leads_to": [
+    "cold_chain",
+    "blood_drones"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11066831/ ; https://en.wikipedia.org/wiki/1925_serum_run_to_Nome",
+   "fiction": false
+  },
+  {
+   "id": "penicillin",
+   "name_en": "Penicillin",
+   "kind": "medicine",
+   "from": 1928,
+   "to": null,
+   "region": "England og USA",
+   "what_no": "Fleming fant muggens virkning i 1928, og et lag i Oxford gjorde den til medisin rundt 1940.",
+   "game_no": "En skitten skål blir gull, men bare hvis spilleren finansierer kjemikerne. Andre ideer: Et funn kan ligge ubrukt i skuffen til noen velger å satse på det.",
+   "leads_to": [
+    "deep_tank",
+    "resistance_warning"
+   ],
+   "source": "docs/research/21-teknologikjeder.md ; docs/research/07-historie-1800-1945.md",
+   "fiction": false
+  },
+  {
+   "id": "lubeck",
+   "name_en": "Lübeck Vaccine Disaster",
+   "kind": "mistake",
+   "from": 1930,
+   "to": 1930,
+   "region": "Tyskland",
+   "what_no": "BCG ble forurenset med farlige tuberkulosebakterier, og mange spedbarn døde.",
+   "game_no": "Vises som historie. Kvalitetslaboratorium før stor produksjon hindrer tilbakekall.",
+   "leads_to": [
+    "quality_line"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9488810/",
+   "fiction": false
+  },
+  {
+   "id": "tuskegee",
+   "name_en": "Tuskegee Study",
+   "kind": "mistake",
+   "from": 1932,
+   "to": 1972,
+   "region": "USA",
+   "what_no": "Svarte menn med syfilis ble lurt og fikk ikke behandling i en offentlig studie.",
+   "game_no": "Aldri spillbart. Historietekst som gjør Consent Office obligatorisk for forskning. Andre ideer: Aldri et spillbart valg: et stille minnekort som låser opp Consent Desk.",
+   "leads_to": [
+    "consent_desk"
+   ],
+   "source": "https://pubmed.ncbi.nlm.nih.gov/39955225/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC5101926/table/t1-pmid20937719",
+   "fiction": false
+  },
+  {
+   "id": "prontosil",
+   "name_en": "Prontosil & Sulfa",
+   "kind": "medicine",
+   "from": 1932,
+   "to": null,
+   "region": "Tyskland",
+   "what_no": "Et rødt fargestoff ble starten på sulfa, den første brede gruppen bakteriemedisiner.",
+   "game_no": "Fargefabrikken åpner uventet en medisingren. Andre ideer: Belønning til dem som satset på fargekjemi framfor urter.",
+   "leads_to": [
+    "sulfa_elixir",
+    "penicillin"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8512414/ ; docs/research/07-historie-1800-1945.md",
+   "fiction": false
+  },
+  {
+   "id": "sulfa_elixir",
+   "name_en": "Elixir Sulfanilamide",
+   "kind": "mistake",
+   "from": 1937,
+   "to": null,
+   "region": "USA",
+   "what_no": "En sulfamikstur ble laget med et giftig løsemiddel, og over hundre døde.",
+   "game_no": "Søt smak selger raskt. Test ingrediensene først eller mist tilliten. Andre ideer: Alvorlig vendepunkt: hoppet du over testing, rammes byen, ellers får du advarsel og kan stoppe den.",
+   "leads_to": [
+    "quality_line",
+    "safety_first_law",
+    "toxic_syrup"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12981410/ ; https://www.fda.gov/about-fda/histories-product-regulation/sulfanilamide-disaster",
+   "fiction": false
+  },
+  {
+   "id": "yellow_fever_vaccine",
+   "name_en": "17D Yellow Fever Vaccine",
+   "kind": "vaccine",
+   "from": 1937,
+   "to": null,
+   "region": "USA og Brasil",
+   "what_no": "Max Theiler og kolleger laget 17D-vaksinen, som fortsatt brukes.",
+   "game_no": "Én dose gir varig vern og åpner nye reisekart.",
+   "leads_to": [
+    "tropical_school"
+   ],
+   "source": "https://www.who.int/news-room/spotlight/history-of-vaccination/a-brief-history-of-vaccination",
+   "fiction": false
+  },
+  {
+   "id": "pertussis_vaccine",
+   "name_en": "Whooping Cough Vaccine",
+   "kind": "vaccine",
+   "from": 1939,
+   "to": null,
+   "region": "Michigan, USA",
+   "what_no": "Pearl Kendrick og Grace Eldering viste at vaksinen deres mot kikhoste virket.",
+   "game_no": "Kveldslaboratorium med lite penger og svært god forskningsbonus.",
+   "leads_to": [
+    "combo_vaccines"
+   ],
+   "source": "https://www.who.int/news-room/spotlight/history-of-vaccination/a-brief-history-of-vaccination",
+   "fiction": false
+  },
+  {
+   "id": "bedpan_factory",
+   "name_en": "Bedpan Penicillin",
+   "kind": "machine",
+   "from": 1940,
+   "to": 1942,
+   "region": "Oxford",
+   "what_no": "Oxford-laget dyrket mugg i blant annet bekken fordi utstyr manglet.",
+   "game_no": "Bruk skrot som maskiner: rar, billig og morsom første produksjon.",
+   "leads_to": [
+    "deep_tank"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5369031/",
+   "fiction": false
+  },
+  {
+   "id": "resistance_warning",
+   "name_en": "Resistance Was Foretold",
+   "kind": "discovery",
+   "from": 1940,
+   "to": 1945,
+   "region": "England",
+   "what_no": "Forskere så et enzym som ødela penicillin før medisinen var i vanlig bruk, og Fleming advarte i 1945.",
+   "game_no": "Advarselskort: ta kostnaden nå eller få en større regning senere.",
+   "leads_to": [
+    "antibiotic_overuse",
+    "mrsa"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5369031/",
+   "fiction": false
+  },
+  {
+   "id": "deep_tank",
+   "name_en": "Deep-Tank Penicillin",
+   "kind": "machine",
+   "from": 1941,
+   "to": null,
+   "region": "USA",
+   "what_no": "Mugg i store tanker gjorde penicillin til masseprodukt under krigen.",
+   "game_no": "Klassisk Molten-øyeblikk: fra små skåler til store boblende tanker. Andre ideer: Bryggeri for medisin: finn bedre mugg, bygg større tank, se boblene stige. / Fra skål til tanker: idle-produksjon i sin reneste form.",
+   "leads_to": [
+    "streptomycin",
+    "antibiotic_golden_age",
+    "soil_hunters",
+    "superbug_crisis"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12606539/ ; https://www.ars.usda.gov/midwest-area/peoria-il/national-center-for-agricultural-utilization-research/docs/penicillin-opening-the-era-of-antibiotics/ ; docs/research/07-historie-1800-1945.md",
+   "fiction": false
+  },
+  {
+   "id": "streptomycin",
+   "name_en": "Streptomycin",
+   "kind": "cure",
+   "from": 1943,
+   "to": null,
+   "region": "USA",
+   "what_no": "Schatz og Waksman fant et stoff fra jordbakterier som virket mot tuberkulose.",
+   "game_no": "Grav i jordprøver for å finne nye medisiner. Andre ideer: Tømmer friluftssanatoriet; velg hva det tomme bygget skal bli.",
+   "leads_to": [
+    "tb_combination",
+    "soil_hunters",
+    "hiv_combination"
+   ],
+   "source": "docs/research/21-teknologikjeder.md ; docs/research/07-historie-1800-1945.md",
+   "fiction": false
+  },
+  {
+   "id": "antibiotic_golden_age",
+   "name_en": "Golden Age of Antibiotics",
+   "kind": "event",
+   "from": 1945,
+   "to": 1965,
+   "region": "Hele verden",
+   "what_no": "På få år kom mange nye antibiotikagrupper.",
+   "game_no": "Festtid: alt går fort. Bruken fyller i stillhet resistensmåleren.",
+   "leads_to": [
+    "antibiotic_overuse",
+    "last_resort"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13550855/",
+   "fiction": false
+  },
+  {
+   "id": "influenza_vaccine",
+   "name_en": "Influenza Vaccine",
+   "kind": "vaccine",
+   "from": 1945,
+   "to": null,
+   "region": "USA, deretter hele verden",
+   "what_no": "Den første influensavaksinen ble godkjent for militæret i 1945, og den må oppdateres jevnlig.",
+   "game_no": "Årlig gjetting: velg virustype før sesongen og få bonus for godt varsel.",
+   "leads_to": [
+    "universal_flu_vaccine"
+   ],
+   "source": "https://www.who.int/news-room/spotlight/history-of-vaccination/a-brief-history-of-vaccination",
+   "fiction": false
+  },
+  {
+   "id": "antibiotic_overuse",
+   "name_en": "Antibiotics for Everything",
+   "kind": "mistake",
+   "from": 1950,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Antibiotika ble også brukt uten behov og for å få husdyr til å vokse raskere.",
+   "game_no": "Dobbel inntekt i dag, svakere medisin i alle senere epoker.",
+   "leads_to": [
+    "mrsa",
+    "last_resort",
+    "resistance_map"
+   ],
+   "source": "https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance",
+   "fiction": false
+  },
+  {
+   "id": "tb_combination",
+   "name_en": "Three Drugs at Once",
+   "kind": "cure",
+   "from": 1952,
+   "to": null,
+   "region": "Storbritannia og flere land",
+   "what_no": "Flere tuberkulosemedisiner samtidig hindret at bakterien ble resistent.",
+   "game_no": "Tre samlebånd må gå i takt. Mangler ett, vokser resistensen.",
+   "leads_to": [
+    "drug_resistant_tb"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13224853/",
+   "fiction": false
+  },
+  {
+   "id": "first_malaria_campaign",
+   "name_en": "The Malaria Campaign That Stopped",
+   "kind": "event",
+   "from": 1955,
+   "to": 1969,
+   "region": "Hele verden",
+   "what_no": "DDT hjalp mot malaria, men mygg ble resistent og miljøet tok skade. Verdensplanen ble avsluttet i 1969.",
+   "game_no": "Sprøyt alt for rask seier, eller bruk flere små tiltak som varer.",
+   "leads_to": [
+    "bed_nets",
+    "artemisinin"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11477079/",
+   "fiction": false
+  },
+  {
+   "id": "polio_vaccine",
+   "name_en": "Polio Vaccines",
+   "kind": "vaccine",
+   "from": 1955,
+   "to": null,
+   "region": "USA og Sovjetunionen",
+   "what_no": "Salk laget en sprøyte, Sabin en dråpe. De har ulike fordeler.",
+   "game_no": "Ekte valg: sprøyte er trygg og treg, dråpe er rask, men kan i sjeldne tilfeller gi nye utbrudd.",
+   "leads_to": [
+    "cutter_incident",
+    "polio_eradication"
+   ],
+   "source": "https://www.who.int/news-room/spotlight/history-of-vaccination/a-brief-history-of-vaccination",
+   "fiction": false
+  },
+  {
+   "id": "cutter_incident",
+   "name_en": "Cutter Incident",
+   "kind": "mistake",
+   "from": 1955,
+   "to": 1955,
+   "region": "USA",
+   "what_no": "Noen partier poliovaksine inneholdt levende virus og gjorde barn syke.",
+   "game_no": "Hastverk i fabrikken gir tilbakekall. Kontrollør på båndet hindrer det.",
+   "leads_to": [
+    "quality_line"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13808312/",
+   "fiction": false
+  },
+  {
+   "id": "mrsa",
+   "name_en": "MRSA",
+   "kind": "disease",
+   "from": 1961,
+   "to": null,
+   "region": "Storbritannia, deretter hele verden",
+   "what_no": "Gule stafylokokker som tålte meticillin ble funnet kort tid etter at medisinen kom.",
+   "game_no": "Tøff superbakterie. Renhold og prøver skader den mer enn sterkere piller.",
+   "leads_to": [
+    "last_resort",
+    "self_cleaning_ward"
+   ],
+   "source": "docs/research/12-hygiene-smitte.md",
+   "fiction": false
+  },
+  {
+   "id": "measles_vaccine",
+   "name_en": "Measles & MMR Vaccine",
+   "kind": "vaccine",
+   "from": 1963,
+   "to": null,
+   "region": "USA",
+   "what_no": "Meslingvaksinen kom i 1963 og ble slått sammen med kusma og røde hunder i 1971.",
+   "game_no": "Kombiner tre sprøyter til én og få kortere kø.",
+   "leads_to": [
+    "combo_vaccines",
+    "mmr_fraud"
+   ],
+   "source": "https://www.who.int/news-room/spotlight/history-of-vaccination/a-brief-history-of-vaccination",
+   "fiction": false
+  },
+  {
+   "id": "bifurcated_needle",
+   "name_en": "Two-Pronged Needle",
+   "kind": "tool",
+   "from": 1965,
+   "to": null,
+   "region": "USA, brukt i hele verden",
+   "what_no": "En enkel nål med to tupper ble et symbol på arbeidet med å utrydde kopper.",
+   "game_no": "Den minste oppgraderingen gir størst effekt: samme lager rekker til flere doser. Andre ideer: Liten billig ting som gjør siste etappe mot utryddelse mulig.",
+   "leads_to": [
+    "smallpox_eradicated"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5388283/ ; https://en.wikipedia.org/wiki/Bifurcated_needle",
+   "fiction": false
+  },
+  {
+   "id": "ring_vaccination",
+   "name_en": "Ring Vaccination",
+   "kind": "practice",
+   "from": 1966,
+   "to": null,
+   "region": "Nigeria, deretter flere land",
+   "what_no": "Små team fant koppesyke og vaksinerte folk rundt dem i stedet for hele landet.",
+   "game_no": "Tegn ringer på kartet: få doser, mye fart og godt feltarbeid.",
+   "leads_to": [
+    "smallpox_eradicated",
+    "ebola_vaccine"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5388283/",
+   "fiction": false
+  },
+  {
+   "id": "expanded_immunization",
+   "name_en": "Vaccines for Every Child",
+   "kind": "event",
+   "from": 1974,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "WHO startet et program for å gi barn i alle land grunnvaksiner.",
+   "game_no": "Verdenskart med ruter, kjølebokser og lokale vaksinatører.",
+   "leads_to": [
+    "cold_chain",
+    "measles_vaccine"
+   ],
+   "source": "https://www.who.int/news-room/spotlight/history-of-vaccination/a-brief-history-of-vaccination",
+   "fiction": false
+  },
+  {
+   "id": "cold_chain",
+   "name_en": "Cold Chain",
+   "kind": "machine",
+   "from": 1974,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Vaksiner må holdes kalde fra fabrikk til landsby.",
+   "game_no": "Transportlinje der hver varm strekning ødelegger noen doser.",
+   "leads_to": [
+    "blood_drones",
+    "mrna_vaccine"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13775644/",
+   "fiction": false
+  },
+  {
+   "id": "swine_flu_1976",
+   "name_en": "The Pandemic That Never Came",
+   "kind": "mistake",
+   "from": 1976,
+   "to": 1976,
+   "region": "USA",
+   "what_no": "Over 40 millioner fikk vaksine mot en ventet svineinfluensa som ikke kom.",
+   "game_no": "Usikkert varsel: gjør alt, ingenting eller bygg et lager og vent.",
+   "leads_to": [
+    "pandemic_agreement"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13199277/",
+   "fiction": false
+  },
+  {
+   "id": "ebola",
+   "name_en": "Ebola",
+   "kind": "disease",
+   "from": 1976,
+   "to": null,
+   "region": "Sentral- og Vest-Afrika",
+   "what_no": "Alvorlig virussykdom som først ble kjent i to utbrudd i 1976.",
+   "game_no": "Feltsykehus der vernedrakt, tillit og trygg omsorg er like viktige.",
+   "leads_to": [
+    "ebola_vaccine"
+   ],
+   "source": "https://www.who.int/news-room/fact-sheets/detail/ebola-disease",
+   "fiction": false
+  },
+  {
+   "id": "legionnaires",
+   "name_en": "The Hotel Mystery",
+   "kind": "event",
+   "from": 1976,
+   "to": 1977,
+   "region": "Philadelphia, USA",
+   "what_no": "En ukjent lungebetennelse etter et hotellmøte viste seg å skyldes en bakterie.",
+   "game_no": "Inspiser bygget rom for rom og finn vannanlegget som sprer smitten.",
+   "leads_to": [
+    "chlorination"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13463693/",
+   "fiction": false
+  },
+  {
+   "id": "smallpox_eradicated",
+   "name_en": "Smallpox Eradicated",
+   "kind": "event",
+   "from": 1977,
+   "to": 1980,
+   "region": "Somalia og hele verden",
+   "what_no": "Siste naturlige koppetilfelle kom i 1977, og sykdommen ble erklært utryddet i 1980.",
+   "game_no": "Sykdommen fjernes fra spillet for alltid, med statue og stor permanent bonus.",
+   "leads_to": [
+    "polio_eradication",
+    "guinea_worm",
+    "lab_leak_1978"
+   ],
+   "source": "https://historyofvaccines.org/history/vaccine-timeline/timeline",
+   "fiction": false
+  },
+  {
+   "id": "lab_leak_1978",
+   "name_en": "Last Smallpox Case",
+   "kind": "mistake",
+   "from": 1978,
+   "to": 1978,
+   "region": "Birmingham, England",
+   "what_no": "Smitte knyttet til et laboratorium ga det siste kjente koppedødsfallet.",
+   "game_no": "Etter seieren: ødelegg prøvene eller forsk videre med dyr sikkerhet.",
+   "leads_to": [
+    "marburg"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8698642/",
+   "fiction": false
+  },
+  {
+   "id": "hantavirus",
+   "name_en": "Hantavirus Found",
+   "kind": "discovery",
+   "from": 1978,
+   "to": null,
+   "region": "Sør-Korea",
+   "what_no": "Ho Wang Lee og kolleger fant viruset bak en feber som hadde rammet soldater i Koreakrigen.",
+   "game_no": "En gammel krigsgåte løses av feltforskere som samler markmus.",
+   "leads_to": [
+    "one_health"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9485066/",
+   "fiction": false
+  },
+  {
+   "id": "guinea_worm",
+   "name_en": "Guinea Worm Almost Gone",
+   "kind": "event",
+   "from": 1981,
+   "to": null,
+   "region": "Afrika og Asia",
+   "what_no": "Marklarven er nesten utryddet med vannfilter og opplæring, uten vaksine og medisin.",
+   "game_no": "Bevis på at en annen gren kan utrydde sykdom: bare kunnskap og filtre. Andre ideer: Utrydding uten medisin: vannfiltre og speidere jakter på siste tilfelle.",
+   "leads_to": [
+    "straw_filter",
+    "eradication_wall"
+   ],
+   "source": "https://www.who.int/news-room/fact-sheets/detail/dracunculiasis-(guinea-worm-disease) ; https://www.cartercenter.org/?p=22014",
+   "fiction": false
+  },
+  {
+   "id": "hiv_aids",
+   "name_en": "HIV/AIDS",
+   "kind": "disease",
+   "from": 1981,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Aids ble oppdaget i 1981 og har kostet titalls millioner liv.",
+   "game_no": "Stigma stenger døra. Trygghet og aktivisme er egne oppgraderinger.",
+   "leads_to": [
+    "hiv_first_drug",
+    "patient_activism"
+   ],
+   "source": "https://ourworldindata.org/historical-pandemics",
+   "fiction": false
+  },
+  {
+   "id": "hepatitis_b_vaccine",
+   "name_en": "Hepatitis B Vaccine",
+   "kind": "vaccine",
+   "from": 1981,
+   "to": null,
+   "region": "USA, Taiwan og hele verden",
+   "what_no": "Vaksinen verner leveren og forebygger også leverkreft.",
+   "game_no": "Én vaksine lukker to køer: infeksjon nå og kreft senere.",
+   "leads_to": [
+    "hpv_vaccine"
+   ],
+   "source": "https://www.who.int/news-room/spotlight/history-of-vaccination/a-brief-history-of-vaccination",
+   "fiction": false
+  },
+  {
+   "id": "ulcer_germ",
+   "name_en": "The Ulcer Germ",
+   "kind": "discovery",
+   "from": 1982,
+   "to": null,
+   "region": "Perth, Australia",
+   "what_no": "Marshall og Warren fant bakterien bak de fleste magesår. Marshall drakk den selv.",
+   "game_no": "Hele «stressavdelingen» kan stenges og bygges om når bevisene kommer.",
+   "leads_to": [
+    "hpv_vaccine"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11036504/",
+   "fiction": false
+  },
+  {
+   "id": "patient_activism",
+   "name_en": "Patients Demand Answers",
+   "kind": "event",
+   "from": 1987,
+   "to": 1996,
+   "region": "USA og flere land",
+   "what_no": "Hiv-aktivister presset fram raskere forskning og mer medvirkning for pasienter.",
+   "game_no": "Demonstranter blir partnere: forskningen går raskere hvis du inviterer dem inn.",
+   "leads_to": [
+    "hiv_combination"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9942075/",
+   "fiction": false
+  },
+  {
+   "id": "hiv_first_drug",
+   "name_en": "First HIV Medicine",
+   "kind": "medicine",
+   "from": 1987,
+   "to": 1995,
+   "region": "USA",
+   "what_no": "Zidovudin ble første godkjente hiv-medisin, men virkningen varte ikke alene.",
+   "game_no": "Bremser sykdommen en stund. Resistens gjør at du må videre.",
+   "leads_to": [
+    "hiv_combination"
+   ],
+   "source": "docs/research/21-teknologikjeder.md",
+   "fiction": false
+  },
+  {
+   "id": "river_blindness_drug",
+   "name_en": "River Blindness Tablets",
+   "kind": "medicine",
+   "from": 1987,
+   "to": null,
+   "region": "Afrika og Latin-Amerika",
+   "what_no": "Ivermektin ble gitt gratis mot elveblindhet. Stoffet kom fra en jordprøve i Japan.",
+   "game_no": "Gi bort medisin: null direkte inntekt, enormt omdømme og friske landsbyer. Andre ideer: Gi bort i stedet for å selge: null inntekt, enormt rykte. / Velg mellom salgsskip og gaveskip; gaver gir varig rykte.",
+   "leads_to": [
+    "essential_list"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8599318/ ; https://en.wikipedia.org/wiki/Onchocerciasis ; https://en.wikipedia.org/wiki/Ivermectin",
+   "fiction": false
+  },
+  {
+   "id": "polio_eradication",
+   "name_en": "End Polio",
+   "kind": "event",
+   "from": 1988,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Kampanjen har redusert vill polio med over 99 prosent, men noen få steder gjenstår.",
+   "game_no": "De siste tilfellene koster mest å finne. Fortsett eller gi opp? Andre ideer: Siste prosent koster mest: gå fra dør til dør eller vent på utbrudd.",
+   "leads_to": [
+    "smart_vaccines",
+    "eradication_wall"
+   ],
+   "source": "https://www.who.int/news-room/fact-sheets/detail/poliomyelitis ; https://apps.who.int/gb/scheppr/pdf_files/SCHEPPR8/EB_SCHEPPR8_2-en.pdf",
+   "fiction": false
+  },
+  {
+   "id": "hiv_combination",
+   "name_en": "HIV Combination Therapy",
+   "kind": "medicine",
+   "from": 1996,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Flere medisiner sammen gjorde hiv til en sykdom mange kan leve lenge med.",
+   "game_no": "Akuttpasienter blir faste gjester med korte, rolige kontroller. Andre ideer: Kombinasjonsmaskin: tre slanger inn, én pille ut, og pasienten går hjem for å leve.",
+   "leads_to": [
+    "hiv_prevention_shot"
+   ],
+   "source": "docs/research/08-historie-1945-i-dag.md",
+   "fiction": false
+  },
+  {
+   "id": "mmr_fraud",
+   "name_en": "The Fake MMR Scare",
+   "kind": "mistake",
+   "from": 1998,
+   "to": 2010,
+   "region": "Storbritannia",
+   "what_no": "En artikkel koblet feilaktig MMR-vaksine til autisme og ble senere trukket.",
+   "game_no": "Rykteboss: svar tidlig, tydelig og vennlig før dekningen faller.",
+   "leads_to": [
+    "village_council"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13058146/",
+   "fiction": false
+  },
+  {
+   "id": "rotavirus_vaccine",
+   "name_en": "Rotavirus Vaccine",
+   "kind": "vaccine",
+   "from": 1998,
+   "to": null,
+   "region": "USA, deretter hele verden",
+   "what_no": "Første vaksine ble trukket i 1999 på grunn av bivirkninger, og bedre vaksiner kom i 2006.",
+   "game_no": "Trekk varen, forbedre den og kom sterkere tilbake.",
+   "leads_to": [
+    "signal_radar"
+   ],
+   "source": "https://www.who.int/news-room/spotlight/history-of-vaccination/a-brief-history-of-vaccination",
+   "fiction": false
+  },
+  {
+   "id": "nipah",
+   "name_en": "Nipah Virus",
+   "kind": "disease",
+   "from": 1998,
+   "to": null,
+   "region": "Malaysia, Singapore, India og Bangladesh",
+   "what_no": "Et virus fra dyr som først ble kjent blant grisebønder i Malaysia i 1998.",
+   "game_no": "Dyrelege og lege må løse saken sammen. Åpner felles laboratorium.",
+   "leads_to": [
+    "one_health"
+   ],
+   "source": "https://www.who.int/news-room/fact-sheets/detail/nipah-virus",
+   "fiction": false
+  },
+  {
+   "id": "sars_2003",
+   "name_en": "SARS",
+   "kind": "event",
+   "from": 2002,
+   "to": 2004,
+   "region": "Kina, Vietnam, Canada og flere",
+   "what_no": "Et nytt koronavirus ble stoppet uten vaksine med sporing, isolering og smittevern.",
+   "game_no": "Kan vinnes helt uten medisin hvis sporing er bygget ut.",
+   "leads_to": [
+    "pandemic_agreement",
+    "covid19"
+   ],
+   "source": "docs/research/12-hygiene-smitte.md",
+   "fiction": false
+  },
+  {
+   "id": "meningitis_a_vaccine",
+   "name_en": "Meningitis Belt Vaccine",
+   "kind": "vaccine",
+   "from": 2010,
+   "to": null,
+   "region": "Afrikas meningittbelte",
+   "what_no": "En rimelig vaksine laget for Afrika fikk én type hjernehinnebetennelse nesten helt bort.",
+   "game_no": "Lag billig vare for dem som trenger den, ikke bare for dem som betaler mest. Andre ideer: En grønn bølge ruller over kartet fra vest til øst mens varslene slukner.",
+   "leads_to": [
+    "tetanus_shield"
+   ],
+   "source": "https://www.who.int/news-room/fact-sheets/detail/meningitis ; https://en.wikipedia.org/wiki/MenAfriVac",
+   "fiction": false
+  },
+  {
+   "id": "rinderpest_eradicated",
+   "name_en": "Cattle Plague Eradicated",
+   "kind": "event",
+   "from": 2011,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Kvegpest ble den første dyresykdommen som ble utryddet.",
+   "game_no": "Dyregren: friske dyr gir mat, inntekt og færre krisebølger. Andre ideer: Permanent fjerning av en hel sykdom fra dyrekøen.",
+   "leads_to": [
+    "one_health"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12735742/ ; https://en.wikipedia.org/wiki/Rinderpest",
+   "fiction": false
+  },
+  {
+   "id": "hepatitis_c_cure",
+   "name_en": "Hepatitis C Cure",
+   "kind": "cure",
+   "from": 2013,
+   "to": null,
+   "region": "USA og Europa, deretter hele verden",
+   "what_no": "Tabletter kan kurere de fleste med hepatitt C på noen uker.",
+   "game_no": "Prisvalg: selg dyrt til få eller billig til alle.",
+   "leads_to": [
+    "cure_compiler"
+   ],
+   "source": "https://www.who.int/news-room/fact-sheets/detail/hepatitis-c",
+   "fiction": false
+  },
+  {
+   "id": "last_resort",
+   "name_en": "Last-Resort Shelf",
+   "kind": "practice",
+   "from": 2015,
+   "to": null,
+   "region": "Kina, deretter hele verden",
+   "what_no": "I 2015 ble overførbar resistens mot reservemedisinen kolistin beskrevet.",
+   "game_no": "Låst skap: hver bruk gir full kur nå, men tapper en reserve for alle.",
+   "leads_to": [
+    "ai_antibiotics",
+    "phage_therapy"
+   ],
+   "source": "https://pubmed.ncbi.nlm.nih.gov/26603172/",
+   "fiction": false
+  },
+  {
+   "id": "ebola_vaccine",
+   "name_en": "Ebola Ring Vaccine",
+   "kind": "vaccine",
+   "from": 2015,
+   "to": null,
+   "region": "Guinea og DR Kongo",
+   "what_no": "Vaksine til kontaktene rundt syke ga godt vern i et forsøk i Guinea.",
+   "game_no": "Gammel ringmetode fra kopper får nytt liv.",
+   "leads_to": [
+    "pandemic_agreement"
+   ],
+   "source": "https://www.who.int/news/item/23-12-2016-final-trial-results-confirm-ebola-vaccine-provides-high-protection-against-disease",
+   "fiction": false
+  },
+  {
+   "id": "zika",
+   "name_en": "Zika Emergency",
+   "kind": "event",
+   "from": 2015,
+   "to": 2016,
+   "region": "Brasil og Amerika",
+   "what_no": "Zika kunne skade fostre, og WHO erklærte krise i 2016.",
+   "game_no": "Myggkamp og svangerskapsklinikk må samarbeide.",
+   "leads_to": [
+    "wolbachia"
+   ],
+   "source": "https://www.who.int/news-room/fact-sheets/detail/zika-virus",
+   "fiction": false
+  },
+  {
+   "id": "sleeping_sickness_tablet",
+   "name_en": "Sleeping Sickness Tablets",
+   "kind": "medicine",
+   "from": 2018,
+   "to": null,
+   "region": "DR Kongo",
+   "what_no": "Feksinidazol ble første behandling med bare tabletter mot en form for sovesyke.",
+   "game_no": "Flytt behandling fra sykehus til hjemmet og frigjør senger. Andre ideer: Bytter tunge sykehusopphold med pilleglass og båt til landsbyer.",
+   "leads_to": [
+    "one_dose_sleeping_sickness",
+    "sleeping_sickness"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13612623/ ; https://en.wikipedia.org/wiki/Fexinidazole",
+   "fiction": false
+  },
+  {
+   "id": "malaria_vaccine",
+   "name_en": "Malaria Vaccines",
+   "kind": "vaccine",
+   "from": 2019,
+   "to": null,
+   "region": "Ghana, Kenya og Malawi først",
+   "what_no": "Den første malariavaksinen ble prøvd bredt fra 2019, og en ny ble anbefalt i 2023.",
+   "game_no": "Middels sterk alene, svært sterk sammen med nett og medisin. Andre ideer: Kampanjevogn som reiser fra landsby til landsby og gjør køen kortere.",
+   "leads_to": [
+    "gene_drive",
+    "mosquito_rewrite",
+    "malaria_gone"
+   ],
+   "source": "https://www.who.int/news-room/fact-sheets/detail/malaria ; https://www.who.int/news-room/questions-and-answers/item/q-a-on-rts-s-malaria-vaccine",
+   "fiction": false
+  },
+  {
+   "id": "covid19",
+   "name_en": "COVID-19",
+   "kind": "event",
+   "from": 2019,
+   "to": 2023,
+   "region": "Hele verden",
+   "what_no": "Et nytt koronavirus ga pandemi, nedstenging og millioner av dødsfall.",
+   "game_no": "Global krise der åpning, vern, forskning og deling må balanseres.",
+   "leads_to": [
+    "mrna_vaccine",
+    "wastewater_watch"
+   ],
+   "source": "https://ourworldindata.org/historical-pandemics",
+   "fiction": false
+  },
+  {
+   "id": "mrna_vaccine",
+   "name_en": "mRNA Vaccine",
+   "kind": "vaccine",
+   "from": 2020,
+   "to": null,
+   "region": "Tyskland, USA og hele verden",
+   "what_no": "Vaksinen gir kroppen en kort oppskrift. Flere tiår med forskning gjorde den rask i 2020.",
+   "game_no": "Omstillbar fabrikk: ny sykdom krever bare ny oppskrift.",
+   "leads_to": [
+    "smart_vaccines"
+   ],
+   "source": "docs/research/12-hygiene-smitte.md",
+   "fiction": false
+  },
+  {
+   "id": "ai_antibiotics",
+   "name_en": "AI Finds an Antibiotic",
+   "kind": "discovery",
+   "from": 2020,
+   "to": null,
+   "region": "USA",
+   "what_no": "Et datasystem pekte ut halicin som mulig antibiotikum. Det er ikke en vanlig medisin ennå.",
+   "game_no": "Robot sorterer millioner av prøver. Noen få blinker grønt.",
+   "leads_to": [
+    "smart_antibiotics"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12937474/",
+   "fiction": false
+  },
+  {
+   "id": "vaccine_hoarding",
+   "name_en": "Rich Countries First",
+   "kind": "mistake",
+   "from": 2021,
+   "to": 2022,
+   "region": "Hele verden",
+   "what_no": "De fleste tidlige covid-doser gikk til land med god råd.",
+   "game_no": "Del doser og hindre nye bølger, eller sikre eget område først.",
+   "leads_to": [
+    "pandemic_agreement"
+   ],
+   "source": "https://www.who.int/news-room/spotlight/history-of-vaccination/a-brief-history-of-vaccination",
+   "fiction": false
+  },
+  {
+   "id": "smallpox",
+   "name_en": "Smallpox",
+   "kind": "disease",
+   "from": null,
+   "to": 1980,
+   "region": "Hele verden",
+   "what_no": "Kopper drepte mennesker i tusener av år og er den eneste menneskesykdommen som er utryddet.",
+   "game_no": "Hovedfiende gjennom mange epoker: fra ingen hjelp til helt borte.",
+   "leads_to": [
+    "variolation",
+    "smallpox_vaccine"
+   ],
+   "source": "docs/research/12-hygiene-smitte.md",
+   "fiction": false
+  },
+  {
+   "id": "amulets_and_prayer",
+   "name_en": "Amulets & Prayer",
+   "kind": "practice",
+   "from": null,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Lenge møtte folk smitte med amuletter, bønn og ritualer.",
+   "game_no": "Første «kur»: gir trygghet og fornøyd kø, men ingen smittevern.",
+   "leads_to": [
+    "miasma_theory",
+    "willow_bark"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3723432/",
+   "fiction": false
+  },
+  {
+   "id": "leprosy",
+   "name_en": "Leprosy",
+   "kind": "disease",
+   "from": null,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "En langsom bakteriesykdom som ga syke skam og utestenging i mange land.",
+   "game_no": "Pasienter med lang behandlingstid: velg mellom utestenging og omsorg.",
+   "leads_to": [
+    "leprosy_house",
+    "hansen_bacillus"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10816528/",
+   "fiction": false
+  },
+  {
+   "id": "rat_catcher",
+   "name_en": "Rat Catcher",
+   "kind": "profession",
+   "from": null,
+   "to": null,
+   "region": "Europa og Asia",
+   "what_no": "Rottefangere holdt byer og skip fri for rotter lenge før noen visste om lopper og pest.",
+   "game_no": "Liten figur med hund som senker pestfaren litt hele tiden.",
+   "leads_to": [
+    "plague_fleas"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": false
+  },
+  {
+   "id": "tuberculosis",
+   "name_en": "Tuberculosis",
+   "kind": "disease",
+   "from": null,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Tuberkulose er gammel og dreper fortsatt over en million mennesker i året.",
+   "game_no": "Langsom motstander i alle epoker. Krever tålmodighet, luft, prøver og flere medisiner sammen.",
+   "leads_to": [
+    "sanatorium",
+    "tuberculosis_germ",
+    "bcg"
+   ],
+   "source": "https://www.who.int/news-room/fact-sheets/detail/tuberculosis",
+   "fiction": false
+  },
+  {
+   "id": "diphtheria",
+   "name_en": "Diphtheria",
+   "kind": "disease",
+   "from": null,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "En halsinfeksjon som var en stor barnedreper til langt inn på 1900-tallet.",
+   "game_no": "Akutte pasienter som krever serum fra kjøleskapet.",
+   "leads_to": [
+    "diphtheria_antitoxin",
+    "tetanus_shield"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11752783/",
+   "fiction": false
+  },
+  {
+   "id": "typhus",
+   "name_en": "Typhus & Lice",
+   "kind": "disease",
+   "from": null,
+   "to": null,
+   "region": "Krig, fengsel og fattigdom i mange land",
+   "what_no": "Lus sprer flekktyfus der mange bor trangt uten rene klær.",
+   "game_no": "Kritisk ved overfylling: vaskeri og badstue er bedre enn medisin.",
+   "leads_to": [
+    "typhus_lice"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2819868/",
+   "fiction": false
+  },
+  {
+   "id": "polio",
+   "name_en": "Polio",
+   "kind": "disease",
+   "from": null,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Et virus som kan gi lammelser. Store epidemier kom på 1900-tallet.",
+   "game_no": "Sesongbølge som fyller sengene og krever plass til jernlunger.",
+   "leads_to": [
+    "iron_lung",
+    "polio_vaccine"
+   ],
+   "source": "https://www.who.int/news-room/fact-sheets/detail/poliomyelitis",
+   "fiction": false
+  },
+  {
+   "id": "measles",
+   "name_en": "Measles",
+   "kind": "disease",
+   "from": null,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Svært smittsom sykdom som før vaksinen tok anslagsvis 2,6 millioner liv hvert år.",
+   "game_no": "Raskeste smitte i spillet. Kommer tilbake når dekningen synker.",
+   "leads_to": [
+    "measles_vaccine"
+   ],
+   "source": "https://www.who.int/news-room/fact-sheets/detail/measles",
+   "fiction": false
+  },
+  {
+   "id": "dengue",
+   "name_en": "Dengue",
+   "kind": "disease",
+   "from": null,
+   "to": null,
+   "region": "Tropene, også enkelte steder i Europa",
+   "what_no": "Myggbåren feber som økte kraftig, med over 14 millioner meldte tilfeller i 2024.",
+   "game_no": "Varmere klima utvider myggens område på kartet.",
+   "leads_to": [
+    "wolbachia"
+   ],
+   "source": "https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue",
+   "fiction": false
+  },
+  {
+   "id": "wolbachia",
+   "name_en": "Friendly Mosquitoes",
+   "kind": "tool",
+   "from": null,
+   "to": null,
+   "region": "Australia, Indonesia og Brasil",
+   "what_no": "Mygg med Wolbachia-bakterier sprer mindre denguevirus.",
+   "game_no": "Slipp ut snille mygg i stedet for gift. Treg start, varig virkning.",
+   "leads_to": [
+    "gene_drive"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13863477/",
+   "fiction": false
+  },
+  {
+   "id": "malaria",
+   "name_en": "Malaria",
+   "kind": "disease",
+   "from": null,
+   "to": null,
+   "region": "Tropene, tidligere også Europa",
+   "what_no": "Myggbåren parasitt som fortsatt tar over 600 000 liv i året, de fleste i Afrika.",
+   "game_no": "Lang kampanje med nett, prøver, medisin og vaksine som deler av samme maskin.",
+   "leads_to": [
+    "cinchona_bark",
+    "mosquito_malaria",
+    "malaria_vaccine"
+   ],
+   "source": "https://www.who.int/news-room/fact-sheets/detail/malaria",
+   "fiction": false
+  },
+  {
+   "id": "bed_nets",
+   "name_en": "Treated Bed Nets",
+   "kind": "tool",
+   "from": null,
+   "to": null,
+   "region": "Afrika og Asia",
+   "what_no": "Myggnett med insektmiddel beskytter folk mens de sover.",
+   "game_no": "Billig masseprodukt som virker mens spilleren er borte.",
+   "leads_to": [
+    "malaria_vaccine"
+   ],
+   "source": "https://www.who.int/news-room/fact-sheets/detail/malaria",
+   "fiction": false
+  },
+  {
+   "id": "drug_resistant_tb",
+   "name_en": "Drug-Resistant TB",
+   "kind": "disease",
+   "from": null,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Noen tuberkulosebakterier tåler de viktigste medisinene, men nye kurer varer nå rundt seks måneder.",
+   "game_no": "Følger av avbrutte kurer. Oppfølging er billigere enn ny medisin.",
+   "leads_to": [
+    "tb_vaccine_trial"
+   ],
+   "source": "https://www.who.int/news-room/fact-sheets/detail/tuberculosis",
+   "fiction": false
+  },
+  {
+   "id": "gene_drive",
+   "name_en": "Gene-Drive Mosquitoes",
+   "kind": "tool",
+   "from": null,
+   "to": null,
+   "region": "Forskning, blant annet i Afrika",
+   "what_no": "Forskere prøver å spre gener som hindrer mygg i å bære malaria. Ikke i vanlig bruk.",
+   "game_no": "Mektig og vanskelig å angre: spør folket først.",
+   "leads_to": [
+    "malaria_gone"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13643801/",
+   "fiction": false
+  },
+  {
+   "id": "designer_phage",
+   "name_en": "Designer Phages",
+   "kind": "cure",
+   "from": null,
+   "to": null,
+   "region": "Forskning i flere land",
+   "what_no": "Forskere bygger om bakterievirus så de treffer bestemte resistente bakterier.",
+   "game_no": "Lag en nøkkel som passer til én superbakterie.",
+   "leads_to": [
+    "smart_antibiotics"
+   ],
+   "source": "https://pubmed.ncbi.nlm.nih.gov/43010175/",
+   "fiction": false
+  },
+  {
+   "id": "early_warning_ai",
+   "name_en": "Outbreak Weather Map",
+   "kind": "machine",
+   "from": 2040,
+   "to": null,
+   "region": "Fremtid",
+   "what_no": "Oppdiktet: smitte varsles på kart omtrent som regn.",
+   "game_no": "Viser neste tre bølger. Stol på varselet eller spar pengene?",
+   "leads_to": [
+    "planet_shield"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": true
+  },
+  {
+   "id": "smart_vaccines",
+   "name_en": "Vaccine in a Day",
+   "kind": "vaccine",
+   "from": 2045,
+   "to": null,
+   "region": "Fremtid",
+   "what_no": "Oppdiktet: et laboratorium leser ny smitte og lager vaksine samme dag.",
+   "game_no": "Nødknapp i fremtidsepoken med lang ladetid.",
+   "leads_to": [
+    "planet_shield"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": true
+  },
+  {
+   "id": "smart_antibiotics",
+   "name_en": "Shape-Shifting Antibiotic",
+   "kind": "medicine",
+   "from": 2050,
+   "to": null,
+   "region": "Fremtid",
+   "what_no": "Oppdiktet: en medisin endrer form når bakterien blir resistent.",
+   "game_no": "Kan nullstille resistens én gang, men bare om lageret er brukt klokt.",
+   "leads_to": [
+    "planet_shield"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": true
+  },
+  {
+   "id": "malaria_gone",
+   "name_en": "Last Malaria Case",
+   "kind": "event",
+   "from": 2055,
+   "to": null,
+   "region": "Fremtid",
+   "what_no": "Oppdiktet: verden feirer det siste malariatilfellet.",
+   "game_no": "Ny utryddelsesfest med statue og roligere myggkart. Andre ideer: En lampe slukkes for alltid i køen, og sykdommen går til museet.",
+   "leads_to": [
+    "planet_shield",
+    "eradication_wall"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": true
+  },
+  {
+   "id": "frozen_microbe",
+   "name_en": "Thawed Germ",
+   "kind": "disease",
+   "from": 2070,
+   "to": null,
+   "region": "Arktis i fremtiden",
+   "what_no": "Oppdiktet: en ukjent mikrobe våkner når gammel is smelter.",
+   "game_no": "Gamle kort i smittearkivet gir ledetråder til ny sykdom.",
+   "leads_to": [
+    "germ_library"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": true
+  },
+  {
+   "id": "germ_library",
+   "name_en": "Germ Library",
+   "kind": "place",
+   "from": 2080,
+   "to": null,
+   "region": "Jorden og bane",
+   "what_no": "Oppdiktet: et trygt arkiv over alle kjente mikrober.",
+   "game_no": "Samlealbum der hver løst sykdom gir varig bonus.",
+   "leads_to": [
+    "alien_fever"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": true
+  },
+  {
+   "id": "planet_shield",
+   "name_en": "Planet Immune Shield",
+   "kind": "machine",
+   "from": 2120,
+   "to": null,
+   "region": "Hele jorden",
+   "what_no": "Oppdiktet: varsling, vaksiner og luftrensing samles i ett system.",
+   "game_no": "Prestisjebygg som bruker alle grener spilleren har valgt.",
+   "leads_to": [
+    "alien_fever"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": true
+  },
+  {
+   "id": "alien_fever",
+   "name_en": "Starlight Fever",
+   "kind": "disease",
+   "from": 2200,
+   "to": null,
+   "region": "Verdensrommet",
+   "what_no": "Oppdiktet: romvesener får feber som gjør dem lysende og svevende.",
+   "game_no": "Jordens medisiner virker motsatt, så spilleren må gjenoppdage metoden fra start.",
+   "leads_to": [
+    "quarantine_ring"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": true
+  }
+ ]
+}

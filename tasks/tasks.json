@@ -4,7 +4,7 @@
   "roles": {
     "eier": {"owns":["docs/svar/**","docs/maalinger/**"]},
     "leder": {"card":"agents/leder.md","owns":["tasks/**","docs/**","agents/**","tools/next-tasks.mjs","CLAUDE.md","README.md"]},
-    "designer": {"card":"agents/designer.md","owns":["data/eras.json","data/ailments.json","data/treatments.json","data/items.json","data/stations.json","data/staff.json","data/hygiene.json","data/economy.json","data/README.md","data/maps/**","data/schema/**","tests/data/**","tools/validate-data.mjs","tools/sim-economy.mjs"]},
+    "designer": {"card":"agents/designer.md","owns":["data/eras.json","data/ailments.json","data/treatments.json","data/items.json","data/stations.json","data/staff.json","data/hygiene.json","data/economy.json","data/institutions.json","data/README.md","data/maps/**","data/schema/**","tests/data/**","tools/validate-data.mjs","tools/sim-economy.mjs"]},
     "simulator": {"card":"agents/simulator.md","owns":["src/contracts/**","src/sim/**","tests/unit/sim/**","tests/eras/**"]},
     "grafiker": {"card":"agents/grafiker.md","owns":["src/render/**","data/palettes.json","tests/unit/render/**","store/images/**","app-assets/**"]},
     "grensesnitt": {"card":"agents/grensesnitt.md","owns":["src/ui/index.js","src/ui/hud/**","src/ui/cards/**","src/ui/menus/**","src/audio/**","tests/unit/ui/**","tests/unit/audio/**"]},
@@ -49,8 +49,8 @@
       "detail": "fin",
       "blockedBy": ["M0-02"],
       "files": ["src/contracts/**","src/sim/core/**","tests/unit/sim/core/**"],
-      "reads": ["docs/05-TEKNIKK.md#2,5,6"],
-      "accept": "Samme frø og 10 000 steg gir helt lik tilstand to ganger i Node. `state`, `input`, `events`, `view` og `era` har typer som `tsc --noEmit` godtar."
+      "reads": ["docs/05-TEKNIKK.md#2,5,6,13"],
+      "accept": "Samme frø og 10 000 steg gir helt lik tilstand to ganger i Node. `state`, `input`, `events`, `view`, `era` og `institution` har typer som `tsc --noEmit` godtar."
     },
     {
       "id": "M0-04",
@@ -62,12 +62,12 @@
       "detail": "fin",
       "blockedBy": ["M0-02"],
       "files": ["tools/check-boundaries.mjs","tools/check-size.mjs","tools/check-icons.mjs","tools/check-contrast.mjs"],
-      "reads": ["docs/05-TEKNIKK.md#3,9","docs/research/17-motor-juss-butikk.md#B","docs/research/16-grafikk-ux.md#Paletter per epoke"],
-      "accept": "Hver kontroll har et godt og et dårlig eksempel. Det dårlige feiler. `era >=` og ulovlige importer stoppes. Ikonkontrollen erstatter ikke øynene."
+      "reads": ["docs/05-TEKNIKK.md#3,9,13","docs/research/17-motor-juss-butikk.md#B","docs/research/16-grafikk-ux.md#Paletter per epoke"],
+      "accept": "Hver kontroll har et godt og et dårlig eksempel. Det dårlige feiler. `era >=` og ulovlige importer stoppes. Ikonkontrollen erstatter ikke øynene. Et bestemt husnavn i `src/sim/` stoppes også."
     },
     {
       "id": "M0-05",
-      "title": "Folkemengde: flytfelt, faste køplasser, 60 pasienter og 15 ansatte",
+      "title": "Folkemengde på bykartet: flytfelt, faste køplasser, 60 pasienter og 15 ansatte",
       "milestone": "M0",
       "role": "simulator",
       "size": "M",
@@ -75,8 +75,8 @@
       "detail": "fin",
       "blockedBy": ["M0-03"],
       "files": ["src/sim/nav/**","tests/unit/sim/nav/**"],
-      "reads": ["docs/05-TEKNIKK.md#6,8"],
-      "accept": "60 pasienter og 15 ansatte går i 30 000 steg uten at noen står fast eller deler plass. Snittid per steg skrives ut og sammenlignes med budsjettet."
+      "reads": ["docs/05-TEKNIKK.md#6,8,13"],
+      "accept": "60 pasienter og 15 ansatte går i 30 000 steg uten at noen står fast eller deler plass. Snittid per steg skrives ut og sammenlignes med budsjettet. Kartet er 72 × 96 ruter med tolv tomme tomter. Tid per flytfelt er målt på nytt."
     },
     {
       "id": "M0-06",
@@ -102,7 +102,7 @@
       "blockedBy": ["M0-05","M0-06"],
       "files": ["src/app/**","tests/unit/app/**","studio-kit/**","studio.config.json","package.json","package-lock.json",".github/**"],
       "reads": ["docs/05-TEKNIKK.md#8,10,11"],
-      "accept": "Scenen viser bilder/s, andel trege bilder, minne til canvas og tid. Stopper når appen skjules. Kan installeres på begge telefoner. Ingen nøkler i repoet."
+      "accept": "Scenen viser bilder/s, andel trege bilder, minne til canvas og tid. Man kan gå fra sykehusdøra til ytterste tomt, og gangtiden vises. Stopper når appen skjules. Kan installeres på begge telefoner. Ingen nøkler i repoet."
     },
     {
       "id": "M0-08",
@@ -115,7 +115,7 @@
       "blockedBy": ["M0-07"],
       "files": ["docs/maalinger/m0-telefon.md"],
       "reads": ["docs/05-TEKNIKK.md#8"],
-      "accept": "Modell, bilder/s, batteri før og etter, og om telefonen ble plagsomt varm er notert. Ingen personopplysninger."
+      "accept": "Modell, bilder/s, batteri før og etter, og om telefonen ble plagsomt varm er notert. Gangtid til ytterste tomt og om kartet føles for stort, er med. Ingen personopplysninger."
     },
     {
       "id": "M0-09",
@@ -141,7 +141,7 @@
       "blockedBy": ["M0-09","M0-12"],
       "files": ["docs/05-TEKNIKK.md","docs/01-BESLUTNINGER.md","CLAUDE.md"],
       "reads": ["docs/porter/m0.md","docs/svar/for-koding.md","docs/05-TEKNIKK.md#1","docs/maalinger/morotest.md"],
-      "accept": "Valget er skrevet med måletall. Eierens svar og funnene fra moroprøven er ført inn. CLAUDE.md er kort og peker til tavla."
+      "accept": "Valget og kartstørrelsen er skrevet med måletall. Tar et hus mer enn 8 s å gå til, lages en oppgave for vogn. Eierens svar og funnene fra moroprøven er ført inn. CLAUDE.md er kort og peker til tavla."
     },
     {
       "id": "M0-11",
@@ -171,20 +171,20 @@
     },
     {
       "id": "M1-01",
-      "title": "Gjør dataene spillklare for æra 1 og kort start på æra 2",
+      "title": "Gjør dataene spillklare for æra 1 med `Tooth Tent` og kort start på æra 2",
       "milestone": "M1",
       "role": "designer",
       "size": "M",
       "status": "todo",
       "detail": "fin",
       "blockedBy": ["M0-03","M0-12"],
-      "files": ["data/eras.json","data/ailments.json","data/treatments.json","data/items.json","data/stations.json","data/staff.json","data/hygiene.json","data/economy.json","data/maps/**","data/schema/**","tools/validate-data.mjs","tests/data/**"],
-      "reads": ["docs/05-TEKNIKK.md#4","docs/02-SPILLDESIGN.md#2,4,5","docs/01-BESLUTNINGER.md#3,4,5,6,9","docs/03-OKONOMI.md#1,2,7","data/README.md"],
-      "accept": "De flate filene i `data/` beholdes. Nytt: `rulesOn` og `onLeave` per æra, `workSec` og `slots` per stasjon, kart for æra 1–2 og skjema. Validatoren stopper døde lenker, stasjoner uten plass på kartet og varer uten `onLeave`. Test feiler på et ødelagt eksempel."
+      "files": ["data/eras.json","data/ailments.json","data/treatments.json","data/items.json","data/stations.json","data/staff.json","data/hygiene.json","data/economy.json","data/institutions.json","data/maps/**","data/schema/**","tools/validate-data.mjs","tests/data/**"],
+      "reads": ["docs/05-TEKNIKK.md#4,13","docs/02-SPILLDESIGN.md#2,4,5","docs/01-BESLUTNINGER.md#3,4,5,6,9","docs/03-OKONOMI.md#1,2,7","data/README.md"],
+      "accept": "De flate filene i `data/` beholdes. Nytt: `rulesOn` og `onLeave` per æra, `workSec` og `slots` per stasjon, bykart med sykehus og tolv tomter etter 02 del 4, og skjema. `institutions.json` følger skjemaet og 05 del 13. Bare hus merket for M1 er på. Validatoren stopper døde lenker, stasjoner uten plass på kartet, hus uten tomt, `links` til ukjente hus og varer uten `onLeave`. Test feiler på et ødelagt eksempel."
     },
     {
       "id": "M1-02",
-      "title": "Pads, delbetaling, oppgraderinger og penger",
+      "title": "Pads, delbetaling, `EXPAND`, oppgraderinger og penger",
       "milestone": "M1",
       "role": "simulator",
       "size": "M",
@@ -192,8 +192,8 @@
       "detail": "fin",
       "blockedBy": ["M0-05","M1-01"],
       "files": ["src/sim/economy/**","tests/unit/sim/economy/**"],
-      "reads": ["docs/02-SPILLDESIGN.md#5","docs/01-BESLUTNINGER.md#2,9","docs/03-OKONOMI.md#1,2,7"],
-      "accept": "Betaling starter etter 0,3 s og er ferdig etter ca. 1,5 s. Delbetaling står. Nytt nivå krever at spilleren går av. Bare denne mappen endrer `coins`."
+      "reads": ["docs/02-SPILLDESIGN.md#5","docs/01-BESLUTNINGER.md#2,9,4","docs/03-OKONOMI.md#1,2,7","docs/05-TEKNIKK.md#13"],
+      "accept": "Betaling starter etter 0,3 s og er ferdig etter ca. 1,5 s. Delbetaling står. Nytt nivå krever at spilleren går av. Bare denne mappen endrer `coins`. Husets andel legges på sykehusets inntekt etter `economy.json`, med felles tak. Test viser at `EXPAND` ikke er en ekstra kostnad."
     },
     {
       "id": "M1-03",
@@ -222,6 +222,19 @@
       "accept": "Ankomst følger 0,9 × kapasitet over 20 s, og minst tre venter i æra 1, også mellom rush. Like stasjoner deler kø. Tak på 60 holder. Bom går bakerst, og andre forsøk lykkes. Ingen dør. Første bom kommer aldri før `TRAIN` er synlig."
     },
     {
+      "id": "M1-21",
+      "title": "Hus fra data: tomt, `BUILD`, `visit`, egen kø og nær/fjern",
+      "milestone": "M1",
+      "role": "simulator",
+      "size": "M",
+      "status": "todo",
+      "detail": "fin",
+      "blockedBy": ["M1-02","M1-04"],
+      "files": ["src/sim/institutions/**","tests/unit/sim/institutions/**"],
+      "reads": ["docs/05-TEKNIKK.md#6,13","docs/01-BESLUTNINGER.md#4","data/institutions.json","docs/02-SPILLDESIGN.md#9"],
+      "accept": "`Tooth Tent` kjører bare fra data; et oppdiktet testhus med samme regeltype virker uten ny kode. Er teltet ikke bygd eller fullt, bruker tannpasienten vanlig matte. 100 bytter mellom nær og fjern mister ingen pasient og endrer ikke `coins`."
+    },
+    {
       "id": "M1-05",
       "title": "Ansatte: `healer`, `porter`, `HIRE`, `TRAIN` og `Assist`",
       "milestone": "M1",
@@ -236,16 +249,16 @@
     },
     {
       "id": "M1-06",
-      "title": "Verden settes sammen: flaskehals, mål og æraskifte",
+      "title": "Verden settes sammen: sykehus, hus, flaskehals, mål og æraskifte",
       "milestone": "M1",
       "role": "simulator",
       "size": "M",
       "status": "todo",
       "detail": "fin",
-      "blockedBy": ["M1-05"],
+      "blockedBy": ["M1-05","M1-21"],
       "files": ["src/sim/progress/**","tests/unit/sim/progress/**","src/sim/core/**","tests/unit/sim/core/**","src/sim/stations/bottleneck.js","tests/unit/sim/stations/bottleneck.test.js","tests/eras/**"],
       "reads": ["docs/02-SPILLDESIGN.md#6,11","docs/01-BESLUTNINGER.md#8","docs/05-TEKNIKK.md#4"],
-      "accept": "Regler slås på fra data. Én flaskehals med årsak om gangen. Rekkefølgen i `guide` følges. Skiftet krever bygg, penger og aktivt mål, og etterlater ingen varer."
+      "accept": "Regler slås på fra data. Én flaskehals med årsak om gangen. Rekkefølgen i `guide` følges. Skiftet krever bygg, penger og aktivt mål, og etterlater ingen varer. Tannpasienter går til `Tooth Tent` når det er bygd."
     },
     {
       "id": "M1-07",
@@ -257,12 +270,12 @@
       "detail": "fin",
       "blockedBy": ["M1-06"],
       "files": ["src/save/**","tests/unit/save/**","tests/saves/**"],
-      "reads": ["docs/05-TEKNIKK.md#5"],
-      "accept": "Lagre og hente fra alle tilstander gir et spill som går videre. Ødelagt lagring bruker reservekopi. Nyere lagring enn koden overskrives aldri."
+      "reads": ["docs/05-TEKNIKK.md#5,13"],
+      "accept": "Lagre og hente fra alle tilstander gir et spill som går videre. Ødelagt lagring bruker reservekopi. Nyere lagring enn koden overskrives aldri. Hus med nivå og ventende pasienter bevares. Et ukjent nytt hus i dataene gir ikke feil."
     },
     {
       "id": "M1-08",
-      "title": "Rom, utstyr og palett for æra 1",
+      "title": "Sykehuset i æra 1: rom, utstyr, palett og første utvidelse",
       "milestone": "M1",
       "role": "grafiker",
       "size": "M",
@@ -270,8 +283,21 @@
       "detail": "fin",
       "blockedBy": ["M0-10","M1-01"],
       "files": ["src/render/eras/stone_age/**","src/render/core/**","data/palettes.json"],
-      "reads": ["docs/02-SPILLDESIGN.md#4","docs/01-BESLUTNINGER.md#11","docs/research/16-grafikk-ux.md#Paletter per epoke","docs/04-GRAFIKK-OG-LYD.md#2,5,10"],
-      "accept": "Alle bygg i æra 1 har utseende per nivå. Kontrastkontrollen er grønn. Skjermbilde på 390 × 844 er sett på."
+      "reads": ["docs/02-SPILLDESIGN.md#4","docs/01-BESLUTNINGER.md#11,4","docs/research/16-grafikk-ux.md#Paletter per epoke","docs/04-GRAFIKK-OG-LYD.md#2,5,10"],
+      "accept": "Alle bygg i æra 1 har utseende per nivå. Kontrastkontrollen er grønn. Skjermbilde på 390 × 844 er sett på. Sykehuset ser større ut etter `EXPAND`, og er alltid høyest i byen."
+    },
+    {
+      "id": "M1-22",
+      "title": "Vei, tomme tomter og `Tooth Tent`",
+      "milestone": "M1",
+      "role": "grafiker",
+      "size": "S",
+      "status": "todo",
+      "detail": "fin",
+      "blockedBy": ["M1-08"],
+      "files": ["src/render/houses/**"],
+      "reads": ["docs/01-BESLUTNINGER.md#4,11","docs/05-TEKNIKK.md#7,13","docs/research/10-tannhelse.md#2","docs/04-GRAFIKK-OG-LYD.md#2,5,10","docs/02-SPILLDESIGN.md#9"],
+      "accept": "Teltet kjennes igjen uten tekst, er lavere enn sykehuset og har eget skilt. Fjern variant er ett bilde. Bare neste tomt ser byggbar ut. Kontrast og skjermbilde er sjekket."
     },
     {
       "id": "M1-09",
@@ -296,8 +322,8 @@
       "detail": "fin",
       "blockedBy": ["M0-10","M1-01"],
       "files": ["src/ui/index.js","src/ui/hud/**","src/ui/cards/**","src/ui/menus/**","tests/unit/ui/**"],
-      "reads": ["docs/02-SPILLDESIGN.md#2,3,5,11","docs/research/16-grafikk-ux.md#Tilgjengelighet","docs/04-GRAFIKK-OG-LYD.md#6,7"],
-      "accept": "Aldri to dialoger samtidig (test). Høyst én pil om gangen. Tekst hentes med id. Ingen overlapp på liten og stor telefon. Teksten i `data/notices.json` vises ved første start. `Then / Now` vises ved æraskiftet."
+      "reads": ["docs/02-SPILLDESIGN.md#2,3,5,11","docs/research/16-grafikk-ux.md#Tilgjengelighet","docs/04-GRAFIKK-OG-LYD.md#6,7","docs/01-BESLUTNINGER.md#4"],
+      "accept": "Aldri to dialoger samtidig (test). Høyst én pil om gangen. `BUILD` og `EXPAND` har samme padform, og et bygg utenfor skjermen har en rolig retningspil bare når det er neste mål. Tekst hentes med id. Ingen overlapp på liten og stor telefon. Teksten i `data/notices.json` vises ved første start. `Then / Now` vises ved æraskiftet."
     },
     {
       "id": "M1-11",
@@ -322,8 +348,8 @@
       "detail": "fin",
       "blockedBy": ["M1-01"],
       "files": ["src/ui/texts.en.json","data/facts.json","data/notices.json"],
-      "reads": ["docs/02-SPILLDESIGN.md#2,3,12","docs/research/05-historie-forhistorie-antikken.md#1,Myter vi unngår,Tone","data/facts.json"],
-      "accept": "Hver id i dataene har tekst. Hvert kort har URL som er åpnet og lest. Usikre fakta er merket eller utelatt."
+      "reads": ["docs/02-SPILLDESIGN.md#2,3,12","docs/research/05-historie-forhistorie-antikken.md#1,Myter vi unngår,Tone","data/facts.json","docs/research/10-tannhelse.md#2,Myter"],
+      "accept": "Hver id i dataene har tekst. Hvert kort har URL som er åpnet og lest. Usikre fakta er merket eller utelatt. `Tooth Tent` har navn, skilt og ett kort."
     },
     {
       "id": "M1-13",
@@ -349,7 +375,7 @@
       "blockedBy": ["M1-08"],
       "files": ["src/render/fx/era_wave.js"],
       "reads": ["docs/01-BESLUTNINGER.md#8","docs/research/16-grafikk-ux.md#Animasjon","docs/04-GRAFIKK-OG-LYD.md#5,8"],
-      "accept": "Gulvet skifter gradvis, og baking skjer i biter på høyst 8 ms. Dempet variant ved redusert bevegelse."
+      "accept": "Gulvet skifter gradvis, kameraet viser hele sykehuset i 2 s, og baking skjer i biter på høyst 8 ms. Dempet variant ved redusert bevegelse."
     },
     {
       "id": "M1-15",
@@ -361,8 +387,8 @@
       "detail": "fin",
       "blockedBy": ["M1-06"],
       "files": ["bots/**","tests/invariants/**"],
-      "reads": ["docs/05-TEKNIKK.md#9","docs/02-SPILLDESIGN.md#2,15"],
-      "accept": "`active` og `newbie` når æra 2 med ti frø, med minst tre ventende i snitt mellom rush, uten NaN, låst figur eller tapt vare. `bots/README.md` forklarer bruken. Tid, ventende og flaskehals skrives ut."
+      "reads": ["docs/05-TEKNIKK.md#9,13","docs/02-SPILLDESIGN.md#2,15"],
+      "accept": "`active` og `newbie` når æra 2 med ti frø, med minst tre ventende i snitt mellom rush, uten NaN, låst figur eller tapt vare. `bots/README.md` forklarer bruken. Tid, ventende og flaskehals skrives ut. Botene bygger `Tooth Tent`. Et fullt telt stopper aldri sykehuset. Samme frø gir like `coins` når teltet er nær og fjern."
     },
     {
       "id": "M1-16",
@@ -385,10 +411,10 @@
       "size": "M",
       "status": "todo",
       "detail": "fin",
-      "blockedBy": ["M1-06","M1-07","M1-08","M1-09","M1-10","M1-11","M1-12","M1-13","M1-14"],
+      "blockedBy": ["M1-06","M1-07","M1-08","M1-09","M1-10","M1-11","M1-12","M1-13","M1-14","M1-22"],
       "files": ["src/app/**"],
       "reads": ["docs/05-TEKNIKK.md#2"],
-      "accept": "Æra 1 kan spilles til skiftet på telefon og fortsette etter omstart. Ingen feil i konsollen. Alle tester og kontroller er grønne."
+      "accept": "Æra 1 kan spilles til skiftet på telefon og fortsette etter omstart. Ingen feil i konsollen. Alle tester og kontroller er grønne. Sykehuset utvides synlig, og `Tooth Tent` kan bygges og brukes."
     },
     {
       "id": "M1-18",
@@ -400,8 +426,8 @@
       "detail": "fin",
       "blockedBy": ["M1-16","M1-17"],
       "files": ["docs/porter/m1.md","tests/browser/**"],
-      "reads": ["docs/01-BESLUTNINGER.md#2,11,12","docs/02-SPILLDESIGN.md#3,15"],
-      "accept": "Spilt fra start på ekte bygg med skjermbilder. Funn er merket `må rettes` eller `kan vente`. Alt som må rettes, er rettet og prøvd på nytt."
+      "reads": ["docs/01-BESLUTNINGER.md#2,11,12","docs/02-SPILLDESIGN.md#3,15","docs/research/00-KRAV-FRA-EIEREN.md"],
+      "accept": "Spilt fra start på ekte bygg med skjermbilder. Funn er merket `må rettes` eller `kan vente`. Alt som må rettes, er rettet og prøvd på nytt. Kravet i fil 00 er prøvd: sykehuset vokser, og én annen institusjon er med."
     },
     {
       "id": "M1-19",
@@ -414,7 +440,7 @@
       "blockedBy": ["M1-18"],
       "files": ["docs/maalinger/m1-spilltest.md"],
       "reads": ["docs/02-SPILLDESIGN.md#3","docs/porter/m1.md"],
-      "accept": "Alle fem når `HIRE Healer` uten hjelp, og minst fire kan si hva som står fast. Hvor de stoppet er notert. Ingen navn. Reaksjonen på første `Second Try` er notert."
+      "accept": "Alle fem når `HIRE Healer` uten hjelp, og minst fire kan si hva som står fast. Hvor de stoppet er notert. Om de la merke til at sykehuset vokste og at `Tooth Tent` er et eget hus, er notert. Ingen navn. Reaksjonen på første `Second Try` er notert."
     },
     {
       "id": "M1-20",
@@ -440,7 +466,7 @@
       "blockedBy": [],
       "files": ["docs/svar/navn-kjop-innhold.md"],
       "reads": ["docs/01-BESLUTNINGER.md#13","docs/research/17-motor-juss-butikk.md#Må avklares"],
-      "accept": "Svar på spørsmål 1, 2, 3, 4 og 7. Varemerker er sjekket før navnet låses. Juridisk svar om `2x income` finnes, eller `supporter pack` er valgt."
+      "accept": "Svar på spørsmål 1, 2 (også rekkefølgen på husene), 3, 4 og 7. Varemerker er sjekket før navnet låses. Juridisk svar om `2x income` finnes, eller `supporter pack` er valgt."
     },
     {
       "id": "M2-02",
@@ -451,22 +477,22 @@
       "status": "todo",
       "detail": "fin",
       "blockedBy": ["M1-20"],
-      "files": ["data/eras.json","data/ailments.json","data/treatments.json","data/items.json","data/stations.json","data/staff.json","data/hygiene.json","data/economy.json","data/maps/**","data/schema/**","tests/data/**"],
-      "reads": ["docs/01-BESLUTNINGER.md#3,4,5,6,7","docs/02-SPILLDESIGN.md#4,8","docs/research/05-historie-forhistorie-antikken.md#2,3"],
+      "files": ["data/eras.json","data/ailments.json","data/treatments.json","data/items.json","data/stations.json","data/staff.json","data/hygiene.json","data/economy.json","data/institutions.json","data/maps/**","data/schema/**","tests/data/**"],
+      "reads": ["docs/01-BESLUTNINGER.md#3,4,5,6,7","docs/02-SPILLDESIGN.md#4,8","docs/research/05-historie-forhistorie-antikken.md#2,3","docs/05-TEKNIKK.md#13"],
       "accept": "Validatoren er grønn. Triage, skitt, skole, `cleaner` og `maker` er slått på fra data. Høyst seks stasjoner med pads."
     },
     {
       "id": "M2-03",
-      "title": "Data for æra 3, med tannstol",
+      "title": "Data for æra 3, med `Tooth Stall`",
       "milestone": "M2",
       "role": "designer",
       "size": "M",
       "status": "todo",
       "detail": "fin",
       "blockedBy": ["M2-02"],
-      "files": ["data/eras.json","data/ailments.json","data/treatments.json","data/items.json","data/stations.json","data/staff.json","data/hygiene.json","data/economy.json","data/maps/**","data/schema/**","tests/data/**"],
-      "reads": ["docs/01-BESLUTNINGER.md#3,4,5,6,7","docs/02-SPILLDESIGN.md#8,9","docs/research/05-historie-forhistorie-antikken.md#4,6,7","docs/03-OKONOMI.md#1,2,7"],
-      "accept": "Validatoren er grønn. Høyst seks stasjoner med pads. Rene redskaper, `qualified`, `dentist` og `tool` er slått på fra data."
+      "files": ["data/eras.json","data/ailments.json","data/treatments.json","data/items.json","data/stations.json","data/staff.json","data/hygiene.json","data/economy.json","data/institutions.json","data/maps/**","data/schema/**","tests/data/**"],
+      "reads": ["docs/01-BESLUTNINGER.md#3,4,5,6,7","docs/02-SPILLDESIGN.md#8,9","docs/research/05-historie-forhistorie-antikken.md#4,6,7","docs/03-OKONOMI.md#1,2,7","docs/05-TEKNIKK.md#13","docs/research/18-institusjoner.md#2"],
+      "accept": "Validatoren er grønn. Høyst seks stasjoner med pads. Rene redskaper, `qualified`, `dentist` og `tool` er slått på fra data. `Tooth Stall` har plass, rolle, nivå 1–5, `LINK` og andel i dataene."
     },
     {
       "id": "M2-04",
@@ -535,16 +561,42 @@
     },
     {
       "id": "M2-09",
-      "title": "Rene og skitne `tool`, og én tannstol",
+      "title": "Rene og skitne `tool`",
       "milestone": "M2",
       "role": "simulator",
       "size": "M",
       "status": "todo",
       "detail": "fin",
       "blockedBy": ["M2-05","M2-07"],
-      "files": ["src/sim/carry/tools.js","tests/unit/sim/carry/tools.test.js","src/sim/stations/dental.js","tests/unit/sim/stations/dental.test.js"],
+      "files": ["src/sim/carry/tools.js","tests/unit/sim/carry/tools.test.js"],
       "reads": ["docs/01-BESLUTNINGER.md#4,5,7","docs/02-SPILLDESIGN.md#8,9"],
-      "accept": "Uten rent redskap er farten ×0,7, aldri null. Tannstolen bruker felles kø- og stasjonskode. Antall redskaper er konstant."
+      "accept": "Uten rent redskap er farten ×0,7, aldri null. Sykehus og hus bruker samme regel. Antall redskaper er konstant."
+    },
+    {
+      "id": "M2-32",
+      "title": "Hus som passer seg selv: `HIRE`, `UPGRADE`, `LINK` og `dentist`",
+      "milestone": "M2",
+      "role": "simulator",
+      "size": "M",
+      "status": "todo",
+      "detail": "fin",
+      "blockedBy": ["M2-06","M2-09"],
+      "files": ["src/sim/institutions/operate.js","tests/unit/sim/institutions/operate.test.js","src/sim/institutions/links.js","tests/unit/sim/institutions/links.test.js","src/sim/institutions/rules/visit.js","tests/unit/sim/institutions/visit.test.js"],
+      "reads": ["docs/05-TEKNIKK.md#6,13","docs/01-BESLUTNINGER.md#4,6","data/institutions.json","docs/02-SPILLDESIGN.md#9"],
+      "accept": "Huset går selv når hver rolle har én ansatt. Uten ansatte gjør spilleren jobben, og huset venter uten straff. Husnivå er høyst sykehusets etasjer + 1. `LINK` virker på ett steg og kuttes ved 20 %. Rang følger rollen i hele byen."
+    },
+    {
+      "id": "M2-33",
+      "title": "Fjerne hus regnes samlet",
+      "milestone": "M2",
+      "role": "simulator",
+      "size": "S",
+      "status": "todo",
+      "detail": "fin",
+      "blockedBy": ["M2-32"],
+      "files": ["src/sim/institutions/aggregate.js","tests/unit/sim/institutions/aggregate.test.js"],
+      "reads": ["docs/05-TEKNIKK.md#8,13"],
+      "accept": "Antall behandlede avviker høyst 5 % mellom nær og fjern over én spilltime, og `coins` er helt like. Tolv hus holder tidsbudsjettet i 05 del 8."
     },
     {
       "id": "M2-10",
@@ -561,16 +613,16 @@
     },
     {
       "id": "M2-11",
-      "title": "Koble æra 2–3 sammen og test alle overganger",
+      "title": "Koble æra 2–3 og `Tooth Stall` sammen og test alle overganger",
       "milestone": "M2",
       "role": "simulator",
       "size": "M",
       "status": "todo",
       "detail": "fin",
-      "blockedBy": ["M2-04","M2-05","M2-06","M2-07","M2-08","M2-09","M2-10"],
+      "blockedBy": ["M2-04","M2-05","M2-06","M2-07","M2-08","M2-09","M2-10","M2-32","M2-33"],
       "files": ["src/contracts/**","src/sim/**","tests/unit/sim/**","tests/eras/**"],
-      "reads": ["docs/05-TEKNIKK.md#2,4","docs/01-BESLUTNINGER.md#8"],
-      "accept": "Æra 1 → 2 → 3 går for 20 frø. Inntekten faller aldri ved skifte. Ingen gamle varer er igjen. Æra 1-testene er grønne."
+      "reads": ["docs/05-TEKNIKK.md#2,4,13","docs/01-BESLUTNINGER.md#8"],
+      "accept": "Æra 1 → 2 → 3 går for 20 frø. Inntekten faller aldri ved skifte. Ingen gamle varer er igjen. Æra 1-testene er grønne. Bygget telt blir `Tooth Stall` uten tap."
     },
     {
       "id": "M2-12",
@@ -582,8 +634,8 @@
       "detail": "fin",
       "blockedBy": ["M2-11"],
       "files": ["src/sim/core/offline.js","tests/unit/sim/core/offline.test.js"],
-      "reads": ["docs/02-SPILLDESIGN.md#13","docs/01-BESLUTNINGER.md#9"],
-      "accept": "Krever to ansatte og over 60 s. Taket er 2 t. Andelen leses fra `economy.json`. Klokke stilt bakover gir null, framover gir aldri mer enn taket."
+      "reads": ["docs/02-SPILLDESIGN.md#13","docs/01-BESLUTNINGER.md#9","docs/05-TEKNIKK.md#13"],
+      "accept": "Krever to ansatte og over 60 s. Taket er 2 t. Andelen leses fra `economy.json`. Klokke stilt bakover gir null, framover gir aldri mer enn taket. Husets andel er med. Ingen overføring eller smitte skjer mens spilleren er borte."
     },
     {
       "id": "M2-13",
@@ -596,11 +648,11 @@
       "blockedBy": ["M2-12"],
       "files": ["src/save/**","tests/unit/save/**","tests/saves/**"],
       "reads": ["docs/05-TEKNIKK.md#5"],
-      "accept": "Lagring fra M1 åpnes og spiller videre. Alle nye tilstander kan lagres. Størrelsen er under grensen i 05."
+      "accept": "Lagring fra M1 åpnes og spiller videre. Alle nye tilstander kan lagres, også ansatte, nivå og `LINK` i huset. Størrelsen er under grensen i 05."
     },
     {
       "id": "M2-14",
-      "title": "Rom og utstyr for æra 2",
+      "title": "Sykehuset i æra 2: rom, utstyr og fasade",
       "milestone": "M2",
       "role": "grafiker",
       "size": "M",
@@ -608,12 +660,12 @@
       "detail": "fin",
       "blockedBy": ["M2-03"],
       "files": ["src/render/eras/first_clinics/**"],
-      "reads": ["docs/research/16-grafikk-ux.md#Paletter per epoke","docs/research/05-historie-forhistorie-antikken.md#2,3","data/stations.json","docs/04-GRAFIKK-OG-LYD.md#2,5,10"],
-      "accept": "Alle bygg og nivåer har utseende. Palett P2. Kontrast og skjermbilde er sjekket."
+      "reads": ["docs/research/16-grafikk-ux.md#Paletter per epoke","docs/research/05-historie-forhistorie-antikken.md#2,3","data/stations.json","docs/04-GRAFIKK-OG-LYD.md#2,5,10","docs/01-BESLUTNINGER.md#4"],
+      "accept": "Alle bygg og nivåer har utseende. Palett P2. Kontrast og skjermbilde er sjekket. Fasaden har etasjene fasiten sier og skjuler aldri pads."
     },
     {
       "id": "M2-15",
-      "title": "Rom og utstyr for æra 3, med tannstol",
+      "title": "Sykehuset i æra 3: rom, utstyr og fasade",
       "milestone": "M2",
       "role": "grafiker",
       "size": "M",
@@ -621,8 +673,21 @@
       "detail": "fin",
       "blockedBy": ["M2-03"],
       "files": ["src/render/eras/classical_world/**"],
-      "reads": ["docs/research/16-grafikk-ux.md#Paletter per epoke","docs/research/05-historie-forhistorie-antikken.md#4,6,7","docs/02-SPILLDESIGN.md#9","data/stations.json","docs/04-GRAFIKK-OG-LYD.md#2,5,10"],
+      "reads": ["docs/research/16-grafikk-ux.md#Paletter per epoke","docs/research/05-historie-forhistorie-antikken.md#4,6,7","data/stations.json","docs/04-GRAFIKK-OG-LYD.md#2,5,10","docs/01-BESLUTNINGER.md#4"],
       "accept": "Som M2-14. Æra 2 og 3 kan skilles i gråtoner selv om de deler palett."
+    },
+    {
+      "id": "M2-34",
+      "title": "`Tooth Stall`: hus, stol og nivåer",
+      "milestone": "M2",
+      "role": "grafiker",
+      "size": "M",
+      "status": "todo",
+      "detail": "fin",
+      "blockedBy": ["M2-03"],
+      "files": ["src/render/houses/**"],
+      "reads": ["docs/01-BESLUTNINGER.md#4,11","docs/05-TEKNIKK.md#7,13","docs/research/10-tannhelse.md#2","data/institutions.json","docs/04-GRAFIKK-OG-LYD.md#2,5,10","docs/02-SPILLDESIGN.md#9"],
+      "accept": "Teltet blir synlig til et lite hus. Nivå 1 og 2, som er høyest i æra 3, kan ses. Huset er lavere enn sykehuset, og tennene vises aldri skremmende. Nær og fjern variant er sett på skjermbilde."
     },
     {
       "id": "M2-16",
@@ -651,6 +716,19 @@
       "accept": "Alle nye kort går i dialogkøen. Dempet bevegelse, lyd av og teksten i `data/notices.json` finnes i innstillinger og `Discoveries`. Ingen overlapp på liten og stor telefon. `Then / Now` følger tannpine gjennom æraene."
     },
     {
+      "id": "M2-35",
+      "title": "Bykart: hele byen med status over hvert bygg",
+      "milestone": "M2",
+      "role": "grensesnitt",
+      "size": "S",
+      "status": "todo",
+      "detail": "fin",
+      "blockedBy": ["M2-17"],
+      "files": ["src/ui/menus/**","tests/unit/ui/town.test.js"],
+      "reads": ["docs/01-BESLUTNINGER.md#4","docs/04-GRAFIKK-OG-LYD.md#6,7","docs/05-TEKNIKK.md#13","docs/02-SPILLDESIGN.md#9"],
+      "accept": "Viser bare `Queue`, `Ready to build` eller `OK`, og sykehuset i midten. Bygg kommer fra data. Hus som ikke er i utgaven, vises ikke. Ingen reklame eller nedtelling."
+    },
+    {
       "id": "M2-18",
       "title": "Lydbilde for æra 1–3",
       "milestone": "M2",
@@ -665,7 +743,7 @@
     },
     {
       "id": "M2-19",
-      "title": "Tekst og `Discoveries` for æra 2–3",
+      "title": "Tekst og `Discoveries` for æra 2–3 og `Tooth Stall`",
       "milestone": "M2",
       "role": "historiker",
       "size": "M",
@@ -699,8 +777,8 @@
       "detail": "fin",
       "blockedBy": ["M2-12"],
       "files": ["bots/**","tests/invariants/**"],
-      "reads": ["docs/05-TEKNIKK.md#9","docs/02-SPILLDESIGN.md#13,15"],
-      "accept": "Alle fire boter fullfører 20 frø. Rapport per æra: tid, ventende, flaskehals og andel ledig spiller."
+      "reads": ["docs/05-TEKNIKK.md#9,13","docs/02-SPILLDESIGN.md#13,15"],
+      "accept": "Alle fire boter fullfører 20 frø. Rapport per æra: tid, ventende, flaskehals og andel ledig spiller. `Tooth Stall` blir bygd, bemannet og oppgradert, og går selv. Nær og fjern gir like `coins`."
     },
     {
       "id": "M2-22",
@@ -713,7 +791,7 @@
       "blockedBy": ["M2-21","M2-19"],
       "files": ["data/economy.json","data/treatments.json","data/staff.json","data/hygiene.json","tools/sim-economy.mjs"],
       "reads": ["docs/01-BESLUTNINGER.md#9","docs/02-SPILLDESIGN.md#15","bots/README.md","docs/03-OKONOMI.md#1,2,7"],
-      "accept": "Æra 1: 15–20 min, æra 2: ca. 45, æra 3: ca. 90 for `active`. Borte-inntekt er høyst 65 % i æra 1–3. Avvik er forklart. `node tools/validate-data.mjs --release 3` er grønn."
+      "accept": "Æra 1: 15–20 min, æra 2: ca. 45, æra 3: ca. 90 for `active`. Borte-inntekt er høyst 65 % i æra 1–3. Avvik er forklart. `node tools/validate-data.mjs --release 3` er grønn. Huset bidrar innenfor taket og er verken nødvendig å pleie eller mulig å overse."
     },
     {
       "id": "M2-23",
@@ -723,10 +801,10 @@
       "size": "M",
       "status": "todo",
       "detail": "fin",
-      "blockedBy": ["M2-13","M2-14","M2-15","M2-16","M2-17","M2-18","M2-19","M2-20"],
+      "blockedBy": ["M2-13","M2-14","M2-15","M2-16","M2-17","M2-18","M2-19","M2-20","M2-34","M2-35"],
       "files": ["src/app/**","tests/unit/app/**",".github/**"],
       "reads": ["docs/05-TEKNIKK.md#2,10"],
-      "accept": "Æra 1–3 kan spilles på begge telefoner. Lagring overlever oppdatering. Alle kontroller er grønne i CI."
+      "accept": "Æra 1–3 kan spilles på begge telefoner. Dobbelttrykk viser hele byen. Lagring overlever oppdatering. Alle kontroller er grønne i CI."
     },
     {
       "id": "M2-24",
@@ -778,7 +856,7 @@
       "blockedBy": ["M2-22","M2-23","M2-24","M2-25","M2-26"],
       "files": ["docs/porter/m2.md","tests/browser/**"],
       "reads": ["docs/01-BESLUTNINGER.md#10,11,12","docs/02-SPILLDESIGN.md#15","docs/research/04-molten-mill-teknikk.md#Feil som går igjen"],
-      "accept": "Hele MVP er spilt på ekte bygg. Kjøp, video, lagring, avbrudd og uten nett er prøvd. Alt som må rettes, er rettet og prøvd på nytt."
+      "accept": "Hele MVP er spilt på ekte bygg. Kjøp, video, lagring, avbrudd og uten nett er prøvd. Alt som må rettes, er rettet og prøvd på nytt. `Tooth Stall` er prøvd nær, fjern, full og ubemannet."
     },
     {
       "id": "M2-28",
@@ -804,7 +882,7 @@
       "blockedBy": ["M2-28"],
       "files": ["docs/maalinger/m2-spillere.md"],
       "reads": ["docs/01-BESLUTNINGER.md#12","docs/research/15-okonomi-marked.md#Hvor lenge"],
-      "accept": "Dag 1, øktlengde, antall spillere, andel til æra 2 og 3 og hvor folk slutter. Dag 7 noteres, men avgjør ikke. Bare samlede tall."
+      "accept": "Dag 1, øktlengde, antall spillere, andel til æra 2 og 3, andel som bygger og oppgraderer `Tooth Stall`, og hvor folk slutter. Dag 7 noteres, men avgjør ikke. Bare samlede tall."
     },
     {
       "id": "M2-30",
@@ -834,16 +912,16 @@
     },
     {
       "id": "M3-01",
-      "title": "Æra 4–6: data",
+      "title": "Æra 4–6: data, med `Almshouse` og `Prison Clinic`",
       "milestone": "M3",
       "role": "designer",
       "size": "L",
       "status": "todo",
       "detail": "grov",
       "blockedBy": ["M2-30"],
-      "files": ["data/eras.json","data/ailments.json","data/treatments.json","data/items.json","data/stations.json","data/staff.json","data/hygiene.json","data/economy.json","data/maps/**","data/schema/**","tests/data/**"],
-      "reads": ["docs/01-BESLUTNINGER.md#3,4,5,6","docs/02-SPILLDESIGN.md#4","docs/research/06-historie-middelalder-1800.md#1,2,3,4,5"],
-      "accept": "Validatoren er grønn. Høyst én ny varekjede per æra og høyst tre stopp per kjede."
+      "files": ["data/eras.json","data/ailments.json","data/treatments.json","data/items.json","data/stations.json","data/staff.json","data/hygiene.json","data/economy.json","data/institutions.json","data/maps/**","data/schema/**","tests/data/**"],
+      "reads": ["docs/01-BESLUTNINGER.md#3,4,5,6","docs/02-SPILLDESIGN.md#4,9","docs/research/06-historie-middelalder-1800.md#1,2,3,4,5","docs/05-TEKNIKK.md#13","docs/research/18-institusjoner.md#2"],
+      "accept": "Validatoren er grønn. Høyst én ny varekjede per æra og høyst tre stopp per kjede. Prisen på nøkkelbyggene er uendret. Begge hus har tomt, `LINK` og `adOffers`."
     },
     {
       "id": "M3-02",
@@ -859,8 +937,21 @@
       "accept": "Alle overganger går i bot for 20 frø. Æraer som var ferdige før, er uendret. Bare naboer får ringen, uten terning, og aldri mens spilleren er borte."
     },
     {
+      "id": "M3-36",
+      "title": "Regeltypene `residents` og `rounds`, og overføring fra sykehuset",
+      "milestone": "M3",
+      "role": "simulator",
+      "size": "L",
+      "status": "todo",
+      "detail": "grov",
+      "blockedBy": ["M3-02"],
+      "files": ["src/sim/institutions/**","tests/unit/sim/institutions/**"],
+      "reads": ["docs/05-TEKNIKK.md#6,13","docs/01-BESLUTNINGER.md#4","docs/research/18-institusjoner.md#2","docs/02-SPILLDESIGN.md#9"],
+      "accept": "Plassen reserveres før pasienten går, og ingen får mer enn ett stopp. Fullt `Almshouse` sender pasienten hjem. `Prison Clinic` får fast betaling per runde. Nær og fjern gir like `coins`."
+    },
+    {
       "id": "M3-03",
-      "title": "Æra 4–6: rom, figurer og utstyr",
+      "title": "Æra 4–6: sykehusfløyer, figurer og utstyr",
       "milestone": "M3",
       "role": "grafiker",
       "size": "L",
@@ -870,6 +961,19 @@
       "files": ["src/render/eras/healing_houses/**","src/render/eras/plague_port/**","src/render/eras/anatomy_age/**","src/render/actors/**","src/render/fx/**","data/palettes.json"],
       "reads": ["docs/research/16-grafikk-ux.md#Paletter per epoke","docs/research/06-historie-middelalder-1800.md#1,2,3,4,5","docs/04-GRAFIKK-OG-LYD.md#2,3,4,5,10"],
       "accept": "Alle bygg og roller i dataene har utseende. Kontroller og ytelseskrav fra M0 er grønne."
+    },
+    {
+      "id": "M3-37",
+      "title": "`Almshouse` og `Prison Clinic` i drakten `old`",
+      "milestone": "M3",
+      "role": "grafiker",
+      "size": "L",
+      "status": "todo",
+      "detail": "grov",
+      "blockedBy": ["M3-01"],
+      "files": ["src/render/houses/**"],
+      "reads": ["docs/01-BESLUTNINGER.md#4,11","docs/05-TEKNIKK.md#7,13","docs/research/18-institusjoner.md#2,4","docs/04-GRAFIKK-OG-LYD.md#2,5,10","docs/02-SPILLDESIGN.md#9"],
+      "accept": "Begge kjennes igjen uten tekst. `Prison Clinic` er en vanlig klinikk uten celler, lenker eller vold. Beboere har hage og valg."
     },
     {
       "id": "M3-04",
@@ -886,7 +990,7 @@
     },
     {
       "id": "M3-05",
-      "title": "Æra 4–6: tekst og `Discoveries`",
+      "title": "Æra 4–6: tekst for sykehus og hus, og `Discoveries`",
       "milestone": "M3",
       "role": "historiker",
       "size": "L",
@@ -894,8 +998,8 @@
       "detail": "grov",
       "blockedBy": ["M3-01"],
       "files": ["src/ui/texts.en.json","data/facts.json"],
-      "reads": ["docs/02-SPILLDESIGN.md#12","docs/research/06-historie-middelalder-1800.md#1,2,3,4,5","docs/research/17-motor-juss-butikk.md#B"],
-      "accept": "Hver id har tekst, og hvert kort har kilde som er lest. Æraer med `fiction: true` er merket som fremtid i spillet."
+      "reads": ["docs/02-SPILLDESIGN.md#12","docs/research/06-historie-middelalder-1800.md#1,2,3,4,5","docs/research/17-motor-juss-butikk.md#B","docs/research/18-institusjoner.md#4"],
+      "accept": "Hver id har tekst, og hvert kort har kilde som er lest. Æraer med `fiction: true` er merket som fremtid i spillet. Teksten til begge hus består tonesjekken i r18 del 4."
     },
     {
       "id": "M3-06",
@@ -905,7 +1009,7 @@
       "size": "M",
       "status": "todo",
       "detail": "grov",
-      "blockedBy": ["M3-02","M3-03","M3-04","M3-05"],
+      "blockedBy": ["M3-02","M3-03","M3-04","M3-05","M3-36","M3-37"],
       "files": ["src/app/**","src/save/**","tests/unit/save/**","tests/saves/**"],
       "reads": ["docs/05-TEKNIKK.md#2,5,10"],
       "accept": "Kan spilles på telefon. Lagringer fra alle tidligere utgaver åpnes."
@@ -920,8 +1024,8 @@
       "detail": "grov",
       "blockedBy": ["M3-06"],
       "files": ["bots/**","tests/invariants/**","tests/browser/**","docs/porter/m3-aera-4-6.md"],
-      "reads": ["docs/01-BESLUTNINGER.md#9,12","docs/05-TEKNIKK.md#9"],
-      "accept": "Bot og menneske kommer gjennom. Balansefeil er rettet av `designer` og prøvd på nytt. `node tools/validate-data.mjs --release 6` er grønn."
+      "reads": ["docs/01-BESLUTNINGER.md#9,12","docs/05-TEKNIKK.md#9,13"],
+      "accept": "Bot og menneske kommer gjennom. Balansefeil er rettet av `designer` og prøvd på nytt. `node tools/validate-data.mjs --release 6` er grønn. Alle hus går selv i bot, og fullt hus låser aldri sykehuset. Tonen er prøvd av en som ikke skrev teksten."
     },
     {
       "id": "M3-35",
@@ -945,13 +1049,13 @@
       "status": "todo",
       "detail": "grov",
       "blockedBy": ["M3-35"],
-      "files": ["data/eras.json","data/ailments.json","data/treatments.json","data/items.json","data/stations.json","data/staff.json","data/hygiene.json","data/economy.json","data/maps/**","data/schema/**","tests/data/**"],
-      "reads": ["docs/01-BESLUTNINGER.md#3,4,5,6","docs/02-SPILLDESIGN.md#4","docs/research/07-historie-1800-1945.md#1,2,3","docs/research/10-tannhelse.md#5"],
+      "files": ["data/eras.json","data/ailments.json","data/treatments.json","data/items.json","data/stations.json","data/staff.json","data/hygiene.json","data/economy.json","data/institutions.json","data/maps/**","data/schema/**","tests/data/**"],
+      "reads": ["docs/01-BESLUTNINGER.md#3,4,5,6","docs/02-SPILLDESIGN.md#4","docs/research/07-historie-1800-1945.md#1,2,3","docs/research/10-tannhelse.md#5","docs/05-TEKNIKK.md#13","docs/research/18-institusjoner.md#2"],
       "accept": "Validatoren er grønn. Høyst én ny varekjede per æra og høyst tre stopp per kjede."
     },
     {
       "id": "M3-09",
-      "title": "Æra 7–8: regler for kirurgi, diagnose og hele `Dental Wing`",
+      "title": "Æra 7–8: regler for kirurgi, diagnose og `Dental Clinic`",
       "milestone": "M3",
       "role": "simulator",
       "size": "L",
@@ -959,19 +1063,19 @@
       "detail": "grov",
       "blockedBy": ["M3-08"],
       "files": ["src/contracts/**","src/sim/**","tests/unit/sim/**","tests/eras/**"],
-      "reads": ["docs/01-BESLUTNINGER.md#3,7,8","docs/05-TEKNIKK.md#2,4","docs/02-SPILLDESIGN.md#8,9"],
-      "accept": "Alle overganger går i bot for 20 frø. Æraer som var ferdige før, er uendret."
+      "reads": ["docs/01-BESLUTNINGER.md#3,7,8","docs/05-TEKNIKK.md#2,4,13","docs/02-SPILLDESIGN.md#8,9"],
+      "accept": "Alle overganger går i bot for 20 frø. Æraer som var ferdige før, er uendret. `Dental Clinic` er samme hus med flere plasser, ikke en ny regeltype."
     },
     {
       "id": "M3-10",
-      "title": "Æra 7–8: rom, figurer og utstyr",
+      "title": "Æra 7–8: sykehus, figurer, utstyr og `Dental Clinic`",
       "milestone": "M3",
       "role": "grafiker",
       "size": "L",
       "status": "todo",
       "detail": "grov",
       "blockedBy": ["M3-08"],
-      "files": ["src/render/eras/ether_soap/**","src/render/eras/germ_lab/**","src/render/actors/**","src/render/fx/**","data/palettes.json"],
+      "files": ["src/render/eras/ether_soap/**","src/render/eras/germ_lab/**","src/render/actors/**","src/render/fx/**","data/palettes.json","src/render/houses/**"],
       "reads": ["docs/research/16-grafikk-ux.md#Paletter per epoke","docs/research/07-historie-1800-1945.md#1,2,3","docs/research/10-tannhelse.md#5","docs/04-GRAFIKK-OG-LYD.md#2,3,4,5,10"],
       "accept": "Alle bygg og roller i dataene har utseende. Kontroller og ytelseskrav fra M0 er grønne."
     },
@@ -1035,9 +1139,9 @@
       "size": "L",
       "status": "todo",
       "detail": "grov",
-      "blockedBy": ["M3-34"],
-      "files": ["data/eras.json","data/ailments.json","data/treatments.json","data/items.json","data/stations.json","data/staff.json","data/hygiene.json","data/economy.json","data/maps/**","data/schema/**","tests/data/**"],
-      "reads": ["docs/01-BESLUTNINGER.md#3,4,5,6","docs/02-SPILLDESIGN.md#4","docs/research/07-historie-1800-1945.md#4","docs/research/08-historie-1945-i-dag.md#1,2"],
+      "blockedBy": ["M3-43"],
+      "files": ["data/eras.json","data/ailments.json","data/treatments.json","data/items.json","data/stations.json","data/staff.json","data/hygiene.json","data/economy.json","data/institutions.json","data/maps/**","data/schema/**","tests/data/**"],
+      "reads": ["docs/01-BESLUTNINGER.md#3,4,5,6","docs/02-SPILLDESIGN.md#4","docs/research/07-historie-1800-1945.md#4","docs/research/08-historie-1945-i-dag.md#1,2","docs/05-TEKNIKK.md#13"],
       "accept": "Validatoren er grønn. Høyst én ny varekjede per æra og høyst tre stopp per kjede."
     },
     {
@@ -1055,14 +1159,14 @@
     },
     {
       "id": "M3-17",
-      "title": "Æra 9–10: rom, figurer og utstyr",
+      "title": "Æra 9–10: rom, figurer, utstyr og drakten `modern`",
       "milestone": "M3",
       "role": "grafiker",
       "size": "L",
       "status": "todo",
       "detail": "grov",
       "blockedBy": ["M3-15"],
-      "files": ["src/render/eras/miracle_drugs/**","src/render/eras/scanner_age/**","src/render/actors/**","src/render/fx/**","data/palettes.json"],
+      "files": ["src/render/eras/miracle_drugs/**","src/render/eras/scanner_age/**","src/render/actors/**","src/render/fx/**","data/palettes.json","src/render/houses/**"],
       "reads": ["docs/research/16-grafikk-ux.md#Paletter per epoke","docs/research/07-historie-1800-1945.md#4","docs/research/08-historie-1945-i-dag.md#1,2","docs/04-GRAFIKK-OG-LYD.md#2,3,4,5,10"],
       "accept": "Alle bygg og roller i dataene har utseende. Kontroller og ytelseskrav fra M0 er grønne."
     },
@@ -1119,6 +1223,84 @@
       "accept": "Bot og menneske kommer gjennom. Balansefeil er rettet av `designer` og prøvd på nytt. `node tools/validate-data.mjs --release 10` er grønn. Eieren slipper æraene som ny butikkversjon."
     },
     {
+      "id": "M3-44",
+      "title": "H3–H4: data for `Recovery Center` og `Laundry & Supply`",
+      "milestone": "M3",
+      "role": "designer",
+      "size": "L",
+      "status": "todo",
+      "detail": "grov",
+      "blockedBy": ["M3-21"],
+      "files": ["data/institutions.json","data/economy.json","data/stations.json","data/staff.json","data/items.json","data/ailments.json","data/treatments.json","data/maps/**","data/schema/**","tests/data/**"],
+      "reads": ["docs/01-BESLUTNINGER.md#4,9","docs/05-TEKNIKK.md#13","docs/research/18-institusjoner.md#2,4","docs/03-OKONOMI.md#1,2,7","docs/02-SPILLDESIGN.md#9"],
+      "accept": "Validatoren er grønn. Hvert hus har kjent regeltype, egen tomt, én `LINK` og andel innenfor taket. Ingen nye varer."
+    },
+    {
+      "id": "M3-45",
+      "title": "H3–H4: regeltypen `supply`, og `steps` for små mål",
+      "milestone": "M3",
+      "role": "simulator",
+      "size": "L",
+      "status": "todo",
+      "detail": "grov",
+      "blockedBy": ["M3-44"],
+      "files": ["src/sim/institutions/**","tests/unit/sim/institutions/**"],
+      "reads": ["docs/05-TEKNIKK.md#6,13","docs/01-BESLUTNINGER.md#4","docs/research/18-institusjoner.md#2","docs/02-SPILLDESIGN.md#9"],
+      "accept": "`Recovery Center` bruker `steps` uten ny regeltype. `supply` lager eller mister aldri `linen`. Nær og fjern gir like `coins`. Eldre hus er uendret."
+    },
+    {
+      "id": "M3-46",
+      "title": "H3–H4: hus og roller",
+      "milestone": "M3",
+      "role": "grafiker",
+      "size": "L",
+      "status": "todo",
+      "detail": "grov",
+      "blockedBy": ["M3-44"],
+      "files": ["src/render/houses/**","src/render/actors/**"],
+      "reads": ["docs/01-BESLUTNINGER.md#4,11","docs/05-TEKNIKK.md#7,13","docs/research/18-institusjoner.md#4","docs/04-GRAFIKK-OG-LYD.md#2,3,5,10","docs/02-SPILLDESIGN.md#9"],
+      "accept": "Hvert hus kjennes igjen uten tekst og er lavere enn sykehuset. Ingen medisinske verneemblemer. Kravet til bilder/s fra M0 holder."
+    },
+    {
+      "id": "M3-47",
+      "title": "H3–H4: tekst og `Discoveries`",
+      "milestone": "M3",
+      "role": "historiker",
+      "size": "L",
+      "status": "todo",
+      "detail": "grov",
+      "blockedBy": ["M3-44"],
+      "files": ["src/ui/texts.en.json","data/facts.json"],
+      "reads": ["docs/research/18-institusjoner.md#1,4","docs/02-SPILLDESIGN.md#9,12"],
+      "accept": "Hvert kort har kilde som er åpnet og lest. Teksten består tonesjekken."
+    },
+    {
+      "id": "M3-48",
+      "title": "H3–H4: lagring og sammensetting, ett hus per utgave",
+      "milestone": "M3",
+      "role": "plattform",
+      "size": "M",
+      "status": "todo",
+      "detail": "grov",
+      "blockedBy": ["M3-45","M3-46","M3-47"],
+      "files": ["src/app/**","src/save/**","tests/unit/save/**","tests/saves/**"],
+      "reads": ["docs/05-TEKNIKK.md#5,10,13"],
+      "accept": "Gamle lagringer åpnes, og huset kan bygges i dem. Spillet kan fullføres uten huset."
+    },
+    {
+      "id": "M3-49",
+      "title": "H3–H4: boter og portkontroll per hus",
+      "milestone": "M3",
+      "role": "tester",
+      "size": "L",
+      "status": "todo",
+      "detail": "grov",
+      "blockedBy": ["M3-48"],
+      "files": ["bots/**","tests/invariants/**","tests/browser/**","docs/porter/hus-h3–h4.md"],
+      "reads": ["docs/01-BESLUTNINGER.md#4,12","docs/05-TEKNIKK.md#9,13","docs/research/18-institusjoner.md#4","docs/02-SPILLDESIGN.md#9"],
+      "accept": "Hvert hus er prøvd nær, fjern, fullt, ubemannet og hoppet over. Eieren slipper ett hus om gangen, og bruken av forrige hus er lest før neste slippes."
+    },
+    {
       "id": "M3-22",
       "title": "Æra 11–12: data",
       "milestone": "M3",
@@ -1126,9 +1308,9 @@
       "size": "L",
       "status": "todo",
       "detail": "grov",
-      "blockedBy": ["M3-21"],
-      "files": ["data/eras.json","data/ailments.json","data/treatments.json","data/items.json","data/stations.json","data/staff.json","data/hygiene.json","data/economy.json","data/maps/**","data/schema/**","tests/data/**"],
-      "reads": ["docs/01-BESLUTNINGER.md#3,4,5,6","docs/02-SPILLDESIGN.md#4","docs/research/08-historie-1945-i-dag.md#3,4","docs/research/09-fremtid.md#Epokene"],
+      "blockedBy": ["M3-49"],
+      "files": ["data/eras.json","data/ailments.json","data/treatments.json","data/items.json","data/stations.json","data/staff.json","data/hygiene.json","data/economy.json","data/institutions.json","data/maps/**","data/schema/**","tests/data/**"],
+      "reads": ["docs/01-BESLUTNINGER.md#3,4,5,6","docs/02-SPILLDESIGN.md#4","docs/research/08-historie-1945-i-dag.md#3,4","docs/research/09-fremtid.md#Epokene","docs/05-TEKNIKK.md#13"],
       "accept": "Validatoren er grønn. Høyst én ny varekjede per æra og høyst tre stopp per kjede."
     },
     {
@@ -1146,14 +1328,14 @@
     },
     {
       "id": "M3-24",
-      "title": "Æra 11–12: rom, figurer og utstyr",
+      "title": "Æra 11–12: rom, figurer, utstyr og drakten `future`",
       "milestone": "M3",
       "role": "grafiker",
       "size": "L",
       "status": "todo",
       "detail": "grov",
       "blockedBy": ["M3-22"],
-      "files": ["src/render/eras/genome_ai/**","src/render/eras/organ_foundry/**","src/render/actors/**","src/render/fx/**","data/palettes.json"],
+      "files": ["src/render/eras/genome_ai/**","src/render/eras/organ_foundry/**","src/render/actors/**","src/render/fx/**","data/palettes.json","src/render/houses/**"],
       "reads": ["docs/research/16-grafikk-ux.md#Paletter per epoke","docs/research/08-historie-1945-i-dag.md#3,4","docs/research/09-fremtid.md#Epokene","docs/04-GRAFIKK-OG-LYD.md#2,3,4,5,10"],
       "accept": "Alle bygg og roller i dataene har utseende. Kontroller og ytelseskrav fra M0 er grønne."
     },
@@ -1210,6 +1392,84 @@
       "accept": "Bot og menneske kommer gjennom. Balansefeil er rettet av `designer` og prøvd på nytt. `node tools/validate-data.mjs --release 12` er grønn. Eieren slipper æraene som ny butikkversjon."
     },
     {
+      "id": "M3-50",
+      "title": "H5–H9: data for `Family Clinic`, `Quiet House`, `Sight & Sound Clinic`, `Research Institute` og `Relief Camp`",
+      "milestone": "M3",
+      "role": "designer",
+      "size": "L",
+      "status": "todo",
+      "detail": "grov",
+      "blockedBy": ["M3-28"],
+      "files": ["data/institutions.json","data/economy.json","data/stations.json","data/staff.json","data/items.json","data/ailments.json","data/treatments.json","data/maps/**","data/schema/**","tests/data/**"],
+      "reads": ["docs/01-BESLUTNINGER.md#4,9","docs/05-TEKNIKK.md#13","docs/research/18-institusjoner.md#2,4","docs/03-OKONOMI.md#1,2,7","docs/02-SPILLDESIGN.md#9"],
+      "accept": "Validatoren er grønn. Hvert hus har kjent regeltype, egen tomt, én `LINK` og andel innenfor taket. Ingen nye varer."
+    },
+    {
+      "id": "M3-51",
+      "title": "H5–H9: manglende tall i eksisterende regeltyper",
+      "milestone": "M3",
+      "role": "simulator",
+      "size": "L",
+      "status": "todo",
+      "detail": "grov",
+      "blockedBy": ["M3-50"],
+      "files": ["src/sim/institutions/**","tests/unit/sim/institutions/**"],
+      "reads": ["docs/05-TEKNIKK.md#6,13","docs/01-BESLUTNINGER.md#4","docs/research/18-institusjoner.md#2","docs/02-SPILLDESIGN.md#9"],
+      "accept": "Ingen ny regeltype. Hvert hus skiller seg bare gjennom data. Nær og fjern gir like `coins`. Eldre hus er uendret."
+    },
+    {
+      "id": "M3-52",
+      "title": "H5–H9: hus og roller",
+      "milestone": "M3",
+      "role": "grafiker",
+      "size": "L",
+      "status": "todo",
+      "detail": "grov",
+      "blockedBy": ["M3-50"],
+      "files": ["src/render/houses/**","src/render/actors/**"],
+      "reads": ["docs/01-BESLUTNINGER.md#4,11","docs/05-TEKNIKK.md#7,13","docs/research/18-institusjoner.md#4","docs/04-GRAFIKK-OG-LYD.md#2,3,5,10","docs/02-SPILLDESIGN.md#9"],
+      "accept": "Hvert hus kjennes igjen uten tekst og er lavere enn sykehuset. Ingen medisinske verneemblemer. Kravet til bilder/s fra M0 holder."
+    },
+    {
+      "id": "M3-53",
+      "title": "H5–H9: tekst og `Discoveries`",
+      "milestone": "M3",
+      "role": "historiker",
+      "size": "L",
+      "status": "todo",
+      "detail": "grov",
+      "blockedBy": ["M3-50"],
+      "files": ["src/ui/texts.en.json","data/facts.json"],
+      "reads": ["docs/research/18-institusjoner.md#1,4","docs/02-SPILLDESIGN.md#9,12"],
+      "accept": "Hvert kort har kilde som er åpnet og lest. Teksten består tonesjekken."
+    },
+    {
+      "id": "M3-54",
+      "title": "H5–H9: lagring og sammensetting, ett hus per utgave",
+      "milestone": "M3",
+      "role": "plattform",
+      "size": "M",
+      "status": "todo",
+      "detail": "grov",
+      "blockedBy": ["M3-51","M3-52","M3-53"],
+      "files": ["src/app/**","src/save/**","tests/unit/save/**","tests/saves/**"],
+      "reads": ["docs/05-TEKNIKK.md#5,10,13"],
+      "accept": "Gamle lagringer åpnes, og huset kan bygges i dem. Spillet kan fullføres uten huset."
+    },
+    {
+      "id": "M3-55",
+      "title": "H5–H9: boter og portkontroll per hus",
+      "milestone": "M3",
+      "role": "tester",
+      "size": "L",
+      "status": "todo",
+      "detail": "grov",
+      "blockedBy": ["M3-54"],
+      "files": ["bots/**","tests/invariants/**","tests/browser/**","docs/porter/hus-h5–h9.md"],
+      "reads": ["docs/01-BESLUTNINGER.md#4,12","docs/05-TEKNIKK.md#9,13","docs/research/18-institusjoner.md#4","docs/02-SPILLDESIGN.md#9"],
+      "accept": "Hvert hus er prøvd nær, fjern, fullt, ubemannet og hoppet over. Eieren slipper ett hus om gangen, og bruken av forrige hus er lest før neste slippes. `Quiet House` har ingen reklametilbud."
+    },
+    {
       "id": "M3-29",
       "title": "Endelig butikktekst",
       "milestone": "M3",
@@ -1220,7 +1480,7 @@
       "blockedBy": ["M3-14"],
       "files": ["store/text/**"],
       "reads": ["docs/research/15-okonomi-marked.md#Synlighet","docs/research/17-motor-juss-butikk.md#B"],
-      "accept": "Lover bare æraene som er med (1–8 hvis eieren følger anbefalingen)."
+      "accept": "Lover bare æraene og husene som er med (1–8 hvis eieren følger anbefalingen)."
     },
     {
       "id": "M3-30",
@@ -1259,7 +1519,7 @@
       "blockedBy": ["M3-29","M3-30","M3-31"],
       "files": ["docs/porter/m3.md","tests/browser/**"],
       "reads": ["docs/01-BESLUTNINGER.md#10,11,12"],
-      "accept": "Bot og ekte spillere kommer gjennom hele spillet. Alt som må rettes, er rettet og prøvd på nytt."
+      "accept": "Bot og ekte spillere kommer gjennom hele spillet. Alt som må rettes, er rettet og prøvd på nytt. Alle fire kjernebygg er bygd, bemannet og oppgradert i bygget som slippes."
     },
     {
       "id": "M3-33",
@@ -1276,7 +1536,7 @@
     },
     {
       "id": "M3-34",
-      "title": "Port M3: skal æra 9–12 bygges?",
+      "title": "Port M3: skal husoppdateringer og æra 9–12 bygges?",
       "milestone": "M3",
       "role": "leder",
       "size": "S",
@@ -1285,24 +1545,102 @@
       "blockedBy": ["M3-33"],
       "files": ["docs/svar/port-m3.md"],
       "reads": ["docs/01-BESLUTNINGER.md#12"],
-      "accept": "Andel spillere som når æra 8 er lest, og eieren har valgt grensen for «mange nok»."
+      "accept": "Andel spillere som når æra 8 er lest, og eieren har valgt grensen for «mange nok». Rekkefølgen på husene er bekreftet eller endret av eieren."
+    },
+    {
+      "id": "M3-38",
+      "title": "H1–H2: data for `Ambulance Station` og `Birth House`",
+      "milestone": "M3",
+      "role": "designer",
+      "size": "L",
+      "status": "todo",
+      "detail": "grov",
+      "blockedBy": ["M3-34"],
+      "files": ["data/institutions.json","data/economy.json","data/stations.json","data/staff.json","data/items.json","data/ailments.json","data/treatments.json","data/maps/**","data/schema/**","tests/data/**"],
+      "reads": ["docs/01-BESLUTNINGER.md#4,9","docs/05-TEKNIKK.md#13","docs/research/18-institusjoner.md#2,4","docs/03-OKONOMI.md#1,2,7","docs/02-SPILLDESIGN.md#9"],
+      "accept": "Validatoren er grønn. Hvert hus har kjent regeltype, egen tomt, én `LINK` og andel innenfor taket. Ingen nye varer."
+    },
+    {
+      "id": "M3-39",
+      "title": "H1–H2: regeltypene `dispatch` og `steps`",
+      "milestone": "M3",
+      "role": "simulator",
+      "size": "L",
+      "status": "todo",
+      "detail": "grov",
+      "blockedBy": ["M3-38"],
+      "files": ["src/sim/institutions/**","tests/unit/sim/institutions/**"],
+      "reads": ["docs/05-TEKNIKK.md#6,13","docs/01-BESLUTNINGER.md#4","docs/research/18-institusjoner.md#2","docs/02-SPILLDESIGN.md#9"],
+      "accept": "`dispatch` lar spilleren velge oppdrag og bruker egen transportplass. `steps` har ingen nedtelling. Nær og fjern gir like `coins`. Eldre hus er uendret."
+    },
+    {
+      "id": "M3-40",
+      "title": "H1–H2: hus og roller",
+      "milestone": "M3",
+      "role": "grafiker",
+      "size": "L",
+      "status": "todo",
+      "detail": "grov",
+      "blockedBy": ["M3-38"],
+      "files": ["src/render/houses/**","src/render/actors/**"],
+      "reads": ["docs/01-BESLUTNINGER.md#4,11","docs/05-TEKNIKK.md#7,13","docs/research/18-institusjoner.md#4","docs/04-GRAFIKK-OG-LYD.md#2,3,5,10","docs/02-SPILLDESIGN.md#9"],
+      "accept": "Hvert hus kjennes igjen uten tekst og er lavere enn sykehuset. Ingen medisinske verneemblemer. Kravet til bilder/s fra M0 holder."
+    },
+    {
+      "id": "M3-41",
+      "title": "H1–H2: tekst og `Discoveries`",
+      "milestone": "M3",
+      "role": "historiker",
+      "size": "L",
+      "status": "todo",
+      "detail": "grov",
+      "blockedBy": ["M3-38"],
+      "files": ["src/ui/texts.en.json","data/facts.json"],
+      "reads": ["docs/research/18-institusjoner.md#1,4","docs/02-SPILLDESIGN.md#9,12"],
+      "accept": "Hvert kort har kilde som er åpnet og lest. Teksten består tonesjekken."
+    },
+    {
+      "id": "M3-42",
+      "title": "H1–H2: lagring og sammensetting, ett hus per utgave",
+      "milestone": "M3",
+      "role": "plattform",
+      "size": "M",
+      "status": "todo",
+      "detail": "grov",
+      "blockedBy": ["M3-39","M3-40","M3-41"],
+      "files": ["src/app/**","src/save/**","tests/unit/save/**","tests/saves/**"],
+      "reads": ["docs/05-TEKNIKK.md#5,10,13"],
+      "accept": "Gamle lagringer åpnes, og huset kan bygges i dem. Spillet kan fullføres uten huset."
+    },
+    {
+      "id": "M3-43",
+      "title": "H1–H2: boter og portkontroll per hus",
+      "milestone": "M3",
+      "role": "tester",
+      "size": "L",
+      "status": "todo",
+      "detail": "grov",
+      "blockedBy": ["M3-42"],
+      "files": ["bots/**","tests/invariants/**","tests/browser/**","docs/porter/hus-h1–h2.md"],
+      "reads": ["docs/01-BESLUTNINGER.md#4,12","docs/05-TEKNIKK.md#9,13","docs/research/18-institusjoner.md#4","docs/02-SPILLDESIGN.md#9"],
+      "accept": "Hvert hus er prøvd nær, fjern, fullt, ubemannet og hoppet over. Eieren slipper ett hus om gangen, og bruken av forrige hus er lest før neste slippes."
     },
     {
       "id": "M4-01",
-      "title": "Æra 13–14: data",
+      "title": "Æra 13–14: data, med `Med Bay` og `Smile Bay`",
       "milestone": "M4",
       "role": "designer",
       "size": "L",
       "status": "todo",
       "detail": "grov",
-      "blockedBy": ["M3-28"],
-      "files": ["data/eras.json","data/ailments.json","data/treatments.json","data/items.json","data/stations.json","data/staff.json","data/hygiene.json","data/economy.json","data/maps/**","data/schema/**","tests/data/**"],
-      "reads": ["docs/01-BESLUTNINGER.md#3,4,5,6","docs/02-SPILLDESIGN.md#4","docs/research/09-fremtid.md#Epokene,Fallgruver"],
+      "blockedBy": ["M3-55"],
+      "files": ["data/eras.json","data/ailments.json","data/treatments.json","data/items.json","data/stations.json","data/staff.json","data/hygiene.json","data/economy.json","data/institutions.json","data/maps/**","data/schema/**","tests/data/**"],
+      "reads": ["docs/01-BESLUTNINGER.md#3,4,5,6","docs/02-SPILLDESIGN.md#4","docs/research/09-fremtid.md#Epokene,Fallgruver","docs/05-TEKNIKK.md#13"],
       "accept": "Validatoren er grønn. Høyst én ny varekjede per æra og høyst tre stopp per kjede. Andelen som når æra 12, er lest og over grensen eieren valgte."
     },
     {
       "id": "M4-02",
-      "title": "Æra 13–14: regler for lading, kur til pasienten og vannrør",
+      "title": "Æra 13–14: `Med Bay` og regler for lading, kur til pasienten og vannrør",
       "milestone": "M4",
       "role": "simulator",
       "size": "L",
@@ -1310,19 +1648,19 @@
       "detail": "grov",
       "blockedBy": ["M4-01"],
       "files": ["src/contracts/**","src/sim/**","tests/unit/sim/**","tests/eras/**"],
-      "reads": ["docs/01-BESLUTNINGER.md#3,7,8","docs/05-TEKNIKK.md#2,4","docs/research/09-fremtid.md#Epokene"],
-      "accept": "Alle overganger går i bot for 20 frø. Æraer som var ferdige før, er uendret."
+      "reads": ["docs/01-BESLUTNINGER.md#3,7,8","docs/05-TEKNIKK.md#2,4,13","docs/research/09-fremtid.md#Epokene"],
+      "accept": "Alle overganger går i bot for 20 frø. Æraer som var ferdige før, er uendret. Husene i byen beholder sin andel når kartet byttes."
     },
     {
       "id": "M4-03",
-      "title": "Æra 13–14: rom, figurer og utstyr",
+      "title": "Æra 13–14: rom, figurer, utstyr og `Smile Bay`",
       "milestone": "M4",
       "role": "grafiker",
       "size": "L",
       "status": "todo",
       "detail": "grov",
       "blockedBy": ["M4-01"],
-      "files": ["src/render/eras/nano_clinic/**","src/render/eras/red_clinic/**","src/render/actors/**","src/render/fx/**","data/palettes.json"],
+      "files": ["src/render/eras/nano_clinic/**","src/render/eras/red_clinic/**","src/render/actors/**","src/render/fx/**","data/palettes.json","src/render/houses/**"],
       "reads": ["docs/research/16-grafikk-ux.md#Paletter per epoke","docs/research/09-fremtid.md#Epokene,Fallgruver","docs/04-GRAFIKK-OG-LYD.md#2,3,4,5,10"],
       "accept": "Alle bygg og roller i dataene har utseende. Kontroller og ytelseskrav fra M0 er grønne."
     },
@@ -1400,8 +1738,8 @@
       "status": "todo",
       "detail": "grov",
       "blockedBy": ["M4-08"],
-      "files": ["data/eras.json","data/ailments.json","data/treatments.json","data/items.json","data/stations.json","data/staff.json","data/hygiene.json","data/economy.json","data/maps/**","data/schema/**","tests/data/**"],
-      "reads": ["docs/01-BESLUTNINGER.md#3,4,5,6","docs/02-SPILLDESIGN.md#4,14","docs/research/09-fremtid.md#Epokene,Fallgruver,Finale"],
+      "files": ["data/eras.json","data/ailments.json","data/treatments.json","data/items.json","data/stations.json","data/staff.json","data/hygiene.json","data/economy.json","data/institutions.json","data/maps/**","data/schema/**","tests/data/**"],
+      "reads": ["docs/01-BESLUTNINGER.md#3,4,5,6","docs/02-SPILLDESIGN.md#4,14","docs/research/09-fremtid.md#Epokene,Fallgruver,Finale","docs/05-TEKNIKK.md#13"],
       "accept": "Validatoren er grønn. Høyst én ny varekjede per æra og høyst tre stopp per kjede."
     },
     {
@@ -1426,7 +1764,7 @@
       "status": "todo",
       "detail": "grov",
       "blockedBy": ["M5-01"],
-      "files": ["src/render/eras/living_ship/**","src/render/actors/**","src/render/fx/**","data/palettes.json"],
+      "files": ["src/render/eras/living_ship/**","src/render/actors/**","src/render/fx/**","data/palettes.json","src/render/houses/**"],
       "reads": ["docs/research/16-grafikk-ux.md#Paletter per epoke","docs/research/09-fremtid.md#Epokene,Fallgruver,Finale","docs/04-GRAFIKK-OG-LYD.md#2,3,4,5,10"],
       "accept": "Alle bygg og roller i dataene har utseende. Kontroller og ytelseskrav fra M0 er grønne. `Heart`, `Lungs` og `Spine` kan pekes ut uten tekst, og køen av planeter er synlig."
     },
@@ -1518,8 +1856,8 @@
       "detail": "grov",
       "blockedBy": ["M6-01"],
       "files": ["tasks/**","docs/svar/drift.md"],
-      "reads": ["docs/porter/drift.md"],
-      "accept": "Høyst tre endringer per runde. Resten er utsatt eller avvist med grunn."
+      "reads": ["docs/porter/drift.md","docs/01-BESLUTNINGER.md#4","docs/research/18-institusjoner.md#2,4"],
+      "accept": "Høyst tre endringer per runde. Resten er utsatt eller avvist med grunn. Et hus merket «Senere» velges bare med spillertall, ledig tomt og bestått tonesjekk. `New Start` krever svar om aldersgrense først."
     },
     {
       "id": "M6-03",

@@ -1,0 +1,1639 @@
+{
+ "domain": "public-health",
+ "entries": [
+  {
+   "id": "cooking_fire",
+   "name_en": "Cooking Fire",
+   "kind": "practice",
+   "from": -400000,
+   "to": null,
+   "region": "Afrika og Eurasia",
+   "what_no": "Mennesker lærte å styre ild og lage mat over den, men når det ble vanlig er omstridt.",
+   "game_no": "Aller første pad: bålet gjør all mat tryggere og samler de første folkene.",
+   "leads_to": [
+    "food_fermentation"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Control_of_fire_by_early_humans",
+   "fiction": false
+  },
+  {
+   "id": "farming_tradeoff",
+   "name_en": "The Farming Trade-Off",
+   "kind": "mistake",
+   "from": -9500,
+   "to": null,
+   "region": "Midtøsten og flere steder",
+   "what_no": "Jordbruk ga mer mat og flere folk, men også ensidig kost og nærhet til dyr med smitte.",
+   "game_no": "Stort tidlig valg: flere folk og mer mat, men nye sykdommer i køen.",
+   "leads_to": [
+    "nixtamal",
+    "rinderpest",
+    "ergotism"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Neolithic_Revolution",
+   "fiction": false
+  },
+  {
+   "id": "first_wells",
+   "name_en": "First Dug Wells",
+   "kind": "discovery",
+   "from": -8400,
+   "to": null,
+   "region": "Middelhavet (Kypros)",
+   "what_no": "Noen av de eldste daterte brønnene er funnet på Kypros og er rundt 10 000 år gamle.",
+   "game_no": "Første vannpad: spilleren graver og får en jevn strøm av rent vann.",
+   "leads_to": [
+    "qanat",
+    "stepwell"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Well",
+   "fiction": false
+  },
+  {
+   "id": "food_fermentation",
+   "name_en": "Fermented Food",
+   "kind": "practice",
+   "from": -7000,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Folk har gjæret mat og drikke i tusener av år, blant annet for å få den til å vare.",
+   "game_no": "Krukker som bobler i ro og gir mer verdi jo lenger de står.",
+   "leads_to": [
+    "canning",
+    "pasteurization"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Fermentation_in_food_processing",
+   "fiction": false
+  },
+  {
+   "id": "soap",
+   "name_en": "Soap",
+   "kind": "tool",
+   "from": -2800,
+   "to": null,
+   "region": "Midtøsten (Babylon)",
+   "what_no": "Tidlige spor av såpelignende stoff finnes i Babylon, men det var ikke nødvendigvis brukt til hender.",
+   "game_no": "Liten vare som følger med fra første epoke til siste og stadig får bedre form.",
+   "leads_to": [
+    "laundry_house"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Soap",
+   "fiction": false
+  },
+  {
+   "id": "indus_drains",
+   "name_en": "Covered City Drains",
+   "kind": "place",
+   "from": -2600,
+   "to": -1900,
+   "region": "Sør-Asia (Indus)",
+   "what_no": "Byene i Indusdalen hadde brønner, bad og dekkede avløp langs gatene.",
+   "game_no": "Legg rør mellom husene og se skittet forsvinne fra gata.",
+   "leads_to": [
+    "cloaca_maxima",
+    "flush_toilet"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Sanitation_of_the_Indus_Valley_Civilisation",
+   "fiction": false
+  },
+  {
+   "id": "kahun_vet_papyrus",
+   "name_en": "The Animal Papyrus",
+   "kind": "discovery",
+   "from": -1825,
+   "to": null,
+   "region": "Afrika (Egypt)",
+   "what_no": "En av Kahun-papyrusene handler om behandling av dyr.",
+   "game_no": "Skriftrull som låser opp dyregrenen svært tidlig.",
+   "leads_to": [
+    "vet_school",
+    "ashoka_care"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Kahun_Papyri",
+   "fiction": false
+  },
+  {
+   "id": "nixtamal",
+   "name_en": "Nixtamal Maize",
+   "kind": "practice",
+   "from": -1500,
+   "to": null,
+   "region": "Mellom-Amerika",
+   "what_no": "Mais kokt med kalk ble lettere å male og frigjorde vitaminet niacin.",
+   "game_no": "Lokal kunnskap som gir skjult bonus, og som straffer deg senere hvis du hopper over den.",
+   "leads_to": [
+    "pellagra"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Nixtamalization",
+   "fiction": false
+  },
+  {
+   "id": "village_of_workers",
+   "name_en": "Paid Sick Days in Deir el-Medina",
+   "kind": "practice",
+   "from": -1250,
+   "to": null,
+   "region": "Afrika (Egypt)",
+   "what_no": "Tekster fra håndverkerbyen Deir el-Medina viser at arbeidere kunne ha fravær ved sykdom og få helsehjelp.",
+   "game_no": "Tidlig valg: betal for hviledager nå og få jevnere arbeidere senere.",
+   "leads_to": [
+    "occupational_medicine",
+    "bismarck_insurance"
+   ],
+   "source": "https://www.smithsonianmag.com/smart-news/some-ancient-egyptians-had-state-sponsored-healthcare-180954361/",
+   "fiction": false
+  },
+  {
+   "id": "qanat",
+   "name_en": "Qanat",
+   "kind": "place",
+   "from": -1000,
+   "to": null,
+   "region": "Vest-Asia (Iran)",
+   "what_no": "Lange, svakt hellende tunneler fører grunnvann ut til tørre områder.",
+   "game_no": "Grav en lang tunnel som gir vann uten pumper resten av spillet.",
+   "leads_to": [
+    "roman_aqueduct"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Qanat",
+   "fiction": false
+  },
+  {
+   "id": "cloaca_maxima",
+   "name_en": "Cloaca Maxima",
+   "kind": "place",
+   "from": -600,
+   "to": null,
+   "region": "Europa (Roma)",
+   "what_no": "Roma bygde et av de tidlige store avløpene, først mest for å lede bort vann.",
+   "game_no": "Ett stort hovedrør som alle bygg i byen kan koble seg til.",
+   "leads_to": [
+    "london_sewers"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Cloaca_Maxima",
+   "fiction": false
+  },
+  {
+   "id": "roman_aqueduct",
+   "name_en": "Roman Aqueduct",
+   "kind": "place",
+   "from": -312,
+   "to": null,
+   "region": "Europa og Middelhavet",
+   "what_no": "Den første av Romas akvedukter, Aqua Appia, sto ferdig i 312 f.Kr.",
+   "game_no": "Bygges bue for bue og gir vann til alle pads.",
+   "leads_to": [
+    "slow_sand_filter",
+    "lead_pipes"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Roman_aqueduct",
+   "fiction": false
+  },
+  {
+   "id": "ashoka_care",
+   "name_en": "Ashoka's Care for People and Animals",
+   "kind": "event",
+   "from": -257,
+   "to": null,
+   "region": "Sør-Asia (India)",
+   "what_no": "Kong Ashokas innskrifter forteller om behandling og legeplanter for både folk og dyr.",
+   "game_no": "Dekret som åpner to køer samtidig, én for folk og én for dyr.",
+   "leads_to": [
+    "one_health",
+    "vet_school"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Edicts_of_Ashoka",
+   "fiction": false
+  },
+  {
+   "id": "tikal_filter",
+   "name_en": "Tikal Zeolite Filter",
+   "kind": "discovery",
+   "from": -235,
+   "to": 985,
+   "region": "Mellom-Amerika (maya)",
+   "what_no": "Forskere har funnet zeolitt og kvarts i et vannbasseng i Tikal og tolker det som et vannfilter.",
+   "game_no": "Finn riktig stein i jungelen og få et filter lenge før andre epoker.",
+   "leads_to": [
+    "slow_sand_filter"
+   ],
+   "source": "https://www.nature.com/articles/s41598-020-75023-7",
+   "fiction": false
+  },
+  {
+   "id": "daoyin",
+   "name_en": "Daoyin Exercise Chart",
+   "kind": "practice",
+   "from": -168,
+   "to": null,
+   "region": "Øst-Asia (Kina)",
+   "what_no": "En silketegning fra en grav lukket i 168 f.Kr. viser mennesker i ulike øvelser.",
+   "game_no": "Treningsplass der figurer beveger seg i takt og sakte øker alles energi.",
+   "leads_to": [
+    "ling_gymnastics",
+    "radio_taiso"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Daoyin",
+   "fiction": false
+  },
+  {
+   "id": "roman_baths_parasites",
+   "name_en": "Shared Bath Water",
+   "kind": "mistake",
+   "from": 0,
+   "to": 400,
+   "region": "Europa (Roma)",
+   "what_no": "Tarmparasitter økte i romertiden selv om byene hadde bad og kloakk.",
+   "game_no": "Badet gir trivsel, men smitte øker til du lærer å bytte vann.",
+   "leads_to": [
+    "laundry_house",
+    "chlorination"
+   ],
+   "source": "docs/research/05-historie-forhistorie-antikken.md",
+   "fiction": false
+  },
+  {
+   "id": "gladiator_doctor",
+   "name_en": "Gladiator Physician",
+   "kind": "profession",
+   "from": 157,
+   "to": 161,
+   "region": "Vest-Asia (Pergamon)",
+   "what_no": "Legen Galenos tok seg av gladiatorer i Pergamon og lærte mye om skader og kosthold.",
+   "game_no": "Første idrettslege: utøvere betaler godt, men kommer i klynger.",
+   "leads_to": [
+    "sports_medicine"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Galen",
+   "fiction": false
+  },
+  {
+   "id": "stepwell",
+   "name_en": "Stepwell",
+   "kind": "place",
+   "from": 300,
+   "to": null,
+   "region": "Sør-Asia (India)",
+   "what_no": "Trappebrønner lot folk nå vannet også når vannstanden sank i tørketiden.",
+   "game_no": "Dyp brønn der hver etasje er en oppgradering du ser på skjermen.",
+   "leads_to": [
+    "slow_sand_filter"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Stepwell (temaet lest, årstall ikke fullt bekreftet)",
+   "fiction": false
+  },
+  {
+   "id": "bimaristan",
+   "name_en": "Bimaristan",
+   "kind": "place",
+   "from": 800,
+   "to": null,
+   "region": "Midtøsten og Nord-Afrika",
+   "what_no": "Store sykehus i den islamske verden hadde avdelinger, apotek og undervisning.",
+   "game_no": "Tidlig storbygg der behandling, apotek og skole gir hverandre bonus. Andre ideer: Første ekte sykehus: én kø blir til flere avdelinger.",
+   "leads_to": [
+    "quarantine_island",
+    "qalawun_hospital",
+    "intensive_care"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Bimaristan (temaet lest, årstall ikke fullt bekreftet) ; docs/research/06-historie-middelalder-1800.md",
+   "fiction": false
+  },
+  {
+   "id": "ergotism",
+   "name_en": "Ergot in the Rye",
+   "kind": "disease",
+   "from": 857,
+   "to": 1900,
+   "region": "Europa",
+   "what_no": "Sopp på korn forgiftet mange, og årsaken var lenge ukjent.",
+   "game_no": "Fuktig kornlager gir en mystisk sykdom til spilleren sorterer kornet.",
+   "leads_to": [
+    "food_safety_law"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Ergotism",
+   "fiction": false
+  },
+  {
+   "id": "almshouse",
+   "name_en": "Almshouse",
+   "kind": "place",
+   "from": 900,
+   "to": null,
+   "region": "Europa (England)",
+   "what_no": "Hus der fattige og eldre fikk bo, tradisjonelt regnet fra 900-tallet i England.",
+   "game_no": "Første boliginstitusjon: få penger, men høy tillit i byen.",
+   "leads_to": [
+    "workhouse_infirmary",
+    "dementia_village"
+   ],
+   "source": "docs/research/18-institusjoner.md [4]",
+   "fiction": false
+  },
+  {
+   "id": "temazcal",
+   "name_en": "Temazcal Sweat House",
+   "kind": "place",
+   "from": 1000,
+   "to": null,
+   "region": "Mellom-Amerika",
+   "what_no": "Badstuer av stein eller leire ble brukt før europeerne kom, blant annet ved fødsel og sykdom.",
+   "game_no": "Rundt damphus som gir ro og kortere hviletid. Andre ideer: Rund steinhytte med damp som gir fødselssporet en tidlig bonus.",
+   "leads_to": [
+    "spinal_unit",
+    "spa_town",
+    "midwives_sweden"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Temazcal",
+   "fiction": false
+  },
+  {
+   "id": "leprosy_house",
+   "name_en": "Leprosy House",
+   "kind": "place",
+   "from": 1100,
+   "to": 1969,
+   "region": "Europa, hele verden",
+   "what_no": "Egne hus ga bolig og pleie til folk med lepra, og bakterien ble funnet i Bergen i 1873.",
+   "game_no": "Rolig hus som senere kan gjøres om til forskningssenter. Andre ideer: Eget bygg gjør køen trygg, men tvang senker tilliten. Omsorg bygger den opp.",
+   "leads_to": [
+    "hansen_bacillus",
+    "leprosy_cure"
+   ],
+   "source": "docs/research/18-institusjoner.md [17][18] ; docs/research/18-institusjoner.md",
+   "fiction": false
+  },
+  {
+   "id": "quarantine_island",
+   "name_en": "Lazaretto Island",
+   "kind": "place",
+   "from": 1377,
+   "to": null,
+   "region": "Europa (Ragusa og Venezia)",
+   "what_no": "Ragusa innførte ventetid for reisende i 1377, og Venezia fikk en egen pestøy i 1423.",
+   "game_no": "Egen øy der skip venter: tregere handel, færre utbrudd. Andre ideer: Bygg en egen øy som senere kan bli sykehus, havnekontroll eller museum.",
+   "leads_to": [
+    "orbital_quarantine",
+    "self_cleaning_ward"
+   ],
+   "source": "docs/research/12-hygiene-smitte.md [1] ; docs/research/12-hygiene-smitte.md",
+   "fiction": false
+  },
+  {
+   "id": "chinampa_city",
+   "name_en": "Tenochtitlan Twin Pipe Aqueduct",
+   "kind": "place",
+   "from": 1418,
+   "to": 1521,
+   "region": "Mellom-Amerika (aztekerne)",
+   "what_no": "Akvedukten fra Chapultepec hadde to løp, slik at ett kunne renses mens det andre var i bruk.",
+   "game_no": "To rør: vedlikehold uten at køen stopper.",
+   "leads_to": [
+    "slow_sand_filter"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Chapultepec_aqueduct",
+   "fiction": false
+  },
+  {
+   "id": "fuggerei",
+   "name_en": "Fuggerei",
+   "kind": "place",
+   "from": 1516,
+   "to": null,
+   "region": "Europa (Augsburg)",
+   "what_no": "Et av verdens eldste sosiale boligområder tar fortsatt imot leietakere.",
+   "game_no": "Små like hus som gir varig, lav inntekt og friskere folk.",
+   "leads_to": [
+    "tenement_law"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Fuggerei",
+   "fiction": false
+  },
+  {
+   "id": "bills_of_mortality",
+   "name_en": "Bills of Mortality",
+   "kind": "tool",
+   "from": 1592,
+   "to": 1850,
+   "region": "Europa (London)",
+   "what_no": "Ukentlige lister over dødsfall gjorde det mulig å se pestbølger komme.",
+   "game_no": "Tavle som varsler neste bølge litt før den kommer. Andre ideer: Første dashbord: viser hvor neste bølge kommer.",
+   "leads_to": [
+    "cholera_map",
+    "wastewater_watch",
+    "ward_statistics"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Bills_of_mortality ; https://pmc.ncbi.nlm.nih.gov/articles/PMC10919065/",
+   "fiction": false
+  },
+  {
+   "id": "flush_toilet",
+   "name_en": "Flush Toilet",
+   "kind": "tool",
+   "from": 1596,
+   "to": null,
+   "region": "Europa (England)",
+   "what_no": "John Harington beskrev et vannklosett i 1596, og Alexander Cumming patenterte S-bøyen i 1775.",
+   "game_no": "Populær oppgradering som uten kloakk bare flytter skitten til elva. Andre ideer: Kjedelig oppgradering med enorm virkning når kloakken også bygges.",
+   "leads_to": [
+    "great_stink",
+    "london_sewers"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Flush_toilet",
+   "fiction": false
+  },
+  {
+   "id": "night_soil_trade",
+   "name_en": "Night Soil Trade",
+   "kind": "practice",
+   "from": 1600,
+   "to": 1900,
+   "region": "Øst-Asia (Japan og Kina)",
+   "what_no": "Avfall fra byene ble samlet og solgt som gjødsel til bøndene.",
+   "game_no": "Valg: selg avfallet for penger nå, eller invester i rensing.",
+   "leads_to": [
+    "activated_sludge"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Night_soil (temaet lest, årstall ikke fullt bekreftet)",
+   "fiction": false
+  },
+  {
+   "id": "occupational_medicine",
+   "name_en": "Diseases of Workers",
+   "kind": "discovery",
+   "from": 1700,
+   "to": null,
+   "region": "Europa (Italia)",
+   "what_no": "Bernardino Ramazzini beskrev sykdommer knyttet til en lang rekke yrker.",
+   "game_no": "Mottaket får et nytt spørsmål, «What is your job?», som gir riktigere behandling.",
+   "leads_to": [
+    "soot_cancer",
+    "factory_act"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Bernardino_Ramazzini",
+   "fiction": false
+  },
+  {
+   "id": "vet_school",
+   "name_en": "Veterinary School",
+   "kind": "place",
+   "from": 1761,
+   "to": null,
+   "region": "Europa (Lyon)",
+   "what_no": "Den første moderne veterinærskolen ble åpnet for å bekjempe sykdom hos husdyr.",
+   "game_no": "Utdanner dyreleger og åpner stall ved siden av sykehuset.",
+   "leads_to": [
+    "rinderpest",
+    "one_health"
+   ],
+   "source": "docs/research/18-institusjoner.md [36]",
+   "fiction": false
+  },
+  {
+   "id": "prison_health_act",
+   "name_en": "Prison Health Act",
+   "kind": "event",
+   "from": 1774,
+   "to": null,
+   "region": "Europa (England)",
+   "what_no": "En lov krevde sykerom, bad og lønnet kirurg eller apoteker i fengsler.",
+   "game_no": "Åpner fengselsklinikken som egen gren med faste runder.",
+   "leads_to": [
+    "penal_treadmill",
+    "mandela_rules"
+   ],
+   "source": "docs/research/18-institusjoner.md [7][8]",
+   "fiction": false
+  },
+  {
+   "id": "slow_sand_filter",
+   "name_en": "Slow Sand Filter",
+   "kind": "machine",
+   "from": 1804,
+   "to": null,
+   "region": "Europa (Skottland)",
+   "what_no": "John Gibb bygde et sandfilter i Paisley og solgte overskuddet av rent vann.",
+   "game_no": "Lag på lag med sand: tregt, stille og svært pålitelig.",
+   "leads_to": [
+    "hamburg_cholera",
+    "chlorination"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Slow_sand_filter",
+   "fiction": false
+  },
+  {
+   "id": "canning",
+   "name_en": "Canned Food",
+   "kind": "discovery",
+   "from": 1809,
+   "to": null,
+   "region": "Europa (Frankrike)",
+   "what_no": "Nicolas Appert viste at mat i lukkede glass kunne holde seg etter koking.",
+   "game_no": "Samlebånd med bokser som mates inn i alle feltsykehus.",
+   "leads_to": [
+    "pasteurization",
+    "famine_kit"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Nicolas_Appert",
+   "fiction": false
+  },
+  {
+   "id": "ling_gymnastics",
+   "name_en": "Medical Gymnastics",
+   "kind": "practice",
+   "from": 1813,
+   "to": null,
+   "region": "Europa (Sverige)",
+   "what_no": "Pehr Henrik Ling åpnet et gymnastikkinstitutt i Stockholm.",
+   "game_no": "Gymsal som gir pasientene raskere vei hjem.",
+   "leads_to": [
+    "spinal_unit",
+    "sports_medicine"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Pehr_Henrik_Ling",
+   "fiction": false
+  },
+  {
+   "id": "penal_treadmill",
+   "name_en": "Penal Treadmill",
+   "kind": "mistake",
+   "from": 1818,
+   "to": 1902,
+   "region": "Europa (Storbritannia)",
+   "what_no": "Tredemøllen i fengsler var straffarbeid, ikke trening.",
+   "game_no": "Dead end som senere snus til noe godt i treningsgrenen.",
+   "leads_to": [
+    "sports_medicine"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Penal_treadmill",
+   "fiction": false
+  },
+  {
+   "id": "factory_act",
+   "name_en": "Factory Inspector",
+   "kind": "profession",
+   "from": 1833,
+   "to": null,
+   "region": "Europa (Storbritannia)",
+   "what_no": "En lov i 1833 begrenset barnearbeid og ga egne inspektører.",
+   "game_no": "Færre timer gir lavere fart nå, men færre skader og flere utdannede senere.",
+   "leads_to": [
+    "ilo"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Factory_Acts",
+   "fiction": false
+  },
+  {
+   "id": "workhouse_infirmary",
+   "name_en": "Workhouse Infirmary",
+   "kind": "mistake",
+   "from": 1834,
+   "to": 1930,
+   "region": "Europa (Storbritannia)",
+   "what_no": "Fattighusene hadde sykestuer, men pleien var ofte dårlig og hjelpen fulgte strenge vilkår.",
+   "game_no": "Billig snarvei med mange senger og fallende tillit.",
+   "leads_to": [
+    "nhs",
+    "almshouse"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Workhouse_infirmary (temaet lest, årstall ikke fullt bekreftet)",
+   "fiction": false
+  },
+  {
+   "id": "laundry_house",
+   "name_en": "Hospital Laundry",
+   "kind": "place",
+   "from": 1854,
+   "to": null,
+   "region": "Vest-Asia (Scutari)",
+   "what_no": "Under Krimkrigen kom det kjeler og ansatte for å vaske sykehusets tøy.",
+   "game_no": "Skitne og rene kurver går i ring og styrer farten på sengene.",
+   "leads_to": [
+    "steam_autoclave"
+   ],
+   "source": "docs/research/18-institusjoner.md [39]",
+   "fiction": false
+  },
+  {
+   "id": "great_stink",
+   "name_en": "The Great Stink",
+   "kind": "event",
+   "from": 1858,
+   "to": null,
+   "region": "Europa (London)",
+   "what_no": "Lukten fra Themsen ble så sterk at politikerne raskt vedtok ny kloakk.",
+   "game_no": "Krise som plutselig gjør et dyrt byggverk nesten gratis. Andre ideer: Vent til lukta blir uutholdelig, eller invester tidlig og billig.",
+   "leads_to": [
+    "london_sewers"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Great_Stink ; https://pmc.ncbi.nlm.nih.gov/articles/PMC10320074/",
+   "fiction": false
+  },
+  {
+   "id": "london_sewers",
+   "name_en": "London Main Sewers",
+   "kind": "place",
+   "from": 1859,
+   "to": null,
+   "region": "Europa (London)",
+   "what_no": "Joseph Bazalgette ledet byggingen av store kloakker som førte avløpet bort fra sentrum.",
+   "game_no": "Megabygg under bakken: overdimensjoner nå og slipp å grave igjen senere. Andre ideer: Dyr, usynlig og kjedelig. Beste langsiktige investering i spillet.",
+   "leads_to": [
+    "activated_sludge",
+    "chlorination"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Joseph_Bazalgette ; docs/research/12-hygiene-smitte.md",
+   "fiction": false
+  },
+  {
+   "id": "lime_mixup",
+   "name_en": "The Lime Mix-Up",
+   "kind": "mistake",
+   "from": 1860,
+   "to": null,
+   "region": "Havet og polene",
+   "what_no": "Utover 1800-tallet byttet flåten til lime med mindre C-vitamin, og kunnskapen om skjørbuk ble svekket.",
+   "game_no": "Billigere vare ser lik ut, men virker dårligere når reisen blir lang.",
+   "leads_to": [
+    "vitamin_discovery"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Scurvy",
+   "fiction": false
+  },
+  {
+   "id": "pasteurization",
+   "name_en": "Pasteurization",
+   "kind": "discovery",
+   "from": 1864,
+   "to": null,
+   "region": "Europa (Frankrike)",
+   "what_no": "Louis Pasteur viste at mild oppvarming kunne hindre at vin ble ødelagt, og melk fulgte senere.",
+   "game_no": "Varmekar med temperaturspak: for lite virker ikke, for mye ødelegger.",
+   "leads_to": [
+    "haccp",
+    "cold_chain"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Pasteurization",
+   "fiction": false
+  },
+  {
+   "id": "asbestos",
+   "name_en": "Asbestos Buildings",
+   "kind": "mistake",
+   "from": 1870,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Asbest ble brukt mye mot brann før skadene førte til forbud i mange land.",
+   "game_no": "Brannsikre bygg nå, dyr og forsiktig opprydding senere.",
+   "leads_to": [
+    "damp_home"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Asbestos (temaet lest, årstall ikke fullt bekreftet)",
+   "fiction": false
+  },
+  {
+   "id": "bismarck_insurance",
+   "name_en": "National Sickness Insurance",
+   "kind": "event",
+   "from": 1883,
+   "to": null,
+   "region": "Europa (Tyskland)",
+   "what_no": "Tyskland innførte pliktig sykeforsikring for mange arbeidere.",
+   "game_no": "Velg finansiering: fast bidrag fra alle gir jevn inntekt i stedet for høye enkeltpriser.",
+   "leads_to": [
+    "nhs",
+    "folketrygden"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Health_insurance_in_Germany",
+   "fiction": false
+  },
+  {
+   "id": "rinderpest",
+   "name_en": "Rinderpest in Africa",
+   "kind": "disease",
+   "from": 1887,
+   "to": 1897,
+   "region": "Afrika",
+   "what_no": "Kvegpesten drepte svært mye storfe i Afrika og førte til sult.",
+   "game_no": "Dyresykdom som stopper både mat, transport og inntekt.",
+   "leads_to": [
+    "rinderpest_eradicated"
+   ],
+   "source": "https://en.wikipedia.org/wiki/1890s_African_rinderpest_epizootic",
+   "fiction": false
+  },
+  {
+   "id": "hamburg_cholera",
+   "name_en": "Hamburg Without a Filter",
+   "kind": "mistake",
+   "from": 1892,
+   "to": null,
+   "region": "Europa (Tyskland)",
+   "what_no": "Hamburg manglet sandfilter og fikk et stort kolerautbrudd, mens nabobyen Altona slapp mye lettere.",
+   "game_no": "To byer side om side viser hva et utsatt valg koster. Andre ideer: To byer side om side viser prisen for å spare på feil sted.",
+   "leads_to": [
+    "chlorination"
+   ],
+   "source": "docs/research/12-hygiene-smitte.md [18] ; docs/research/12-hygiene-smitte.md",
+   "fiction": false
+  },
+  {
+   "id": "school_nurse",
+   "name_en": "School Nurse",
+   "kind": "profession",
+   "from": 1892,
+   "to": null,
+   "region": "Europa og Nord-Amerika",
+   "what_no": "London fikk skolesykepleie i 1892 og New York i 1902.",
+   "game_no": "Går runder på skolen og stopper små problemer før de blir kø.",
+   "leads_to": [
+    "school_meals",
+    "digital_health_record"
+   ],
+   "source": "docs/research/18-institusjoner.md [33]",
+   "fiction": false
+  },
+  {
+   "id": "mine_canary",
+   "name_en": "Mine Canary",
+   "kind": "tool",
+   "from": 1896,
+   "to": 1986,
+   "region": "Europa (Storbritannia)",
+   "what_no": "Kanarifugler varslet om farlig gass i gruver til elektroniske målere tok over.",
+   "game_no": "Søt fugl som varsler, og som pensjoneres når måleren kommer.",
+   "leads_to": [
+    "scent_rats",
+    "air_sensor_city"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Sentinel_species (temaet lest, årstall ikke fullt bekreftet)",
+   "fiction": false
+  },
+  {
+   "id": "vitamin_discovery",
+   "name_en": "Vitamins",
+   "kind": "discovery",
+   "from": 1897,
+   "to": 1948,
+   "region": "Asia og Europa",
+   "what_no": "Eijkmans arbeid med høns og ris på Java ledet mot oppdagelsen av vitaminene.",
+   "game_no": "Samlealbum: hvert vitamin fjerner én sykdom fra køen.",
+   "leads_to": [
+    "iodised_salt",
+    "food_fortification"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Vitamin",
+   "fiction": false
+  },
+  {
+   "id": "chicago_river",
+   "name_en": "The River That Turned Around",
+   "kind": "event",
+   "from": 1900,
+   "to": null,
+   "region": "Nord-Amerika (Chicago)",
+   "what_no": "Chicago snudde elva for å holde avløp unna drikkevannet, og sendte det mot nabobyene nedstrøms.",
+   "game_no": "Morsomt megabygg: egen by blir ren, naboen blir sur.",
+   "leads_to": [
+    "activated_sludge"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Chicago_Sanitary_and_Ship_Canal",
+   "fiction": false
+  },
+  {
+   "id": "tenement_law",
+   "name_en": "Light and Air Law",
+   "kind": "event",
+   "from": 1901,
+   "to": null,
+   "region": "Nord-Amerika (New York)",
+   "what_no": "En boliglov krevde blant annet bedre lys, luft og toalett i nye leiegårder.",
+   "game_no": "Færre leiligheter per tomt, men mindre smitte i hele kvartalet.",
+   "leads_to": [
+    "damp_home"
+   ],
+   "source": "https://en.wikipedia.org/wiki/New_York_State_Tenement_House_Act",
+   "fiction": false
+  },
+  {
+   "id": "food_safety_law",
+   "name_en": "Pure Food Law",
+   "kind": "event",
+   "from": 1906,
+   "to": null,
+   "region": "Nord-Amerika (USA)",
+   "what_no": "En lov mot feilmerket og forfalsket mat og medisin kom etter flere avsløringer.",
+   "game_no": "Stengte boder går ned i pris, og ærlige varer får merke og bonus.",
+   "leads_to": [
+    "haccp"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Pure_Food_and_Drug_Act",
+   "fiction": false
+  },
+  {
+   "id": "plunket",
+   "name_en": "Plunket Nurses",
+   "kind": "profession",
+   "from": 1907,
+   "to": null,
+   "region": "Oseania (New Zealand)",
+   "what_no": "Plunket-foreningen ga foreldre støtte og fulgte opp små barn.",
+   "game_no": "Hjemmebesøk som gir færre barn i akuttkøen.",
+   "leads_to": [
+    "school_nurse"
+   ],
+   "source": "https://nzhistory.govt.nz/foundation-of-the-plunket-society",
+   "fiction": false
+  },
+  {
+   "id": "chlorination",
+   "name_en": "Water Chlorination",
+   "kind": "discovery",
+   "from": 1908,
+   "to": null,
+   "region": "Nord-Amerika (Jersey City)",
+   "what_no": "Jersey City begynte tidlig med fast klorering av drikkevannet.",
+   "game_no": "Dråpeteller i vannverket som gjør hele byens bølger mindre.",
+   "leads_to": [
+    "wastewater_watch"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Water_chlorination",
+   "fiction": false
+  },
+  {
+   "id": "decompression_tables",
+   "name_en": "Diving Tables",
+   "kind": "tool",
+   "from": 1908,
+   "to": null,
+   "region": "Europa (Storbritannia)",
+   "what_no": "John Scott Haldane laget tabeller som gjorde dykking og trykkarbeid tryggere.",
+   "game_no": "Stige med stopp: går spilleren for fort opp, må arbeideren hvile.",
+   "leads_to": [
+    "first_space_medevac"
+   ],
+   "source": "https://en.wikipedia.org/wiki/John_Scott_Haldane",
+   "fiction": false
+  },
+  {
+   "id": "hookworm_campaign",
+   "name_en": "Hookworm Campaign",
+   "kind": "event",
+   "from": 1909,
+   "to": 1914,
+   "region": "Nord-Amerika (sørstatene)",
+   "what_no": "En stor kampanje undersøkte, behandlet og underviste mot hakeorm og støttet bedre doer.",
+   "game_no": "Vogn på turné: kur, sko og nye doer må komme sammen. Andre ideer: Friske arbeidere gir mer inntekt i alle bygg.",
+   "leads_to": [
+    "school_nurse"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Rockefeller_Sanitary_Commission ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12002409/",
+   "fiction": false
+  },
+  {
+   "id": "activated_sludge",
+   "name_en": "Activated Sludge Plant",
+   "kind": "machine",
+   "from": 1913,
+   "to": null,
+   "region": "Europa (Manchester)",
+   "what_no": "Luft og mikrober brukes til å rense avløpsvann.",
+   "game_no": "Boblende basseng der nyttige mikrober er dine ansatte.",
+   "leads_to": [
+    "newater",
+    "wastewater_watch"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Activated_sludge",
+   "fiction": false
+  },
+  {
+   "id": "pellagra",
+   "name_en": "The Pellagra Detective",
+   "kind": "discovery",
+   "from": 1914,
+   "to": 1937,
+   "region": "Nord-Amerika (sørstatene)",
+   "what_no": "Joseph Goldberger viste at pellagra hang sammen med kosten og ikke var smitte.",
+   "game_no": "Ledetråd om mais fra en tidligere epoke løser gåten.",
+   "leads_to": [
+    "food_fortification"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Pellagra (temaet lest, årstall ikke fullt bekreftet)",
+   "fiction": false
+  },
+  {
+   "id": "radium_girls",
+   "name_en": "Glowing Paint",
+   "kind": "mistake",
+   "from": 1917,
+   "to": 1928,
+   "region": "Nord-Amerika",
+   "what_no": "Arbeidere som malte selvlysende urskiver med radium ble syke og vant fram i retten.",
+   "game_no": "Glitrende vare som selger godt, til geigertelleren kommer. Andre ideer: Arbeidsulykke som hendelse: lytt til de ansatte tidlig, og få vernetjeneste i hele bygget.",
+   "leads_to": [
+    "ilo",
+    "radium_water"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Radium_Girls",
+   "fiction": false
+  },
+  {
+   "id": "semashko",
+   "name_en": "Semashko System",
+   "kind": "practice",
+   "from": 1918,
+   "to": 1991,
+   "region": "Europa og Asia (Sovjet)",
+   "what_no": "Sovjetunionen bygde et statlig system med gratis helsehjelp og lokale poliklinikker.",
+   "game_no": "Velg sentral plan: likt overalt, men tregt å endre.",
+   "leads_to": [
+    "alma_ata"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Healthcare_in_Russia (temaet lest, årstall ikke fullt bekreftet)",
+   "fiction": false
+  },
+  {
+   "id": "ilo",
+   "name_en": "Global Work Safety Rules",
+   "kind": "event",
+   "from": 1919,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Den internasjonale arbeidsorganisasjonen ble stiftet i 1919 og lager felles regler for arbeidsliv.",
+   "game_no": "Regelbok der hvert kapittel gir en varig bonus til én arbeidsplass.",
+   "leads_to": [
+    "karoshi"
+   ],
+   "source": "https://en.wikipedia.org/wiki/International_Labour_Organization",
+   "fiction": false
+  },
+  {
+   "id": "food_fortification",
+   "name_en": "Fortified Flour",
+   "kind": "practice",
+   "from": 1920,
+   "to": null,
+   "region": "Nord-Amerika og hele verden",
+   "what_no": "Mel og andre basisvarer tilsettes vitaminer og mineraler.",
+   "game_no": "Oppgrader mølla én gang og hjelp hele byen uten kø.",
+   "leads_to": [
+    "personal_nutrition_gate"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Food_fortification",
+   "fiction": false
+  },
+  {
+   "id": "leaded_petrol",
+   "name_en": "Leaded Petrol",
+   "kind": "mistake",
+   "from": 1921,
+   "to": 2021,
+   "region": "Hele verden",
+   "what_no": "Bly i bensin ga bedre motorer, men spredte bly i lufta til den siste bilbensinen ble faset ut i 2021.",
+   "game_no": "Farten på alle biler øker, mens en skjult måler fylles i hele byen. Andre ideer: Raskere trafikk nå gir usynlig støv og tregere forskning for neste generasjon.",
+   "leads_to": [
+    "air_sensor_city"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Tetraethyllead (temaet lest, årstall ikke fullt bekreftet) ; https://en.wikipedia.org/wiki/Tetraethyllead",
+   "fiction": false
+  },
+  {
+   "id": "school_meals",
+   "name_en": "School Meals",
+   "kind": "practice",
+   "from": 1925,
+   "to": null,
+   "region": "Asia, Europa og hele verden",
+   "what_no": "Skolemat brukes mange steder for å gi barn næring og støtte skolegang.",
+   "game_no": "Kjøkken som koster penger hver dag og gir flinkere ansatte neste epoke.",
+   "leads_to": [
+    "personal_nutrition_gate"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Midday_Meal_Scheme",
+   "fiction": false
+  },
+  {
+   "id": "radio_taiso",
+   "name_en": "Radio Exercise",
+   "kind": "practice",
+   "from": 1928,
+   "to": null,
+   "region": "Øst-Asia (Japan)",
+   "what_no": "Radioen begynte å sende felles morgengymnastikk til hele landet.",
+   "game_no": "Hver morgen i spillet beveger hele byen seg i takt.",
+   "leads_to": [
+    "open_streets"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Radio_calisthenics",
+   "fiction": false
+  },
+  {
+   "id": "sports_medicine",
+   "name_en": "Sports Medicine Clinic",
+   "kind": "place",
+   "from": 1928,
+   "to": null,
+   "region": "Europa, hele verden",
+   "what_no": "Det internasjonale forbundet for idrettsmedisin ble stiftet i 1928.",
+   "game_no": "Raske, godt betalte pasienter som vil tilbake på banen.",
+   "leads_to": [
+    "stoke_games"
+   ],
+   "source": "https://en.wikipedia.org/wiki/International_Federation_of_Sports_Medicine",
+   "fiction": false
+  },
+  {
+   "id": "ddt",
+   "name_en": "DDT",
+   "kind": "mistake",
+   "from": 1939,
+   "to": 2004,
+   "region": "Hele verden",
+   "what_no": "DDT virket godt mot sykdomsbærende insekter, men skadet naturen og møtte resistens.",
+   "game_no": "Superspray: sterkest i starten, svakere for hver bruk og dyr for naturen.",
+   "leads_to": [
+    "cat_drop",
+    "one_health"
+   ],
+   "source": "https://en.wikipedia.org/wiki/DDT",
+   "fiction": false
+  },
+  {
+   "id": "nhs",
+   "name_en": "National Health Service",
+   "kind": "event",
+   "from": 1948,
+   "to": null,
+   "region": "Europa (Storbritannia)",
+   "what_no": "Storbritannia innførte et helsevesen betalt over skatten.",
+   "game_no": "Velg gratis ved døra: enorm kø først, sterk tillit etterpå.",
+   "leads_to": [
+    "folketrygden",
+    "thailand_30_baht"
+   ],
+   "source": "https://en.wikipedia.org/wiki/National_Health_Service",
+   "fiction": false
+  },
+  {
+   "id": "growth_antibiotics",
+   "name_en": "Antibiotics as Animal Feed",
+   "kind": "mistake",
+   "from": 1950,
+   "to": 2006,
+   "region": "Hele verden",
+   "what_no": "Antibiotika ble gitt til dyr for raskere vekst, og EU forbød slik bruk fra 2006.",
+   "game_no": "Mer mat nå, men medisinene på sykehuset mister gradvis kraft.",
+   "leads_to": [
+    "one_health",
+    "superbug_crisis"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Antibiotic_use_in_livestock (temaet lest, årstall ikke fullt bekreftet)",
+   "fiction": false
+  },
+  {
+   "id": "great_smog",
+   "name_en": "The Great Smog",
+   "kind": "event",
+   "from": 1952,
+   "to": null,
+   "region": "Europa (London)",
+   "what_no": "Kullrøyk og stille vær la London i tett smog i flere dager og førte til lov om renere luft.",
+   "game_no": "Tåke dekker skjermen til spilleren bytter brensel.",
+   "leads_to": [
+    "air_sensor_city"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Great_Smog_of_London",
+   "fiction": false
+  },
+  {
+   "id": "minamata",
+   "name_en": "Minamata Disease",
+   "kind": "disease",
+   "from": 1956,
+   "to": null,
+   "region": "Øst-Asia (Japan)",
+   "what_no": "Kvikksølv fra en fabrikk samlet seg i fisk og gjorde mange mennesker syke.",
+   "game_no": "Kattene og fisken varsler først: følg sporet tilbake til røret.",
+   "leads_to": [
+    "one_health"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Minamata_disease",
+   "fiction": false
+  },
+  {
+   "id": "four_pests",
+   "name_en": "Four Pests Campaign",
+   "kind": "mistake",
+   "from": 1958,
+   "to": 1962,
+   "region": "Øst-Asia (Kina)",
+   "what_no": "Spurver ble jaktet som skadedyr, og insekter fikk da færre fiender.",
+   "game_no": "Fjern én art og se en større plage komme tilbake.",
+   "leads_to": [
+    "one_health"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Four_Pests_campaign",
+   "fiction": false
+  },
+  {
+   "id": "cat_drop",
+   "name_en": "Operation Cat Drop",
+   "kind": "event",
+   "from": 1960,
+   "to": null,
+   "region": "Sørøst-Asia (Borneo)",
+   "what_no": "Katter ble sluppet i fallskjerm for å ta rotter, men mye av historien om årsaken er pyntet på.",
+   "game_no": "Hemmelig oppdrag der katter i fallskjerm retter opp en tidligere feil.",
+   "leads_to": [
+    "one_health"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Operation_Cat_Drop",
+   "fiction": false
+  },
+  {
+   "id": "haccp",
+   "name_en": "Space-Grade Food Safety",
+   "kind": "discovery",
+   "from": 1960,
+   "to": null,
+   "region": "Nord-Amerika (USA)",
+   "what_no": "Metoden for å finne kritiske punkter i matproduksjon ble utviklet for romferdens mat.",
+   "game_no": "Marker de farlige punktene på samlebåndet i stedet for å teste alt til slutt.",
+   "leads_to": [
+    "space_farm"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Hazard_analysis_and_critical_control_points",
+   "fiction": false
+  },
+  {
+   "id": "folketrygden",
+   "name_en": "National Insurance Scheme",
+   "kind": "event",
+   "from": 1967,
+   "to": null,
+   "region": "Europa (Norge)",
+   "what_no": "Folketrygden samlet flere trygdeordninger i Norge.",
+   "game_no": "Trygghetsnett: ansatte som blir syke kommer tilbake i stedet for å slutte.",
+   "leads_to": [
+    "digital_health_record"
+   ],
+   "source": "https://snl.no/folketrygden",
+   "fiction": false
+  },
+  {
+   "id": "karoshi",
+   "name_en": "Karoshi",
+   "kind": "disease",
+   "from": 1969,
+   "to": null,
+   "region": "Øst-Asia (Japan)",
+   "what_no": "Japan satte navn på død knyttet til ekstremt mye arbeid.",
+   "game_no": "Ansatte kan presses for fart, men laget trenger hvile for å vare.",
+   "leads_to": [
+    "burnout"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Karoshi",
+   "fiction": false
+  },
+  {
+   "id": "community_health_redfern",
+   "name_en": "Community-Run Health Service",
+   "kind": "place",
+   "from": 1971,
+   "to": null,
+   "region": "Oseania (Australia)",
+   "what_no": "Aboriginal Medical Service i Redfern ble startet og styrt av folk i lokalsamfunnet.",
+   "game_no": "La bydelen styre klinikken: lavere inntekt, mye høyere tillit.",
+   "leads_to": [
+    "alma_ata"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Aboriginal_Medical_Service",
+   "fiction": false
+  },
+  {
+   "id": "bios3",
+   "name_en": "BIOS-3 Closed Habitat",
+   "kind": "place",
+   "from": 1972,
+   "to": null,
+   "region": "Asia (Sibir)",
+   "what_no": "Et lukket forsøksanlegg brukte alger og planter til å gi folk luft og noe av maten.",
+   "game_no": "Lite kretsløp av luft, vann og mat som må holdes i balanse.",
+   "leads_to": [
+    "space_farm"
+   ],
+   "source": "https://en.wikipedia.org/wiki/BIOS-3",
+   "fiction": false
+  },
+  {
+   "id": "open_streets",
+   "name_en": "Open Streets Sunday",
+   "kind": "practice",
+   "from": 1974,
+   "to": null,
+   "region": "Sør-Amerika (Bogotá)",
+   "what_no": "Bogotá stenger mange gater for biler på søndager så folk kan gå, sykle og danse.",
+   "game_no": "Ukentlig fest: butikker tjener mindre, hele byen blir friskere.",
+   "leads_to": [
+    "city_of_all_care"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Ciclov%C3%ADa",
+   "fiction": false
+  },
+  {
+   "id": "alma_ata",
+   "name_en": "Primary Care for All",
+   "kind": "event",
+   "from": 1978,
+   "to": null,
+   "region": "Asia (Kasakhstan)",
+   "what_no": "En internasjonal erklæring løftet fram helsehjelp nær der folk bor.",
+   "game_no": "Stort veivalg: ett kjempesykehus eller mange små klinikker.",
+   "leads_to": [
+    "brazil_sus",
+    "health_train"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Alma-Ata_Declaration",
+   "fiction": false
+  },
+  {
+   "id": "bse",
+   "name_en": "Mad Cow Disease",
+   "kind": "disease",
+   "from": 1986,
+   "to": null,
+   "region": "Europa (Storbritannia)",
+   "what_no": "Fôr med rester av storfe spredte sykdommen, og noen mennesker ble også syke.",
+   "game_no": "Sparefôr gir billig drift, til hele kjeden må stoppes og spores.",
+   "leads_to": [
+    "one_health"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Bovine_spongiform_encephalopathy",
+   "fiction": false
+  },
+  {
+   "id": "brazil_sus",
+   "name_en": "Brazil's Unified Health System",
+   "kind": "event",
+   "from": 1988,
+   "to": null,
+   "region": "Sør-Amerika (Brasil)",
+   "what_no": "Grunnloven av 1988 gjorde helse til en rett og la grunnlaget for et felles system.",
+   "game_no": "Folkemøter i spillet stemmer over hva neste avdeling skal være.",
+   "leads_to": [
+    "digital_health_record"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Sistema_%C3%9Anico_de_Sa%C3%BAde",
+   "fiction": false
+  },
+  {
+   "id": "vulture_crisis",
+   "name_en": "The Vulture Crisis",
+   "kind": "mistake",
+   "from": 1993,
+   "to": 2006,
+   "region": "Sør-Asia",
+   "what_no": "En medisin til storfe tok nesten livet av gribbene som ryddet landskapet.",
+   "game_no": "En god dyremedisin fjerner naturens renholdere, og avfallet hoper seg opp.",
+   "leads_to": [
+    "one_health"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Indian_vulture_crisis (temaet lest, årstall ikke fullt bekreftet)",
+   "fiction": false
+  },
+  {
+   "id": "health_train",
+   "name_en": "Clinic Train",
+   "kind": "place",
+   "from": 1994,
+   "to": null,
+   "region": "Afrika (Sør-Afrika)",
+   "what_no": "Toget Phelophepa bringer helsetjenester til steder med få klinikker.",
+   "game_no": "Hver vogn er en avdeling, og toget stopper på nye stasjoner.",
+   "leads_to": [
+    "blood_drones",
+    "living_ship"
+   ],
+   "source": "https://www.railway-technology.com/features/the-train-of-hope-south-africas-phelophepa/ (søkesammendrag)",
+   "fiction": false
+  },
+  {
+   "id": "famine_kit",
+   "name_en": "Ready-to-Use Therapeutic Food",
+   "kind": "medicine",
+   "from": 1996,
+   "to": null,
+   "region": "Europa og Afrika",
+   "what_no": "En peanøttbasert pasta som ikke trenger vann eller kjøling gjorde behandling hjemme mulig.",
+   "game_no": "Lett pakke som flytter pasienter fra senger til hjemmet.",
+   "leads_to": [
+    "food_printer"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Plumpy'nut",
+   "fiction": false
+  },
+  {
+   "id": "scent_rats",
+   "name_en": "Hero Rats",
+   "kind": "profession",
+   "from": 1997,
+   "to": null,
+   "region": "Afrika (Tanzania)",
+   "what_no": "Organisasjonen APOPO trener rotter til å lukte landminer og tuberkulose.",
+   "game_no": "Små ansatte med vest som sjekker prøver svært raskt.",
+   "leads_to": [
+    "alien_guest_teacher"
+   ],
+   "source": "https://en.wikipedia.org/wiki/APOPO",
+   "fiction": false
+  },
+  {
+   "id": "thailand_30_baht",
+   "name_en": "30 Baht Health Card",
+   "kind": "event",
+   "from": 2002,
+   "to": null,
+   "region": "Sørøst-Asia (Thailand)",
+   "what_no": "Thailand ga alle rett til helsehjelp mot en svært liten egenbetaling.",
+   "game_no": "Fast lavpris: mange flere kommer, så flyten må bygges først.",
+   "leads_to": [
+    "digital_health_record"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Healthcare_in_Thailand",
+   "fiction": false
+  },
+  {
+   "id": "newater",
+   "name_en": "Recycled Drinking Water",
+   "kind": "discovery",
+   "from": 2003,
+   "to": null,
+   "region": "Sørøst-Asia (Singapore)",
+   "what_no": "Singapore renser avløpsvann så grundig at det kan brukes på nytt.",
+   "game_no": "Kretsløpet lukkes: kloakken blir vannkilde.",
+   "leads_to": [
+    "space_farm"
+   ],
+   "source": "https://en.wikipedia.org/wiki/NEWater",
+   "fiction": false
+  },
+  {
+   "id": "one_health",
+   "name_en": "One Health",
+   "kind": "discovery",
+   "from": 2004,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Begrepet binder sammen helsen til mennesker, dyr og natur.",
+   "game_no": "Tre målere må løftes sammen for å få den sterkeste bonusen.",
+   "leads_to": [
+    "planet_health_watch"
+   ],
+   "source": "https://en.wikipedia.org/wiki/One_Health",
+   "fiction": false
+  },
+  {
+   "id": "digital_health_record",
+   "name_en": "National Digital Health Record",
+   "kind": "tool",
+   "from": 2008,
+   "to": null,
+   "region": "Europa (Estland)",
+   "what_no": "Estland samlet helseopplysninger i et landsdekkende digitalt system.",
+   "game_no": "Pasienter slipper å bli registrert på nytt i hvert bygg.",
+   "leads_to": [
+    "wastewater_watch",
+    "air_sensor_city"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Healthcare_in_Estonia",
+   "fiction": false
+  },
+  {
+   "id": "flint_water",
+   "name_en": "Flint Water Crisis",
+   "kind": "mistake",
+   "from": 2014,
+   "to": 2019,
+   "region": "Nord-Amerika (USA)",
+   "what_no": "En billigere vannkilde løsnet bly fra gamle rør.",
+   "game_no": "Sparevalg vekker et gammelt valg fra Romertiden.",
+   "leads_to": [
+    "wastewater_watch"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Flint_water_crisis",
+   "fiction": false
+  },
+  {
+   "id": "sugar_tax",
+   "name_en": "Sugary Drink Tax",
+   "kind": "event",
+   "from": 2014,
+   "to": null,
+   "region": "Nord-Amerika (Mexico)",
+   "what_no": "Mexico la avgift på sukkerholdig drikke fra 2014.",
+   "game_no": "Politisk bryter: noen kunder blir sure, senere køer blir kortere.",
+   "leads_to": [
+    "personal_nutrition_gate"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Sugary_drink_tax",
+   "fiction": false
+  },
+  {
+   "id": "mandela_rules",
+   "name_en": "Nelson Mandela Rules",
+   "kind": "event",
+   "from": 2015,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "FN-reglene sier at innsatte skal få helsehjelp på samme nivå som ellers i samfunnet.",
+   "game_no": "Fengselsklinikken får samme oppgraderinger som sykehuset uten ekstra kostnad.",
+   "leads_to": [
+    "city_of_all_care"
+   ],
+   "source": "docs/research/18-institusjoner.md [9]",
+   "fiction": false
+  },
+  {
+   "id": "wastewater_watch",
+   "name_en": "Sewer Early Warning",
+   "kind": "tool",
+   "from": 2020,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Prøver av avløpsvann kan vise smitte i en by uten å teste hver person.",
+   "game_no": "Kloakken fra 1800-tallet blir radar for neste bølge. Andre ideer: Det ekle røret i kjelleren blir byens beste varslingssystem.",
+   "leads_to": [
+    "planet_health_watch",
+    "early_warning_ai"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Wastewater_surveillance ; https://pmc.ncbi.nlm.nih.gov/articles/PMC13197387/",
+   "fiction": false
+  },
+  {
+   "id": "lead_pipes",
+   "name_en": "Lead Water Pipes",
+   "kind": "mistake",
+   "from": null,
+   "to": null,
+   "region": "Europa, senere hele verden",
+   "what_no": "Bly var lett å forme til vannrør, men bly er giftig og mange rør ligger fortsatt i bakken.",
+   "game_no": "Billig rør gir rask vekst, men en skjult regning kommer epoker senere.",
+   "leads_to": [
+    "flint_water"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Lead_service_line",
+   "fiction": false
+  },
+  {
+   "id": "chuno",
+   "name_en": "Chuno, Freeze-Dried Potato",
+   "kind": "practice",
+   "from": null,
+   "to": null,
+   "region": "Sør-Amerika (Andes)",
+   "what_no": "Folk i Andes frysetørket poteter ute i kald natt og sol.",
+   "game_no": "Natt og dag i spillet gjør jobben mens spilleren er borte.",
+   "leads_to": [
+    "canning",
+    "space_farm"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Chu%C3%B1o",
+   "fiction": false
+  },
+  {
+   "id": "air_sensor_city",
+   "name_en": "City That Smells Danger",
+   "kind": "machine",
+   "from": 2045,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Fiksjon: byen måler luft, vann og støy og varsler selv.",
+   "game_no": "Automatisk varsling, men valg om personvern påvirker tilliten.",
+   "leads_to": [
+    "planet_health_watch"
+   ],
+   "source": "ikke bekreftet (oppdiktet framtid)",
+   "fiction": true
+  },
+  {
+   "id": "food_printer",
+   "name_en": "Meal Printer Kitchen",
+   "kind": "machine",
+   "from": 2050,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Fiksjon: kjøkkenet lager mat tilpasset hver pasient.",
+   "game_no": "Spilleren samler oppskrifter fra alle epoker og alle verdensdeler.",
+   "leads_to": [
+    "xeno_canteen"
+   ],
+   "source": "ikke bekreftet (oppdiktet framtid)",
+   "fiction": true
+  },
+  {
+   "id": "damp_home",
+   "name_en": "Self-Healing Home",
+   "kind": "place",
+   "from": 2060,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Fiksjon: hus tetter sprekker, tørker fukt og renser lufta selv.",
+   "game_no": "Boliger blir passive klinikker som tar unna små plager.",
+   "leads_to": [
+    "city_of_all_care"
+   ],
+   "source": "ikke bekreftet (oppdiktet framtid)",
+   "fiction": true
+  },
+  {
+   "id": "personal_nutrition_gate",
+   "name_en": "One Perfect Meal",
+   "kind": "mistake",
+   "from": 2065,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Fiksjon: alle får samme «perfekte» mat, og én feil i oppskriften rammer alle.",
+   "game_no": "Framtidig blindvei: maksimal effekt, men ingen reserve når noe svikter.",
+   "leads_to": [
+    "food_printer"
+   ],
+   "source": "ikke bekreftet (oppdiktet framtid)",
+   "fiction": true
+  },
+  {
+   "id": "space_farm",
+   "name_en": "Orbital Farm",
+   "kind": "place",
+   "from": 2070,
+   "to": null,
+   "region": "Verdensrommet",
+   "what_no": "Fiksjon: planter, mikrober og vann går i et lukket kretsløp i bane.",
+   "game_no": "Bruker gamle løsninger som gjæring og rensing i ny form.",
+   "leads_to": [
+    "xeno_canteen"
+   ],
+   "source": "ikke bekreftet (oppdiktet framtid)",
+   "fiction": true
+  },
+  {
+   "id": "planet_health_watch",
+   "name_en": "Planet Health Watch",
+   "kind": "place",
+   "from": 2090,
+   "to": null,
+   "region": "Jorden",
+   "what_no": "Fiksjon: ett senter følger folk, dyr, hav og skog samtidig.",
+   "game_no": "Planeten endrer farge etter de valgene spilleren har tatt.",
+   "leads_to": [
+    "orbital_quarantine"
+   ],
+   "source": "ikke bekreftet (oppdiktet framtid)",
+   "fiction": true
+  },
+  {
+   "id": "orbital_quarantine",
+   "name_en": "Orbital Lazaretto",
+   "kind": "place",
+   "from": 2110,
+   "to": null,
+   "region": "Verdensrommet",
+   "what_no": "Fiksjon: Venezias karanteneøy kommer tilbake som ring rundt jorden.",
+   "game_no": "Romskip venter i bane mens spilleren finner ut hva gjestene bærer med seg.",
+   "leads_to": [
+    "xeno_canteen"
+   ],
+   "source": "ikke bekreftet (oppdiktet framtid)",
+   "fiction": true
+  },
+  {
+   "id": "xeno_canteen",
+   "name_en": "Xeno Canteen",
+   "kind": "place",
+   "from": 2130,
+   "to": null,
+   "region": "Verdensrommet",
+   "what_no": "Fiksjon: romvesener spiser lys, stein, lyd eller frost, og kostholdet er halve behandlingen.",
+   "game_no": "Hver art har en rar meny som må settes sammen riktig.",
+   "leads_to": [
+    "city_of_all_care"
+   ],
+   "source": "ikke bekreftet (oppdiktet framtid)",
+   "fiction": true
+  },
+  {
+   "id": "city_of_all_care",
+   "name_en": "City of All Care",
+   "kind": "place",
+   "from": 2150,
+   "to": null,
+   "region": "Jorden og verdensrommet",
+   "what_no": "Fiksjon: alle institusjoner er vokst sammen til én by som til slutt kan lette.",
+   "game_no": "Finalebygget der utseendet viser alle veivalg fra tidligere epoker.",
+   "leads_to": [
+    "living_ship"
+   ],
+   "source": "ikke bekreftet (oppdiktet framtid)",
+   "fiction": true
+  }
+ ]
+}

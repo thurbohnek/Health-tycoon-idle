@@ -2,6 +2,15 @@
 
 Sist oppdatert 24.12.2026. Nyeste krav vinner over eldre dokumenter.
 
+## Nyeste presisering (går foran alt under)
+- **Dette er brainstorming.** Det eieren nevner (sykehus, røntgen, vaksiner) er **eksempler, ikke en liste**. Det finnes hundrevis av andre redskaper, maskiner, yrker, sykdommer og steder. Forsøk å få med alt som er helse.
+- **Konseptet er utvikling.** Man spiller seg gjennom **epoker**, slik som i Molten Mill. Det er et **idle-spill**.
+- **Det som faktisk har skjedd med menneskeheten skal med:** store sykdommer, oppdagelser, kurer, vaksiner, feilgrep og gjennombrudd. Fremtiden gir flere kurer.
+- **Veien frem trenger ikke være lineær.** Valg får konsekvenser, og de styrer hvor fokuset havner.
+- **Måten Molten Mill virker på er veldig bra.** Eieren liker grafikken og bevegelsene der. Det er utgangspunktet.
+- Eieren vil gjerne **se andre måter** å gjøre det på, og velge ut fra det. Vis, ikke bare forklar.
+- Ideene under om megabygg, romvesener og romskip gjelder fortsatt som retning, ikke som bokstavelig oppskrift.
+
 ## Kort sagt
 - Tycoon + idle om **alt som har med helse å gjøre**.
 - **Starter med én person** som hjelper folk for lenge siden. Det kommer flere og flere, og han bygger videre på det.

@@ -48,6 +48,8 @@
     {"id": "water_recycling", "name": "Water Loop", "eras": ["red_clinic", "living_ship"], "stations": ["water_loop"], "targets": ["water", "tool", "linen"], "basis": "fiction", "evidence": "none", "sources": []},
     {"id": "dust_control", "name": "Dust Shower", "eras": ["red_clinic", "living_ship"], "stations": ["dust_shower"], "targets": ["dirt"], "basis": "fiction", "evidence": "none", "sources": []},
     {"id": "ship_quarantine", "name": "Ship Quarantine", "eras": ["nano_clinic", "red_clinic", "living_ship"], "stations": ["quarantine_ring"], "targets": ["infection", "outbreak"], "basis": "fiction", "evidence": "none", "sources": []},
-    {"id": "germ_cards", "name": "Germ Library", "eras": ["living_ship"], "stations": ["germ_library"], "targets": ["infection", "outbreak"], "basis": "fiction", "evidence": "none", "sources": []}
+    {"id": "germ_cards", "name": "Germ Library", "eras": ["living_ship"], "stations": ["germ_library"], "targets": ["infection", "outbreak"], "basis": "fiction", "evidence": "none", "sources": []},
+    {"id": "whitewashed_walls", "name": "Whitewashed Walls", "eras": ["anatomy_age"], "stations": ["prison_clinic"], "targets": ["infection"], "basis": "history", "evidence": "recorded", "sources": ["https://statutes.org.uk/site/the-statutes/eighteenth-century/1774-14-george-3-c-59-health-of-prisoners-act/"], "note": "Loven fra 1774 krevde kalking minst en gang i året og frisk luft. Praksis kunne svikte.", "check": "source_only"},
+    {"id": "fresh_house_beds", "name": "Fresh Beds", "eras": ["healing_houses", "plague_port", "anatomy_age", "ether_soap", "germ_lab", "miracle_drugs", "scanner_age", "genome_ai", "organ_foundry", "nano_clinic"], "stations": ["almshouse", "care_home"], "targets": ["linen"], "basis": "game", "evidence": "none", "sources": []}
   ]
 }

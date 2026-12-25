@@ -1,0 +1,2937 @@
+{
+ "domain": "gaps",
+ "merged_ids": {
+  "abandoned_trial": "tuskegee",
+  "acupuncture_moxa": "acupuncture",
+  "al_mawsili_hollow_needle": "hollow_eye_needle",
+  "al_razi": "rhazes_smallpox_measles",
+  "antidote_spray": "naloxone",
+  "apgar_card": "newborn_score",
+  "aravind": "assembly_line_eye_hospital",
+  "arsenic_cure": "salvarsan",
+  "artificial_blood": "store_anywhere_blood",
+  "auto_robot_trial": "solo_surgery_robot",
+  "autoclave": "steam_autoclave",
+  "aztec_herbal": "badianus_manuscript",
+  "baghdad_pharmacy": "first_drugstore",
+  "ball_method": "alice_ball",
+  "birth_stool": "birthing_chair",
+  "blood_drone": "blood_drones",
+  "blood_drones_rwanda": "blood_drones",
+  "bloodletting_for_fever": "bloodletting",
+  "boiling_oil": "gentle_dressing",
+  "bow_to_air_drill": "air_turbine_drill",
+  "braille_cells": "raised_dot_writing",
+  "brain_stimulation": "deep_brain_stimulation",
+  "breathing_brick": "steam_brick",
+  "broad_street_pump": "cholera_map",
+  "bronze_teaching_figure": "bronze_acupuncture_figure",
+  "caesarean_uganda": "bunyoro_caesarean",
+  "calm_pill": "chlorpromazine",
+  "cancer_mrna": "personal_cancer_vaccine",
+  "cell_grown_insulin": "human_insulin",
+  "cell_therapy": "trained_cells",
+  "chagas_walls": "chagas",
+  "chimney_sweeps": "soot_cancer",
+  "citrus_trial": "scurvy_trial",
+  "combo_pill": "hiv_combination",
+  "compound_606": "salvarsan",
+  "ct_brain": "ct_scanner",
+  "curare": "curare_anaesthesia",
+  "deep_brain_stimulator": "deep_brain_stimulation",
+  "doctor_alone_on_ice": "self_surgery",
+  "donation_ship": "river_blindness_drug",
+  "drone_delivery": "blood_drones",
+  "drone_drop": "blood_drones",
+  "drum_kidney": "drum_dialyser",
+  "dummy_pill": "placebo",
+  "edwin_smith_triage": "edwin_smith_papyrus",
+  "egyptian_toe": "wooden_toe",
+  "electroshock": "ect",
+  "elixir_of_immortality": "elixir_of_life",
+  "eye_hospital_line": "assembly_line_eye_hospital",
+  "false_windpipes": "plastic_windpipe",
+  "family_pill": "birth_control_pill",
+  "fever_bark": "cinchona_bark",
+  "fexinidazole": "sleeping_sickness_tablet",
+  "fine_needles": "acupuncture",
+  "finlay_mosquito": "mosquito_yellow_fever",
+  "flint_bow_drill": "stone_tooth_drill",
+  "flying_ambulance": "flying_ambulance_triage",
+  "flying_doctors": "flying_doctor",
+  "forgetting_disease": "alzheimers",
+  "frances_kelsey": "stubborn_reviewer",
+  "frog_pregnancy_test": "frog_test",
+  "ge_hong_handbook": "sweet_wormwood",
+  "grain_pregnancy_test": "barley_pregnancy_test",
+  "grand_compendium": "bencao_gangmu",
+  "grandmother_bench": "friendship_bench",
+  "grown_islets": "stem_cell_islets",
+  "haffkine": "plague_vaccine",
+  "happy_accident": "iproniazid",
+  "hearing_gene_therapy": "hearing_gene",
+  "heart_flower": "foxglove",
+  "heart_guard": "statins",
+  "heart_painkiller_recall": "blockbuster_withdrawn",
+  "heart_transplant_cape_town": "heart_transplant",
+  "hollow_cataract_needle": "hollow_eye_needle",
+  "honey_linen_dressing": "honey_dressing",
+  "hyoscine_corkwood": "corkwood_duboisia",
+  "ibn_al_nafis_lungs": "ibn_al_nafis",
+  "ilizarov_ring": "ilizarov_frame",
+  "implanted_pacemaker": "pacemaker",
+  "inca_skull_surgery": "andean_trepanation",
+  "incubator_show": "incubator_sideshow",
+  "iodine_salt": "iodised_salt",
+  "iodized_salt": "iodised_salt",
+  "jade_tooth_inlay": "maya_jade_teeth",
+  "jarvik_heart": "artificial_heart",
+  "kallawaya_healer": "kallawaya",
+  "kangaroo_wrap": "kangaroo_care",
+  "last_case_malaria": "malaria_gone",
+  "last_guinea_worm": "guinea_worm",
+  "lazaretto": "quarantine_island",
+  "lead_petrol": "leaded_petrol",
+  "lens_implant": "artificial_lens",
+  "leprosy_colony": "leprosy_house",
+  "leprosy_combo": "leprosy_cure",
+  "ligature_thread": "ligature",
+  "little_curies": "field_xray_car",
+  "lobotomy_tools": "lobotomy",
+  "local_numbing": "cocaine_eye",
+  "long_shot": "hiv_prevention_shot",
+  "loop_pump": "closed_loop",
+  "malaria_vaccines": "malaria_vaccine",
+  "mamala_samoa": "fair_share_deal",
+  "mawangdui_recipes": "silk_recipes",
+  "mehrgarh_flint_drill": "stone_tooth_drill",
+  "melon_trainer": "melon_school",
+  "meningitis_vaccine": "meningitis_a_vaccine",
+  "mesmer_tub": "mesmerism",
+  "modern_hospice": "hospice",
+  "mood_root": "reserpine",
+  "mood_salt": "lithium",
+  "morphine_crystal": "morphine",
+  "mould_farm": "deep_tank",
+  "mould_tanks": "deep_tank",
+  "mummia": "powdered_mummy",
+  "navy_barley": "takaki_beriberi",
+  "needle_and_thread": "surgical_suture",
+  "needle_syringe": "hypodermic_syringe",
+  "new_gonorrhoea_pills": "new_antibiotics",
+  "new_hip": "hip_joint",
+  "new_tb_vaccine": "tb_vaccine_trial",
+  "nome_serum_run": "serum_run",
+  "nose_flap_surgery": "sushruta_nose",
+  "ocean_surgery": "telesurgery",
+  "one_drop_machine": "fake_blood_test",
+  "one_drop_scam": "fake_blood_test",
+  "one_patient_medicine": "one_patient_gene_fix",
+  "opium_poppy": "poppy_remedy",
+  "opium_tincture": "laudanum",
+  "oral_salts": "oral_rehydration",
+  "ors_bangaon": "oral_rehydration",
+  "panama_mosquito": "panama_canal",
+  "papyrus_recipes": "ebers_papyrus",
+  "paralympic_games": "stoke_games",
+  "personal_gene_fix": "one_patient_gene_fix",
+  "plague_beak_mask": "plague_doctor",
+  "pocket_inhaler": "inhaler",
+  "polio_endgame": "polio_eradication",
+  "pure_quinine": "quinine",
+  "qinghao_cure": "artemisinin",
+  "radithor": "radium_water",
+  "recovery_house": "opioid_treatment",
+  "red_sulfa": "prontosil",
+  "regrown_tooth": "new_teeth_drug",
+  "rehab_spinal": "spinal_unit",
+  "rehydration_salts": "oral_rehydration",
+  "remote_robot_orbit": "space_surgery_robot",
+  "rinderpest_end": "rinderpest_eradicated",
+  "rosy_periwinkle": "periwinkle",
+  "salt_sugar_water": "oral_rehydration",
+  "screw_tourniquet": "tourniquet",
+  "secret_forceps": "birthing_forceps",
+  "sewers": "london_sewers",
+  "shoe_fluoroscope": "shoe_xray",
+  "silphium_loss": "silphium",
+  "sleepy_wine": "hua_tuo_mafeisan",
+  "snakeroot_pill": "reserpine",
+  "spare_lens": "artificial_lens",
+  "stone_breaker": "shockwave_lithotripter",
+  "strong_painkiller": "opioid_crisis",
+  "sulfa_elixir_disaster": "sulfa_elixir",
+  "surgery_sleep_herbs": "hanaoka_anaesthesia",
+  "tablet_die": "pill_press",
+  "theriac_show": "theriac",
+  "tobacco_bellows": "smoke_enema",
+  "trachoma_retreat": "trachoma",
+  "trepanning_flint": "trepanation",
+  "tsusensan": "hanaoka_anaesthesia",
+  "twice_a_year_shot": "hiv_prevention_shot",
+  "ultrasound": "pregnancy_ultrasound",
+  "vaccine_revolt_rio": "vaccine_revolt",
+  "weekly_metabolic_pen": "glp1",
+  "wheelchair_games": "stoke_games",
+  "wild_yam": "mexican_yam_steroids",
+  "wrong_cough_cure": "heroin_cough",
+  "wu_lien_teh_mask": "cotton_plague_mask",
+  "zander_machines": "exercise_machines"
+ },
+ "entries": [
+  {
+   "id": "four_humours",
+   "name_en": "The Four Humours",
+   "kind": "mistake",
+   "from": -400,
+   "to": 1858,
+   "region": "Hellas, Midtøsten og Europa",
+   "what_no": "Læren om fire kroppsvæsker styrte behandling i Europa og Midtøsten i over to tusen år.",
+   "game_no": "Et hjul med fire farger gir sikker, men lav inntekt. Å rive det ned åpner celleforskning.",
+   "leads_to": [
+    "bloodletting",
+    "cell_pathology"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Humorism (startåret er ikke bekreftet der)",
+   "fiction": false
+  },
+  {
+   "id": "hippocratic_oath",
+   "name_en": "The First Promise",
+   "kind": "practice",
+   "from": -400,
+   "to": null,
+   "region": "Hellas",
+   "what_no": "En gammel ed for leger satte ord på plikter overfor pasienten; dateringen er usikker.",
+   "game_no": "Velg tre løfter tidlig. De gir tillit nå og låser noen snarveier senere.",
+   "leads_to": [
+    "consent_desk"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Hippocratic_Oath (startåret er ikke bekreftet der)",
+   "fiction": false
+  },
+  {
+   "id": "army_infirmary",
+   "name_en": "Legion Infirmary",
+   "kind": "place",
+   "from": -100,
+   "to": 400,
+   "region": "Romerriket",
+   "what_no": "Romerske leirer hadde egne sykestuer for soldater, kalt valetudinaria.",
+   "game_no": "Første bygg med faste rom langs en gang. Sengene fylles i bølger etter slag.",
+   "leads_to": [
+    "basil_city"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Medicine_in_ancient_Rome",
+   "fiction": false
+  },
+  {
+   "id": "basil_city",
+   "name_en": "City of Mercy",
+   "kind": "place",
+   "from": 369,
+   "to": null,
+   "region": "Kappadokia (Tyrkia)",
+   "what_no": "Basilios bygde et stort anlegg med hjelp til fattige, syke og reisende utenfor Caesarea.",
+   "game_no": "Tidlig megabygg: mat, seng og stell under samme tak.",
+   "leads_to": [
+    "pantokrator_hospital"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Basil_of_Caesarea (startåret er ikke bekreftet der)",
+   "fiction": false
+  },
+  {
+   "id": "pantokrator_hospital",
+   "name_en": "The Fifty Bed House",
+   "kind": "place",
+   "from": 1136,
+   "to": null,
+   "region": "Bysants (Konstantinopel)",
+   "what_no": "Et kloster i Konstantinopel fikk i 1136 et sykehus med 50 senger fordelt på egne avdelinger.",
+   "game_no": "Egne rom for hver type plage. Bytt et rom og hele køen endrer seg.",
+   "leads_to": [
+    "bimaristan"
+   ],
+   "source": "https://hekint.org/2017/02/22/byzantium-origin-of-the-modern-hospital/ (søkesammendrag)",
+   "fiction": false
+  },
+  {
+   "id": "angkor_hospitals",
+   "name_en": "Hundred Houses of Healing",
+   "kind": "place",
+   "from": 1186,
+   "to": 1218,
+   "region": "Kambodsja (Angkor)",
+   "what_no": "Kong Jayavarman VII bygde 102 sykehus i Khmerriket.",
+   "game_no": "Velg nettverk i stedet for ett stort hus: mange små bygg dekker mer av kartet.",
+   "leads_to": [
+    "primary_care_network"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Jayavarman_VII",
+   "fiction": false
+  },
+  {
+   "id": "maimonides_advice",
+   "name_en": "Court Doctor's Letters",
+   "kind": "profession",
+   "from": 1190,
+   "to": 1204,
+   "region": "Egypt",
+   "what_no": "Legen Maimonides skrev om astma, gifter og sunne vaner mens han arbeidet i Egypt.",
+   "game_no": "Brev som sendes ut fra klinikken og gir litt helse langt borte.",
+   "leads_to": [
+    "dose_math"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Maimonides",
+   "fiction": false
+  },
+  {
+   "id": "timbuktu_manuscripts",
+   "name_en": "Desert Library",
+   "kind": "discovery",
+   "from": 1300,
+   "to": null,
+   "region": "Mali (Timbuktu)",
+   "what_no": "Byen har store samlinger av håndskrifter, også om medisin.",
+   "game_no": "Karavaner bringer bøker. Skjul dem i kister når det blir uro, så overlever kunnskapen.",
+   "leads_to": [
+    "bayt_al_hikma"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Timbuktu_Manuscripts (startåret er ikke bekreftet der)",
+   "fiction": false
+  },
+  {
+   "id": "southern_herbs",
+   "name_en": "Southern Herbs",
+   "kind": "medicine",
+   "from": 1330,
+   "to": 1389,
+   "region": "Vietnam",
+   "what_no": "Munken Tuệ Tĩnh (1330–ca. 1389) samlet lokale planter og arbeidet for urtehager i Vietnam.",
+   "game_no": "Bruk lokale planter billig, eller importer dyrt med høyere status.",
+   "leads_to": [
+    "bencao_gangmu"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Tuệ_Tĩnh",
+   "fiction": false
+  },
+  {
+   "id": "scabies",
+   "name_en": "The Itch Mite",
+   "kind": "discovery",
+   "from": 1687,
+   "to": null,
+   "region": "Italia og verden",
+   "what_no": "Bonomo og Cestoni koblet i 1687 skabb til en midd.",
+   "game_no": "Første bevis for at noe lite kan gi sykdom. Ingen tror deg ennå.",
+   "leads_to": [
+    "animalcules"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Scabies",
+   "fiction": false
+  },
+  {
+   "id": "midwives_sweden",
+   "name_en": "Midwives Who Counted",
+   "kind": "profession",
+   "from": 1711,
+   "to": null,
+   "region": "Sverige",
+   "what_no": "Sverige krevde fra 1711 to års opplæring og eksamen for jordmødre; forskere er uenige om hvor mye det senket mødredødeligheten.",
+   "game_no": "Billig opplæring slår dyrt sykehus i mange tiår.",
+   "leads_to": [
+    "rural_midwife_registry"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1448444 (søkesammendrag)",
+   "fiction": false
+  },
+  {
+   "id": "dental_braces",
+   "name_en": "Straight Smile",
+   "kind": "tool",
+   "from": 1728,
+   "to": null,
+   "region": "Frankrike og USA",
+   "what_no": "Fauchard beskrev et tidlig bånd for å rette tenner i 1728.",
+   "game_no": "Små stramminger over lang tid: en oppgradering som nesten spiller seg selv.",
+   "leads_to": [
+    "tooth_implant"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Dental_braces",
+   "fiction": false
+  },
+  {
+   "id": "appendix_out",
+   "name_en": "The Little Worm",
+   "kind": "cure",
+   "from": 1735,
+   "to": 1880,
+   "region": "London",
+   "what_no": "Claudius Amyand fjernet en blindtarm i 1735.",
+   "game_no": "Akuttpasient med teller. Liten operasjon, stor lettelse.",
+   "leads_to": [
+    "keyhole_surgery"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Appendectomy",
+   "fiction": false
+  },
+  {
+   "id": "lazy_scholar",
+   "name_en": "The Encyclopedist Who Hid Away",
+   "kind": "discovery",
+   "from": 1770,
+   "to": 1791,
+   "region": "Vietnam",
+   "what_no": "Legen Lê Hữu Trác samlet vietnamesisk medisin i et stort verk.",
+   "game_no": "Lang forskning i et stille hus. Avbryt for penger nå, eller vent på et stort bibliotek.",
+   "leads_to": [
+    "national_drug_book"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Lê_Hữu_Trác (startåret er ikke bekreftet der)",
+   "fiction": false
+  },
+  {
+   "id": "laughing_gas",
+   "name_en": "Laughing Gas Party",
+   "kind": "mistake",
+   "from": 1799,
+   "to": 1844,
+   "region": "Storbritannia og USA",
+   "what_no": "Lystgass var festmoro i flere tiår før noen brukte den mot smerte.",
+   "game_no": "Selg fest nå, eller spør om den kan lindre smerte og lås opp narkose tidligere.",
+   "leads_to": [
+    "wells_failed_demo",
+    "sleep_gas"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Nitrous_oxide",
+   "fiction": false
+  },
+  {
+   "id": "rheumatoid_arthritis",
+   "name_en": "Stiff Morning",
+   "kind": "disease",
+   "from": 1800,
+   "to": null,
+   "region": "Frankrike og verden",
+   "what_no": "Leddgikt ble tidlig beskrevet av Landré-Beauvais i 1800.",
+   "game_no": "Ansatte og pasienter starter sakte om morgenen. Varme og rette hjelpemidler gir fart.",
+   "leads_to": [
+    "joint_relief"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Rheumatoid_arthritis",
+   "fiction": false
+  },
+  {
+   "id": "childrens_hospital",
+   "name_en": "Hospital for Small People",
+   "kind": "place",
+   "from": 1801,
+   "to": null,
+   "region": "Paris",
+   "what_no": "Et eget sykehus for syke barn åpnet i Paris rundt 1801.",
+   "game_no": "Lavere disker, lek i ventesalen og foreldre som får bli om natten.",
+   "leads_to": [
+    "baby_incubator"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Necker–Enfants_Malades_Hospital",
+   "fiction": false
+  },
+  {
+   "id": "haemophilia",
+   "name_en": "The Royal Bleeding",
+   "kind": "disease",
+   "from": 1803,
+   "to": null,
+   "region": "Europa og verden",
+   "what_no": "Hemofili hindrer blodet i å levre seg og fantes i flere europeiske kongehus.",
+   "game_no": "Slektstre-gåte: finn mønsteret og del ut riktig medisin.",
+   "leads_to": [
+    "contaminated_factor"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Haemophilia",
+   "fiction": false
+  },
+  {
+   "id": "thai_massage_school",
+   "name_en": "Temple Massage School",
+   "kind": "place",
+   "from": 1832,
+   "to": null,
+   "region": "Thailand (Bangkok)",
+   "what_no": "Tempelet Wat Pho fikk medisinske tavler, og stedet er fortsatt kjent for opplæring i massasje.",
+   "game_no": "Steintavler på veggen er oppgraderinger alle kan lese gratis.",
+   "leads_to": [
+    "physiotherapist"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Wat_Pho",
+   "fiction": false
+  },
+  {
+   "id": "amalgam_war",
+   "name_en": "The Filling War",
+   "kind": "mistake",
+   "from": 1833,
+   "to": 1856,
+   "region": "USA",
+   "what_no": "En strid om amalgamfyllinger splittet amerikanske tannleger på 1800-tallet.",
+   "game_no": "To leire i ventesalen. Velg stoff, test begge eller mist halve staben.",
+   "leads_to": [
+    "air_turbine_drill"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Dental_amalgam_controversy (startåret er ikke bekreftet der)",
+   "fiction": false
+  },
+  {
+   "id": "hypnosis",
+   "name_en": "The Swinging Watch",
+   "kind": "practice",
+   "from": 1841,
+   "to": null,
+   "region": "Storbritannia",
+   "what_no": "James Braid gjorde hypnose til et eget begrep på 1840-tallet, adskilt fra mesmerisme.",
+   "game_no": "Behold det som virker fra en feil teori: ro, forventning og samtale.",
+   "leads_to": [
+    "talking_cure"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Hypnosis",
+   "fiction": false
+  },
+  {
+   "id": "chloroform_queen",
+   "name_en": "The Queen's Sleep",
+   "kind": "medicine",
+   "from": 1847,
+   "to": 1853,
+   "region": "Edinburgh og London",
+   "what_no": "James Young Simpson brukte kloroform fra 1847, og dronning Victoria fikk det ved en fødsel i 1853.",
+   "game_no": "En kjendis gjør tilbudet populært, men tryggheten henger etter.",
+   "leads_to": [
+    "sleep_gas"
+   ],
+   "source": "https://en.wikipedia.org/wiki/James_Young_Simpson",
+   "fiction": false
+  },
+  {
+   "id": "first_woman_md",
+   "name_en": "The Letter They Took as a Joke",
+   "kind": "profession",
+   "from": 1849,
+   "to": null,
+   "region": "USA",
+   "what_no": "Elizabeth Blackwell ble i 1849 den første kvinnen med medisinsk grad i USA.",
+   "game_no": "Åpne skolen for alle: litt uro nå, dobbelt så mange kandidater senere.",
+   "leads_to": [
+    "ogino_ginko",
+    "kadambini_ganguly"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Elizabeth_Blackwell",
+   "fiction": false
+  },
+  {
+   "id": "plaster_cast",
+   "name_en": "Plaster Cast",
+   "kind": "tool",
+   "from": 1851,
+   "to": null,
+   "region": "Nederland",
+   "what_no": "Antonius Mathijsen brukte gipsbandasje mot brudd fra 1851.",
+   "game_no": "Gips tar tid i bakgrunnen: perfekt idle-pasient som kommer tilbake frisk.",
+   "leads_to": [
+    "marrow_nail"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Orthopedic_cast",
+   "fiction": false
+  },
+  {
+   "id": "schistosomiasis",
+   "name_en": "Snails in the Lake",
+   "kind": "disease",
+   "from": 1851,
+   "to": null,
+   "region": "Afrika, Asia og Sør-Amerika",
+   "what_no": "Parasitten bak bilharziose ble funnet av Theodor Bilharz i 1851; ferskvannssnegler er mellomvert.",
+   "game_no": "Vanning gir mat, men også snegler. Velg reker, medisin eller brygge.",
+   "leads_to": [
+    "clean_water_choice"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Schistosomiasis",
+   "fiction": false
+  },
+  {
+   "id": "nightingale_lamp",
+   "name_en": "The Lamp and the Chart",
+   "kind": "profession",
+   "from": 1854,
+   "to": 1860,
+   "region": "Skutari og London",
+   "what_no": "Florence Nightingale brukte hygiene og tall for å bedre sykehus og startet sykepleierskole i 1860.",
+   "game_no": "Vakter med lampe får nattinntekt. Diagrammet viser hvilket rom som er farligst.",
+   "leads_to": [
+    "nursing_school_wave",
+    "ward_statistics"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Florence_Nightingale",
+   "fiction": false
+  },
+  {
+   "id": "seacole_hotel",
+   "name_en": "The British Hotel",
+   "kind": "profession",
+   "from": 1855,
+   "to": 1856,
+   "region": "Jamaica og Krim",
+   "what_no": "Mary Seacole fra Jamaica åpnet et sted for mat, hvile og stell nær fronten.",
+   "game_no": "Bygg kafé og stell sammen: maten betaler for hjelpen.",
+   "leads_to": [
+    "nightingale_lamp"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Mary_Seacole",
+   "fiction": false
+  },
+  {
+   "id": "condom",
+   "name_en": "Thin Protection",
+   "kind": "tool",
+   "from": 1855,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Gummikondomer kom på 1850-tallet og beskytter mot både graviditet og smitte.",
+   "game_no": "Diskret automat i korridoren. Tekst holdes saklig.",
+   "leads_to": [
+    "hiv_prevention_shot"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Condom",
+   "fiction": false
+  },
+  {
+   "id": "ward_statistics",
+   "name_en": "Rose Chart",
+   "kind": "tool",
+   "from": 1858,
+   "to": null,
+   "region": "Storbritannia",
+   "what_no": "Fargede diagrammer viste at flere soldater døde av sykdom enn av sår.",
+   "game_no": "Lås opp en graf som viser flaskehalsen i køen.",
+   "leads_to": [
+    "louis_counts"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Florence_Nightingale",
+   "fiction": false
+  },
+  {
+   "id": "cell_pathology",
+   "name_en": "Every Cell from a Cell",
+   "kind": "discovery",
+   "from": 1858,
+   "to": null,
+   "region": "Berlin",
+   "what_no": "Rudolf Virchow knyttet sykdom til kroppens celler.",
+   "game_no": "Zoom fra kropp til celle. Nytt lag i laboratoriet åpner kreft og blodprøver.",
+   "leads_to": [
+    "dna_shape"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Rudolf_Virchow",
+   "fiction": false
+  },
+  {
+   "id": "district_nurse",
+   "name_en": "Nurse on a Bicycle",
+   "kind": "profession",
+   "from": 1859,
+   "to": null,
+   "region": "Liverpool, senere mange land",
+   "what_no": "Hjemmesykepleie ble organisert i Liverpool fra 1859 og ga stell hjemme.",
+   "game_no": "Ansatte forlater bygget og kommer hjem med mynter og historier.",
+   "leads_to": [
+    "home_ward"
+   ],
+   "source": "https://en.wikipedia.org/wiki/District_nurse",
+   "fiction": false
+  },
+  {
+   "id": "nursing_school_wave",
+   "name_en": "School of Nurses",
+   "kind": "place",
+   "from": 1860,
+   "to": null,
+   "region": "London, senere hele verden",
+   "what_no": "Sykepleierskolen ved St Thomas' i London ble et forbilde for nye skoler.",
+   "game_no": "Tren først, bemann senere: et langsomt bygg som gjør alle andre raskere.",
+   "leads_to": [
+    "district_nurse",
+    "specialist_nurse"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Florence_Nightingale_Faculty_of_Nursing,_Midwifery_&_Palliative_Care",
+   "fiction": false
+  },
+  {
+   "id": "cerebral_palsy",
+   "name_en": "One Step at a Time",
+   "kind": "disease",
+   "from": 1861,
+   "to": null,
+   "region": "Storbritannia og verden",
+   "what_no": "William John Little beskrev det vi kaller cerebral parese på 1800-tallet.",
+   "game_no": "Fremgang måles i egne mål, ikke i «kurert».",
+   "leads_to": [
+    "physiotherapist"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Cerebral_palsy (startåret er ikke bekreftet der)",
+   "fiction": false
+  },
+  {
+   "id": "battlefield_convention",
+   "name_en": "Rules for the Wounded",
+   "kind": "event",
+   "from": 1863,
+   "to": 1864,
+   "region": "Genève",
+   "what_no": "Etter slaget ved Solferino kom en hjelpeorganisasjon i 1863 og en avtale om vern av sårede i 1864.",
+   "game_no": "Hjelp begge sider og få passere alle porter. Bruk et oppdiktet merke, aldri det ekte.",
+   "leads_to": [
+    "borderless_doctors"
+   ],
+   "source": "https://en.wikipedia.org/wiki/First_Geneva_Convention",
+   "fiction": false
+  },
+  {
+   "id": "inheritance_peas",
+   "name_en": "The Pea Garden",
+   "kind": "discovery",
+   "from": 1866,
+   "to": 1900,
+   "region": "Brno",
+   "what_no": "Gregor Mendels erteforsøk viste mønstre i arv og ble gjenoppdaget i 1900.",
+   "game_no": "Hageminispill som ser unyttig ut og blir verdifullt mye senere.",
+   "leads_to": [
+    "dna_shape",
+    "sickle_cell"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Gregor_Mendel",
+   "fiction": false
+  },
+  {
+   "id": "multiple_sclerosis",
+   "name_en": "The Broken Insulation",
+   "kind": "disease",
+   "from": 1868,
+   "to": null,
+   "region": "Frankrike",
+   "what_no": "Jean-Martin Charcot beskrev multippel sklerose som egen sykdom i 1868.",
+   "game_no": "Kabler mister isolasjon: strøm i bygget flakker til du dekker dem.",
+   "leads_to": [
+    "mri_scanner"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Multiple_sclerosis",
+   "fiction": false
+  },
+  {
+   "id": "eating_disorders",
+   "name_en": "The Hard Mirror",
+   "kind": "disease",
+   "from": 1873,
+   "to": null,
+   "region": "Storbritannia og Frankrike",
+   "what_no": "Anoreksi fikk navn og ble beskrevet av leger i 1873.",
+   "game_no": "Kun historiekort med håp og hjelp. Aldri tall, vekt eller mat som spillmekanikk.",
+   "leads_to": [
+    "crisis_line"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Anorexia_nervosa",
+   "fiction": false
+  },
+  {
+   "id": "anthrax_field",
+   "name_en": "The Cursed Pasture",
+   "kind": "disease",
+   "from": 1876,
+   "to": 1881,
+   "region": "Tyskland og Frankrike",
+   "what_no": "Robert Koch viste miltbrannbakterien i 1876, og Pasteur viste en dyrevaksine i 1881.",
+   "game_no": "Offentlig duell med to saueflokker. Publikum betaler inngang.",
+   "leads_to": [
+    "rabies_vaccine",
+    "vet_school"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Anthrax",
+   "fiction": false
+  },
+  {
+   "id": "elephantiasis",
+   "name_en": "Heavy Legs",
+   "kind": "disease",
+   "from": 1877,
+   "to": null,
+   "region": "Tropiske strøk",
+   "what_no": "Patrick Manson viste i 1877 at mygg kunne føre med seg parasitten bak lymfatisk filariasis.",
+   "game_no": "Første ledetråd om mygg. Forskere som følger den, får malariasvaret tidligere.",
+   "leads_to": [
+    "mosquito_malaria",
+    "river_blindness_drug"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Lymphatic_filariasis",
+   "fiction": false
+  },
+  {
+   "id": "paracetamol",
+   "name_en": "The Forgotten Painkiller",
+   "kind": "medicine",
+   "from": 1878,
+   "to": 1955,
+   "region": "USA, Tyskland og verden",
+   "what_no": "Paracetamol ble laget på 1870-tallet, men ble oversett til midten av 1900-tallet.",
+   "game_no": "Et kort du kastet tidlig, dukker opp igjen som bestselger.",
+   "leads_to": [
+    "painkiller_tablets"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Paracetamol",
+   "fiction": false
+  },
+  {
+   "id": "fiji_medical_school",
+   "name_en": "Island Practitioners",
+   "kind": "place",
+   "from": 1885,
+   "to": null,
+   "region": "Fiji (Suva)",
+   "what_no": "En skole i Suva begynte å utdanne lokale helsearbeidere og vaksinatører på 1880-tallet.",
+   "game_no": "Tren øyboere som blir på øya, eller lei inn dyre leger som reiser igjen.",
+   "leads_to": [
+    "community_health_aides"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Fiji_School_of_Medicine",
+   "fiction": false
+  },
+  {
+   "id": "hernia_repair",
+   "name_en": "The Strong Seam",
+   "kind": "cure",
+   "from": 1887,
+   "to": null,
+   "region": "Italia",
+   "what_no": "Edoardo Bassini beskrev en varig metode for lyskebrokk på 1880-tallet.",
+   "game_no": "En vanlig, kjedelig operasjon som holder hele sykehuset i gang.",
+   "leads_to": [
+    "keyhole_surgery"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Inguinal_hernia_surgery (startåret er ikke bekreftet der)",
+   "fiction": false
+  },
+  {
+   "id": "pneumatic_tubes",
+   "name_en": "Tube Post",
+   "kind": "machine",
+   "from": 1893,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Rørpost brukes på sykehus til å sende prøver og medisin.",
+   "game_no": "Kapsler suser gjennom hele bygget. Hver kobling kutter gåtid.",
+   "leads_to": [
+    "hospital_robots"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Pneumatic_tube",
+   "fiction": false
+  },
+  {
+   "id": "physiotherapist",
+   "name_en": "The Movement Room",
+   "kind": "profession",
+   "from": 1894,
+   "to": null,
+   "region": "Storbritannia og verden",
+   "what_no": "Fire britiske sykepleiere dannet i 1894 en forening for massasje og trening.",
+   "game_no": "Pasienter går ut raskere hvis de øver underveis.",
+   "leads_to": [
+    "occupational_therapy"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Physical_therapy",
+   "fiction": false
+  },
+  {
+   "id": "antibody_antivenom",
+   "name_en": "Snakebite Serum",
+   "kind": "cure",
+   "from": 1895,
+   "to": null,
+   "region": "Frankrike, Vietnam og Brasil",
+   "what_no": "Albert Calmette utviklet en tidlig motgift mot kobragift rundt 1895.",
+   "game_no": "Hold riktig serum på lager for riktig region. Feil lager hjelper ikke.",
+   "leads_to": [
+    "broad_antivenom"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Antivenom",
+   "fiction": false
+  },
+  {
+   "id": "hospital_social_worker",
+   "name_en": "What Waits at Home",
+   "kind": "profession",
+   "from": 1895,
+   "to": null,
+   "region": "London og Boston",
+   "what_no": "Sosialarbeidere på sykehus startet i London i 1895 og i Boston tidlig på 1900-tallet.",
+   "game_no": "Pasient sendes ikke hjem til samme problem. Færre kommer tilbake.",
+   "leads_to": [
+    "social_prescribing"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Medical_social_work",
+   "fiction": false
+  },
+  {
+   "id": "tropical_school",
+   "name_en": "School of Far Fevers",
+   "kind": "place",
+   "from": 1899,
+   "to": null,
+   "region": "Liverpool og London",
+   "what_no": "Egne skoler for tropemedisin åpnet i Liverpool og London i 1899, med bånd til kolonistyret.",
+   "game_no": "Kunnskap hentet ute må deles ute. Velg hvor laboratoriet bygges.",
+   "leads_to": [
+    "mosquito_malaria"
+   ],
+   "source": "https://en.wikipedia.org/wiki/London_School_of_Hygiene_&_Tropical_Medicine",
+   "fiction": false
+  },
+  {
+   "id": "hormone_word",
+   "name_en": "Chemical Messengers",
+   "kind": "discovery",
+   "from": 1902,
+   "to": 1905,
+   "region": "London",
+   "what_no": "Bayliss og Starling fant sekretin i 1902, og ordet hormon kom i 1905.",
+   "game_no": "Usynlige bud mellom bygg: koble to rom, så øker begge.",
+   "leads_to": [
+    "insulin"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Hormone",
+   "fiction": false
+  },
+  {
+   "id": "adhd",
+   "name_en": "Busy Mind",
+   "kind": "disease",
+   "from": 1902,
+   "to": null,
+   "region": "Storbritannia og verden",
+   "what_no": "George Still beskrev urolige barn i 1902; forståelsen har endret seg mye siden.",
+   "game_no": "Ansatt som bytter oppgave ofte, men løser flere små ting samtidig.",
+   "leads_to": [
+    "autism"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Attention_deficit_hyperactivity_disorder",
+   "fiction": false
+  },
+  {
+   "id": "rural_midwife_registry",
+   "name_en": "Trained by Law",
+   "kind": "profession",
+   "from": 1902,
+   "to": null,
+   "region": "England",
+   "what_no": "En lov fra 1902 krevde opplæring og registrering av jordmødre i England.",
+   "game_no": "Gi lisens til de kloke konene eller steng dem ute. Det første tar lengre tid.",
+   "leads_to": [
+    "horseback_midwives"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Midwives_Act_1902",
+   "fiction": false
+  },
+  {
+   "id": "allergy_named",
+   "name_en": "When Defence Goes Wrong",
+   "kind": "discovery",
+   "from": 1906,
+   "to": null,
+   "region": "Østerrike",
+   "what_no": "Clemens von Pirquet tok ordet allergi i bruk i 1906.",
+   "game_no": "Et skjold som skyter på pollen. Still det ned uten å slå det av.",
+   "leads_to": [
+    "allergy_pen"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Allergy",
+   "fiction": false
+  },
+  {
+   "id": "baby_clinic_norway",
+   "name_en": "Child Health Station",
+   "kind": "place",
+   "from": 1906,
+   "to": null,
+   "region": "Norge",
+   "what_no": "Et tidlig tilbud for spedbarn kom i Oslo i 1906, og helsestasjoner gir i dag gratis kontroll og råd til barn og familier.",
+   "game_no": "Friske barn i kø er god nyhet: målet er at de aldri blir pasienter.",
+   "leads_to": [
+    "plunket",
+    "school_nurse"
+   ],
+   "source": "https://no.wikipedia.org/wiki/Helsestasjon",
+   "fiction": false
+  },
+  {
+   "id": "hospital_bed",
+   "name_en": "The Bed That Bends",
+   "kind": "machine",
+   "from": 1909,
+   "to": null,
+   "region": "USA og Storbritannia",
+   "what_no": "En tredelt, regulerbar sykehusseng ble laget i USA i 1909, etter flere enklere senger på 1800-tallet.",
+   "game_no": "Oppgrader sengen, ikke rommet: hvile går raskere og pleierne får bedre rygg.",
+   "leads_to": [
+    "smart_home_care"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Hospital_bed",
+   "fiction": false
+  },
+  {
+   "id": "slit_lamp",
+   "name_en": "Slit Lamp",
+   "kind": "machine",
+   "from": 1911,
+   "to": null,
+   "region": "Sverige",
+   "what_no": "Allvar Gullstrand presenterte et tidlig spaltelampeapparat i 1911.",
+   "game_no": "Se inni øyet med en stripe lys. Finner feil før pasienten merker dem.",
+   "leads_to": [
+    "laser_eye"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Slit_lamp",
+   "fiction": false
+  },
+  {
+   "id": "mammography",
+   "name_en": "Early Shadow",
+   "kind": "machine",
+   "from": 1913,
+   "to": null,
+   "region": "Tyskland og USA",
+   "what_no": "Albert Salomon undersøkte brystvev med røntgen i 1913; egne apparater kom på 1960-tallet.",
+   "game_no": "Tidlige funn gir enklere behandling, men også falske alarmer.",
+   "leads_to": [
+    "ai_mammogram_helper"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Mammography",
+   "fiction": false
+  },
+  {
+   "id": "heparin",
+   "name_en": "Blood Flows Again",
+   "kind": "discovery",
+   "from": 1916,
+   "to": 1935,
+   "region": "Canada, USA og Sverige",
+   "what_no": "Heparin ble funnet i 1916 og kom i forsøk på mennesker rundt 1935.",
+   "game_no": "Uten dette stopper alle store maskiner som håndterer blod.",
+   "leads_to": [
+    "drum_dialyser",
+    "heart_lung_machine"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Heparin",
+   "fiction": false
+  },
+  {
+   "id": "dietitian",
+   "name_en": "The Diet Kitchen",
+   "kind": "profession",
+   "from": 1917,
+   "to": null,
+   "region": "USA",
+   "what_no": "Ernæringsfysiologer fikk egen forening i USA i 1917 og arbeidet på sykehus.",
+   "game_no": "Riktig mat til riktig pasient kutter tid i seng.",
+   "leads_to": [
+    "liver_diet"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Dietitian (startåret er ikke bekreftet der)",
+   "fiction": false
+  },
+  {
+   "id": "primary_care_network",
+   "name_en": "Neighbourhood Clinic Web",
+   "kind": "practice",
+   "from": 1920,
+   "to": null,
+   "region": "Storbritannia og verden",
+   "what_no": "En britisk rapport fra 1920 beskrev helsesentre som første stopp for alle.",
+   "game_no": "Sorter køen før den når sykehuset. Færre kommer inn, men flere blir friske.",
+   "leads_to": [
+    "alma_ata"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Primary_care (startåret er ikke bekreftet der)",
+   "fiction": false
+  },
+  {
+   "id": "spoiled_clover",
+   "name_en": "The Sweet Clover Mystery",
+   "kind": "medicine",
+   "from": 1920,
+   "to": 1954,
+   "region": "Nord-Amerika",
+   "what_no": "Kuer blødde etter mugne kløverrester; sporet ledet til warfarin, først rottegift, så medisin.",
+   "game_no": "Detektivsak på en gård som ender på apoteket.",
+   "leads_to": [
+    "vet_school"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Warfarin",
+   "fiction": false
+  },
+  {
+   "id": "adhesive_bandage",
+   "name_en": "Kitchen Bandage",
+   "kind": "tool",
+   "from": 1920,
+   "to": null,
+   "region": "USA",
+   "what_no": "En ansatt i et bandasjefirma laget små ferdige plaster til hjemmet i 1920.",
+   "game_no": "Selvhjelp i esken: små skader går hjem før de når køen.",
+   "leads_to": [
+    "first_aid"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Band-Aid",
+   "fiction": false
+  },
+  {
+   "id": "keto_diet",
+   "name_en": "The Fat Kitchen",
+   "kind": "cure",
+   "from": 1921,
+   "to": null,
+   "region": "USA",
+   "what_no": "Et strengt kosthold med mye fett ble tatt i bruk mot epilepsi hos barn i 1921.",
+   "game_no": "Kjøkkenet blir behandling. Glemt da pillene kom, hentet fram igjen senere.",
+   "leads_to": [
+    "phenobarbital",
+    "dietitian"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Ketogenic_diet",
+   "fiction": false
+  },
+  {
+   "id": "tetanus_shield",
+   "name_en": "The Rusty Nail",
+   "kind": "vaccine",
+   "from": 1924,
+   "to": null,
+   "region": "Frankrike og verden",
+   "what_no": "En vaksine mot stivkrampe ble utviklet på 1920-tallet og brukt bredt i andre verdenskrig.",
+   "game_no": "Hver smed og bonde får vern. Skader blir småting igjen.",
+   "leads_to": [
+    "combo_vaccines"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Tetanus_vaccine",
+   "fiction": false
+  },
+  {
+   "id": "menstrual_products",
+   "name_en": "From Rag to Cup",
+   "kind": "tool",
+   "from": 1931,
+   "to": null,
+   "region": "USA og verden",
+   "what_no": "Moderne tampong med innfører ble patentert på 1930-tallet, og menskopper ble laget i samme tiår.",
+   "game_no": "Skolefravær synker når produktet finnes på alle toaletter.",
+   "leads_to": [
+    "low_cost_pads"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Tampon (startåret er ikke bekreftet der)",
+   "fiction": false
+  },
+  {
+   "id": "hunger_disease",
+   "name_en": "Not Enough Food",
+   "kind": "disease",
+   "from": 1933,
+   "to": null,
+   "region": "Ghana og verden",
+   "what_no": "Cicely Williams beskrev kwashiorkor på 1930-tallet hos underernærte barn i dagens Ghana.",
+   "game_no": "Medisin virker dårlig når spiskammeret er tomt. Mat er et helsebygg.",
+   "leads_to": [
+    "famine_kit"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Kwashiorkor",
+   "fiction": false
+  },
+  {
+   "id": "balloon_catheter",
+   "name_en": "Balloon Catheter",
+   "kind": "tool",
+   "from": 1935,
+   "to": null,
+   "region": "USA",
+   "what_no": "Frederic Foley utviklet et kateter holdt på plass av en liten ballong på 1930-tallet.",
+   "game_no": "Lite rør frigjør pleiere, men må skiftes i tide.",
+   "leads_to": [
+    "sterile_disposables"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Foley_catheter (startåret er ikke bekreftet der)",
+   "fiction": false
+  },
+  {
+   "id": "sunscreen",
+   "name_en": "Sun Cream",
+   "kind": "tool",
+   "from": 1936,
+   "to": null,
+   "region": "Frankrike, Sveits og Australia",
+   "what_no": "Solkrem ble solgt fra 1930-tallet, og beskyttelsesfaktor kom senere.",
+   "game_no": "Stand på stranda gir litt inntekt nå og færre hudpasienter senere.",
+   "leads_to": [
+    "skin_cancer"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Sunscreen",
+   "fiction": false
+  },
+  {
+   "id": "hyperbaric_chamber",
+   "name_en": "Pressure Room",
+   "kind": "machine",
+   "from": 1937,
+   "to": null,
+   "region": "USA og verden",
+   "what_no": "Høyt trykk og oksygen ble tatt i bruk mot dykkersyke og senere for enkelte sår.",
+   "game_no": "Tett dør, rolig sus. Dykkere, gruvefolk og romfarere bruker samme rom.",
+   "leads_to": [
+    "climate_bay"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Hyperbaric_medicine",
+   "fiction": false
+  },
+  {
+   "id": "toothbrush_nylon",
+   "name_en": "Nylon Bristles",
+   "kind": "tool",
+   "from": 1938,
+   "to": null,
+   "region": "USA",
+   "what_no": "Tannbørster med nylonbust kom på markedet i 1938.",
+   "game_no": "Billig børste til alle hjem: tannkøen synker sakte og varig.",
+   "leads_to": [
+    "fluoride_water"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Toothbrush",
+   "fiction": false
+  },
+  {
+   "id": "antihistamine",
+   "name_en": "Hay Fever Pill",
+   "kind": "medicine",
+   "from": 1942,
+   "to": null,
+   "region": "Frankrike",
+   "what_no": "Det første antihistaminet for mennesker kom i bruk i 1942, men gjorde mange trøtte.",
+   "game_no": "Pollenkøen forsvinner, men ansatte jobber litt saktere.",
+   "leads_to": [
+    "chlorpromazine"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Antihistamine",
+   "fiction": false
+  },
+  {
+   "id": "menopause_care",
+   "name_en": "The Change",
+   "kind": "practice",
+   "from": 1942,
+   "to": 2002,
+   "region": "USA og verden",
+   "what_no": "Hormonbehandling ble mye brukt fra 1942, til en stor studie i 2002 førte til ny vurdering.",
+   "game_no": "Studie snur rådet over natten. De som har notert, retter raskere.",
+   "leads_to": [
+    "evidence_library"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Hormone_replacement_therapy",
+   "fiction": false
+  },
+  {
+   "id": "atomic_survivors",
+   "name_en": "The Survivors' Clinic",
+   "kind": "event",
+   "from": 1945,
+   "to": null,
+   "region": "Japan",
+   "what_no": "Overlevende fra atombombene fikk varige helseskader og har vært fulgt i lange studier.",
+   "game_no": "Stille historiekort, aldri en handling. Åpner strålevern.",
+   "leads_to": [
+    "chernobyl"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Hibakusha",
+   "fiction": false
+  },
+  {
+   "id": "who_founded",
+   "name_en": "World Health Table",
+   "kind": "event",
+   "from": 1948,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Verdens helseorganisasjon ble stiftet 7. april 1948.",
+   "game_no": "Et bord der byer deler varsler. Delte data gir tidlig alarm, men andre ser også dine feil.",
+   "leads_to": [
+    "smallpox_eradicated",
+    "alma_ata"
+   ],
+   "source": "https://en.wikipedia.org/wiki/World_Health_Organization",
+   "fiction": false
+  },
+  {
+   "id": "combo_vaccines",
+   "name_en": "One Jab, Many Shields",
+   "kind": "vaccine",
+   "from": 1949,
+   "to": null,
+   "region": "USA og verden",
+   "what_no": "Vaksine mot difteri, stivkrampe og kikhoste ble slått sammen til én sprøyte på 1940-tallet.",
+   "game_no": "Tre pads blir én. Kortere kø på helsestasjonen.",
+   "leads_to": [
+    "expanded_immunization"
+   ],
+   "source": "https://en.wikipedia.org/wiki/DPT_vaccine",
+   "fiction": false
+  },
+  {
+   "id": "sterile_disposables",
+   "name_en": "Use It Once",
+   "kind": "tool",
+   "from": 1950,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Engangsutstyr av plast gjorde arbeid tryggere, men skapte mye avfall.",
+   "game_no": "Mindre vask og mer fart, men søppelfjellet vokser bak bygget.",
+   "leads_to": [
+    "hospital_waste"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Disposable_product",
+   "fiction": false
+  },
+  {
+   "id": "icu_ventilator",
+   "name_en": "Breathing Machine",
+   "kind": "machine",
+   "from": 1950,
+   "to": null,
+   "region": "Sverige, Danmark og verden",
+   "what_no": "Små overtrykksrespiratorer tok over for jernlungen etter 1950-tallet.",
+   "game_no": "Bytt en romstor kasse mot fire små maskiner. Gulvplass blir gevinst.",
+   "leads_to": [
+    "ecmo"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Ventilator",
+   "fiction": false
+  },
+  {
+   "id": "air_ambulance_helicopter",
+   "name_en": "Helicopter Pad",
+   "kind": "machine",
+   "from": 1950,
+   "to": null,
+   "region": "Korea, senere hele verden",
+   "what_no": "Helikoptre fraktet sårede i Koreakrigen og ble senere vanlige i sivil helsetjeneste.",
+   "game_no": "Takplass koster mye, men kartet dobles.",
+   "leads_to": [
+    "ambulance_drone_swarm"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Air_ambulance",
+   "fiction": false
+  },
+  {
+   "id": "dna_shape",
+   "name_en": "The Twisted Ladder",
+   "kind": "discovery",
+   "from": 1953,
+   "to": null,
+   "region": "Cambridge og London",
+   "what_no": "DNAs dobbeltspiral ble beskrevet i 1953; Rosalind Franklins røntgenbilder var viktige og fikk for lite ære.",
+   "game_no": "Gi æren til hele laget og få en ekstra forsker, eller kun til to og gå raskere.",
+   "leads_to": [
+    "genome_map",
+    "pcr_machine"
+   ],
+   "source": "https://en.wikipedia.org/wiki/DNA",
+   "fiction": false
+  },
+  {
+   "id": "intensive_care",
+   "name_en": "The Watchful Room",
+   "kind": "place",
+   "from": 1953,
+   "to": null,
+   "region": "København",
+   "what_no": "Bjørn Ibsen opprettet en av de første intensivavdelingene i København i 1953 etter polioepidemien.",
+   "game_no": "Få senger, stort lys og høy pris per plass. Avgjør hvem som trenger dem mest.",
+   "leads_to": [
+    "ecmo",
+    "icu_ventilator"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Intensive_care_medicine",
+   "fiction": false
+  },
+  {
+   "id": "poison_centre",
+   "name_en": "Poison Phone",
+   "kind": "place",
+   "from": 1953,
+   "to": null,
+   "region": "Chicago",
+   "what_no": "Det første giftinformasjonssenteret i USA åpnet i Chicago i 1953.",
+   "game_no": "Telefon som løser halvparten av sakene uten at noen kommer inn.",
+   "leads_to": [
+    "emergency_number"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Poison_control_center",
+   "fiction": false
+  },
+  {
+   "id": "ostomy_pouch",
+   "name_en": "The Sister's Pouch",
+   "kind": "tool",
+   "from": 1954,
+   "to": null,
+   "region": "Danmark",
+   "what_no": "Sykepleier Elise Sørensen fant på en limt stomipose til søsteren sin i 1954.",
+   "game_no": "God idé fra en pårørende: ideboksen i resepsjonen gir ekte oppgraderinger.",
+   "leads_to": [
+    "sterile_disposables"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Elise_Sørensen",
+   "fiction": false
+  },
+  {
+   "id": "vacuum_extractor",
+   "name_en": "Suction Cup Birth",
+   "kind": "tool",
+   "from": 1954,
+   "to": null,
+   "region": "Sverige",
+   "what_no": "Sugekopp ble et alternativ til fødselstang; en svensk utgave av metall kom på 1950-tallet.",
+   "game_no": "Billig valg ved siden av tang. Fødestuen trenger trening i begge.",
+   "leads_to": [
+    "cork_trick"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Vacuum_extraction (startåret er omtrentlig)",
+   "fiction": false
+  },
+  {
+   "id": "influenza_1957",
+   "name_en": "The Flu of 1957",
+   "kind": "event",
+   "from": 1957,
+   "to": 1958,
+   "region": "Øst-Asia, så hele verden",
+   "what_no": "En ny influensatype spredte seg over verden i 1957.",
+   "game_no": "Varselet kommer tidlig. Den som handler på det, har vaksine før toppen.",
+   "leads_to": [
+    "influenza_vaccine"
+   ],
+   "source": "https://en.wikipedia.org/wiki/1957–1958_influenza_pandemic",
+   "fiction": false
+  },
+  {
+   "id": "down_syndrome",
+   "name_en": "Welcome, Not Hidden",
+   "kind": "discovery",
+   "from": 1959,
+   "to": null,
+   "region": "Frankrike",
+   "what_no": "Årsaken til Downs syndrom, et ekstra kromosom 21, ble funnet i 1959.",
+   "game_no": "Ikke en sykdom å kurere: åpne arbeidsplasser og få en trygg, stolt medarbeider.",
+   "leads_to": [
+    "disability_rights"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Down_syndrome",
+   "fiction": false
+  },
+  {
+   "id": "health_coverage_goal",
+   "name_en": "Coverage for Everyone",
+   "kind": "event",
+   "from": 1961,
+   "to": null,
+   "region": "Japan",
+   "what_no": "Japan nådde helseforsikring for hele befolkningen i 1961.",
+   "game_no": "Sett alle på samme kort: køen vokser brått, men ingen blir borte.",
+   "leads_to": [
+    "thailand_30_baht"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Health_care_system_in_Japan",
+   "fiction": false
+  },
+  {
+   "id": "ibuprofen",
+   "name_en": "Hangover Test",
+   "kind": "medicine",
+   "from": 1961,
+   "to": 1969,
+   "region": "Storbritannia",
+   "what_no": "Stewart Adams og kolleger fant ibuprofen, og han prøvde det selv mot hodepine.",
+   "game_no": "Liten, billig pille til hele byen. Forsker med vondt hode får ekstra fart.",
+   "leads_to": [
+    "painkiller_tablets"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Ibuprofen",
+   "fiction": false
+  },
+  {
+   "id": "contact_lens_soft",
+   "name_en": "Toy Kit Lenses",
+   "kind": "tool",
+   "from": 1961,
+   "to": null,
+   "region": "Tsjekkoslovakia",
+   "what_no": "Otto Wichterle laget myke kontaktlinser med en maskin bygd av et byggesett i 1961.",
+   "game_no": "Bygg første maskin av leker hjemme på kjøkkenet.",
+   "leads_to": [
+    "contact_lens"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Otto_Wichterle",
+   "fiction": false
+  },
+  {
+   "id": "travelling_brigade",
+   "name_en": "Island Doctors Abroad",
+   "kind": "practice",
+   "from": 1963,
+   "to": null,
+   "region": "Cuba og Algerie",
+   "what_no": "Cuba har sendt helsearbeidere til andre land siden 1960-tallet, med ros og kritikk av arbeidsvilkårene.",
+   "game_no": "Lån ut ansatte mot støtte, men hør på dem når de er slitne.",
+   "leads_to": [
+    "borderless_doctors"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Cuban_medical_internationalism",
+   "fiction": false
+  },
+  {
+   "id": "newborn_heel_test",
+   "name_en": "One Drop at Birth",
+   "kind": "practice",
+   "from": 1963,
+   "to": null,
+   "region": "USA",
+   "what_no": "Robert Guthries blodprøve gjorde det mulig å finne PKU hos alle nyfødte fra 1960-tallet.",
+   "game_no": "Billig prøve ved døra. Finner én av mange og sparer et helt liv i kø.",
+   "leads_to": [
+    "rare_disease_network"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Newborn_screening (startåret er ikke bekreftet der)",
+   "fiction": false
+  },
+  {
+   "id": "propranolol",
+   "name_en": "Slow the Heart",
+   "kind": "medicine",
+   "from": 1964,
+   "to": null,
+   "region": "Storbritannia",
+   "what_no": "James Black utviklet betablokkeren propranolol på 1960-tallet.",
+   "game_no": "Demper puls og topper i køen. Jevn drift i stedet for rush.",
+   "leads_to": [
+    "high_blood_pressure"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Propranolol",
+   "fiction": false
+  },
+  {
+   "id": "specialist_nurse",
+   "name_en": "Nurse Practitioner",
+   "kind": "profession",
+   "from": 1965,
+   "to": null,
+   "region": "USA",
+   "what_no": "Sykepleiere fikk videreutdanning og flere oppgaver fra 1965.",
+   "game_no": "Gi mer ansvar og frigjør leger, men betal for utdanning først.",
+   "leads_to": [
+    "virtual_hospital"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Nurse_practitioner",
+   "fiction": false
+  },
+  {
+   "id": "rsv_vaccine",
+   "name_en": "Sixty Years Late",
+   "kind": "vaccine",
+   "from": 1966,
+   "to": 2023,
+   "region": "USA og verden",
+   "what_no": "Et vaksineforsøk mot RS-virus på 1960-tallet gikk galt; i 2023 kom de første godkjente vaksinene.",
+   "game_no": "Skadet forskningsgren kan åpnes på nytt med bedre bilder av viruset.",
+   "leads_to": [
+    "any_germ_nasal_spray"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Respiratory_syncytial_virus_vaccine (startåret er ikke bekreftet der)",
+   "fiction": false
+  },
+  {
+   "id": "paramedic",
+   "name_en": "Hospital on Wheels",
+   "kind": "profession",
+   "from": 1966,
+   "to": null,
+   "region": "Belfast og verden",
+   "what_no": "Frank Pantridge i Belfast tok hjertestarteren med i ambulansen på 1960-tallet.",
+   "game_no": "Behandling starter på veien, så pasienten kommer inn halvferdig.",
+   "leads_to": [
+    "freedom_house",
+    "air_ambulance_helicopter"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Frank_Pantridge (startåret er ikke bekreftet der)",
+   "fiction": false
+  },
+  {
+   "id": "marburg",
+   "name_en": "The Lab Monkeys",
+   "kind": "disease",
+   "from": 1967,
+   "to": null,
+   "region": "Tyskland, Serbia og Afrika",
+   "what_no": "Marburgvirus ble funnet i 1967 etter smitte fra aper i laboratorier.",
+   "game_no": "Et uhell i laboratoriet åpner sikkerhetsslusen som oppgradering.",
+   "leads_to": [
+    "ebola"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Marburg_virus_disease",
+   "fiction": false
+  },
+  {
+   "id": "mumps_vaccine",
+   "name_en": "Her Father's Sample",
+   "kind": "vaccine",
+   "from": 1967,
+   "to": null,
+   "region": "USA",
+   "what_no": "Maurice Hilleman laget kusmavaksine av virus fra datteren sin; den ble godkjent i 1967.",
+   "game_no": "En syk i egen familie starter en forskningsgren.",
+   "leads_to": [
+    "measles_vaccine"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Mumps_vaccine",
+   "fiction": false
+  },
+  {
+   "id": "telemedicine",
+   "name_en": "The Doctor on the Screen",
+   "kind": "practice",
+   "from": 1967,
+   "to": null,
+   "region": "USA og verden",
+   "what_no": "I 1967 ble en flyplass i Boston koblet til et sykehus med lyd og bilde.",
+   "game_no": "Kø uten venterom. Noen når du nå, andre mister du uten nett.",
+   "leads_to": [
+    "virtual_hospital"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Telehealth",
+   "fiction": false
+  },
+  {
+   "id": "influenza_1968",
+   "name_en": "The Flu of 1968",
+   "kind": "event",
+   "from": 1968,
+   "to": 1970,
+   "region": "Hongkong, så hele verden",
+   "what_no": "Influensa H3N2 startet en verdensomspennende epidemi i 1968.",
+   "game_no": "Fly gjør bølgene raskere. Kartet må tegnes om.",
+   "leads_to": [
+    "influenza_vaccine"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Hong_Kong_flu",
+   "fiction": false
+  },
+  {
+   "id": "lassa",
+   "name_en": "The Rat and the Grain",
+   "kind": "disease",
+   "from": 1969,
+   "to": null,
+   "region": "Vest-Afrika",
+   "what_no": "Lassafeber ble beskrevet i Nigeria i 1969 og spres blant annet av rotter.",
+   "game_no": "Tette kornlagre er bedre enn flere senger.",
+   "leads_to": [
+    "outbreak_radar"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Lassa_fever",
+   "fiction": false
+  },
+  {
+   "id": "genetic_counsellor",
+   "name_en": "The Family Map",
+   "kind": "profession",
+   "from": 1969,
+   "to": null,
+   "region": "USA",
+   "what_no": "Den første mastergraden i genetisk veiledning startet i 1969.",
+   "game_no": "Fortell alt, eller spør først hva familien vil vite.",
+   "leads_to": [
+    "brca1"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Genetic_counseling",
+   "fiction": false
+  },
+  {
+   "id": "glucose_meter",
+   "name_en": "Sugar in Numbers",
+   "kind": "tool",
+   "from": 1970,
+   "to": null,
+   "region": "USA",
+   "what_no": "Et tidlig apparat for å lese blodsukker, Ames Reflectance Meter, ble brukt på sykehus på 1970-tallet.",
+   "game_no": "Pasienten måler selv og kommer sjeldnere.",
+   "leads_to": [
+    "closed_loop"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Glucose_meter",
+   "fiction": false
+  },
+  {
+   "id": "oxygen_at_home",
+   "name_en": "Air to Go",
+   "kind": "machine",
+   "from": 1970,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Oksygenapparater hjemme lager konsentrert oksygen fra vanlig luft.",
+   "game_no": "Pasienten går hjem med en summende maskin. Sengen blir ledig.",
+   "leads_to": [
+    "home_ward"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Oxygen_concentrator",
+   "fiction": false
+  },
+  {
+   "id": "mpox",
+   "name_en": "The Name That Changed",
+   "kind": "disease",
+   "from": 1970,
+   "to": null,
+   "region": "Sentral-Afrika, senere hele verden",
+   "what_no": "Mpox ble påvist hos menneske i 1970 og spredte seg til mange land i 2022.",
+   "game_no": "Gammel vaksine i arkivet virker igjen. Ta vare på hylla.",
+   "leads_to": [
+    "smallpox_vaccine"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Mpox",
+   "fiction": false
+  },
+  {
+   "id": "borderless_doctors",
+   "name_en": "Doctors Without a Border",
+   "kind": "event",
+   "from": 1971,
+   "to": null,
+   "region": "Paris og verden",
+   "what_no": "Leger og journalister startet i 1971 en organisasjon for nødhjelp på tvers av grenser.",
+   "game_no": "Send et team ut på kartet. Du mister fart hjemme, men vinner tillit overalt.",
+   "leads_to": [
+    "refugee_camp_clinic"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Médecins_Sans_Frontières",
+   "fiction": false
+  },
+  {
+   "id": "ecmo",
+   "name_en": "Lung Outside the Body",
+   "kind": "machine",
+   "from": 1971,
+   "to": null,
+   "region": "USA",
+   "what_no": "ECMO gir blodet oksygen utenfor kroppen; den første voksne overlevde med slik hjelp i 1971 eller 1972, kildene spriker.",
+   "game_no": "Den dyreste maskinen i bygget kjøper tid, ikke kur.",
+   "leads_to": [
+    "never_stop_heart"
+   ],
+   "source": "https://www.nm.org/conditions-and-care-areas/pulmonary/extracorporeal-membrane-oxygenation-program/history-of-ecmo (søkesammendrag)",
+   "fiction": false
+  },
+  {
+   "id": "electronic_records",
+   "name_en": "The Lost Folder",
+   "kind": "machine",
+   "from": 1972,
+   "to": null,
+   "region": "USA og verden",
+   "what_no": "Regenstrief-instituttet utviklet tidlig et elektronisk journalsystem i 1972.",
+   "game_no": "Ingen leter i mapper lenger. Men strømbrudd stopper alt uten papirplan.",
+   "leads_to": [
+    "the_quiet_day"
+   ],
+   "source": "https://lhncbc.nlm.nih.gov/assets/files/Pioneers_McDonald.pdf (søkesammendrag)",
+   "fiction": false
+  },
+  {
+   "id": "n95_respirator",
+   "name_en": "The Filter Mask",
+   "kind": "tool",
+   "from": 1972,
+   "to": 1995,
+   "region": "USA",
+   "what_no": "Engangsmasker som filtrerer støv ble godkjent i 1972, og N95-klassen kom i 1995.",
+   "game_no": "Lager av masker koster plass i gode tider og er gull i dårlige.",
+   "leads_to": [
+    "covid19"
+   ],
+   "source": "https://en.wikipedia.org/wiki/N95_respirator",
+   "fiction": false
+  },
+  {
+   "id": "chickenpox_vaccine",
+   "name_en": "Spots No More",
+   "kind": "vaccine",
+   "from": 1974,
+   "to": 1995,
+   "region": "Japan",
+   "what_no": "Michiaki Takahashi utviklet vannkoppevaksinen på 1970-tallet.",
+   "game_no": "Barna blir friske, men viruset kan våkne igjen. Bygg hylle for eldre også.",
+   "leads_to": [
+    "combo_vaccines"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Varicella_vaccine (startåret er ikke bekreftet der)",
+   "fiction": false
+  },
+  {
+   "id": "viper_pill",
+   "name_en": "Viper to Tablet",
+   "kind": "medicine",
+   "from": 1975,
+   "to": 1981,
+   "region": "Brasil og USA",
+   "what_no": "Forskning på gift fra en brasiliansk orm førte til blodtrykksmedisinen kaptopril.",
+   "game_no": "Farlig dyr blir hylleoppgradering. Del gevinsten med stedet det kom fra.",
+   "leads_to": [
+    "fair_share_deal"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Captopril",
+   "fiction": false
+  },
+  {
+   "id": "pet_scan",
+   "name_en": "Glow Map Scanner",
+   "kind": "machine",
+   "from": 1975,
+   "to": null,
+   "region": "USA",
+   "what_no": "PET-bilder viser aktivitet i kroppen og ble utviklet på 1970-tallet, blant annet i St. Louis.",
+   "game_no": "Viser hvor det skjer noe, ikke bare hvordan det ser ut. Lys på kartet over kroppen.",
+   "leads_to": [
+    "walk_through_scan"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Positron_emission_tomography",
+   "fiction": false
+  },
+  {
+   "id": "lyme",
+   "name_en": "The Mothers Who Counted",
+   "kind": "discovery",
+   "from": 1975,
+   "to": 1982,
+   "region": "USA",
+   "what_no": "Foreldre i Lyme varslet om mange barn med vonde ledd; bakterien ble funnet i 1981-1982.",
+   "game_no": "Hør på naboen med notatboka, så starter etterforskningen tidligere.",
+   "leads_to": [
+    "patient_voice"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Lyme_disease",
+   "fiction": false
+  },
+  {
+   "id": "stomach_acid_pill",
+   "name_en": "Goodbye, Ulcer Surgery",
+   "kind": "medicine",
+   "from": 1976,
+   "to": null,
+   "region": "Storbritannia",
+   "what_no": "Cimetidin, solgt fra 1976, dempet magesyre og gjorde mange magesårsoperasjoner unødvendige.",
+   "game_no": "En pille tømmer operasjonskøen. Hva gjør du med de ledige rommene?",
+   "leads_to": [
+    "ulcer_germ"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Cimetidine",
+   "fiction": false
+  },
+  {
+   "id": "therapy_dogs",
+   "name_en": "Dog on the Ward",
+   "kind": "practice",
+   "from": 1976,
+   "to": null,
+   "region": "USA og Storbritannia",
+   "what_no": "Hunder brukes på besøk til syke for trøst og ro.",
+   "game_no": "En hund går mellom sengene. Alle smiler, men noen er allergiske.",
+   "leads_to": [
+    "seal_robot"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": false
+  },
+  {
+   "id": "pneumococcal_vaccine",
+   "name_en": "The Lung Shield",
+   "kind": "vaccine",
+   "from": 1977,
+   "to": null,
+   "region": "USA og verden",
+   "what_no": "En pneumokokkvaksine ble godkjent i USA i 1977, og en bedre for små barn kom i 2000.",
+   "game_no": "Kjøp ny utgave når de minste ikke får vern av den gamle.",
+   "leads_to": [
+    "rsv_vaccine"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Pneumococcal_vaccine (startåret er ikke bekreftet der)",
+   "fiction": false
+  },
+  {
+   "id": "propofol",
+   "name_en": "Milk of Sleep",
+   "kind": "medicine",
+   "from": 1977,
+   "to": 1986,
+   "region": "Storbritannia",
+   "what_no": "Propofol ble utviklet i 1977 og ga raskere oppvåkning etter operasjon.",
+   "game_no": "Pasienten våkner fort. Dagkirurgi blir mulig, og sengene tømmes.",
+   "leads_to": [
+    "day_surgery_kit"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Propofol",
+   "fiction": false
+  },
+  {
+   "id": "refugee_camp_clinic",
+   "name_en": "Tent Clinic",
+   "kind": "place",
+   "from": 1979,
+   "to": null,
+   "region": "Thailand og verden",
+   "what_no": "Store flyktningleirer krevde egne metoder for vann, mat, vaksiner og helse.",
+   "game_no": "Bygg vann først eller senger først. Rekkefølgen avgjør krisen.",
+   "leads_to": [
+    "famine_kit"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Refugee_camp",
+   "fiction": false
+  },
+  {
+   "id": "rare_disease_network",
+   "name_en": "Rare but Not Alone",
+   "kind": "practice",
+   "from": 1983,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Sjeldne sykdommer rammer få hver for seg, men svært mange til sammen.",
+   "game_no": "Samle enkelttilfeller fra mange byer til én løsbar sak.",
+   "leads_to": [
+    "orphan_drugs"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Rare_disease",
+   "fiction": false
+  },
+  {
+   "id": "body_clock",
+   "name_en": "The Clock in the Cells",
+   "kind": "discovery",
+   "from": 1984,
+   "to": 2017,
+   "region": "USA",
+   "what_no": "Forskere fant gener som styrer døgnrytmen, og fikk Nobelpris i 2017.",
+   "game_no": "Dagskift og nattskift gir ulik bonus. Bryt rytmen og ansatte blir slitne.",
+   "leads_to": [
+    "sleep_lab"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Circadian_rhythm",
+   "fiction": false
+  },
+  {
+   "id": "bhopal",
+   "name_en": "The Night of Gas",
+   "kind": "mistake",
+   "from": 1984,
+   "to": 1984,
+   "region": "India (Bhopal)",
+   "what_no": "En gasslekkasje fra en fabrikk i 1984 drepte tusenvis og skadet svært mange.",
+   "game_no": "Bare minnekort. Åpner krav om industrisikkerhet i byen.",
+   "leads_to": [
+    "factory_act"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Bhopal_disaster",
+   "fiction": false
+  },
+  {
+   "id": "hib_vaccine",
+   "name_en": "The Quiet Success",
+   "kind": "vaccine",
+   "from": 1985,
+   "to": null,
+   "region": "Finland, USA og verden",
+   "what_no": "Vaksinen mot Hib gjorde en alvorlig hjernehinnebetennelse hos småbarn sjelden i mange land.",
+   "game_no": "Når tiltaket virker, glemmer byen hvorfor. Hold minnesteinen ren.",
+   "leads_to": [
+    "meningitis_a_vaccine"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Hib_vaccine",
+   "fiction": false
+  },
+  {
+   "id": "crown_mill",
+   "name_en": "Crown While You Wait",
+   "kind": "machine",
+   "from": 1985,
+   "to": null,
+   "region": "Sveits",
+   "what_no": "På midten av 1980-tallet begynte tannleger å frese keramiske fyllinger med maskin ved stolen.",
+   "game_no": "Tannlegen trykker start og kronen freses synlig bak glass.",
+   "leads_to": [
+    "tooth_garden"
+   ],
+   "source": "https://en.wikipedia.org/wiki/CAD/CAM_dentistry (startåret er ikke bekreftet der)",
+   "fiction": false
+  },
+  {
+   "id": "chernobyl",
+   "name_en": "The Iodine Question",
+   "kind": "event",
+   "from": 1986,
+   "to": null,
+   "region": "Ukraina, Belarus og Russland",
+   "what_no": "Etter reaktorulykken i 1986 fikk mange barn kreft i skjoldkjertelen.",
+   "game_no": "Et lager jodtabletter virker bare hvis du deler ut raskt og sier sannheten.",
+   "leads_to": [
+    "atomic_survivors"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Chernobyl_disaster",
+   "fiction": false
+  },
+  {
+   "id": "clown_doctor",
+   "name_en": "Clown Rounds",
+   "kind": "profession",
+   "from": 1986,
+   "to": null,
+   "region": "New York og verden",
+   "what_no": "Et program for klovner på sykehus startet i New York i 1986.",
+   "game_no": "Klovnen kan ikke kurere noe, men køen blir roligere.",
+   "leads_to": [
+    "music_therapy"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Clown_care",
+   "fiction": false
+  },
+  {
+   "id": "allergy_pen",
+   "name_en": "Rescue Pen",
+   "kind": "tool",
+   "from": 1987,
+   "to": null,
+   "region": "USA",
+   "what_no": "En ferdigfylt adrenalinpenn for alvorlige allergiske reaksjoner ble godkjent i 1987.",
+   "game_no": "Liten kasse på alle bygg stopper en sjelden, dyr hendelse.",
+   "leads_to": [
+    "injection_pen"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Epinephrine_autoinjector",
+   "fiction": false
+  },
+  {
+   "id": "laser_eye",
+   "name_en": "Eye Laser",
+   "kind": "machine",
+   "from": 1987,
+   "to": null,
+   "region": "USA og Europa",
+   "what_no": "Laser ble tatt i bruk for å endre hornhinnens form på 1980-tallet.",
+   "game_no": "Dyrt valg som betaler for gratis briller til andre.",
+   "leads_to": [
+    "sight_chip"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Photorefractive_keratectomy",
+   "fiction": false
+  },
+  {
+   "id": "lateral_flow_test",
+   "name_en": "Two Lines",
+   "kind": "tool",
+   "from": 1988,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Prøvestrimler med streker gir svar på minutter og ble kjent gjennom graviditetstester.",
+   "game_no": "Test i døra deler køen før den blandes. Raskt, men ikke alltid riktig.",
+   "leads_to": [
+    "pocket_sequencer"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Lateral_flow_test",
+   "fiction": false
+  },
+  {
+   "id": "botulinum",
+   "name_en": "Poison Turned Tool",
+   "kind": "medicine",
+   "from": 1989,
+   "to": null,
+   "region": "USA",
+   "what_no": "Et sterkt giftstoff ble i 1989 godkjent i små doser mot enkelte øyemuskelplager.",
+   "game_no": "Samme flaske, to skilt: gift eller medisin. Dosen avgjør.",
+   "leads_to": [
+    "poison_is_dose"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Botulinum_toxin",
+   "fiction": false
+  },
+  {
+   "id": "hepatitis_c_found",
+   "name_en": "The Hidden Blood Virus",
+   "kind": "discovery",
+   "from": 1989,
+   "to": null,
+   "region": "USA",
+   "what_no": "Hepatitt C-viruset ble funnet i 1989, og blod kunne senere testes.",
+   "game_no": "Gå tilbake og test blodbanken: dyrt og pinlig, men riktig.",
+   "leads_to": [
+    "hepatitis_c_cure",
+    "contaminated_factor"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Hepatitis_C",
+   "fiction": false
+  },
+  {
+   "id": "genome_map",
+   "name_en": "The Whole Recipe",
+   "kind": "discovery",
+   "from": 1990,
+   "to": 2003,
+   "region": "Seks land",
+   "what_no": "Et internasjonalt prosjekt kartla det meste av menneskets arvestoff og ble erklært ferdig i 2003.",
+   "game_no": "Del kartet gratis, så vokser alle byer. Hold på det, så tjener bare du.",
+   "leads_to": [
+    "gene_editing_tool",
+    "rare_disease_network"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Human_Genome_Project",
+   "fiction": false
+  },
+  {
+   "id": "patient_voice",
+   "name_en": "Nothing About Us Without Us",
+   "kind": "practice",
+   "from": 1990,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Slagordet krever at de det gjelder, får være med på å bestemme.",
+   "game_no": "Pasientråd kan stoppe et bygg, men hindrer dyre feil.",
+   "leads_to": [
+    "independent_living",
+    "disability_rights"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Nothing_about_us_without_us",
+   "fiction": false
+  },
+  {
+   "id": "folic_acid",
+   "name_en": "Before the Baby",
+   "kind": "discovery",
+   "from": 1991,
+   "to": null,
+   "region": "Storbritannia og flere land",
+   "what_no": "En stor studie i 1991 viste at folsyre før og tidlig i svangerskapet reduserer nevralrørsdefekter.",
+   "game_no": "Tiltak i melet i dag gir færre operasjoner neste epoke.",
+   "leads_to": [
+    "food_fortification"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Neural_tube_defect",
+   "fiction": false
+  },
+  {
+   "id": "back_to_sleep",
+   "name_en": "On Their Backs",
+   "kind": "practice",
+   "from": 1991,
+   "to": 1994,
+   "region": "Storbritannia, Norge, USA og flere land",
+   "what_no": "Råd om å legge spedbarn på ryggen ble fulgt av langt færre tilfeller av plutselig spedbarnsdød.",
+   "game_no": "Rett opp et gammelt råd. Å innrømme feil koster stolthet og redder mange.",
+   "leads_to": [
+    "evidence_library"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Safe_to_Sleep",
+   "fiction": false
+  },
+  {
+   "id": "barcode_wristband",
+   "name_en": "Right Patient, Right Dose",
+   "kind": "tool",
+   "from": 1995,
+   "to": null,
+   "region": "USA",
+   "what_no": "Strekkoder på medisin og armbånd kan hindre at feil pasient får feil medisin.",
+   "game_no": "Et pip ved senga reduserer feil. Litt tregere, mye tryggere.",
+   "leads_to": [
+    "track_code"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Bar_code_medication_administration",
+   "fiction": false
+  },
+  {
+   "id": "vacuum_dressing",
+   "name_en": "The Quiet Pump",
+   "kind": "machine",
+   "from": 1995,
+   "to": null,
+   "region": "USA og Tyskland",
+   "what_no": "Svakt undertrykk under en tett bandasje kan hjelpe noen vanskelige sår; metoden ble vanlig på 1990-tallet.",
+   "game_no": "Liten summende pumpe på bandasjen. Såret blir ferdig mens du er borte.",
+   "leads_to": [
+    "home_ward"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Negative-pressure_wound_therapy (startåret er omtrentlig)",
+   "fiction": false
+  },
+  {
+   "id": "bird_flu",
+   "name_en": "Birds on the Wind",
+   "kind": "disease",
+   "from": 1997,
+   "to": null,
+   "region": "Hongkong og verden",
+   "what_no": "Fugleinfluensa H5N1 smittet mennesker i Hongkong i 1997.",
+   "game_no": "Fuglene krysser alle grenser på kartet. Følg flokken.",
+   "leads_to": [
+    "one_health",
+    "wastewater_watch"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Influenza_A_virus_subtype_H5N1",
+   "fiction": false
+  },
+  {
+   "id": "sildenafil",
+   "name_en": "The Unexpected Side Effect",
+   "kind": "medicine",
+   "from": 1998,
+   "to": null,
+   "region": "Storbritannia og USA",
+   "what_no": "Et stoff prøvd mot hjerteplager fikk en uventet bivirkning og ble godkjent i 1998.",
+   "game_no": "Mislykket forsøk blir bestselger. Hold dette som en mild vits for aldersgrensen.",
+   "leads_to": [
+    "iproniazid"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Sildenafil",
+   "fiction": false
+  },
+  {
+   "id": "village_health_fund",
+   "name_en": "Village Health Fund",
+   "kind": "practice",
+   "from": 1999,
+   "to": null,
+   "region": "Rwanda",
+   "what_no": "Rwanda bygde opp lokale helsekasser som mange husholdninger er med i.",
+   "game_no": "Alle betaler litt. Små innbetalinger jevner ut store hendelser.",
+   "leads_to": [
+    "health_coverage_goal"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Healthcare_in_Rwanda",
+   "fiction": false
+  },
+  {
+   "id": "quality_years",
+   "name_en": "The Price of a Year",
+   "kind": "practice",
+   "from": 1999,
+   "to": null,
+   "region": "Storbritannia",
+   "what_no": "Et britisk organ fra 1999 vurderer om behandling gir nok helse for pengene.",
+   "game_no": "Tallet hjelper å velge, men noen pasienter passer ikke inn i regnestykket.",
+   "leads_to": [
+    "fair_queue"
+   ],
+   "source": "https://en.wikipedia.org/wiki/National_Institute_for_Health_and_Care_Excellence",
+   "fiction": false
+  },
+  {
+   "id": "ethiopia_extension",
+   "name_en": "Health Extension Workers",
+   "kind": "profession",
+   "from": 2003,
+   "to": null,
+   "region": "Etiopia",
+   "what_no": "Etiopia lærte opp titusener av lønnede helsearbeidere for landsbyene.",
+   "game_no": "Mange små stasjoner. Kart lyser opp landsby for landsby.",
+   "leads_to": [
+    "primary_care_network"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Health_extension_workers (startåret er ikke bekreftet der)",
+   "fiction": false
+  },
+  {
+   "id": "tobacco_treaty",
+   "name_en": "The Smoke Treaty",
+   "kind": "event",
+   "from": 2003,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "En global avtale mot tobakk ble vedtatt i 2003 og trådte i kraft i 2005.",
+   "game_no": "Mist reklamepenger nå, og se lungekøen krympe en epoke senere.",
+   "leads_to": [
+    "smoking_cancer"
+   ],
+   "source": "https://en.wikipedia.org/wiki/WHO_Framework_Convention_on_Tobacco_Control",
+   "fiction": false
+  },
+  {
+   "id": "heatwave_2003",
+   "name_en": "The Hot August",
+   "kind": "event",
+   "from": 2003,
+   "to": 2003,
+   "region": "Europa",
+   "what_no": "Hetebølgen i 2003 førte til titusener av ekstra dødsfall, særlig blant eldre.",
+   "game_no": "Ring på hos naboene. Kjøleskjermer slår sykehussenger.",
+   "leads_to": [
+    "heat_refuge"
+   ],
+   "source": "https://en.wikipedia.org/wiki/2003_European_heat_wave",
+   "fiction": false
+  },
+  {
+   "id": "who_hand_rub",
+   "name_en": "Bottle by Every Bed",
+   "kind": "tool",
+   "from": 2005,
+   "to": 2009,
+   "region": "Hele verden",
+   "what_no": "WHO startet i 2005 et globalt arbeid for bedre håndhygiene i helsetjenesten.",
+   "game_no": "Flaske ved hver seng: billigste oppgradering mot smitte.",
+   "leads_to": [
+    "semmelweis"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Hand_sanitizer",
+   "fiction": false
+  },
+  {
+   "id": "microbiome_map",
+   "name_en": "The Tiny City Inside",
+   "kind": "discovery",
+   "from": 2007,
+   "to": null,
+   "region": "USA og verden",
+   "what_no": "Et stort prosjekt fra 2007 kartla mikrober som lever i og på mennesker.",
+   "game_no": "Hold vennlige mikrober i live. For sterk vask skader dem.",
+   "leads_to": [
+    "city_microbiome"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Human_Microbiome_Project",
+   "fiction": false
+  },
+  {
+   "id": "swine_flu_2009",
+   "name_en": "The Flu of 2009",
+   "kind": "event",
+   "from": 2009,
+   "to": 2010,
+   "region": "Hele verden",
+   "what_no": "En ny H1N1-influensa ble erklært pandemi i juni 2009.",
+   "game_no": "Du kjøpte for mye vaksine og ble hengt ut i avisen. Var det feil likevel?",
+   "leads_to": [
+    "vaccine_hoarding"
+   ],
+   "source": "https://en.wikipedia.org/wiki/2009_swine_flu_pandemic",
+   "fiction": false
+  },
+  {
+   "id": "haiti_cholera",
+   "name_en": "The Helpers Brought It",
+   "kind": "mistake",
+   "from": 2010,
+   "to": 2019,
+   "region": "Haiti",
+   "what_no": "Kolera kom til Haiti i 2010 og ble koblet til dårlig avløp ved en FN-leir.",
+   "game_no": "Hjelperne kan gjøre skade. Innrøm det, og få tilliten sakte tilbake.",
+   "leads_to": [
+    "cholera"
+   ],
+   "source": "https://en.wikipedia.org/wiki/2010s_Haiti_cholera_outbreak",
+   "fiction": false
+  },
+  {
+   "id": "gene_editing_tool",
+   "name_en": "Molecular Scissors",
+   "kind": "tool",
+   "from": 2012,
+   "to": null,
+   "region": "USA og Europa",
+   "what_no": "CRISPR-Cas9 ble i 2012 vist som et presist verktøy for å kutte DNA.",
+   "game_no": "Saks som kan rette ett tegn. Prøv sikkert i dyrkede celler først.",
+   "leads_to": [
+    "gene_edited_blood",
+    "one_patient_gene_fix"
+   ],
+   "source": "https://en.wikipedia.org/wiki/CRISPR_gene_editing",
+   "fiction": false
+  },
+  {
+   "id": "mers",
+   "name_en": "Camel Fever",
+   "kind": "disease",
+   "from": 2012,
+   "to": null,
+   "region": "Arabiahalvøya og Sør-Korea",
+   "what_no": "MERS ble oppdaget i 2012 og kan smitte fra dromedarer.",
+   "game_no": "Dyr, marked og sykehus henger sammen. Finn koblingen.",
+   "leads_to": [
+    "one_health"
+   ],
+   "source": "https://en.wikipedia.org/wiki/MERS",
+   "fiction": false
+  },
+  {
+   "id": "prep_pill",
+   "name_en": "Pill Before the Risk",
+   "kind": "medicine",
+   "from": 2012,
+   "to": null,
+   "region": "USA og verden",
+   "what_no": "I 2012 ble en daglig pille godkjent i USA for å forebygge hiv.",
+   "game_no": "Behandle friske? Ansatte er uenige, men tallene faller.",
+   "leads_to": [
+    "hiv_prevention_shot"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Pre-exposure_prophylaxis_for_HIV_prevention",
+   "fiction": false
+  },
+  {
+   "id": "clot_retrieval",
+   "name_en": "Pulling the Plug",
+   "kind": "practice",
+   "from": 2015,
+   "to": null,
+   "region": "Nederland og flere land",
+   "what_no": "Studier i 2015 viste nytte av å hente ut blodpropp fra hjernen med et tynt redskap.",
+   "game_no": "Hvert sekund teller fra dør til bord. Alle oppgraderinger av gangveien får verdi.",
+   "leads_to": [
+    "solo_surgery_robot"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Mechanical_thrombectomy",
+   "fiction": false
+  },
+  {
+   "id": "ransomware",
+   "name_en": "Locked Screens",
+   "kind": "event",
+   "from": 2017,
+   "to": 2017,
+   "region": "Storbritannia",
+   "what_no": "Et dataangrep i mai 2017 rammet mange britiske sykehus og førte til avlyste avtaler.",
+   "game_no": "Betal, vent eller gå over på papir. Øvelse fra gamle epoker hjelper.",
+   "leads_to": [
+    "the_quiet_day"
+   ],
+   "source": "https://en.wikipedia.org/wiki/WannaCry_ransomware_attack",
+   "fiction": false
+  },
+  {
+   "id": "protein_folder",
+   "name_en": "Folding Machine",
+   "kind": "discovery",
+   "from": 2020,
+   "to": null,
+   "region": "Storbritannia",
+   "what_no": "Et KI-system forutså proteiners form med stor nøyaktighet i 2020.",
+   "game_no": "Puslespill som løser seg selv i bakgrunnen og kutter forskningstid.",
+   "leads_to": [
+    "ai_molecule_lab"
+   ],
+   "source": "https://en.wikipedia.org/wiki/AlphaFold",
+   "fiction": false
+  },
+  {
+   "id": "long_covid",
+   "name_en": "The Illness That Stayed",
+   "kind": "disease",
+   "from": 2020,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Noen har plager lenge etter covid-19, og årsakene er fortsatt under forskning.",
+   "game_no": "Køen går ned, men noen kommer tilbake. Lytt eller avvis: tilliten husker.",
+   "leads_to": [
+    "covid19"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Long_COVID",
+   "fiction": false
+  },
+  {
+   "id": "siddha_medicine",
+   "name_en": "Palm Leaf Healing",
+   "kind": "practice",
+   "from": null,
+   "to": null,
+   "region": "Sør-India",
+   "what_no": "Siddha er en gammel medisinsk tradisjon i Sør-India; virkningen er i stor grad ikke vist.",
+   "game_no": "Bladarkiv som må kopieres før det råtner. Mistede blad gir hull i treet.",
+   "leads_to": [
+    "traditional_knowledge_library"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Siddha_medicine",
+   "fiction": false
+  },
+  {
+   "id": "kosso_tree",
+   "name_en": "Tapeworm Blossoms",
+   "kind": "medicine",
+   "from": null,
+   "to": null,
+   "region": "Etiopia",
+   "what_no": "Blomster fra kosso-treet ble brukt mot bendelorm i Etiopia.",
+   "game_no": "Et tre i gården med en kur alle ler av, til køen med vondt i magen kommer.",
+   "leads_to": [
+    "soil_hunters"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Hagenia",
+   "fiction": false
+  },
+  {
+   "id": "sweat_lodge",
+   "name_en": "Sweat Lodge",
+   "kind": "place",
+   "from": null,
+   "to": null,
+   "region": "Nord-Amerikas urfolk",
+   "what_no": "Dampbad brukes av mange urfolk til renselse og fellesskap, og eies av folkene selv.",
+   "game_no": "Lag dette sammen med folk som eier skikken. Bare et stille sted, ikke en kraft man kjøper.",
+   "leads_to": [
+    "temazcal"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Sweat_lodge",
+   "fiction": false
+  },
+  {
+   "id": "witch_hazel",
+   "name_en": "Witch Hazel",
+   "kind": "medicine",
+   "from": null,
+   "to": null,
+   "region": "Nord-Amerika (Østkysten)",
+   "what_no": "Urfolk brukte trollhassel på hevelser, og nybyggere lærte bruken av dem.",
+   "game_no": "Lær av naboen: gir planten navn og takk i historieboken.",
+   "leads_to": [
+    "painkiller_tablets"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Witch-hazel",
+   "fiction": false
+  },
+  {
+   "id": "rickets_sun",
+   "name_en": "Sunshine Disease",
+   "kind": "disease",
+   "from": null,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Rakitt gir myke bein og skyldes ofte mangel på vitamin D.",
+   "game_no": "Mørke gater lager kø. Bygg tak ned, solterrasse opp eller gi tilskudd.",
+   "leads_to": [
+    "vitamin_discovery"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Rickets",
+   "fiction": false
+  },
+  {
+   "id": "high_blood_pressure",
+   "name_en": "The Silent Pressure",
+   "kind": "disease",
+   "from": null,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Høyt blodtrykk merkes ofte ikke, men øker faren for hjerteinfarkt og slag.",
+   "game_no": "Usynlig kø: bare måleren viser den før alarmen går.",
+   "leads_to": [
+    "statins",
+    "polypill"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Hypertension",
+   "fiction": false
+  },
+  {
+   "id": "hospital_waste",
+   "name_en": "The Bin Behind the Ward",
+   "kind": "mistake",
+   "from": null,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Helseavfall kan smitte og skade hvis det ikke sorteres og behandles riktig.",
+   "game_no": "Sorter i tide eller få en egen utbruddshendelse fra bakgården.",
+   "leads_to": [
+    "incinerator_choice"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Medical_waste",
+   "fiction": false
+  },
+  {
+   "id": "incinerator_choice",
+   "name_en": "Burn or Steam",
+   "kind": "machine",
+   "from": null,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Sykehusavfall kan brennes eller dampes; brenning kan gi giftig røyk.",
+   "game_no": "Billig røyk over byen, eller dyrere damp uten naboklager.",
+   "leads_to": [
+    "steam_autoclave"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Medical_waste",
+   "fiction": false
+  },
+  {
+   "id": "infusion_pump",
+   "name_en": "The Patient Pump",
+   "kind": "machine",
+   "from": null,
+   "to": null,
+   "region": "USA og verden",
+   "what_no": "Pumper gir medisin jevnt over tid og kan bæres av pasienten.",
+   "game_no": "Setter behandling på automatikk mens du er borte. Alarm hvis posen går tom.",
+   "leads_to": [
+    "closed_loop",
+    "alarm_flood"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Infusion_pump",
+   "fiction": false
+  },
+  {
+   "id": "hospital_robots",
+   "name_en": "Corridor Robots",
+   "kind": "machine",
+   "from": null,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Små roboter kan frakte mat, tøy og medisin i sykehus.",
+   "game_no": "Små vogner kjører der du før gikk. Trafikkork hvis gangen er smal.",
+   "leads_to": [
+    "dispensing_robot"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Hospital",
+   "fiction": false
+  },
+  {
+   "id": "glaucoma",
+   "name_en": "The Thief of Sight",
+   "kind": "disease",
+   "from": null,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Grønn stær kan ta synet langsomt uten tydelige varsler.",
+   "game_no": "Kanten av kartet blir mørk så sakte at spilleren må sjekke selv.",
+   "leads_to": [
+    "slit_lamp"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Glaucoma",
+   "fiction": false
+  },
+  {
+   "id": "skin_cancer",
+   "name_en": "The Spot That Changes",
+   "kind": "disease",
+   "from": null,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Mye sol og ultrafiolett lys er en viktig årsak til hudkreft.",
+   "game_no": "Finn den ene flekken som endrer seg mellom to besøk.",
+   "leads_to": [
+    "sunscreen",
+    "checkpoint_drugs"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Skin_cancer",
+   "fiction": false
+  },
+  {
+   "id": "psoriasis",
+   "name_en": "Itchy Armour",
+   "kind": "disease",
+   "from": null,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Psoriasis er en langvarig hudsykdom som ikke smitter, men mange har møtt frykt og skam.",
+   "game_no": "Fjern skiltet «keep away» og få køen til å stå sammen igjen.",
+   "leads_to": [
+    "leprosy"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Psoriasis",
+   "fiction": false
+  },
+  {
+   "id": "endometriosis",
+   "name_en": "Not Just Cramps",
+   "kind": "disease",
+   "from": null,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Endometriose gir ofte sterke smerter, og mange venter i årevis på riktig svar.",
+   "game_no": "Pasient som sendes hjem gang på gang. Lytt tidlig og få sjelden bonus.",
+   "leads_to": [
+    "patient_voice"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Endometriosis",
+   "fiction": false
+  },
+  {
+   "id": "copd",
+   "name_en": "The Smoker's Stair",
+   "kind": "disease",
+   "from": null,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "KOLS gjør det tungt å puste, og røyking er en viktig årsak.",
+   "game_no": "Trapper stopper pasienter. Bygg heis, oksygen eller fjern røyken.",
+   "leads_to": [
+    "oxygen_at_home"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Chronic_obstructive_pulmonary_disease",
+   "fiction": false
+  },
+  {
+   "id": "asthma",
+   "name_en": "Tight Chest",
+   "kind": "disease",
+   "from": null,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Astma gir perioder med trange luftveier og kan utløses av blant annet røyk og pollen.",
+   "game_no": "Vær og luftkvalitet styrer køen. Trær er ikke alltid bra i mai.",
+   "leads_to": [
+    "inhaler"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Asthma",
+   "fiction": false
+  },
+  {
+   "id": "osteoporosis",
+   "name_en": "Paper Bones",
+   "kind": "disease",
+   "from": null,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Beinskjørhet gjør at bein lettere brekker, særlig hos eldre.",
+   "game_no": "Gelender og trening før fall, eller operasjon etter.",
+   "leads_to": [
+    "hip_joint"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Osteoporosis",
+   "fiction": false
+  },
+  {
+   "id": "clean_water_choice",
+   "name_en": "Pump or Pill",
+   "kind": "practice",
+   "from": null,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Trygt vann og toaletter hindrer smitte som medisin ellers må behandle igjen og igjen.",
+   "game_no": "Pille gir rask virkning, brønn gir varig. Begge er best, men du har råd til én.",
+   "leads_to": [
+    "hippo_roller",
+    "straw_filter"
+   ],
+   "source": "https://en.wikipedia.org/wiki/WASH",
+   "fiction": false
+  },
+  {
+   "id": "scarlet_fever",
+   "name_en": "The Red Rash Year",
+   "kind": "disease",
+   "from": null,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Skarlagensfeber var en fryktet barnesykdom før antibiotika.",
+   "game_no": "Leker må brennes eller vaskes, til penicillin gjør dette uviktig.",
+   "leads_to": [
+    "penicillin"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Scarlet_fever",
+   "fiction": false
+  },
+  {
+   "id": "radiographer",
+   "name_en": "The One Behind the Glass",
+   "kind": "profession",
+   "from": null,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Egne fagfolk lærte å ta røntgenbilder trygt og godt.",
+   "game_no": "Maskinen er bare halv verdi uten en som kan den.",
+   "leads_to": [
+    "xray_tube"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Radiographer",
+   "fiction": false
+  },
+  {
+   "id": "prosthetist",
+   "name_en": "Limb Workshop",
+   "kind": "profession",
+   "from": null,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Ortopediingeniører lager og tilpasser proteser og støtter.",
+   "game_no": "Et verksted med pasientens egen farge og form. Hver protese må vedlikeholdes.",
+   "leads_to": [
+    "printed_hand"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Prosthetist",
+   "fiction": false
+  },
+  {
+   "id": "lab_scientist",
+   "name_en": "The Quiet Lab",
+   "kind": "profession",
+   "from": null,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Bioingeniører analyserer prøvene som mange avgjørelser bygger på.",
+   "game_no": "Usynlig rom med glassvegg: vis folk hva som skjer med dråpen.",
+   "leads_to": [
+    "blood_analyser"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Medical_laboratory_scientist",
+   "fiction": false
+  },
+  {
+   "id": "cleaner_heroes",
+   "name_en": "The Night Cleaners",
+   "kind": "profession",
+   "from": null,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Renholdere hindrer smitte, men får sjelden æren.",
+   "game_no": "Skinnende stripe bak vaskevogna. Høyere lønn gir færre utbrudd.",
+   "leads_to": [
+    "self_cleaning_ward"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Hospital-acquired_infection",
+   "fiction": false
+  },
+  {
+   "id": "spa_town",
+   "name_en": "Spa Town",
+   "kind": "place",
+   "from": null,
+   "to": null,
+   "region": "Europa og Japan",
+   "what_no": "Kurbyer trakk syke og rike til varme kilder og kurbad.",
+   "game_no": "Hotell og bad gir store inntekter og litt helse. Hold skiltet ærlig.",
+   "leads_to": [
+    "roman_aqueduct_bath"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Spa_town",
+   "fiction": false
+  },
+  {
+   "id": "prison_clinic",
+   "name_en": "Care Behind Bars",
+   "kind": "place",
+   "from": null,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Innsatte har rett til helsehjelp, men får den ofte ikke like godt.",
+   "game_no": "Et bygg få vil se. Friske innsatte gir også en friskere by.",
+   "leads_to": [
+    "mandela_rules"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Prison_healthcare",
+   "fiction": false
+  },
+  {
+   "id": "night_shift_kitchen",
+   "name_en": "Hospital Kitchen",
+   "kind": "place",
+   "from": null,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Sykehus må lage trygg mat til mange med ulike behov.",
+   "game_no": "Lukten av suppe får senger til å bli ledige litt tidligere.",
+   "leads_to": [
+    "dietitian"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": false
+  },
+  {
+   "id": "arsenic_wells",
+   "name_en": "The Clean Well That Wasn't",
+   "kind": "mistake",
+   "from": null,
+   "to": null,
+   "region": "Bangladesh",
+   "what_no": "Brønner gravd for trygt vann viste seg å gi mange mennesker i Bangladesh arsenikk.",
+   "game_no": "Løsningen på ett problem lager et nytt. Mål vannet før du feirer.",
+   "leads_to": [
+    "clean_water_choice"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Arsenic_contamination_of_groundwater",
+   "fiction": false
+  },
+  {
+   "id": "clean_cookstove",
+   "name_en": "Smoke in the Kitchen",
+   "kind": "practice",
+   "from": null,
+   "to": null,
+   "region": "Afrika, Asia og Latin-Amerika",
+   "what_no": "Røyk fra matlaging inne skader helsen til svært mange.",
+   "game_no": "Oppgrader kjøkkenet i hver landsby. Barnas hoste forsvinner fra køen.",
+   "leads_to": [
+    "copd"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Household_air_pollution",
+   "fiction": false
+  },
+  {
+   "id": "heat_refuge",
+   "name_en": "Cool Rooms",
+   "kind": "place",
+   "from": 2035,
+   "to": null,
+   "region": "Fremtid",
+   "what_no": "Oppdiktet: åpne kjølerom i hvert nabolag holder folk friske i hetebølger.",
+   "game_no": "Bygg skygge og vann før sommeren. Tomt halve året, uvurderlig én uke.",
+   "leads_to": [
+    "ambulance_drone_swarm"
+   ],
+   "source": "ikke bekreftet (fiksjon, egen idé)",
+   "fiction": true
+  },
+  {
+   "id": "care_robot_companion",
+   "name_en": "The Helper That Asks First",
+   "kind": "machine",
+   "from": 2042,
+   "to": null,
+   "region": "Fremtid",
+   "what_no": "Oppdiktet: en omsorgsrobot som alltid spør før den hjelper.",
+   "game_no": "Rask robot som bestemmer, eller treg robot som spør. Tillit mot tempo.",
+   "leads_to": [
+    "garden_of_company"
+   ],
+   "source": "ikke bekreftet (fiksjon, egen idé)",
+   "fiction": true
+  },
+  {
+   "id": "second_skin_limb",
+   "name_en": "Second Skin",
+   "kind": "tool",
+   "from": 2055,
+   "to": null,
+   "region": "Fremtid",
+   "what_no": "Oppdiktet: proteser som vokser med barnet og bytter farge.",
+   "game_no": "Barnet velger form: hånd, vinge eller verktøy. Må ikke ligne reparasjon av en feil.",
+   "leads_to": [
+    "feeling_limb"
+   ],
+   "source": "ikke bekreftet (fiksjon, egen idé)",
+   "fiction": true
+  },
+  {
+   "id": "open_cure_vault",
+   "name_en": "Open Cure Vault",
+   "kind": "place",
+   "from": 2095,
+   "to": null,
+   "region": "Fremtid",
+   "what_no": "Oppdiktet: alle kurer ligger i et felles arkiv som ingen kan låse.",
+   "game_no": "Gi bort oppskriftene. Inntekten faller, men andre byer sender nye tilbake.",
+   "leads_to": [
+    "cure_compiler"
+   ],
+   "source": "ikke bekreftet (fiksjon, egen idé)",
+   "fiction": true
+  }
+ ]
+}

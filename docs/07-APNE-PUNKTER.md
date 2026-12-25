@@ -6,7 +6,7 @@
 - **Pausene styrer spillet fra æra 6:** 72–80 % av pengene kommer mens spilleren er borte.
 - **Én økonomikontroll brøt med 100 frø:** ventetiden gikk over 10 min i 4 av 1500 æraer.
 - **500 testspillere mangler fortsatt en kilde.** `M2-31` skal lage planen.
-- **Nytt krav er ikke arbeidet inn:** `research/00-KRAV-FRA-ORJAN.md` kom mens denne runden pågikk, se del 1.
+- **Nytt krav er ikke arbeidet inn:** `research/00-KRAV-FRA-EIEREN.md` kom mens denne runden pågikk, se del 1.
 
 Tre gjennomganger ga 60 punkter. Dette er det som ikke ble rettet, bare delvis rettet eller fortsatt er usikkert.
 
@@ -14,7 +14,7 @@ Tre gjennomganger ga 60 punkter. Dette er det som ikke ble rettet, bare delvis r
 
 | Punkt | Status | Hvor |
 |---|---|---|
-| Fila `research/00-KRAV-FRA-ORJAN.md` ber om sykehjem, fengselshelse og andre institusjoner, og minst én i tillegg til sykehuset i første versjon | Kom kl. 14:26 UTC 24.12.2026. Ikke bekreftet av eieren i denne runden, og ikke tatt inn i planen. `18-institusjoner.md` kom like etter og er heller ikke lest inn. Tannstolen i æra 3 er det nærmeste vi har | Fasiten del 4 og 12 |
+| Fila `research/00-KRAV-FRA-EIEREN.md` ber om sykehjem, fengselshelse og andre institusjoner, og minst én i tillegg til sykehuset i første versjon | Kom kl. 14:26 UTC 24.12.2026. Ikke bekreftet av eieren i denne runden, og ikke tatt inn i planen. `18-institusjoner.md` kom like etter og er heller ikke lest inn. Tannstolen i æra 3 er det nærmeste vi har | Fasiten del 4 og 12 |
 | Den samme fila har et fornavn i filnavn og tittel | Resten av repoet bruker «eieren», fordi alle kan lese det | `docs/research/` |
 | Lansering med æra 1–8 eller 1–12 | Vi anbefaler 1–8. Dette er skjønn | Spørsmål 2 |
 | Lav borte-inntekt og gjentatte oppdrag | Lagt inn som anbefalt, kan endres i `economy.json` | Spørsmål 7 |

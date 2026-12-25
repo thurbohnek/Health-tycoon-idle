@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<title>First Fire: Living 3D</title>
+<!--NOTICE-->
+<style>
+/*FONTS*/
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;overflow:hidden;background:#D98F5E;color:#12343B;font-family:"Atk",system-ui,sans-serif;overscroll-behavior:none;user-select:none;-webkit-user-select:none;touch-action:none}
+:root{--t:env(safe-area-inset-top,0px);--b:env(safe-area-inset-bottom,0px);--l:env(safe-area-inset-left,0px);--r:env(safe-area-inset-right,0px)}
+#c{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none}
+#ui{position:fixed;inset:0;pointer-events:none;overflow:hidden}
+#ui button{pointer-events:auto;font:inherit;color:inherit;border:0;cursor:pointer}
+button:focus-visible{outline:3px solid #12343B;outline-offset:2px}
+.bar{position:absolute;top:calc(10px + var(--t));left:calc(10px + var(--l));right:calc(10px + var(--r));display:flex;gap:7px;align-items:center;opacity:0;transition:opacity .5s}
+.play .bar,.play #skip{opacity:1}
+.coin{display:inline-block;width:1em;height:1em;border-radius:50%;background:radial-gradient(circle at 36% 30%,#FFD9A8 0 12%,transparent 13%),radial-gradient(circle,#C96A30 0 44%,#F0A45C 46% 62%,#9A4B2C 64%);vertical-align:-.13em;margin-right:.28em}
+#coins{height:46px;padding:0 17px 0 12px;display:flex;align-items:center;font-size:25px;background:#FFF4E2;border-radius:14px 23px 23px 14px;box-shadow:0 3px 0 #c99b6b,0 8px 18px #5a2c1440;color:#9A4B2C;font-variant-numeric:tabular-nums}
+#coins b{font-weight:760;min-width:1ch}#coins .coin{font-size:27px}
+.pop{animation:pop .22s}@keyframes pop{40%{transform:scale(1.07)}}
+.sp{flex:1}
+.ib{height:44px;min-width:44px;padding:0 11px;border-radius:13px;background:#FFF4E2e8;font-size:14px!important;font-weight:650!important;box-shadow:0 2px 0 #c99b6b99;display:flex;align-items:center;justify-content:center}
+.ib:active,.big:active{transform:translateY(2px)}
+#snd svg{width:22px;height:22px}#snd .w{opacity:0}#snd.on .w{opacity:1}#snd.on .x{opacity:0}
+#skip{position:absolute;right:calc(10px + var(--r));top:calc(64px + var(--t));opacity:0;transition:opacity .5s;background:#12343Bcc!important;color:#FFF4E2!important;box-shadow:none}
+.tag,#act,#more{position:absolute;left:0;top:0;opacity:0;visibility:hidden;white-space:nowrap;will-change:transform;transition:opacity .2s}
+.tag{padding:6px 8px 6px 12px;background:#FFF4E2;border-radius:12px;font-weight:680;font-size:16px;display:flex;gap:9px;align-items:center;box-shadow:0 2px 0 #c99b6b,0 7px 16px #4a200c4d}
+.tag .cost{color:#9A4B2C;font-size:18px;font-weight:760;background:#F6E2C4;border-radius:8px;padding:2px 9px 2px 7px;font-variant-numeric:tabular-nums}
+.tag.ok{background:#FF8F70;box-shadow:0 2px 0 #b9543a,0 7px 18px #4a200c66}.tag.ok .cost{background:#FFF4E2}
+.tag.era{font-family:"Fra",Georgia,serif;font-size:19px;letter-spacing:.02em}
+#act{padding:8px 13px 8px 9px;border-radius:12px;background:linear-gradient(90deg,#8CCDB8 var(--p,0%),#FFF4E2 var(--p,0%));font-weight:680;font-size:16px;box-shadow:0 2px 0 #c99b6b,0 7px 16px #4a200c4d}
+#act b{color:#fff;background:#A8243C;border-radius:7px;padding:1px 9px;margin-right:7px}
+#more{background:#12343Bcc;color:#FFF4E2;border-radius:10px;padding:3px 10px;font-weight:700;font-size:16px}
+.card{position:absolute;left:0;top:0;width:min(182px,calc(50vw - 13px));opacity:0;visibility:hidden;padding:9px 11px 10px;background:#FFF4E2f5;border-radius:16px;box-shadow:0 3px 0 #c99b6b,0 12px 26px #3a180a59;transition:opacity .25s;will-change:transform}
+.card h3{margin:0;font:690 19px/1.1 "Fra",Georgia,serif;display:flex;align-items:center;gap:5px}.card canvas{width:26px;height:26px;margin:-3px 0 -3px -3px}
+.card q{display:block;margin:5px 0 7px;font-size:14px;line-height:1.25;quotes:"\201C" "\201D"}
+.card p{margin:4px 0 0;font-size:14px;line-height:1.22;font-weight:650;padding-left:19px;text-indent:-19px}.card p i{font-style:normal;font-weight:800;display:inline-block;width:19px;text-indent:0}
+.card .g{color:#1d5a45}.card .b{color:#A8243C}
+.card.dim{opacity:.38!important}.card.hot{box-shadow:0 0 0 4px #FF8F70,0 12px 26px #3a180a59}
+.fl{position:absolute;left:0;top:0;will-change:transform;font-weight:760}
+.fl.plus{color:#FFF4E2;font-size:19px;text-shadow:0 1px 0 #7a3413,0 0 7px #7a3413}
+.fl.say{background:#FFF4E2;border-radius:10px 10px 10px 2px;padding:3px 10px;font-size:15px;box-shadow:0 2px 8px #4a200c4d}
+#toast{position:absolute;left:50%;top:calc(120px + var(--t));transform:translate(-50%,-10px);opacity:0;transition:.35s;font:640 21px/1.2 "Fra",Georgia,serif;text-align:center;width:min(92vw,520px);color:#FFF9EE;text-shadow:0 1px 2px #3b1408,0 0 16px #3b1408cc,0 0 4px #3b1408}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+#hint{position:absolute;left:50%;bottom:calc(26px + var(--b));transform:translate(-50%,14px);opacity:0;transition:.3s;background:#12343Be0;color:#FFF4E2;padding:11px 18px;border-radius:15px;font-size:17px;font-weight:650;white-space:nowrap}
+#hint.on{opacity:1;transform:translate(-50%,0)}
+#joy{position:absolute;left:0;top:0;opacity:0;transition:opacity .15s}#joy:before{content:"";position:absolute;width:108px;height:108px;margin:-54px;border-radius:50%;border:2px solid #FFF4E266;background:#FFF4E214}#joy i{position:absolute;width:46px;height:46px;margin:-23px;border-radius:50%;background:#FFF4E2b0}
+#edge{position:absolute;left:0;top:0;width:44px;height:44px;opacity:0;transition:opacity .2s}
+.full{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;opacity:0;visibility:hidden;transition:opacity .6s,visibility .6s}.full.on{opacity:1;visibility:visible}
+#title{justify-content:space-between;padding:calc(12vh + var(--t)) 24px calc(7vh + var(--b));background:linear-gradient(#2c1a2d73,#2c1a2d00 34%,#2c1a2d00 66%,#2c120a80)}
+#title h1{margin:0;font:640 clamp(52px,15vw,84px)/.94 "Fra",Georgia,serif;color:#FFF4E2;text-align:center;letter-spacing:-.015em;text-shadow:0 2px 24px #5a200c99}
+#title p{margin:10px 0 0;color:#FFF4E2;font-size:19px;text-align:center;text-shadow:0 1px 10px #5a200c}
+.big{min-height:56px;padding:0 34px;border-radius:18px;background:#FF8F70;font-size:21px!important;font-weight:740!important;box-shadow:0 4px 0 #b9543a,0 14px 30px #4a200c66}
+#card{justify-content:center;background:radial-gradient(ellipse at center,#0c2a3270,#0c2a3200 62%)}#card h2{margin:0;font:650 clamp(50px,14vw,86px)/1 "Fra",Georgia,serif;color:#FFF9EE;text-shadow:0 2px 26px #0c2a32}#card p{margin:7px 0 0;color:#FFF9EE;font-size:21px;text-shadow:0 1px 10px #0c2a32,0 0 3px #0c2a32}
+#skipT{position:absolute;right:calc(12px + var(--r));bottom:calc(20px + var(--b));opacity:0;visibility:hidden}#skipT.on{opacity:1;visibility:visible}
+#end{position:absolute;left:50%;bottom:calc(14px + var(--b));width:min(calc(100vw - 24px),430px);transform:translate(-50%,120%);transition:transform .7s cubic-bezier(.2,.9,.25,1),visibility .7s;visibility:hidden;background:#FFF4E2;border-radius:24px;padding:20px 18px 16px;text-align:center;box-shadow:0 4px 0 #c99b6b,0 20px 50px #12343b66;pointer-events:auto}
+#end.on{transform:translate(-50%,0);visibility:visible}#end h2{margin:0;font:680 27px/1.1 "Fra",Georgia,serif}#end p{margin:7px 0 15px;font-size:17px}
+#end .big{width:100%}#end .row{display:flex;gap:9px;margin-top:11px}#end .row button{flex:1;min-height:48px;border-radius:14px;background:#EAD7B6;font-weight:680;font-size:16px}
+.ended #skip,.turning #skip,.ended #toast{opacity:0!important;pointer-events:none!important}
+#load{position:absolute;inset:0;background:#D98F5E;display:flex;align-items:center;justify-content:center;font:640 28px "Fra",Georgia,serif;color:#FFF4E2;transition:opacity .6s}#load.off{opacity:0}
+#nogl{display:none;position:fixed;inset:0;align-items:center;justify-content:center;padding:30px;text-align:center;background:#FFF4E2;font-size:19px;z-index:9}
+@media (max-width:374px){.card{padding:8px 9px 9px}.card h3{font-size:17px}.card canvas{width:22px;height:22px}#toast{font-size:19px}.ib{padding:0 8px}#coins{font-size:21px;padding-right:12px}}
+@media (max-height:719px){.fork #toast{opacity:0!important}}
+@media (max-height:560px){#hint{bottom:calc(12px + var(--b))}#title{padding-top:calc(5vh + var(--t))}.card q{display:none}#toast{top:calc(64px + var(--t))}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style></head><body>
+<canvas id="c" aria-label="The healer's place, seen in 3D"></canvas>
+<div id="ui">
+ <div id="fls"></div> <div id="more"></div><div id="act"><b>!</b><span></span></div><div id="pad" class="tag"></div>
+ <div id="cw" class="card"><h3><canvas id="iw"></canvas>Water House</h3><q>I found a spring.</q><p class="g"><i>+</i>Helps many at once</p><p class="b"><i>!</i>Needs looking after</p></div>
+ <div id="ch" class="card"><h3><canvas id="ih"></canvas>Herb House</h3><q>I know these plants.</q><p class="g"><i>+</i>Better help for each</p><p class="b"><i>!</i>Everyone will want some</p></div>
+ <svg id="edge" viewBox="0 0 44 44"><circle cx="22" cy="22" r="20" fill="#FF8F70"/><path d="M18 12l11 10-11 10" fill="none" stroke="#12343B" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+ <div id="joy"><i></i></div>
+ <div class="bar"><div id="coins" aria-live="off"><i class="coin"></i><b>0</b></div><span class="sp"></span>
+  <button id="snd" class="ib" aria-label="Sound off" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5v5h3.6L12 18.500V5.500L7.600 9.500z" fill="currentColor"/><path class="w" d="M15.500 9a4.200 4.200 0 010 6M18.200 6.500a8 8 0 010 11"/><path class="x" d="M16 9.500l5 5M21 9.500l-5 5"/></svg></button>
+  <button id="q" class="ib">HD</button><button id="restart" class="ib">Restart</button></div>
+ <button id="skip" class="ib">Skip ahead &rsaquo;</button>
+ <div id="toast" role="status"></div><div id="hint"></div>
+ <div id="title" class="full"><div><h1>First Fire</h1><p>Long ago</p></div><button id="begin" class="big">Begin</button></div>
+ <div id="card" class="full"><h2>Clay Town</h2><p>3000 BC</p><p>Your fire is now a town.</p></div>
+ <button id="skipT" class="ib">Skip</button>
+ <div id="end"><h2 id="endT"></h2><p>Over the hills, someone built the other one.</p><button id="other" class="big">Try the other path</button><div class="row"><button id="over">Start over</button><button id="keep">Keep playing</button></div></div>
+ <div id="load">First Fire</div>
+</div>
+<div id="nogl">This version needs 3D graphics (WebGL 2), and this browser has it turned off.</div>
+<script>/*PACK*/</script>
+<script type="module">/*CODE*/</script>
+</body></html>

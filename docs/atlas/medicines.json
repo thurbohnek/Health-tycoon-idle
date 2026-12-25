@@ -1,0 +1,1822 @@
+{
+ "domain": "medicines, herbs, pharmacy, manufacture, trials, drug disasters and regulation",
+ "entries": [
+  {
+   "id": "chewed_herbs",
+   "name_en": "Chewed Herbs",
+   "kind": "medicine",
+   "from": -48000,
+   "to": null,
+   "region": "Europa (Spania)",
+   "what_no": "Tannstein fra en neandertaler i El Sidrón har spor av kamille og ryllik, men at det var medisin er en tolkning; årstallet er omtrentlig.",
+   "game_no": "Aller første ressurs: plukk en plante og se om den hjelper.",
+   "leads_to": [
+    "mortar_pestle",
+    "poppy_remedy"
+   ],
+   "source": "docs/research/05-historie-forhistorie-antikken.md",
+   "fiction": false
+  },
+  {
+   "id": "clay_prescriptions",
+   "name_en": "Clay Tablet Recipes",
+   "kind": "tool",
+   "from": -2400,
+   "to": -2100,
+   "region": "Mesopotamia (Nippur)",
+   "what_no": "En sumerisk leirtavle samler 15 resepter; dateringen spriker mellom kildene.",
+   "game_no": "Første oppskriftshylle: en oppskrift som er skrevet ned, går ikke tapt ved epokeskifte.",
+   "leads_to": [
+    "ebers_papyrus"
+   ],
+   "source": "https://penn.museum/collections/object/218008",
+   "fiction": false
+  },
+  {
+   "id": "honey_dressing",
+   "name_en": "Honey Dressing",
+   "kind": "medicine",
+   "from": -1600,
+   "to": null,
+   "region": "Egypt",
+   "what_no": "Honning og bandasje ble lagt på sår.",
+   "game_no": "Bikuber gir honning som både er mat og sårmiddel; velg hva den brukes til. Andre ideer: Bikuber og vevstol mater samme produksjonslinje for sårstell.",
+   "leads_to": [
+    "deep_tank",
+    "carbolic_spray",
+    "vacuum_dressing"
+   ],
+   "source": "docs/research/11-medisiner-og-utstyr.md ; docs/research/05-historie-forhistorie-antikken.md",
+   "fiction": false
+  },
+  {
+   "id": "first_pills",
+   "name_en": "Honey & Dough Pills",
+   "kind": "medicine",
+   "from": -1500,
+   "to": null,
+   "region": "Egypt",
+   "what_no": "Tidlige piller ble formet for hånd av brøddeig, honning eller fett med virkestoff i.",
+   "game_no": "Nytt format: pasienten kan ta med seg medisinen og frigjør en plass i køen.",
+   "leads_to": [
+    "pill_press"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Tablet_(pharmacy)",
+   "fiction": false
+  },
+  {
+   "id": "willow_bark",
+   "name_en": "Willow Bark",
+   "kind": "medicine",
+   "from": -400,
+   "to": null,
+   "region": "Middelhavet",
+   "what_no": "Pilebark er kjent folkemedisin, men at den var oldtidens smertestillende er trolig en senere fortelling.",
+   "game_no": "Myte-kort: spilleren kan teste om historien stemmer og få kunnskap uansett svar.",
+   "leads_to": [
+    "painkiller_tablets"
+   ],
+   "source": "docs/research/11-medisiner-og-utstyr.md",
+   "fiction": false
+  },
+  {
+   "id": "stamped_clay",
+   "name_en": "Stamped Healing Clay",
+   "kind": "medicine",
+   "from": -300,
+   "to": 1700,
+   "region": "Hellas (Lemnos)",
+   "what_no": "Leire fra Lemnos ble formet til små kaker, stemplet og solgt mot sår og gift; årstallene er omtrentlige.",
+   "game_no": "Stempelpresse: et segl øker tilliten og prisen, også når virkningen er usikker.",
+   "leads_to": [
+    "sealed_packaging",
+    "fake_medicine"
+   ],
+   "source": "https://penelope.uchicago.edu/encyclopaedia_Romana/miscellanea/canes/castorware.html",
+   "fiction": false
+  },
+  {
+   "id": "ayurvedic_pharmacy",
+   "name_en": "Ayurvedic Dispensary",
+   "kind": "practice",
+   "from": -300,
+   "to": null,
+   "region": "Sør-Asia",
+   "what_no": "Lærde tradisjoner i India samlet store mengder legemidler og er fortsatt i bruk.",
+   "game_no": "Egen læregren med urtehage og lærling, vist med respekt og uten løfter om virkning.",
+   "leads_to": [
+    "reserpine",
+    "metal_medicines"
+   ],
+   "source": "docs/research/05-historie-forhistorie-antikken.md",
+   "fiction": false
+  },
+  {
+   "id": "silk_recipes",
+   "name_en": "Silk Recipe Rack",
+   "kind": "tool",
+   "from": -168,
+   "to": null,
+   "region": "Kina (Mawangdui)",
+   "what_no": "Et silkemanuskript med over 250 råd ble lagt i en grav.",
+   "game_no": "Skjult oppskrift som kan graves fram senere i spillet som bonus. Andre ideer: Utgravning: finn gamle silkeruller som gir permanente bonuser.",
+   "leads_to": [
+    "root_classic",
+    "sweet_wormwood"
+   ],
+   "source": "docs/research/05-historie-forhistorie-antikken.md",
+   "fiction": false
+  },
+  {
+   "id": "great_herbal",
+   "name_en": "The Great Herbal",
+   "kind": "tool",
+   "from": 60,
+   "to": 78,
+   "region": "Romerriket",
+   "what_no": "Dioskorides beskrev over 600 planter i De materia medica.",
+   "game_no": "Oppslagsbok som viser hva neste ukjente plante kan bli.",
+   "leads_to": [
+    "state_drug_book",
+    "city_formula_book"
+   ],
+   "source": "https://en.wikipedia.org/wiki/History_of_pharmacy",
+   "fiction": false
+  },
+  {
+   "id": "root_classic",
+   "name_en": "Classic of Roots & Herbs",
+   "kind": "tool",
+   "from": 100,
+   "to": 250,
+   "region": "Kina",
+   "what_no": "Shennong Bencaojing ordner 365 legemidler og regnes som Kinas eldste bevarte legemiddelverk.",
+   "game_no": "Sorteringsspill: 365 kort, ett for hver dag, gir daglig bonus.",
+   "leads_to": [
+    "state_drug_book",
+    "sweet_wormwood"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5894148",
+   "fiction": false
+  },
+  {
+   "id": "sweet_wormwood",
+   "name_en": "Sweet Wormwood Note",
+   "kind": "discovery",
+   "from": 340,
+   "to": null,
+   "region": "Kina",
+   "what_no": "Ge Hongs håndbok nevner et uttrekk av søt malurt mot feber.",
+   "game_no": "En gammel lapp i arkivet som ser ubrukelig ut, men låser opp en kur 1600 år senere. Andre ideer: Urt som ser svak ut tidlig, men åpner en sterk malariamedisin 1600 år senere. / En gammel bok på hylla blir nøkkelen til en kur 1600 år senere.",
+   "leads_to": [
+    "artemisinin"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Artemisinin ; https://pmc.ncbi.nlm.nih.gov/articles/PMC11720899/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC4966551/",
+   "fiction": false
+  },
+  {
+   "id": "state_drug_book",
+   "name_en": "First State Drug Book",
+   "kind": "tool",
+   "from": 659,
+   "to": null,
+   "region": "Kina",
+   "what_no": "Tang-dynastiet ga ut Xinxiu bencao med rundt 850 legemidler, den første statlige legemiddelboken.",
+   "game_no": "Politikk: felles standard gir lavere fortjeneste per krukke, men færre feil i hele byen.",
+   "leads_to": [
+    "bencao_gangmu",
+    "world_drug_book"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Xinxiu_bencao",
+   "fiction": false
+  },
+  {
+   "id": "court_pharmacist",
+   "name_en": "Court Pharmacist",
+   "kind": "profession",
+   "from": 701,
+   "to": null,
+   "region": "Japan",
+   "what_no": "Taihō-loven ga farmasøyten en fast plass i samfunnet.",
+   "game_no": "Første ansatte med rang; fyller hyllene mens spilleren er borte.",
+   "leads_to": [
+    "toyama_peddler"
+   ],
+   "source": "https://en.wikipedia.org/wiki/History_of_pharmacy",
+   "fiction": false
+  },
+  {
+   "id": "first_drugstore",
+   "name_en": "First Drugstore",
+   "kind": "place",
+   "from": 754,
+   "to": null,
+   "region": "Midtøsten (Bagdad)",
+   "what_no": "Apotek som egne butikker er knyttet til Bagdad i 754.",
+   "game_no": "Medisin skilles fra behandling: ny disk, ny inntekt og egen kø. Andre ideer: Egen butikk med hyller, inntekt og kvalitetskontroll.",
+   "leads_to": [
+    "market_inspector",
+    "split_law",
+    "town_hall_pharmacy"
+   ],
+   "source": "https://en.wikipedia.org/wiki/History_of_pharmacy ; docs/research/18-institusjoner.md",
+   "fiction": false
+  },
+  {
+   "id": "metal_medicines",
+   "name_en": "Metal Medicines",
+   "kind": "mistake",
+   "from": 800,
+   "to": 1950,
+   "region": "Persia, Europa, Amerika",
+   "what_no": "Kvikksølvmidlet kalomel ble brukt i århundrer, og forgiftningen ble tolket som at det virket.",
+   "game_no": "Gir falskt grønt lys: måleren sier bedre, men helsen synker til en test avslører det.",
+   "leads_to": [
+    "salvarsan",
+    "comparison_trial"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Calomel",
+   "fiction": false
+  },
+  {
+   "id": "dose_math",
+   "name_en": "Dose Mathematics",
+   "kind": "discovery",
+   "from": 850,
+   "to": null,
+   "region": "Den islamske verden",
+   "what_no": "Al-Kindi forsøkte å regne ut styrken på sammensatte legemidler med tall.",
+   "game_no": "Åpner en glidebryter for dose: mer er ikke alltid bedre.",
+   "leads_to": [
+    "dose_ladder"
+   ],
+   "source": "https://en.wikipedia.org/wiki/De_Gradibus",
+   "fiction": false
+  },
+  {
+   "id": "market_inspector",
+   "name_en": "Market Inspector",
+   "kind": "profession",
+   "from": 850,
+   "to": 1300,
+   "region": "Den islamske verden",
+   "what_no": "Apotek kom under offentlig tilsyn i Bagdad på 800-tallet.",
+   "game_no": "Ansett inspektør: litt tregere salg, men juks oppdages før folk blir syke.",
+   "leads_to": [
+    "city_formula_book",
+    "drug_agency"
+   ],
+   "source": "https://en.wikipedia.org/wiki/History_of_pharmacy",
+   "fiction": false
+  },
+  {
+   "id": "distillery",
+   "name_en": "Distillation Lab",
+   "kind": "machine",
+   "from": 900,
+   "to": 1000,
+   "region": "Den islamske verden",
+   "what_no": "Sublimering og destillasjon ble tatt i bruk til å lage renere legemidler.",
+   "game_no": "Kolbe som drypper i takt; gjør billige urter om til sterk essens.",
+   "leads_to": [
+    "coal_tar_chemistry",
+    "morphine"
+   ],
+   "source": "https://en.wikipedia.org/wiki/History_of_pharmacy",
+   "fiction": false
+  },
+  {
+   "id": "language_school",
+   "name_en": "Translation House",
+   "kind": "place",
+   "from": 1000,
+   "to": 1200,
+   "region": "Italia og Spania",
+   "what_no": "Arabiske medisinske verk ble oversatt til latin og spredte kunnskap om legemidler.",
+   "game_no": "Oversettere gir gratis oppskrifter fra andre regioner, men billige oversettere lager feil.",
+   "leads_to": [
+    "great_herbal",
+    "city_formula_book"
+   ],
+   "source": "https://en.wikipedia.org/wiki/History_of_pharmacy",
+   "fiction": false
+  },
+  {
+   "id": "powdered_mummy",
+   "name_en": "Powdered Mummy",
+   "kind": "mistake",
+   "from": 1100,
+   "to": 1800,
+   "region": "Europa og Egypt",
+   "what_no": "En oversettelsesfeil gjorde et bekmiddel til malte mumier, som ble solgt som medisin.",
+   "game_no": "Komisk, uhyggelig fritt feilvalg: høy pris, ingen virkning og tap av tillit når feilen oppdages. Andre ideer: Oversettelsesfeil som hendelse: tjen på moten, eller sjekk kilden og vinn tillit.",
+   "leads_to": [
+    "patent_medicines",
+    "language_school",
+    "theriac"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Mummia",
+   "fiction": false
+  },
+  {
+   "id": "monastery_pharmacy",
+   "name_en": "Monastery Pharmacy",
+   "kind": "place",
+   "from": 1221,
+   "to": null,
+   "region": "Europa (Firenze, Dubrovnik)",
+   "what_no": "Munker drev urtehage og apotek, og noen av stedene regnes blant de eldste i Europa.",
+   "game_no": "Rolig produksjonssted som gir litt hele natten uten oppsyn.",
+   "leads_to": [
+    "town_hall_pharmacy"
+   ],
+   "source": "https://en.wikipedia.org/wiki/History_of_pharmacy",
+   "fiction": false
+  },
+  {
+   "id": "split_law",
+   "name_en": "Doctor & Druggist Split",
+   "kind": "event",
+   "from": 1240,
+   "to": null,
+   "region": "Sicilia og Det tysk-romerske riket",
+   "what_no": "Fredrik 2. skilte legens og apotekerens yrker ved lov.",
+   "game_no": "Valg: samle alt hos én person for fart, eller dele rollene for trygghet.",
+   "leads_to": [
+    "monastery_pharmacy",
+    "prescription_rule"
+   ],
+   "source": "https://en.wikipedia.org/wiki/History_of_pharmacy",
+   "fiction": false
+  },
+  {
+   "id": "town_hall_pharmacy",
+   "name_en": "Town Hall Pharmacy",
+   "kind": "place",
+   "from": 1422,
+   "to": null,
+   "region": "Estland (Tallinn)",
+   "what_no": "Rådhusapoteket i Tallinn er kjent siden minst 1422.",
+   "game_no": "Bygning som aldri rives: beholdes synlig gjennom alle epoker.",
+   "leads_to": [
+    "corner_drugstore"
+   ],
+   "source": "https://en.wikipedia.org/wiki/History_of_pharmacy",
+   "fiction": false
+  },
+  {
+   "id": "city_formula_book",
+   "name_en": "City Formula Book",
+   "kind": "tool",
+   "from": 1511,
+   "to": 1618,
+   "region": "Europa (Firenze, Barcelona, London)",
+   "what_no": "Byer ga ut felles oppskriftsbøker som apotekerne måtte følge; årstallet for den første varierer.",
+   "game_no": "Alle apotek i byen får samme kvalitet, men egne eksperimenter blir dyrere.",
+   "leads_to": [
+    "national_drug_book"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Pharmacopoeia",
+   "fiction": false
+  },
+  {
+   "id": "poison_is_dose",
+   "name_en": "The Dose Makes the Poison",
+   "kind": "discovery",
+   "from": 1538,
+   "to": null,
+   "region": "Sveits og tyskspråklig Europa",
+   "what_no": "Paracelsus hevdet at mengden avgjør om et stoff er gift.",
+   "game_no": "Regelendring: gamle gifter i lageret kan nå bli medisin i liten dose.",
+   "leads_to": [
+    "dose_ladder",
+    "foxglove"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": false
+  },
+  {
+   "id": "toyama_peddler",
+   "name_en": "Use First, Pay Later",
+   "kind": "profession",
+   "from": 1690,
+   "to": null,
+   "region": "Japan (Toyama)",
+   "what_no": "Medisinselgere satte igjen en eske i hjemmet og tok bare betalt for det som var brukt.",
+   "game_no": "Perfekt idle-inntekt: plasser esker i hus, kom tilbake og samle inn pengene.",
+   "leads_to": [
+    "mail_pharmacy"
+   ],
+   "source": "https://japanupclose.web-japan.org/culture/c20151201_2.html",
+   "fiction": false
+  },
+  {
+   "id": "patent_medicines",
+   "name_en": "Miracle Bottles",
+   "kind": "mistake",
+   "from": 1690,
+   "to": 1936,
+   "region": "Storbritannia og USA",
+   "what_no": "Hemmelige mirakelmidler ble solgt med store løfter og ofte alkohol eller narkotika i flasken.",
+   "game_no": "Reklamegren: rask rikdom uten forskning, men tilliten kollapser når lovene kommer.",
+   "leads_to": [
+    "snake_oil",
+    "soothing_syrup",
+    "label_law"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Patent_medicine",
+   "fiction": false
+  },
+  {
+   "id": "scurvy_trial",
+   "name_en": "The Scurvy Test",
+   "kind": "event",
+   "from": 1747,
+   "to": null,
+   "region": "Til sjøs, Storbritannia",
+   "what_no": "James Lind sammenlignet ulike kurer mot skjørbuk hos sjøfolk.",
+   "game_no": "Første forsøkspult: gi seks grupper hver sin kur og se hvem som blir frisk. Andre ideer: Seks kasser på dekk: spilleren prøver og finner selv hva som virker.",
+   "leads_to": [
+    "comparison_trial",
+    "vitamin_discovery"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Clinical_trial ; docs/research/06-historie-middelalder-1800.md [31]",
+   "fiction": false
+  },
+  {
+   "id": "homeopathy",
+   "name_en": "Vanishing Drops",
+   "kind": "mistake",
+   "from": 1796,
+   "to": null,
+   "region": "Tyskland og verden",
+   "what_no": "Homeopati har ingen dokumentert virkning utover placebo, men skadet mindre enn datidens årelating.",
+   "game_no": "Ufarlig og billig ventemiddel: ser bra ut til bedre medisin finnes, så stopper framgangen.",
+   "leads_to": [
+    "placebo"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Homeopathy",
+   "fiction": false
+  },
+  {
+   "id": "national_drug_book",
+   "name_en": "National Drug Standard",
+   "kind": "tool",
+   "from": 1820,
+   "to": null,
+   "region": "USA",
+   "what_no": "USAs farmakopé kom som første samling av nasjonale standarder for legemidler.",
+   "game_no": "Alle produkter får stjerner for renhet, som styrer pris og tillit.",
+   "leads_to": [
+    "border_test",
+    "world_drug_book"
+   ],
+   "source": "https://www.fda.gov/about-fda/fda-history/milestones-us-food-and-drug-law",
+   "fiction": false
+  },
+  {
+   "id": "first_drug_factory",
+   "name_en": "First Drug Factory",
+   "kind": "place",
+   "from": 1827,
+   "to": null,
+   "region": "Tyskland (Darmstadt)",
+   "what_no": "Et apotek gikk fra disk til industriell produksjon av plantestoffer.",
+   "game_no": "Stort skifte: apoteket blir fabrikk med samlebånd, og knusingen går av seg selv.",
+   "leads_to": [
+    "pill_press",
+    "coal_tar_chemistry"
+   ],
+   "source": "https://www.pharmazeutische-zeitung.de/magazin-49-2004/",
+   "fiction": false
+  },
+  {
+   "id": "gelatin_capsule",
+   "name_en": "Gelatin Capsule",
+   "kind": "tool",
+   "from": 1833,
+   "to": null,
+   "region": "Frankrike og England",
+   "what_no": "Et tynt skall av gelatin skjulte vond smak; todelt kapsel kom i 1847.",
+   "game_no": "Flere barn tar medisinen uten protest, så køen blir kortere. Andre ideer: Vond smak forsvinner, og flere fullfører kuren.",
+   "leads_to": [
+    "slow_release",
+    "pill_press",
+    "camera_capsule"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Capsule_(pharmacy)",
+   "fiction": false
+  },
+  {
+   "id": "blind_trial",
+   "name_en": "Double-Blind Trial",
+   "kind": "practice",
+   "from": 1835,
+   "to": null,
+   "region": "Tyskland, senere hele verden",
+   "what_no": "Verken deltaker eller behandler vet hvem som får virkestoff; et tidlig dobbeltblindt forsøk ble gjort i Nürnberg i 1835.",
+   "game_no": "To like glass på et brett; tålmodighet gir sikker kunnskap, tjuvtitting ødelegger forsøket.",
+   "leads_to": [
+    "proof_law",
+    "evidence_library"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Blinded_experiment",
+   "fiction": false
+  },
+  {
+   "id": "pill_press",
+   "name_en": "Tablet Press",
+   "kind": "machine",
+   "from": 1843,
+   "to": null,
+   "region": "England",
+   "what_no": "William Brockedon tok patent på å presse pulver til tabletter uten lim.",
+   "game_no": "Tung stempelmaskin med tydelig rytme, selve hjertet i fabrikken. Andre ideer: Hammerslag i jevn takt: første ekte samlebånd for medisin.",
+   "leads_to": [
+    "painkiller_tablets",
+    "quality_line",
+    "printed_pill"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Tablet_(pharmacy) ; docs/research/21-teknologikjeder.md",
+   "fiction": false
+  },
+  {
+   "id": "sleep_gas",
+   "name_en": "Sleep Vapour",
+   "kind": "medicine",
+   "from": 1846,
+   "to": 1960,
+   "region": "USA og Europa",
+   "what_no": "Eter og kloroform gjorde smertefri kirurgi mulig.",
+   "game_no": "Fjerner uro i operasjonskøen, men krever en ny ansatt som passer på.",
+   "leads_to": [
+    "cocaine_eye"
+   ],
+   "source": "docs/research/07-historie-1800-1945.md",
+   "fiction": false
+  },
+  {
+   "id": "border_test",
+   "name_en": "Import Lab",
+   "kind": "place",
+   "from": 1848,
+   "to": null,
+   "region": "USA",
+   "what_no": "En lov ga tollen ansvar for å kontrollere importerte legemidler.",
+   "game_no": "Kontrollport ved havnen: stopper dårlige råvarer, men skip må vente.",
+   "leads_to": [
+    "drug_agency"
+   ],
+   "source": "https://www.fda.gov/about-fda/fda-history/milestones-us-food-and-drug-law",
+   "fiction": false
+  },
+  {
+   "id": "corner_drugstore",
+   "name_en": "Corner Drugstore",
+   "kind": "place",
+   "from": 1850,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Nabolagsapoteket er stedet der mange møter helsevesenet først.",
+   "game_no": "Små filialer på kartet som avlaster hovedkøen.",
+   "leads_to": [
+    "mail_pharmacy",
+    "dispensing_robot"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": false
+  },
+  {
+   "id": "cinchona_smuggling",
+   "name_en": "The Great Seed Heist",
+   "kind": "event",
+   "from": 1861,
+   "to": 1865,
+   "region": "Bolivia til Java",
+   "what_no": "Kinafrø ble smuglet ut av Andes, hjelperen Manuel Mamani betalte dyrt, og Java overtok markedet.",
+   "game_no": "Etisk veiskille: smugle frø for billig medisin, eller dele fortjenesten og få en trofast partner.",
+   "leads_to": [
+    "quinine_cartel",
+    "fair_share_deal"
+   ],
+   "source": "https://www.lib.cam.ac.uk/rcs/projects-exhibitions/products-empire-cinchona-short-history",
+   "fiction": false
+  },
+  {
+   "id": "hawaiian_healers",
+   "name_en": "Licensed Herbal Healers",
+   "kind": "profession",
+   "from": 1868,
+   "to": 1959,
+   "region": "Hawaii",
+   "what_no": "Tradisjonelle healere ble først begrenset, så lisensiert; lisensene falt bort i 1959; startåret er omtrentlig.",
+   "game_no": "Velg mellom å forby, godkjenne eller samarbeide med healerne i byen.",
+   "leads_to": [
+    "fair_share_deal"
+   ],
+   "source": "https://www.nlm.nih.gov/nativevoices/timeline/339.html",
+   "fiction": false
+  },
+  {
+   "id": "coal_tar_chemistry",
+   "name_en": "Colour Chemistry Lab",
+   "kind": "discovery",
+   "from": 1876,
+   "to": 1910,
+   "region": "Tyskland",
+   "what_no": "Kjemi rundt fargestoffer ga nye stoffer som metylenblått, og senere legemidler.",
+   "game_no": "Tilfeldige fargereaksjoner; noen selges som maling, noen blir medisin.",
+   "leads_to": [
+    "painkiller_tablets",
+    "salvarsan",
+    "prontosil"
+   ],
+   "source": "https://en.wikipedia.org/wiki/History_of_pharmacy",
+   "fiction": false
+  },
+  {
+   "id": "snake_oil",
+   "name_en": "Snake Oil",
+   "kind": "mistake",
+   "from": 1893,
+   "to": 1917,
+   "region": "USA",
+   "what_no": "Et kjent slangeoljemiddel viste seg å bestå mest av mineralolje, og selgeren fikk bot på 20 dollar.",
+   "game_no": "Omreisende selger tilbyr en deal: ta pengene eller test flasken.",
+   "leads_to": [
+    "label_law"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Clark_Stanley",
+   "fiction": false
+  },
+  {
+   "id": "umckaloabo",
+   "name_en": "Root Cough Cure",
+   "kind": "medicine",
+   "from": 1897,
+   "to": null,
+   "region": "Sør-Afrika og Europa",
+   "what_no": "Rundt slutten av 1800-tallet ble en sørafrikansk pelargoniumrot solgt i Storbritannia som tuberkulosemiddel, og den lever videre i dag mot luftveisplager.",
+   "game_no": "En hånet kur som senere kan testes på nytt og gi en mindre, ekte bruk.",
+   "leads_to": [
+    "fair_share_deal"
+   ],
+   "source": "https://pubmed.ncbi.nlm.nih.gov/18725280/",
+   "fiction": false
+  },
+  {
+   "id": "painkiller_tablets",
+   "name_en": "Painkiller Tablets",
+   "kind": "medicine",
+   "from": 1899,
+   "to": null,
+   "region": "Tyskland",
+   "what_no": "Aspirin kom som pulver i 1899 og tablett i 1900.",
+   "game_no": "Masseprodukt som bærer økonomien gjennom en hel epoke.",
+   "leads_to": [
+    "statins",
+    "pill_press"
+   ],
+   "source": "docs/research/11-medisiner-og-utstyr.md",
+   "fiction": false
+  },
+  {
+   "id": "adrenaline",
+   "name_en": "Adrenaline",
+   "kind": "medicine",
+   "from": 1900,
+   "to": null,
+   "region": "USA og Japan",
+   "what_no": "Takamine og Uenaka fikk hormonet adrenalin i krystallform sommeren 1900.",
+   "game_no": "Rød nødknapp: gir ett sterkt minutt på akuttmottaket.",
+   "leads_to": [
+    "insulin"
+   ],
+   "source": "https://pubmed.ncbi.nlm.nih.gov/12717538/",
+   "fiction": false
+  },
+  {
+   "id": "label_law",
+   "name_en": "Honest Label Law",
+   "kind": "event",
+   "from": 1906,
+   "to": null,
+   "region": "USA",
+   "what_no": "Loven av 1906 forbød falskt merkede og forfalskede legemidler mellom delstater.",
+   "game_no": "Alle mirakelmidler på lager mister verdi over natten; ærlige spillere får bonus.",
+   "leads_to": [
+    "safety_first_law"
+   ],
+   "source": "https://www.fda.gov/about-fda/fda-history/milestones-us-food-and-drug-law",
+   "fiction": false
+  },
+  {
+   "id": "radium_water",
+   "name_en": "Glowing Water",
+   "kind": "mistake",
+   "from": 1912,
+   "to": 1932,
+   "region": "USA",
+   "what_no": "Vann med radium ble solgt som styrkedrikk til en kjent kunde døde av strålingsforgiftning.",
+   "game_no": "Flasken lyser vakkert og selger enormt, helt til laboratoriet får en måler. Andre ideer: Verdens mest lønnsomme feil: penger i dag, stor regning i neste epoke. / Glødende bestselger: tar du den inn, må du senere betale for opprydding.",
+   "leads_to": [
+    "safety_first_law",
+    "radiographer",
+    "label_law"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Radithor ; https://en.wikipedia.org/wiki/Radioactive_quackery",
+   "fiction": false
+  },
+  {
+   "id": "quinine_cartel",
+   "name_en": "Quinine Cartel",
+   "kind": "event",
+   "from": 1913,
+   "to": 1942,
+   "region": "Java og Nederland",
+   "what_no": "Et nederlandsk samarbeid styrte verdens kininmarked; startår og sluttår er omtrentlige.",
+   "game_no": "Bruk monopol til å heve prisen, men da åpner en rival en syntetisk vei.",
+   "leads_to": [
+    "synthetic_malaria_pill"
+   ],
+   "source": "https://www.fisme.science.uu.nl/publicaties/literatuur/2015_roersch_agro_industrialism.pdf",
+   "fiction": false
+  },
+  {
+   "id": "narcotic_ledger",
+   "name_en": "Locked Ledger",
+   "kind": "practice",
+   "from": 1914,
+   "to": null,
+   "region": "USA",
+   "what_no": "Harrison-loven krevde resept og journalføring for narkotiske stoffer.",
+   "game_no": "Låst skap med regnskap: litt papirarbeid mot lavere avhengighetsmåler.",
+   "leads_to": [
+    "prescription_rule"
+   ],
+   "source": "https://www.fda.gov/about-fda/fda-history/milestones-us-food-and-drug-law",
+   "fiction": false
+  },
+  {
+   "id": "synthetic_malaria_pill",
+   "name_en": "Synthetic Malaria Pill",
+   "kind": "medicine",
+   "from": 1934,
+   "to": 1960,
+   "region": "Tyskland og verden",
+   "what_no": "Klorokin var billig og effektivt mot malaria til parasitten ble motstandsdyktig.",
+   "game_no": "Fantastisk i starten, så faller effekten sakte jo mer du deler ut.",
+   "leads_to": [
+    "artemisinin",
+    "resistance_map"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Chloroquine",
+   "fiction": false
+  },
+  {
+   "id": "safety_first_law",
+   "name_en": "Prove It Is Safe",
+   "kind": "event",
+   "from": 1938,
+   "to": null,
+   "region": "USA",
+   "what_no": "Etter katastrofen i 1937 måtte nye legemidler vises å være trygge før salg.",
+   "game_no": "Ny port på samlebåndet: senere lansering, men færre katastrofer.",
+   "leads_to": [
+    "proof_law"
+   ],
+   "source": "https://www.fda.gov/about-fda/fda-history/milestones-us-food-and-drug-law",
+   "fiction": false
+  },
+  {
+   "id": "drug_agency",
+   "name_en": "Drug Safety Agency",
+   "kind": "place",
+   "from": 1938,
+   "to": null,
+   "region": "USA og verden",
+   "what_no": "Legemiddeltilsyn godkjenner medisiner og overvåker dem etterpå.",
+   "game_no": "Budsjettglider: strengt tilsyn er tregt og trygt, svakt tilsyn er raskt og farlig.",
+   "leads_to": [
+    "signal_radar"
+   ],
+   "source": "https://www.fda.gov/about-fda/fda-history/milestones-us-food-and-drug-law",
+   "fiction": false
+  },
+  {
+   "id": "des_daughters",
+   "name_en": "The Late Side Effect",
+   "kind": "mistake",
+   "from": 1941,
+   "to": 1971,
+   "region": "USA og Europa",
+   "what_no": "Hormonet DES gitt til gravide kunne skade barna mange år senere.",
+   "game_no": "Alvorlig kort om skjult kostnad som dukker opp en hel epoke etter valget.",
+   "leads_to": [
+    "signal_radar"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Diethylstilbestrol",
+   "fiction": false
+  },
+  {
+   "id": "soil_hunters",
+   "name_en": "Soil Hunters",
+   "kind": "practice",
+   "from": 1943,
+   "to": 1970,
+   "region": "Hele verden",
+   "what_no": "Forskere lette etter nye antibiotika i jordprøver fra mange land.",
+   "game_no": "Send ut folk med skje og pose på verdenskartet; hver jordprøve er en overraskelse.",
+   "leads_to": [
+    "golf_course_cure",
+    "superbug_crisis"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Timeline_of_antibiotics",
+   "fiction": false
+  },
+  {
+   "id": "comparison_trial",
+   "name_en": "Fair Comparison Trial",
+   "kind": "practice",
+   "from": 1946,
+   "to": 1948,
+   "region": "Storbritannia",
+   "what_no": "Streptomycin mot tuberkulose ble prøvd i det første kjente randomiserte behandlingsforsøket.",
+   "game_no": "Mynten kastes: halvparten får ny kur, og fasiten avslører hva som virker.",
+   "leads_to": [
+    "blind_trial",
+    "evidence_library"
+   ],
+   "source": "docs/research/08-historie-1945-i-dag.md",
+   "fiction": false
+  },
+  {
+   "id": "mail_pharmacy",
+   "name_en": "Mail-Order Pharmacy",
+   "kind": "place",
+   "from": 1946,
+   "to": null,
+   "region": "USA og verden",
+   "what_no": "Medisiner kan sendes hjem i posten i stedet for å hentes; startåret er ikke kontrollert.",
+   "game_no": "Rørpost og pakkebånd gjør apoteket til et lager i bevegelse.",
+   "leads_to": [
+    "blood_drones"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": false
+  },
+  {
+   "id": "consent_desk",
+   "name_en": "Consent Desk",
+   "kind": "practice",
+   "from": 1947,
+   "to": 1979,
+   "region": "Hele verden",
+   "what_no": "Nürnbergkodeksen, Helsinkierklæringen og Belmont-rapporten ga regler for forskning på mennesker.",
+   "game_no": "Pult der frivillige sier ja eller nei; tregere forsøk, men mye høyere tillit.",
+   "leads_to": [
+    "blind_trial",
+    "epidemic_trial"
+   ],
+   "source": "https://online.stat.psu.edu/stat509/book/export/html/636",
+   "fiction": false
+  },
+  {
+   "id": "joint_relief",
+   "name_en": "Joint Relief Hormone",
+   "kind": "medicine",
+   "from": 1948,
+   "to": null,
+   "region": "USA",
+   "what_no": "Kortison ga dramatisk bedring ved leddgikt, men viste seg å ha alvorlige bivirkninger.",
+   "game_no": "Pasienter reiser seg og danser; langvarig bruk fyller en bivirkningsmåler.",
+   "leads_to": [
+    "antibody_drugs"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Cortisone",
+   "fiction": false
+  },
+  {
+   "id": "day_surgery_kit",
+   "name_en": "Ready-Mix Kits",
+   "kind": "tool",
+   "from": 1950,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Ferdig sterile sett samler medisin og utstyr til ett inngrep.",
+   "game_no": "Fjerner en bæretur mellom apotek og behandling.",
+   "leads_to": [
+    "dispensing_robot"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": false
+  },
+  {
+   "id": "prescription_rule",
+   "name_en": "Prescription Only",
+   "kind": "event",
+   "from": 1951,
+   "to": null,
+   "region": "USA",
+   "what_no": "En lov skilte mellom reseptmedisin og medisin man kan kjøpe selv.",
+   "game_no": "Sorter varene i to disker: åpen hylle gir penger, reseptdisk gir trygghet.",
+   "leads_to": [
+    "corner_drugstore"
+   ],
+   "source": "https://www.fda.gov/about-fda/fda-history/milestones-us-food-and-drug-law",
+   "fiction": false
+  },
+  {
+   "id": "world_drug_book",
+   "name_en": "World Drug Book",
+   "kind": "tool",
+   "from": 1951,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "WHO ga ut Den internasjonale farmakopeen som modell for landene.",
+   "game_no": "Åpner eksport til alle regioner med én godkjenning.",
+   "leads_to": [
+    "essential_list"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Pharmacopoeia",
+   "fiction": false
+  },
+  {
+   "id": "slow_release",
+   "name_en": "Slow-Release Pill",
+   "kind": "tool",
+   "from": 1952,
+   "to": null,
+   "region": "USA",
+   "what_no": "Små korn løses opp til ulik tid, så én pille kan virke lenge.",
+   "game_no": "Direkte idle-oppgradering: samme pille gir helse mens du er borte.",
+   "leads_to": [
+    "hiv_prevention_shot"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": false
+  },
+  {
+   "id": "smon",
+   "name_en": "Nerve Damage Mystery",
+   "kind": "event",
+   "from": 1955,
+   "to": 1970,
+   "region": "Japan",
+   "what_no": "Tusenvis fikk nerveskader, og årsaken viste seg å være magemedisinen klokinol.",
+   "game_no": "Detektivoppdrag: alle leter etter smitte, men svaret står i ditt eget medisinskap.",
+   "leads_to": [
+    "yellow_card",
+    "signal_radar"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Subacute_myelo-optic_neuropathy",
+   "fiction": false
+  },
+  {
+   "id": "thalidomide",
+   "name_en": "The Thalidomide Tragedy",
+   "kind": "event",
+   "from": 1957,
+   "to": 1961,
+   "region": "Europa og verden",
+   "what_no": "Over 10 000 barn ble skadet av et middel som ble gitt mot kvalme i svangerskapet.",
+   "game_no": "Bare som alvorlig tekstkort: ingen figur og ingen poeng, men sikkerhetsgrenen åpnes. Andre ideer: Alvorlig arkivkort: gjør testlaboratoriet obligatorisk.",
+   "leads_to": [
+    "proof_law",
+    "yellow_card",
+    "second_chance",
+    "stubborn_reviewer"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Thalidomide_scandal",
+   "fiction": false
+  },
+  {
+   "id": "dose_ladder",
+   "name_en": "Dose Ladder",
+   "kind": "practice",
+   "from": 1960,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Nye midler prøves trinnvis: få personer først, så flere, så mange.",
+   "game_no": "Synlig trapp med tre porter; hver port kan stoppe en fristende medisin.",
+   "leads_to": [
+    "open_trial_registry"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": false
+  },
+  {
+   "id": "superbug_crisis",
+   "name_en": "Superbug Crisis",
+   "kind": "event",
+   "from": 1960,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Bakterier utvikler resistens, og WHO varslet i 2025 om utbredt resistens mot vanlige antibiotika.",
+   "game_no": "Felles måler for hele byen: hver unødvendig kur gjør alle senere kurer svakere.",
+   "leads_to": [
+    "phage_therapy",
+    "new_antibiotics",
+    "resistance_map"
+   ],
+   "source": "https://www.who.int/news/item/13-10-2025-who-warns-of-widespread-resistance-to-common-antibiotics-worldwide",
+   "fiction": false
+  },
+  {
+   "id": "yew_bark",
+   "name_en": "Yew Tree Dilemma",
+   "kind": "medicine",
+   "from": 1962,
+   "to": 1994,
+   "region": "USA",
+   "what_no": "Paklitaksel mot kreft kom fra barken på barlind, før man fant måter å skåne trærne på.",
+   "game_no": "Redd pasienten eller skogen, til forskningen gir en tredje utvei.",
+   "leads_to": [
+    "living_factory"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Paclitaxel",
+   "fiction": false
+  },
+  {
+   "id": "proof_law",
+   "name_en": "Prove It Works",
+   "kind": "event",
+   "from": 1962,
+   "to": null,
+   "region": "USA",
+   "what_no": "Etter talidomid måtte legemidler også dokumentere at de virker.",
+   "game_no": "Rydder hyllene: alt uten bevis forsvinner, så gamle snarveier får sin regning.",
+   "leads_to": [
+    "dose_ladder",
+    "evidence_library"
+   ],
+   "source": "https://www.fda.gov/about-fda/fda-history/milestones-us-food-and-drug-law",
+   "fiction": false
+  },
+  {
+   "id": "quality_line",
+   "name_en": "Quality Control Line",
+   "kind": "machine",
+   "from": 1963,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Regler for god produksjon krever kontroll av råvarer, renhet og hvert parti.",
+   "game_no": "Kamera og vekt på båndet sparker ut feil piller; fart mot kvalitet er en bryter.",
+   "leads_to": [
+    "continuous_factory"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": false
+  },
+  {
+   "id": "second_chance",
+   "name_en": "Second Chance Drug",
+   "kind": "discovery",
+   "from": 1964,
+   "to": 2006,
+   "region": "Israel, Brasil, USA",
+   "what_no": "Talidomid kom tilbake med strenge regler mot lepra og en type benmargskreft; årstallene er ikke kontrollert.",
+   "game_no": "Forbudt stoff kan låses opp igjen, men bare med full sikkerhetsgren.",
+   "leads_to": [
+    "drug_recycling"
+   ],
+   "source": "https://en.wikipedia.org/wiki/List_of_withdrawn_drugs",
+   "fiction": false
+  },
+  {
+   "id": "yellow_card",
+   "name_en": "Yellow Card Box",
+   "kind": "tool",
+   "from": 1964,
+   "to": null,
+   "region": "Storbritannia",
+   "what_no": "Leger fikk et gult kort for å melde mistanke om bivirkninger.",
+   "game_no": "Postkasse ved utgangen: tøm den, og du ser neste skandale før den vokser.",
+   "leads_to": [
+    "signal_radar"
+   ],
+   "source": "https://www.gov.uk/government/news/yellow-card-scheme-looks-to-the-future-at-50th-anniversary-forum",
+   "fiction": false
+  },
+  {
+   "id": "oral_rehydration",
+   "name_en": "Salt & Sugar Drink",
+   "kind": "cure",
+   "from": 1968,
+   "to": null,
+   "region": "Bangladesh og India",
+   "what_no": "Sukker, salt og vann viste seg å kunne redde kolerapasienter; i en leir i 1971 falt dødeligheten kraftig.",
+   "game_no": "Den billigste oppgraderingen i spillet, og kanskje den som redder flest. Andre ideer: Når dyre varer går tom, åpnes en bedre og billigere vei. / Billig drikk slår dyr maskin: køen forsvinner når familiene hjelper til. / Billigste kur, størst virkning. Frigjør alle dryppstativer. / Billigste stasjon i spillet, og sterk helt til siste epoke.",
+   "leads_to": [
+    "essential_list",
+    "village_pharmacy",
+    "ethiopia_extension",
+    "straw_filter"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Oral_rehydration_therapy ; https://scielosp.org/pdf/bwho/2001.v79n5/471-472/en ; docs/research/12-hygiene-smitte.md ; docs/research/08-historie-1945-i-dag.md",
+   "fiction": false
+  },
+  {
+   "id": "patient_leaflet",
+   "name_en": "Patient Leaflet",
+   "kind": "tool",
+   "from": 1970,
+   "to": null,
+   "region": "USA",
+   "what_no": "Første pakningsvedlegg til pasienter i USA gjaldt p-piller.",
+   "game_no": "Mindre feilbruk; oppgraderes fra lang lapp til enkle bilder.",
+   "leads_to": [
+    "smart_pill"
+   ],
+   "source": "https://www.fda.gov/about-fda/fda-history/milestones-us-food-and-drug-law",
+   "fiction": false
+  },
+  {
+   "id": "golf_course_cure",
+   "name_en": "Golf Course Microbe",
+   "kind": "discovery",
+   "from": 1970,
+   "to": 1987,
+   "region": "Japan og Afrika",
+   "what_no": "En jordbakterie funnet nær en japansk golfbane ga ivermektin, som senere ble donert mot elveblindhet.",
+   "game_no": "Gi bort medisinen gratis: ingen inntekt, men et helt område åpnes og blomstrer.",
+   "leads_to": [
+    "river_blindness_drug"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Ivermectin",
+   "fiction": false
+  },
+  {
+   "id": "generic_revolution",
+   "name_en": "Pharmacy of the World",
+   "kind": "event",
+   "from": 1970,
+   "to": 2005,
+   "region": "India",
+   "what_no": "Indias patentlov av 1970 lot bedrifter lage samme medisin på andre måter, og prisene falt.",
+   "game_no": "Åpne fabrikkhall: lav fortjeneste per pille, enormt volum og hele verden som kunde.",
+   "leads_to": [
+    "affordable_combo"
+   ],
+   "source": "https://wipo.int/patent-judicial-guide/en/full-guide/india/6.1.1",
+   "fiction": false
+  },
+  {
+   "id": "antibody_drugs",
+   "name_en": "Antibody Reactor",
+   "kind": "machine",
+   "from": 1975,
+   "to": 1986,
+   "region": "Storbritannia, så verden",
+   "what_no": "Metoden for monoklonale antistoffer fra 1975 ga målrettede legemidler.",
+   "game_no": "Blank ståltank som lager små Y-er som flyr ut og finner sitt mål.",
+   "leads_to": [
+    "volunteer_storm",
+    "trained_cells"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Timeline_of_biotechnology",
+   "fiction": false
+  },
+  {
+   "id": "diet_pill_scandal",
+   "name_en": "The Diet Pill Scandal",
+   "kind": "event",
+   "from": 1976,
+   "to": 2009,
+   "region": "Frankrike",
+   "what_no": "Et diabetesmiddel ble brukt til slanking i over 30 år og skadet hjerteklaffer; både firma og tilsyn ble dømt i 2021.",
+   "game_no": "Hvis du kutter i tilsynet, får også tilsynet skylden.",
+   "leads_to": [
+    "signal_radar",
+    "glp1"
+   ],
+   "source": "https://www.aljazeera.com/news/2021/3/29/french-court-convicts-fines-pharma-firm-for-deadly-diet-pill",
+   "fiction": false
+  },
+  {
+   "id": "essential_list",
+   "name_en": "Essential Medicines List",
+   "kind": "practice",
+   "from": 1977,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "WHOs første liste hadde 208 medisiner; utgaven fra 2025 har 523.",
+   "game_no": "Begrenset hylle: du kan ikke ha alt, så hva er viktigst for din by?",
+   "leads_to": [
+    "village_pharmacy",
+    "bold_drug_policy"
+   ],
+   "source": "https://en.wikipedia.org/wiki/WHO_Model_List_of_Essential_Medicines",
+   "fiction": false
+  },
+  {
+   "id": "village_pharmacy",
+   "name_en": "Village Medicine Box",
+   "kind": "place",
+   "from": 1978,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "En liten kasse med de viktigste medisinene kan stå der det er langt til apotek.",
+   "game_no": "Utplasser kasser på kartet; hver trenger en opplært nabo.",
+   "leads_to": [
+    "blood_drones"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": false
+  },
+  {
+   "id": "signal_radar",
+   "name_en": "Side Effect Radar",
+   "kind": "machine",
+   "from": 1978,
+   "to": null,
+   "region": "Sverige (Uppsala) og verden",
+   "what_no": "Meldinger om bivirkninger fra mange land samles for å finne mønstre tidlig.",
+   "game_no": "Radarskjerm der små prikker samler seg før en krise.",
+   "leads_to": [
+    "safety_twin"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": false
+  },
+  {
+   "id": "dispensing_robot",
+   "name_en": "Dispensing Robot",
+   "kind": "machine",
+   "from": 1980,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Automatiske medisinskap på avdelingene ble vanlige fra 1980-årene.",
+   "game_no": "Robotarm henter riktig eske; fjerner den siste bæreturen i apoteket.",
+   "leads_to": [
+    "smart_shelf"
+   ],
+   "source": "docs/research/11-medisiner-og-utstyr.md",
+   "fiction": false
+  },
+  {
+   "id": "leprosy_cure",
+   "name_en": "Leprosy Cure",
+   "kind": "cure",
+   "from": 1981,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Lepra behandles nå med en kombinasjon av flere legemidler; startåret er ikke kontrollert.",
+   "game_no": "Kombinasjonsbenk: tre svake midler sammen slår ett sterkt og hindrer resistens. Andre ideer: Stenger isolatøya og gjør den om til hage eller skole.",
+   "leads_to": [
+    "hiv_combination"
+   ],
+   "source": "https://www.who.int/publications/i/item/9241591765 ; https://en.wikipedia.org/wiki/Leprosy (årstallet er ikke bekreftet av meg)",
+   "fiction": false
+  },
+  {
+   "id": "human_insulin",
+   "name_en": "Insulin from Microbes",
+   "kind": "medicine",
+   "from": 1982,
+   "to": null,
+   "region": "USA",
+   "what_no": "Humant insulin fra genendrede bakterier var det første bioteknologiske legemidlet godkjent av FDA.",
+   "game_no": "Oppgrader muggtanken til en levende fabrikk og slutt med dyreråvarer. Andre ideer: Første levende fabrikk: boblende tanker erstatter dyreråvarer og løser mangelen for godt.",
+   "leads_to": [
+    "antibody_drugs",
+    "living_factory",
+    "closed_loop"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Timeline_of_biotechnology ; docs/research/11-medisiner-og-utstyr.md",
+   "fiction": false
+  },
+  {
+   "id": "bold_drug_policy",
+   "name_en": "The Big Shelf Clean-Up",
+   "kind": "event",
+   "from": 1982,
+   "to": null,
+   "region": "Bangladesh",
+   "what_no": "Landet forbød unødvendige og skadelige medisiner og styrket egen produksjon, tross press fra utlandet.",
+   "game_no": "Kast en tredel av varene nå, tål sinte leverandører og få egen fabrikk.",
+   "leads_to": [
+    "village_pharmacy"
+   ],
+   "source": "https://www.himalmag.com/drugs-for-the-people/",
+   "fiction": false
+  },
+  {
+   "id": "sealed_packaging",
+   "name_en": "Tamper-Proof Seal",
+   "kind": "tool",
+   "from": 1982,
+   "to": null,
+   "region": "USA",
+   "what_no": "Etter forgiftede kapsler i Chicago ble forseglede pakninger standard.",
+   "game_no": "Etter en krise velger du: skjule den, eller trekke alt tilbake og vinne tilliten igjen.",
+   "leads_to": [
+    "track_code"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Chicago_Tylenol_murders",
+   "fiction": false
+  },
+  {
+   "id": "orphan_drugs",
+   "name_en": "Orphan Drug Fund",
+   "kind": "practice",
+   "from": 1983,
+   "to": null,
+   "region": "USA",
+   "what_no": "En egen lov gjorde det lønnsomt å utvikle medisin mot sjeldne sykdommer.",
+   "game_no": "Én pasient med ukjent sykdom: ikke lønnsomt uten fondet, men gir sjeldne kort.",
+   "leads_to": [
+    "one_patient_gene_fix"
+   ],
+   "source": "https://www.fda.gov/about-fda/fda-history/milestones-us-food-and-drug-law",
+   "fiction": false
+  },
+  {
+   "id": "injection_pen",
+   "name_en": "Injection Pen",
+   "kind": "tool",
+   "from": 1983,
+   "to": null,
+   "region": "Skottland og Danmark",
+   "what_no": "Den første insulinpennen kom i 1983 etter forsøk i Skottland, og gjorde hverdagen enklere for dem som trenger insulin.",
+   "game_no": "Pasienten hjelper seg selv og hopper over hele køen.",
+   "leads_to": [
+    "glp1"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Injector_pen",
+   "fiction": false
+  },
+  {
+   "id": "toxic_syrup",
+   "name_en": "The Syrup That Came Back",
+   "kind": "event",
+   "from": 1990,
+   "to": 2023,
+   "region": "Haiti, Panama, Gambia, Indonesia, Usbekistan",
+   "what_no": "Samme type gift som i 1937 har igjen havnet i hostesaft og tatt mange barneliv.",
+   "game_no": "Alvorlig tekstkort: glemte lærdommer kommer tilbake hvis kontrollen legges ned.",
+   "leads_to": [
+    "quality_line"
+   ],
+   "source": "https://www.who.int/news/item/23-01-2023-who-urges-action-to-protect-children-from-contaminated-medicines",
+   "fiction": false
+  },
+  {
+   "id": "drug_recycling",
+   "name_en": "Drug Recycling Desk",
+   "kind": "practice",
+   "from": 1990,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Kjente medisiner kan få nytt bruksområde, ofte raskere enn å lage noe nytt.",
+   "game_no": "Dra en gammel krukke til ny avdeling og se om den passer.",
+   "leads_to": [
+    "ai_molecule_lab"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": false
+  },
+  {
+   "id": "robot_screening",
+   "name_en": "Robot Screening Hall",
+   "kind": "machine",
+   "from": 1990,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Roboter kan teste svært mange stoffer på kort tid.",
+   "game_no": "Compound 606-hylla i stor skala: hundrevis av pipetter danser i takt.",
+   "leads_to": [
+    "ai_molecule_lab"
+   ],
+   "source": "https://en.wikipedia.org/wiki/High-throughput_screening",
+   "fiction": false
+  },
+  {
+   "id": "evidence_library",
+   "name_en": "Evidence Library",
+   "kind": "place",
+   "from": 1993,
+   "to": null,
+   "region": "Storbritannia og verden",
+   "what_no": "Samleoversikter setter mange studier sammen for å se hva som faktisk virker.",
+   "game_no": "Bygg som slår sammen små forsøk til store gjennombrudd.",
+   "leads_to": [
+    "ai_molecule_lab"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Cochrane_(organisation)",
+   "fiction": false
+  },
+  {
+   "id": "epidemic_trial",
+   "name_en": "The Epidemic Trial",
+   "kind": "event",
+   "from": 1996,
+   "to": 2009,
+   "region": "Nigeria (Kano)",
+   "what_no": "Et legemiddel ble prøvd på barn under en hjernehinneepidemi, og striden om samtykke endte i forlik.",
+   "game_no": "Alvorlig valg midt i krisen: rask utprøving eller ordentlig samtykke først.",
+   "leads_to": [
+    "consent_desk"
+   ],
+   "source": "https://www.aljazeera.com/news/2009/12/21/nigerians-await-pfizer-settlement",
+   "fiction": false
+  },
+  {
+   "id": "statin_withdrawal",
+   "name_en": "One Pill Too Strong",
+   "kind": "event",
+   "from": 1997,
+   "to": 2001,
+   "region": "Hele verden",
+   "what_no": "En kolesterolsenker ble trukket i 2001 fordi den kunne ødelegge muskler.",
+   "game_no": "Søsken av en god medisin er ikke automatisk trygg; test hver variant.",
+   "leads_to": [
+    "signal_radar"
+   ],
+   "source": "https://en.wikipedia.org/wiki/List_of_withdrawn_drugs",
+   "fiction": false
+  },
+  {
+   "id": "open_trial_registry",
+   "name_en": "Open Trial Registry",
+   "kind": "practice",
+   "from": 1999,
+   "to": null,
+   "region": "USA og verden",
+   "what_no": "ClinicalTrials.gov ble opprettet i 1999 og gjør forsøk synlige for alle.",
+   "game_no": "Også mislykkede forsøk gir litt poeng, for alle slipper å gjenta dem.",
+   "leads_to": [
+    "evidence_library"
+   ],
+   "source": "https://www.fda.gov/about-fda/fda-history/milestones-us-food-and-drug-law",
+   "fiction": false
+  },
+  {
+   "id": "affordable_combo",
+   "name_en": "A Dollar a Day",
+   "kind": "event",
+   "from": 2001,
+   "to": null,
+   "region": "India og Afrika",
+   "what_no": "En indisk produsent solgte hivmedisin for 350 dollar i året, mot over 10 000 året før.",
+   "game_no": "Senk prisen til en brøkdel og se et helt mørkt kart lyse opp.",
+   "leads_to": [
+    "hiv_combination"
+   ],
+   "source": "https://aidsmap.com/node/5276",
+   "fiction": false
+  },
+  {
+   "id": "fake_medicine",
+   "name_en": "Fake Medicine Raid",
+   "kind": "event",
+   "from": 2001,
+   "to": 2005,
+   "region": "Nigeria",
+   "what_no": "Tilsynet gjennomførte store razziaer og meldte om kraftig nedgang i falske medisiner.",
+   "game_no": "Spor falske esker på markedet og bygg lyspult for kontroll.",
+   "leads_to": [
+    "track_code"
+   ],
+   "source": "https://www.thenewhumanitarian.org/news/2005/09/02/huge-gains-battle-against-fake-drugs-government-says",
+   "fiction": false
+  },
+  {
+   "id": "fair_share_deal",
+   "name_en": "Fair Share Agreement",
+   "kind": "practice",
+   "from": 2001,
+   "to": null,
+   "region": "Samoa og Sør-Afrika",
+   "what_no": "Healere og myndigheter på Samoa fikk avtale om del av inntektene fra stoffet prostratin; det er ikke funnet noen ferdig medisin.",
+   "game_no": "Skriv avtale før du tar planten: dyrere start, men dører åpnes over hele verden. Andre ideer: Valg: del gevinsten rettferdig og få flere funn, eller ta alt og miste tilliten.",
+   "leads_to": [
+    "seed_bank",
+    "hiv_first_drug"
+   ],
+   "source": "https://newsarchive.berkeley.edu/news/media/releases/2004/09/29_samoa.shtml ; https://newscenter.lbl.gov/2004/11/05/samoas-gift-to-the-world/",
+   "fiction": false
+  },
+  {
+   "id": "volunteer_storm",
+   "name_en": "Six Volunteers",
+   "kind": "event",
+   "from": 2006,
+   "to": null,
+   "region": "Storbritannia (London)",
+   "what_no": "Alle seks friske frivillige som fikk et nytt antistoff, ble kritisk syke.",
+   "game_no": "Regel: start med én, vent, og øk sakte; hastverk stenger laboratoriet.",
+   "leads_to": [
+    "dose_ladder",
+    "organ_chip"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2990151",
+   "fiction": false
+  },
+  {
+   "id": "tainted_heparin",
+   "name_en": "Tainted Blood Thinner",
+   "kind": "event",
+   "from": 2007,
+   "to": 2008,
+   "region": "Kina og USA",
+   "what_no": "Et billig fremmedstoff i heparin ga alvorlige reaksjoner, og partier ble trukket tilbake.",
+   "game_no": "Billig leverandør består den gamle testen; bare en bedre maskin ser forskjellen.",
+   "leads_to": [
+    "quality_line",
+    "track_code"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3778681",
+   "fiction": false
+  },
+  {
+   "id": "resistance_map",
+   "name_en": "Resistance Map",
+   "kind": "tool",
+   "from": 2008,
+   "to": null,
+   "region": "Sørøst-Asia og verden",
+   "what_no": "Redusert virkning av artemisinin ble først meldt i Sørøst-Asia i 2008.",
+   "game_no": "Kart som viser hvor kuren svikter, så du kan bytte før bølgen kommer.",
+   "leads_to": [
+    "new_antibiotics"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Artemisinin",
+   "fiction": false
+  },
+  {
+   "id": "organ_chip",
+   "name_en": "Organ-on-a-Chip",
+   "kind": "tool",
+   "from": 2010,
+   "to": null,
+   "region": "USA",
+   "what_no": "Små modeller av organer kan prøve ut medisin, og FDA la i 2025 fram plan for mindre dyreforsøk.",
+   "game_no": "Velg skånsom testing: dyrere først, men raskere og tryggere senere. Andre ideer: Miniorganer på veggen tester kurer for deg mens du er borte.",
+   "leads_to": [
+    "safety_twin"
+   ],
+   "source": "https://www.fda.gov/news-events/press-announcements/fda-announces-plan-phase-out-animal-testing-requirement-monoclonal-antibodies-and-other-drugs ; https://news.harvard.edu/gazette/story/2010/06/living-breathing-human-lung-on-a-chip/",
+   "fiction": false
+  },
+  {
+   "id": "track_code",
+   "name_en": "Track-and-Trace Code",
+   "kind": "tool",
+   "from": 2013,
+   "to": null,
+   "region": "USA og verden",
+   "what_no": "En kode på pakken kan følges fra fabrikk til pasient.",
+   "game_no": "Hver eske får et lysspor på kartet, så en tilbaketrekking tar sekunder.",
+   "leads_to": [
+    "smart_shelf"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": false
+  },
+  {
+   "id": "printed_pill",
+   "name_en": "3D-Printed Pill",
+   "kind": "machine",
+   "from": 2015,
+   "to": null,
+   "region": "USA",
+   "what_no": "FDA godkjente den første 3D-printede tabletten i 2015.",
+   "game_no": "Printer på disken lager riktig dose til hver pasient mens de ser på.",
+   "leads_to": [
+    "one_patient_gene_fix",
+    "medicine_fabricator"
+   ],
+   "source": "https://www.npr.org/sections/thetwo-way/2015/08/04/429341196/your-pill-is-printing-fda-approves-first-3d-printed-drug",
+   "fiction": false
+  },
+  {
+   "id": "continuous_factory",
+   "name_en": "Non-Stop Drug Line",
+   "kind": "machine",
+   "from": 2015,
+   "to": null,
+   "region": "USA og Europa",
+   "what_no": "Noen medisiner lages nå i én sammenhengende strøm i stedet for parti for parti.",
+   "game_no": "Hele fabrikken smelter sammen til én lang, vakker maskin.",
+   "leads_to": [
+    "medicine_fabricator"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Continuous_manufacturing",
+   "fiction": false
+  },
+  {
+   "id": "smart_pill",
+   "name_en": "Sensor Pill",
+   "kind": "tool",
+   "from": 2017,
+   "to": null,
+   "region": "USA",
+   "what_no": "En pille med liten sensor kan melde fra når den er svelget; godkjenningsåret er ikke kontrollert.",
+   "game_no": "Færre glemte doser, men innbyggerne spør hvem som ser på.",
+   "leads_to": [
+    "safety_twin"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Digital_pill",
+   "fiction": false
+  },
+  {
+   "id": "ai_molecule_lab",
+   "name_en": "AI Molecule Lab",
+   "kind": "machine",
+   "from": 2020,
+   "to": null,
+   "region": "USA og Kina",
+   "what_no": "Maskinlæring fant kandidaten halicin i 2020, og et KI-utviklet lungemiddel gikk inn i fase 3 i 2026.",
+   "game_no": "Maskinen foreslår tusen stoffer; du velger hvilke tre som får ekte test.",
+   "leads_to": [
+    "cure_compiler",
+    "robot_screening"
+   ],
+   "source": "https://clinicaltrials.gov/study/NCT07687459 ; https://news.mit.edu/2020/artificial-intelligence-identifies-new-antibiotic-0220",
+   "fiction": false
+  },
+  {
+   "id": "space_crystals",
+   "name_en": "Space-Grown Crystals",
+   "kind": "discovery",
+   "from": 2024,
+   "to": null,
+   "region": "Jordens bane",
+   "what_no": "En kapsel med hivmedisinen ritonavir, bearbeidet i bane, landet i februar 2024.",
+   "game_no": "Send opp råstoff, vent, og fang kapselen i ørkenen når den lander.",
+   "leads_to": [
+    "orbital_pharmacy"
+   ],
+   "source": "https://www.varda.com/science/return-of-the-ritonavir",
+   "fiction": false
+  },
+  {
+   "id": "new_antibiotics",
+   "name_en": "New-Generation Antibiotics",
+   "kind": "medicine",
+   "from": 2025,
+   "to": null,
+   "region": "USA og verden",
+   "what_no": "To nye tabletter mot gonoré ble godkjent i USA i desember 2025.",
+   "game_no": "Lås dem inn som reserve, eller selg dem straks og mist dem fort. Andre ideer: Nødlås i medisinskapet: spar den nye kuren til den virkelig trengs.",
+   "leads_to": [
+    "tailored_phage",
+    "resistant_infection"
+   ],
+   "source": "https://www.fda.gov/news-events/press-announcements/fda-approves-two-oral-therapies-treat-gonorrhea ; https://www.cidrap.umn.edu/antimicrobial-stewardship/fda-approves-2-new-oral-gonorrhea-antibiotics",
+   "fiction": false
+  },
+  {
+   "id": "pituri_trade",
+   "name_en": "Pituri Trade Road",
+   "kind": "practice",
+   "from": null,
+   "to": 1900,
+   "region": "Australia",
+   "what_no": "Aboriginere bearbeidet nikotinholdige planter og byttet dem over store avstander; startåret er ukjent.",
+   "game_no": "Kun historiekort om handelsveier, uten belønning for bruk.",
+   "leads_to": [
+    "corkwood_duboisia"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2944156/",
+   "fiction": false
+  },
+  {
+   "id": "smart_shelf",
+   "name_en": "Self-Filling Shelf",
+   "kind": "machine",
+   "from": 2030,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Tenkt hylle som bestiller og fyller seg selv før noe går tomt.",
+   "game_no": "Full automatisering av lageret som sluttrinn i sykehusgrenen.",
+   "leads_to": [
+    "safety_twin"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": true
+  },
+  {
+   "id": "seed_bank",
+   "name_en": "Medicine Seed Vault",
+   "kind": "place",
+   "from": 2035,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Tenkt hvelv som tar vare på alle verdens legeplanter.",
+   "game_no": "Bringer tilbake planter du mistet tidligere, også silphium.",
+   "leads_to": [
+    "living_factory"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": true
+  },
+  {
+   "id": "living_factory",
+   "name_en": "Healing Plants Factory",
+   "kind": "place",
+   "from": 2040,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Tenkt drivhus der planter og gjær lager ferdig medisin.",
+   "game_no": "Urtegrenen og biogrenen møtes i ett lysende veksthus.",
+   "leads_to": [
+    "medicine_fabricator"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": true
+  },
+  {
+   "id": "tailored_phage",
+   "name_en": "Phage Tailor",
+   "kind": "machine",
+   "from": 2040,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Tenkt maskin som lager riktig bakterievirus til hver infeksjon på minutter.",
+   "game_no": "Løser resistenskrisen for dem som holdt liv i det gamle fagsporet.",
+   "leads_to": [
+    "cure_compiler"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": true
+  },
+  {
+   "id": "safety_twin",
+   "name_en": "Digital Twin Trial",
+   "kind": "machine",
+   "from": 2045,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Tenkt datamodell av hver pasient som prøver medisinen først.",
+   "game_no": "Se en gjennomsiktig kopi reagere før du gir den ekte dosen.",
+   "leads_to": [
+    "cure_compiler"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": true
+  },
+  {
+   "id": "medicine_fabricator",
+   "name_en": "Home Medicine Fabricator",
+   "kind": "machine",
+   "from": 2060,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Tenkt boks som lager godkjent medisin hjemme.",
+   "game_no": "Tømmer apotekene; velg om oppskriftene skal være åpne eller låst.",
+   "leads_to": [
+    "cure_compiler"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": true
+  },
+  {
+   "id": "cure_compiler",
+   "name_en": "Cure Compiler",
+   "kind": "machine",
+   "from": 2080,
+   "to": null,
+   "region": "Jorden",
+   "what_no": "Tenkt maskin som tegner en kur ut fra en ukjent sykdom.",
+   "game_no": "Sluttmaskin på jorden og nøkkelen til å behandle vesener fra andre steder.",
+   "leads_to": [
+    "orbital_pharmacy",
+    "alien_pharmacopoeia"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": true
+  },
+  {
+   "id": "orbital_pharmacy",
+   "name_en": "Orbital Pharmacy",
+   "kind": "place",
+   "from": 2090,
+   "to": null,
+   "region": "Jordens bane",
+   "what_no": "Tenkt fabrikk i bane der rene krystaller vokser uten tyngde.",
+   "game_no": "Apoteket løfter av fra taket på megabygget og blir første modul av romskipet.",
+   "leads_to": [
+    "alien_pharmacopoeia"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": true
+  },
+  {
+   "id": "alien_pharmacopoeia",
+   "name_en": "Alien Pharmacopoeia",
+   "kind": "tool",
+   "from": 2150,
+   "to": null,
+   "region": "Verdensrommet",
+   "what_no": "Tenkt legemiddelbok for vesener med helt annen kjemi.",
+   "game_no": "Oppskriftsboken begynner forfra: det som er gift for én art, er kur for en annen.",
+   "leads_to": [
+    "clay_prescriptions"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": true
+  }
+ ]
+}

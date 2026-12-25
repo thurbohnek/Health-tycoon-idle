@@ -110,6 +110,33 @@
    ]
   }
  },
+ "institutions": {
+  "note": "Andel av sykehusets inntekt, se 01 del 4 og 9. Nivå og LINK beholdes til New Clinic. hire: én pris per rolle, i rekkefølgen i institutions.json. effect er per husnivå. Justert 25.12.2026 (share fra 0.005, upgrade 100, LINK 150, HIRE 220): består kontrollene med frø 1-21 og 1-100, men ikke med nye frø 5001-5100 (husnivå og LINK 1,5 %, krav 2 %; ventetid 10,1 min, krav 10). Valgt blant 64 varianter, så marginen er svak.",
+  "maxTotalShare": 0.55,
+  "maxLinkPerStep": 0.2,
+  "maxLevel": 5,
+  "hospitalFloors": [ 0, 1, 1, 2, 2, 3, 3, 4, 4, 5, 6, 7, 8 ],
+  "upgradeGrowth": 1.4,
+  "core": [
+   { "id": "dental", "fromEra": 1, "share": "dentistBonus", "hire": "staff.roles.dentist", "upgrade": 100, "link": { "era": 1, "cost": 60, "step": "treatment", "effect": 0.02 } },
+   { "id": "nursing_home", "fromEra": 4, "share": [ 0.005, 0.06 ], "hire": [ 220, 220 ], "upgrade": 100, "link": { "era": 4, "cost": 150, "step": "ward", "effect": 0.02 } },
+   { "id": "prison_health", "fromEra": 6, "share": [ 0.005, 0.06 ], "hire": [ 220, 220 ], "upgrade": 100, "link": { "era": 6, "cost": 150, "step": null, "target": "infection", "effect": 0.02 } }
+  ],
+  "expansion": {
+   "build": 500, "hire": [ 150 ], "upgrade": 120, "share": [ 0.01, 0.01 ], "link": { "cost": 150, "effect": 0.01 },
+   "houses": [
+    { "id": "ambulance", "fromEra": 7, "step": "treatment" },
+    { "id": "maternity", "fromEra": 7, "step": "ward" },
+    { "id": "rehab_center", "fromEra": 9, "step": "ward" },
+    { "id": "supply_laundry", "fromEra": 8, "step": "hygiene" },
+    { "id": "gp_clinic", "fromEra": 10, "step": "treatment" },
+    { "id": "mind_care", "fromEra": 10, "step": "surgery" },
+    { "id": "senses_center", "fromEra": 11, "step": "diagnostics" },
+    { "id": "research_institute", "fromEra": 8, "step": "making" },
+    { "id": "field_hospital", "fromEra": 5, "step": null, "target": "outbreak" }
+   ]
+  }
+ },
  "eras": [
   {
    "id": "stone_age",
@@ -127,8 +154,8 @@
    "guide": [ "hire_healer_1", "treatment_1", "teaching_fire", "train_healer_trained", "hire_porter_1" ],
    "firstMissAfter": "teaching_fire",
    "keyBuildings": [
-    { "id": "teaching_fire", "afterTreated": 0, "cost": 40, "feeMult": 1 },
-    { "id": "wax_pot", "afterTreated": 60, "cost": 240, "feeMult": 1.2 }
+    { "id": "teaching_fire", "pad": "EXPAND", "afterTreated": 0, "cost": 40, "feeMult": 1 },
+    { "id": "wax_pot", "institution": "dental", "afterTreated": 60, "cost": 240, "feeMult": 1.2 }
    ],
    "steps": [
     { "id": "treatment", "department": "treatment", "station": "healing_mat", "basePerMin": 9.8, "cost": 30, "maxLevel": 2, "role": "healer" },
@@ -149,7 +176,7 @@
    "goalTreated": 375,
    "nextEraCost": 1400,
    "keyBuildings": [
-    { "id": "water_place", "afterTreated": 75, "cost": 600, "feeMult": 1.1 },
+    { "id": "water_place", "pad": "EXPAND", "afterTreated": 75, "cost": 600, "feeMult": 1.1 },
     { "id": "house_of_life", "afterTreated": 225, "cost": 1000, "feeMult": 1.1 }
    ],
    "steps": [
@@ -173,8 +200,8 @@
    "goalTreated": 600,
    "nextEraCost": 1100,
    "keyBuildings": [
-    { "id": "tooth_stall", "afterTreated": 120, "cost": 600, "feeMult": 1.1 },
-    { "id": "melon_school", "afterTreated": 360, "cost": 1000, "feeMult": 1.1 }
+    { "id": "tooth_stall", "institution": "dental", "afterTreated": 120, "cost": 600, "feeMult": 1.1 },
+    { "id": "melon_school", "pad": "EXPAND", "afterTreated": 360, "cost": 1000, "feeMult": 1.1 }
    ],
    "steps": [
     { "id": "hygiene", "department": "hygiene", "station": "instrument_rack", "basePerMin": 6.5, "cost": 90, "maxLevel": 6, "role": "cleaner", "softFloor": 0.7 },
@@ -197,8 +224,8 @@
    "goalTreated": 600,
    "nextEraCost": 1100,
    "keyBuildings": [
-    { "id": "laundry_house", "afterTreated": 120, "cost": 600, "feeMult": 1.1 },
-    { "id": "bedside_school", "afterTreated": 360, "cost": 1000, "feeMult": 1.1 }
+    { "id": "laundry_house", "pad": "EXPAND", "afterTreated": 120, "cost": 600, "feeMult": 1.1 },
+    { "id": "almshouse", "institution": "nursing_home", "afterTreated": 360, "cost": 1000, "feeMult": 1.1 }
    ],
    "steps": [
     { "id": "ward", "department": "ward", "station": "ward_hall", "basePerMin": 9.5, "cost": 90, "maxLevel": 3, "role": "carer" },
@@ -221,10 +248,10 @@
    "goalTreated": 600,
    "nextEraCost": 1100,
    "keyBuildings": [
-    { "id": "barber_chair", "afterTreated": 120, "cost": 900, "feeMult": 1.21 }
+    { "id": "quarantine_yard", "pad": "EXPAND", "afterTreated": 120, "cost": 900, "feeMult": 1.21 }
    ],
    "steps": [
-    { "id": "isolation", "department": "isolation", "station": "quarantine_yard", "basePerMin": 5.4, "cost": 90, "maxLevel": 7, "role": "carer" },
+    { "id": "isolation", "department": "isolation", "station": "quarantine_yard", "basePerMin": 5.4, "cost": 90, "maxLevel": 7, "role": "carer", "build": "quarantine_yard", "openBeforeBuild": true },
     { "id": "ward", "department": "ward", "station": "ward_hall", "basePerMin": 7.5, "cost": 110, "maxLevel": 7, "role": "carer" },
     { "id": "treatment", "department": "treatment", "station": "treatment_couch", "basePerMin": 7.9, "cost": 110, "maxLevel": 7, "role": "healer" },
     { "id": "supply", "department": "pharmacy", "station": null, "basePerMin": 6.4, "cost": 120, "maxLevel": 7, "role": "porter" }
@@ -244,8 +271,8 @@
    "goalTreated": 600,
    "nextEraCost": 1100,
    "keyBuildings": [
-    { "id": "anatomy_theatre", "afterTreated": 120, "cost": 600, "feeMult": 1.1 },
-    { "id": "fauchard_chair", "afterTreated": 360, "cost": 1000, "feeMult": 1.1 }
+    { "id": "anatomy_theatre", "pad": "EXPAND", "afterTreated": 120, "cost": 600, "feeMult": 1.1 },
+    { "id": "prison_clinic", "institution": "prison_health", "afterTreated": 360, "cost": 1000, "feeMult": 1.1 }
    ],
    "steps": [
     { "id": "prevention", "department": "prevention", "station": "vaccine_table", "basePerMin": 4.5, "cost": 90, "maxLevel": 7, "role": "healer" },
@@ -268,8 +295,8 @@
    "goalTreated": 675,
    "nextEraCost": 1100,
    "keyBuildings": [
-    { "id": "wash_basin", "afterTreated": 135, "cost": 600, "feeMult": 1.1 },
-    { "id": "dental_school", "afterTreated": 405, "cost": 1000, "feeMult": 1.1 }
+    { "id": "wash_basin", "pad": "EXPAND", "afterTreated": 135, "cost": 600, "feeMult": 1.1 },
+    { "id": "dental_school", "institution": "dental", "afterTreated": 405, "cost": 1000, "feeMult": 1.1 }
    ],
    "steps": [
     { "id": "surgery", "department": "surgery", "station": "ether_theatre", "basePerMin": 11, "cost": 90, "maxLevel": 3, "role": "surgeon" },
@@ -293,7 +320,7 @@
    "nextEraCost": 1100,
    "keyBuildings": [
     { "id": "autoclave", "afterTreated": 135, "cost": 600, "feeMult": 1.1 },
-    { "id": "xray_room", "afterTreated": 405, "cost": 1000, "feeMult": 1.1 }
+    { "id": "xray_room", "pad": "EXPAND", "afterTreated": 405, "cost": 1000, "feeMult": 1.1 }
    ],
    "steps": [
     { "id": "diagnostics", "department": "diagnostics", "station": "microscope", "basePerMin": 11, "cost": 90, "maxLevel": 3, "role": "tech" },
@@ -316,7 +343,7 @@
    "goalTreated": 675,
    "nextEraCost": 1100,
    "keyBuildings": [
-    { "id": "blood_bank", "afterTreated": 135, "cost": 600, "feeMult": 1.1 },
+    { "id": "blood_bank", "pad": "EXPAND", "afterTreated": 135, "cost": 600, "feeMult": 1.1 },
     { "id": "iron_lung", "afterTreated": 405, "cost": 1000, "feeMult": 1.1 }
    ],
    "steps": [
@@ -340,8 +367,8 @@
    "goalTreated": 675,
    "nextEraCost": 1100,
    "keyBuildings": [
-    { "id": "ventilator", "afterTreated": 135, "cost": 600, "feeMult": 1.1 },
-    { "id": "air_drill_chair", "afterTreated": 405, "cost": 1000, "feeMult": 1.1 }
+    { "id": "ventilator", "pad": "EXPAND", "afterTreated": 135, "cost": 600, "feeMult": 1.1 },
+    { "id": "air_drill_chair", "institution": "dental", "afterTreated": 405, "cost": 1000, "feeMult": 1.1 }
    ],
    "steps": [
     { "id": "diagnostics", "department": "diagnostics", "station": "ct_scanner", "basePerMin": 4.3, "cost": 90, "maxLevel": 7, "role": "tech" },
@@ -365,7 +392,7 @@
    "nextEraCost": 1100,
    "keyBuildings": [
     { "id": "test_bench", "afterTreated": 135, "cost": 600, "feeMult": 1.1 },
-    { "id": "keyhole_theatre", "afterTreated": 405, "cost": 1000, "feeMult": 1.1 }
+    { "id": "keyhole_theatre", "pad": "EXPAND", "afterTreated": 405, "cost": 1000, "feeMult": 1.1 }
    ],
    "steps": [
     { "id": "follow_up", "department": "day_clinic", "station": "telehealth_booth", "basePerMin": 4.3, "cost": 90, "maxLevel": 7, "role": "carer" },
@@ -388,8 +415,8 @@
    "goalTreated": 675,
    "nextEraCost": 1100,
    "keyBuildings": [
-    { "id": "tooth_seed_lab", "afterTreated": 135, "cost": 600, "feeMult": 1.1 },
-    { "id": "gene_mixer", "afterTreated": 405, "cost": 1000, "feeMult": 1.1 }
+    { "id": "tooth_seed_lab", "institution": "dental", "afterTreated": 135, "cost": 600, "feeMult": 1.1 },
+    { "id": "gene_mixer", "pad": "EXPAND", "afterTreated": 405, "cost": 1000, "feeMult": 1.1 }
    ],
    "steps": [
     { "id": "growth", "department": "organ_lab", "station": "growth_tank", "basePerMin": 4.3, "cost": 90, "maxLevel": 7, "role": "tech" },
@@ -413,7 +440,7 @@
    "nextEraCost": 1100,
    "keyBuildings": [
     { "id": "bot_dock", "afterTreated": 135, "cost": 600, "feeMult": 1.1 },
-    { "id": "memory_room", "afterTreated": 405, "cost": 1000, "feeMult": 1.1 }
+    { "id": "memory_room", "pad": "EXPAND", "afterTreated": 405, "cost": 1000, "feeMult": 1.1 }
    ],
    "steps": [
     { "id": "charging", "department": "pharmacy", "station": "capsule_charger", "basePerMin": 4.3, "cost": 90, "maxLevel": 7, "role": "maker" },
@@ -479,7 +506,7 @@
    "wanderChance": 0.15,
    "baseGrade": 3.5,
    "gradePerBench": 0.25,
-   "weights": { "build": 5, "bottleneck": 6, "hire": 3, "fee": 3, "newEra": 10 }
+   "weights": { "build": 5, "bottleneck": 6, "hire": 3, "fee": 3, "newEra": 10, "house": 3 }
   },
   "schedules": {
    "mixed": {

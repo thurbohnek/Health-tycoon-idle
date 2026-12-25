@@ -1,0 +1,1219 @@
+{
+ "domain": "Healing traditions and medical centres outside the usual European story",
+ "entries": [
+  {
+   "id": "imhotep",
+   "name_en": "Imhotep",
+   "kind": "profession",
+   "from": -2650,
+   "to": null,
+   "region": "Egypt",
+   "what_no": "Imhotep var embetsmann for kong Djoser, og ble regnet som legegud først lenge etter sin død.",
+   "game_no": "Legendarisk leder: jo lenger spillet går, jo større blir ryktet og bonusen.",
+   "leads_to": [
+    "house_of_life"
+   ],
+   "source": "https://en.wikipedia.org/wiki/imhotep",
+   "fiction": false
+  },
+  {
+   "id": "peseshet",
+   "name_en": "Peseshet",
+   "kind": "profession",
+   "from": -2500,
+   "to": null,
+   "region": "Egypt",
+   "what_no": "Peseshet var leder for kvinnelige leger, men det er usikkert om hun selv var lege.",
+   "game_no": "Første personalleder: flere ansatte jobber raskere sammen.",
+   "leads_to": [
+    "specialist_healers_egypt"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Peseshet",
+   "fiction": false
+  },
+  {
+   "id": "specialist_healers_egypt",
+   "name_en": "Egyptian Specialist Healers",
+   "kind": "profession",
+   "from": -2500,
+   "to": -300,
+   "region": "Egypt",
+   "what_no": "Egyptiske leger kunne ha egne felt som øyne, tenner og indre sykdom (årstall er grove anslag).",
+   "game_no": "Valg: én allsidig healer eller flere raske spesialister.",
+   "leads_to": [
+    "house_of_life",
+    "charaka_team"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Ancient_Egyptian_medicine",
+   "fiction": false
+  },
+  {
+   "id": "house_of_life",
+   "name_en": "House of Life (Per Ankh)",
+   "kind": "place",
+   "from": -2000,
+   "to": -30,
+   "region": "Egypt",
+   "what_no": "Tempelets skrivestue bevarte legetekster og kan ha vært lærested; rollen er uklar (årstall er grove anslag).",
+   "game_no": "Bygg som gjør brukte oppskrifter om til varig kunnskap.",
+   "leads_to": [
+    "bayt_al_hikma"
+   ],
+   "source": "https://www.worldhistory.org/article/1015/ancient-egyptian-medical-texts/",
+   "fiction": false
+  },
+  {
+   "id": "asu_and_ashipu",
+   "name_en": "Asu and Ashipu",
+   "kind": "profession",
+   "from": -2000,
+   "to": -500,
+   "region": "Mesopotamia",
+   "what_no": "To slags behandlere, den praktiske og den ritualkyndige, arbeidet side om side (årstall er grove anslag).",
+   "game_no": "Første store valg: urter gir fart, ritual gir ro i køen.",
+   "leads_to": [
+    "esagil_diagnostic_handbook",
+    "social_prescribing"
+   ],
+   "source": "docs/research/05-historie-forhistorie-antikken.md",
+   "fiction": false
+  },
+  {
+   "id": "gula_healing_dogs",
+   "name_en": "Gula and Her Dogs",
+   "kind": "practice",
+   "from": -2000,
+   "to": -500,
+   "region": "Mesopotamia",
+   "what_no": "Legekunstens gudinne Gula ble ofte vist sammen med hunder (årstall er grove anslag).",
+   "game_no": "En hund som går langs køen og gjør ventetiden lettere.",
+   "leads_to": [
+    "therapy_dogs"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Gula_(goddess)",
+   "fiction": false
+  },
+  {
+   "id": "kahun_papyrus",
+   "name_en": "Kahun Papyrus",
+   "kind": "discovery",
+   "from": -1825,
+   "to": null,
+   "region": "Egypt",
+   "what_no": "Den eldste kjente egyptiske legeteksten handler om kvinnehelse og graviditet.",
+   "game_no": "Åpner et eget spor for kvinnehelse og fødsel.",
+   "leads_to": [
+    "midwives_sweden",
+    "ebers_papyrus"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Kahun_Gynaecological_Papyrus",
+   "fiction": false
+  },
+  {
+   "id": "hammurabi_fees",
+   "name_en": "Hammurabi's Price List",
+   "kind": "event",
+   "from": -1750,
+   "to": null,
+   "region": "Mesopotamia",
+   "what_no": "Babylons lov satte både lønn og straff for leger etter utfallet.",
+   "game_no": "Risikovalg: høy betaling ved suksess, bot ved feil.",
+   "leads_to": [
+    "split_law"
+   ],
+   "source": "docs/research/05-historie-forhistorie-antikken.md",
+   "fiction": false
+  },
+  {
+   "id": "ebers_papyrus",
+   "name_en": "Ebers Papyrus",
+   "kind": "medicine",
+   "from": -1550,
+   "to": null,
+   "region": "Egypt",
+   "what_no": "Rullen på rundt 20 meter samler omtrent 842 oppskrifter og formler.",
+   "game_no": "Oppskriftshylle: hver ny rull åpner én medisin. Andre ideer: Samlekort der man fyller rullen med oppskrifter, også noen som ikke virker.",
+   "leads_to": [
+    "house_of_life",
+    "silk_recipes",
+    "first_pills",
+    "great_herbal"
+   ],
+   "source": "docs/research/05-historie-forhistorie-antikken.md",
+   "fiction": false
+  },
+  {
+   "id": "esagil_diagnostic_handbook",
+   "name_en": "Sakikku Diagnostic Handbook",
+   "kind": "discovery",
+   "from": -1050,
+   "to": null,
+   "region": "Mesopotamia",
+   "what_no": "Lærde Esagil-kin-apli ordnet symptomer i en stor håndbok for diagnose.",
+   "game_no": "Diagnosebord som gjør at færre går til feil stasjon.",
+   "leads_to": [
+    "nineveh_encyclopaedia",
+    "ai_image_helper"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Esagil-kin-apli",
+   "fiction": false
+  },
+  {
+   "id": "nineveh_encyclopaedia",
+   "name_en": "Nineveh Medical Encyclopaedia",
+   "kind": "discovery",
+   "from": -650,
+   "to": -612,
+   "region": "Mesopotamia",
+   "what_no": "Kongens bibliotek samlet sykdommer og resepter i en håndbok med tolv deler.",
+   "game_no": "Samlealbum med knuste leirtavler som må settes sammen.",
+   "leads_to": [
+    "bayt_al_hikma"
+   ],
+   "source": "https://www.britishmuseum.org/blog/ancient-healthcare-fit-king",
+   "fiction": false
+  },
+  {
+   "id": "jivaka",
+   "name_en": "Jivaka, Physician of the Buddha",
+   "kind": "profession",
+   "from": -450,
+   "to": null,
+   "region": "Sør-Asia (India)",
+   "what_no": "Jivaka er i buddhistiske tekster lege for både kongen og Buddha.",
+   "game_no": "Legendarisk ansatt som henter flere pasienter når han behandler fattige gratis.",
+   "leads_to": [
+    "monastery_hospital"
+   ],
+   "source": "https://en.wikipedia.org/wiki/J%C4%ABvaka",
+   "fiction": false
+  },
+  {
+   "id": "andean_trepanation",
+   "name_en": "Andean Skull Surgery",
+   "kind": "practice",
+   "from": -400,
+   "to": 1532,
+   "region": "Sør-Amerika (Andes)",
+   "what_no": "Andinske kirurger ble bedre over tid; i inkatiden viser rundt 75–83 % av de undersøkte tilfellene tegn til overlevelse.",
+   "game_no": "Mestringsspor der samme inngrep blir tryggere for hver generasjon; vis bandasje, ikke inngrep. Andre ideer: Egen spesialistgren i fjellene som viser at framskritt ikke bare går i rett linje fra Europa.",
+   "leads_to": [
+    "gamma_knife",
+    "deep_brain_stimulation"
+   ],
+   "source": "https://www.eurekalert.org/news-releases/820243 ; https://news.miami.edu/stories/2018/06/holes-in-the-head.html",
+   "fiction": false
+  },
+  {
+   "id": "charaka_team",
+   "name_en": "Charaka's Four Pillars",
+   "kind": "practice",
+   "from": -100,
+   "to": 200,
+   "region": "Sør-Asia (India)",
+   "what_no": "Charaka Samhita beskriver samspillet mellom lege, pleier, legemiddel og pasient.",
+   "game_no": "Lagbonus når alle fire delene er på plass ved samme seng.",
+   "leads_to": [
+    "physiotherapist"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Charaka_Samhita",
+   "fiction": false
+  },
+  {
+   "id": "snow_goggles",
+   "name_en": "Arctic Snow Goggles",
+   "kind": "tool",
+   "from": 200,
+   "to": null,
+   "region": "Arktis (Beringstredet)",
+   "what_no": "Briller av bein, tre eller elfenben med smale åpninger dempet lyset og vernet mot snøblindhet.",
+   "game_no": "Forebyggende utstyr som stopper en sykdom før køen oppstår. Andre ideer: Tidlig øyevern som låser opp arktisk ekspedisjon.",
+   "leads_to": [
+    "sunscreen"
+   ],
+   "source": "https://sainsburycentre.ac.uk/?p=32104 ; https://en.wikipedia.org/wiki/Snow_goggles",
+   "fiction": false
+  },
+  {
+   "id": "shanghan_lun",
+   "name_en": "Treatise on Cold Damage",
+   "kind": "discovery",
+   "from": 200,
+   "to": 220,
+   "region": "Kina",
+   "what_no": "Zhang Zhongjing ordnet febersykdommer etter mønster og valgte avkok etter det.",
+   "game_no": "Feberkomfyr med valg av riktig gryte til riktig pasient.",
+   "leads_to": [
+    "state_drug_book"
+   ],
+   "source": "docs/research/05-historie-forhistorie-antikken.md",
+   "fiction": false
+  },
+  {
+   "id": "maya_jade_teeth",
+   "name_en": "Maya Jade Teeth",
+   "kind": "practice",
+   "from": 250,
+   "to": null,
+   "region": "Mellom-Amerika",
+   "what_no": "Mayaene festet jade i tenner med en sement som kan ha hemmet bakterier.",
+   "game_no": "Luksuspasienter betaler mye for en grønn, skinnende tann. Andre ideer: Prestisjegren: ikke bedre helse, men mye rykte.",
+   "leads_to": [
+    "dental_braces",
+    "tooth_implant"
+   ],
+   "source": "https://www.nationalgeographic.com/history/article/ancient-maya-teeth-jade-dentistry ; https://www.nationalgeographic.com/history/article/ancient-maya-teeth-jade-dentistry (søkesammendrag)",
+   "fiction": false
+  },
+  {
+   "id": "nubian_beer",
+   "name_en": "Nubian Antibiotic Beer",
+   "kind": "medicine",
+   "from": 350,
+   "to": 550,
+   "region": "Afrika (Nubia, Sudan)",
+   "what_no": "Bein fra Nubia inneholder tetrasyklin, trolig fra øl; om det var med vilje er omstridt.",
+   "game_no": "Skjult funn: bryggeriet gir en gåtefull helsebonus som først forklares mange epoker senere.",
+   "leads_to": [
+    "penicillin"
+   ],
+   "source": "https://news.emory.edu/emory-report-archive/stories/2010/09/07/beer.html",
+   "fiction": false
+  },
+  {
+   "id": "kallawaya",
+   "name_en": "Kallawaya Travelling Healers",
+   "kind": "profession",
+   "from": 400,
+   "to": null,
+   "region": "Sør-Amerika (Bolivia)",
+   "what_no": "Kallawaya er vandrende healere fra Andes som går til fots til pasientene (årstall er grove anslag).",
+   "game_no": "Vandrere på kartet som kommer hjem med planter og nye pasienter. Andre ideer: Omreisende hjelper som går ut på kartet og kommer hjem med tilfeldige planter.",
+   "leads_to": [
+    "health_train",
+    "cinchona_bark"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Kallawaya ; https://ich.unesco.org/en/RL/andean-cosmovision-of-the-kallawaya-00048",
+   "fiction": false
+  },
+  {
+   "id": "gondishapur",
+   "name_en": "Gondishapur",
+   "kind": "place",
+   "from": 550,
+   "to": 900,
+   "region": "Persia",
+   "what_no": "Byen hadde trolig et sykehus, men fortellingen om en stor legeskole er omstridt (årstall er grove anslag).",
+   "game_no": "Møteplass der tre kunnskapsspor kan slås sammen.",
+   "leads_to": [
+    "bayt_al_hikma",
+    "bimaristan"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Academy_of_Gondishapur",
+   "fiction": false
+  },
+  {
+   "id": "sun_simiao",
+   "name_en": "Sun Simiao, King of Medicine",
+   "kind": "profession",
+   "from": 581,
+   "to": 682,
+   "region": "Kina",
+   "what_no": "Sun Simiao skrev at en god lege skal behandle alle pasienter likt.",
+   "game_no": "Etikkvalg: lik kø for alle gir mindre penger, men mer tillit.",
+   "leads_to": [
+    "health_coverage_goal"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Sun_Simiao",
+   "fiction": false
+  },
+  {
+   "id": "tang_medical_office",
+   "name_en": "Tang Imperial Medical Office",
+   "kind": "place",
+   "from": 624,
+   "to": 907,
+   "region": "Kina",
+   "what_no": "Tang-staten valgte ut og utdannet flere typer leger gjennom egne institusjoner.",
+   "game_no": "Statlig skole: ansatte får grader og egne fagretninger.",
+   "leads_to": [
+    "split_law",
+    "bencao_gangmu"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10823257/",
+   "fiction": false
+  },
+  {
+   "id": "rufaida",
+   "name_en": "Rufaida al-Aslamia",
+   "kind": "profession",
+   "from": 625,
+   "to": null,
+   "region": "Arabia",
+   "what_no": "Ifølge tradisjonen pleide Rufaida syke i et telt og lærte opp andre kvinner.",
+   "game_no": "Flyttbart pleietelt, den første enheten som kan plasseres hvor som helst.",
+   "leads_to": [
+    "mash",
+    "nursing_school_wave"
+   ],
+   "source": "https://www.bibalex.org/SCIplanet/en/Article/Details.aspx?id=5207",
+   "fiction": false
+  },
+  {
+   "id": "bayt_al_hikma",
+   "name_en": "The Translation Movement",
+   "kind": "event",
+   "from": 760,
+   "to": 1000,
+   "region": "Den islamske verden (Bagdad)",
+   "what_no": "Medisinske verk på gresk og sanskrit ble oversatt til arabisk i Bagdad.",
+   "game_no": "Oversettere gjør andre folks bøker om til egne oppgraderinger.",
+   "leads_to": [
+    "canon_of_medicine",
+    "rhazes_smallpox_measles"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Unani_medicine",
+   "fiction": false
+  },
+  {
+   "id": "jamu",
+   "name_en": "Jamu Sellers",
+   "kind": "medicine",
+   "from": 800,
+   "to": null,
+   "region": "Sørøst-Asia (Indonesia)",
+   "what_no": "Jamu er indonesiske urtedrikker, ofte solgt av kvinner som går fra dør til dør.",
+   "game_no": "Vandrende selger som gir små summer også når spilleren er borte.",
+   "leads_to": [
+    "health_train"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Jamu",
+   "fiction": false
+  },
+  {
+   "id": "monastery_hospital",
+   "name_en": "Mihintale Monastery Hospital",
+   "kind": "place",
+   "from": 860,
+   "to": null,
+   "region": "Sør-Asia (Sri Lanka)",
+   "what_no": "Klosteret i Mihintale hadde 31 pasientrom, varme bad og et steinkar til urtebad.",
+   "game_no": "Sengerom rundt en gård med et stort steinbad i midten.",
+   "leads_to": [
+    "almshouse",
+    "spa_town"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Ancient_Mihintale_Hospital_Complex",
+   "fiction": false
+  },
+  {
+   "id": "waqf_endowment",
+   "name_en": "Waqf Endowment",
+   "kind": "practice",
+   "from": 900,
+   "to": null,
+   "region": "Den islamske verden",
+   "what_no": "Inntekt fra eiendom gitt til stiftelser kunne betale sykehus og pleie (årstall er grove anslag).",
+   "game_no": "Naturlig forklaring på idle-inntekt: gården jobber for sykehuset.",
+   "leads_to": [
+    "bismarck_insurance"
+   ],
+   "source": "https://www.aspetar.com/journal/viewarticle.aspx?id=377",
+   "fiction": false
+  },
+  {
+   "id": "baghdad_exam",
+   "name_en": "Baghdad Doctors' Exam",
+   "kind": "event",
+   "from": 931,
+   "to": null,
+   "region": "Den islamske verden (Bagdad)",
+   "what_no": "Kalifen beordret eksamen av leger, men en fast ordning er ikke sikkert bevist.",
+   "game_no": "Valg: krev eksamen og få færre, bedre ansatte.",
+   "leads_to": [
+    "split_law"
+   ],
+   "source": "docs/research/06-historie-middelalder-1800.md",
+   "fiction": false
+  },
+  {
+   "id": "canon_of_medicine",
+   "name_en": "Avicenna's Canon",
+   "kind": "discovery",
+   "from": 1025,
+   "to": 1650,
+   "region": "Persia",
+   "what_no": "Ibn Sinas lærebok ble brukt ved universiteter i flere hundre år.",
+   "game_no": "Bibliotekbonus som varer gjennom flere epoker, til den blir utdatert.",
+   "leads_to": [
+    "baghdad_exam"
+   ],
+   "source": "docs/research/06-historie-middelalder-1800.md",
+   "fiction": false
+  },
+  {
+   "id": "four_tantras",
+   "name_en": "The Four Medical Tantras",
+   "kind": "discovery",
+   "from": 1150,
+   "to": null,
+   "region": "Tibet og Himalaya",
+   "what_no": "Verket på fire deler og 156 kapitler er grunnteksten i tibetansk medisin; alderen er omstridt.",
+   "game_no": "Tegnet kunnskapstre der hver gren gir en liten bonus.",
+   "leads_to": [
+    "chagpori"
+   ],
+   "source": "https://rubinmuseum.org/projecthimalayanart/essays/desi-sanggye-gyatsos-medical-paintings/",
+   "fiction": false
+  },
+  {
+   "id": "mongolian_bariachi",
+   "name_en": "Bariachi Bone Setters",
+   "kind": "profession",
+   "from": 1200,
+   "to": null,
+   "region": "Mongolia og Sentral-Asia",
+   "what_no": "Bariachi er tradisjonelle mongolske beinsettere, ofte med kunnskap fra egen slekt.",
+   "game_no": "Reisende behandler på hest som tar imot brudd ute på kartet.",
+   "leads_to": [
+    "plaster_cast"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": false
+  },
+  {
+   "id": "qalawun_hospital",
+   "name_en": "Qalawun Hospital, Cairo",
+   "kind": "place",
+   "from": 1284,
+   "to": null,
+   "region": "Egypt (Kairo)",
+   "what_no": "Sykehuset ble bygd på rundt elleve måneder og fikk drift gjennom en stiftelse.",
+   "game_no": "Stort byggeprosjekt med stiftelse som betaler jevnt mens man er borte.",
+   "leads_to": [
+    "waqf_endowment",
+    "world_care_city"
+   ],
+   "source": "https://www.aspetar.com/journal/viewarticle.aspx?id=377",
+   "fiction": false
+  },
+  {
+   "id": "joseon_uinyeo",
+   "name_en": "Uinyeo, Joseon Medical Women",
+   "kind": "profession",
+   "from": 1406,
+   "to": 1900,
+   "region": "Korea",
+   "what_no": "Kvinner ble opplært til å behandle kvinner i Joseon-tidens Korea.",
+   "game_no": "Ny stilling som åpner døren for pasienter som ellers ikke kommer.",
+   "leads_to": [
+    "first_woman_md"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": false
+  },
+  {
+   "id": "edirne_music_hospital",
+   "name_en": "Edirne Music Hospital",
+   "kind": "place",
+   "from": 1488,
+   "to": null,
+   "region": "Det osmanske riket (Edirne)",
+   "what_no": "Sykehuset brukte musikk, dufter og lyd av vann i behandlingen.",
+   "game_no": "Pleierom der lyden i spillet endrer seg og roer hele køen.",
+   "leads_to": [
+    "moral_treatment"
+   ],
+   "source": "https://turkishneurosurgery.org.tr/pdf.php?id=1451",
+   "fiction": false
+  },
+  {
+   "id": "nasal_variolation",
+   "name_en": "Nasal Variolation",
+   "kind": "practice",
+   "from": 1500,
+   "to": 1800,
+   "region": "Kina",
+   "what_no": "Materiale fra kopper ble blåst inn i nesen for å gi beskyttelse, men det var farlig.",
+   "game_no": "Tidlig vern: færre syke senere, men risiko for utbrudd nå.",
+   "leads_to": [
+    "turkish_inoculation",
+    "smallpox_vaccine"
+   ],
+   "source": "https://wwwnc.cdc.gov/eid/article/32/10/26-0729_article",
+   "fiction": false
+  },
+  {
+   "id": "annedda",
+   "name_en": "Annedda, Tree of Life",
+   "kind": "cure",
+   "from": 1536,
+   "to": null,
+   "region": "Nord-Amerika (Stadacona)",
+   "what_no": "Irokesere viste Cartiers mannskap et avkok av et bartre som hjalp mot skjørbuk.",
+   "game_no": "Kuren glemmes hvis ingen skriver den ned: valget lagre eller seile videre.",
+   "leads_to": [
+    "scurvy_trial",
+    "vitamin_discovery"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2647905/",
+   "fiction": false
+  },
+  {
+   "id": "badianus_manuscript",
+   "name_en": "Badianus Manuscript",
+   "kind": "discovery",
+   "from": 1552,
+   "to": null,
+   "region": "Mellom-Amerika (Mexico)",
+   "what_no": "Martín de la Cruz og Juan Badiano laget en bok om aztekiske legeplanter.",
+   "game_no": "Tapt bok som senere kommer hjem og gir en gammel hage nytt liv. Andre ideer: Praktfull bok med fargebilder som åpner planter fra Amerika.",
+   "leads_to": [
+    "soil_hunters",
+    "cinchona_bark",
+    "mexican_yam_steroids"
+   ],
+   "source": "https://tischlibrary.tufts.edu/special-collections-badianus-manuscript",
+   "fiction": false
+  },
+  {
+   "id": "bencao_gangmu",
+   "name_en": "Li Shizhen's Great Herbal",
+   "kind": "discovery",
+   "from": 1596,
+   "to": null,
+   "region": "Kina",
+   "what_no": "Li Shizhen brukte over 30 år på et verk med 1892 oppføringer.",
+   "game_no": "Langt idle-prosjekt som går i bakgrunnen gjennom en hel epoke. Andre ideer: Livsverk-prosjekt: tar svært lang tid, men gir varig bonus til alt av medisin.",
+   "leads_to": [
+    "national_drug_book",
+    "artemisinin"
+   ],
+   "source": "docs/research/06-historie-middelalder-1800.md",
+   "fiction": false
+  },
+  {
+   "id": "african_inoculation",
+   "name_en": "Inoculation in Africa",
+   "kind": "practice",
+   "from": 1600,
+   "to": 1800,
+   "region": "Afrika",
+   "what_no": "Inokulasjon mot kopper var i bruk i deler av Afrika; hvor gammel skikken er, er usikkert.",
+   "game_no": "Et tidlig vern som kan læres av naboer på kartet.",
+   "leads_to": [
+    "onesimus"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Onesimus_(Bostonian)",
+   "fiction": false
+  },
+  {
+   "id": "dongui_bogam",
+   "name_en": "Dongui Bogam",
+   "kind": "discovery",
+   "from": 1613,
+   "to": null,
+   "region": "Korea",
+   "what_no": "Heo Juns verk på 25 bind la også vekt på forebygging og offentlig helse.",
+   "game_no": "Valg: bruk boken på flere behandlinger eller på færre syke.",
+   "leads_to": [
+    "alma_ata"
+   ],
+   "source": "https://en.unesco.org/silkroad/silk-road-themes/documentary-heritage/donguibogam-principles-and-practice-eastern-medicine",
+   "fiction": false
+  },
+  {
+   "id": "turkish_inoculation",
+   "name_en": "Ottoman Inoculation",
+   "kind": "practice",
+   "from": 1670,
+   "to": 1800,
+   "region": "Det osmanske riket",
+   "what_no": "Inokulasjon mot kopper var i bruk i riket og ble gjort kjent i Britannia av Mary Wortley Montagu.",
+   "game_no": "Reisende tar med seg en metode hjem: handelsrute med risiko.",
+   "leads_to": [
+    "smallpox_vaccine"
+   ],
+   "source": "https://wwwnc.cdc.gov/eid/article/32/10/26-0729_article",
+   "fiction": false
+  },
+  {
+   "id": "chagpori",
+   "name_en": "Chagpori Medical College",
+   "kind": "place",
+   "from": 1696,
+   "to": null,
+   "region": "Tibet",
+   "what_no": "Skolen i Lhasa brukte 79 store malerier for å lære bort medisin.",
+   "game_no": "Skole på en fjelltopp der veggmalerier fylles ut etter hvert.",
+   "leads_to": [
+    "vesalius_fabrica"
+   ],
+   "source": "https://rubinmuseum.org/projecthimalayanart/essays/desi-sanggye-gyatsos-medical-paintings/",
+   "fiction": false
+  },
+  {
+   "id": "sami_healing_today",
+   "name_en": "Sami Healing Today",
+   "kind": "practice",
+   "from": 1700,
+   "to": null,
+   "region": "Sápmi",
+   "what_no": "I Nord-Norge lever tradisjoner med lesing og kurering videre, ofte ved siden av vanlig helsehjelp.",
+   "game_no": "Tolk og tillitsperson gjør at flere i bygda oppsøker klinikken.",
+   "leads_to": [
+    "community_health_redfern"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5990942/",
+   "fiction": false
+  },
+  {
+   "id": "balmis_expedition",
+   "name_en": "Balmis Vaccine Voyage",
+   "kind": "event",
+   "from": 1803,
+   "to": 1806,
+   "region": "Latin-Amerika og Asia",
+   "what_no": "Koppevaksine ble fraktet over havet fra arm til arm gjennom foreldreløse gutter.",
+   "game_no": "Vaksinen har klokke: finn en tryggere kjede før den tar slutt, uten å spille på barna. Andre ideer: Fraktoppdrag på tid. I spillet brukes en trygg kjøleboks i stedet for barn.",
+   "leads_to": [
+    "cold_chain",
+    "smallpox_eradicated"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Balmis_Expedition ; https://historyofvaccines.org/history/vaccine-timeline/timeline",
+   "fiction": false
+  },
+  {
+   "id": "bunyoro_caesarean",
+   "name_en": "Bunyoro Caesarean",
+   "kind": "practice",
+   "from": 1879,
+   "to": null,
+   "region": "Øst-Afrika (Uganda)",
+   "what_no": "En healer i Kahura gjorde keisersnitt med bananvin til vask og ruspåvirkning, og moren overlevde.",
+   "game_no": "Sjelden mestringsoppdrag som viser høy kirurgisk kunnskap utenfor Europa; vis bare resultatet. Andre ideer: Handelsrute for kunnskap: besøk andre steder i verden og lær noe ditt eget senter ikke kan. / Kunnskap finnes utenfor ditt sykehus: send ekspedisjon og lær.",
+   "leads_to": [
+    "antisepsis",
+    "barry_caesarean"
+   ],
+   "source": "https://collection.sciencemuseumgroup.org.uk/objects/co105552/caesarean-knife-bunyoro-uganda-c-1879 ; https://en.wikipedia.org/wiki/Caesarean_section",
+   "fiction": false
+  },
+  {
+   "id": "takaki_beriberi",
+   "name_en": "Takaki's Navy Diet",
+   "kind": "cure",
+   "from": 1884,
+   "to": null,
+   "region": "Japan",
+   "what_no": "Takaki endret kosten på et marineskip, og beriberi forsvant nesten.",
+   "game_no": "Test to skip side om side og velg kosten som virker. Andre ideer: Riktig tiltak med feil teori: kuren virker, men forskningen stopper til du finner årsaken.",
+   "leads_to": [
+    "vitamin_discovery",
+    "comparison_trial"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3725862/ ; https://en.wikipedia.org/wiki/Takaki_Kanehiro",
+   "fiction": false
+  },
+  {
+   "id": "army_beriberi_mistake",
+   "name_en": "The Army That Would Not Listen",
+   "kind": "mistake",
+   "from": 1884,
+   "to": 1905,
+   "region": "Japan",
+   "what_no": "Hæren holdt fast på at beriberi var smitte, og svært mange soldater døde i krigen med Russland.",
+   "game_no": "Velger spilleren feil teori, fortsetter køen å vokse tross flere senger.",
+   "leads_to": [
+    "vitamin_discovery"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Takaki_Kanehiro",
+   "fiction": false
+  },
+  {
+   "id": "ogino_ginko",
+   "name_en": "Ogino Ginko",
+   "kind": "profession",
+   "from": 1885,
+   "to": null,
+   "region": "Japan",
+   "what_no": "Ogino Ginko ble Japans første kvinne med legelisens etter lang kamp for å få ta eksamen.",
+   "game_no": "Opphev en regel og doble utvalget av ansatte.",
+   "leads_to": [
+    "first_woman_md"
+   ],
+   "source": "https://www.ndl.go.jp/portrait/e/datas/43.html",
+   "fiction": false
+  },
+  {
+   "id": "kadambini_ganguly",
+   "name_en": "Kadambini Ganguly and Anandibai Joshi",
+   "kind": "profession",
+   "from": 1886,
+   "to": null,
+   "region": "Sør-Asia (India)",
+   "what_no": "Kadambini Ganguly var blant de første indiske kvinnene med utdanning i vestlig medisin.",
+   "game_no": "To startkarakterer med ulik vei: studere ute eller hjemme.",
+   "leads_to": [
+    "first_woman_md"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Kadambini_Ganguly",
+   "fiction": false
+  },
+  {
+   "id": "picotte",
+   "name_en": "Susan La Flesche Picotte",
+   "kind": "profession",
+   "from": 1889,
+   "to": 1915,
+   "region": "Nord-Amerika (Omaha)",
+   "what_no": "Picotte var den første kvinnen fra et amerikansk urfolk med legegrad, og reiste et sykehus uten statlige penger.",
+   "game_no": "Innsamling fra mange små givere bygger et helt sykehus.",
+   "leads_to": [
+    "district_nurse"
+   ],
+   "source": "https://nlm.nih.gov/exhibition/changing-the-face-of-medicine/physicians/biography_susan_picotte.html",
+   "fiction": false
+  },
+  {
+   "id": "tohunga_act",
+   "name_en": "Tohunga Suppression Act",
+   "kind": "mistake",
+   "from": 1907,
+   "to": 1962,
+   "region": "Oseania (Aotearoa New Zealand)",
+   "what_no": "Loven rettet seg mot maoriske healere og drev mye av rongoā i skjul.",
+   "game_no": "Et forbud ser effektivt ut, men stenger et helt kunnskapsspor.",
+   "leads_to": [
+    "rongoa"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Tohunga_Suppression_Act_1907",
+   "fiction": false
+  },
+  {
+   "id": "chagas",
+   "name_en": "Carlos Chagas and the Railway",
+   "kind": "discovery",
+   "from": 1909,
+   "to": null,
+   "region": "Sør-Amerika (Brasil)",
+   "what_no": "Fra en togvogn fant Chagas både en parasitt, insektet som sprer den og sykdommen hos mennesker.",
+   "game_no": "Laboratorievogn som ruller mellom landsbyer og finner nye sykdommer. Andre ideer: Tre funn på ett kort. Bedre hus stopper insektet. / Huset er kuren: puss veggene og køen blir kortere.",
+   "leads_to": [
+    "damp_home"
+   ],
+   "source": "https://www.scielo.br/j/hcsm/a/5CLtpKKWctKjWqFpz78mX9f/?lang=en ; https://www.who.int/news-room/fact-sheets/detail/chagas-disease-(american-trypanosomiasis) ; https://en.wikipedia.org/wiki/Chagas_disease",
+   "fiction": false
+  },
+  {
+   "id": "cotton_plague_mask",
+   "name_en": "Cotton Gauze Mask",
+   "kind": "tool",
+   "from": 1910,
+   "to": null,
+   "region": "Kina (Mandsjuria)",
+   "what_no": "Under lungepesten i Harbin ble masker av gasbind og bomull tatt i bred bruk.",
+   "game_no": "Smittevernlinje: masker i produksjon bremser et utbrudd på kartet. Andre ideer: Billig vare som sprer seg til hele byen og senker smitten.",
+   "leads_to": [
+    "n95_respirator"
+   ],
+   "source": "https://mmea.hku.hk/a-tale-of-two-covers/ ; docs/research/12-hygiene-smitte.md",
+   "fiction": false
+  },
+  {
+   "id": "flying_doctor",
+   "name_en": "Royal Flying Doctor Service",
+   "kind": "machine",
+   "from": 1928,
+   "to": null,
+   "region": "Oseania (Australia)",
+   "what_no": "Fly fra Cloncurry og senere pedalradio brakte leger til øde steder.",
+   "game_no": "Fly åpner nye kartområder; pedalradioen gir dem beskjed. Andre ideer: Radio pluss fly åpner fjerne kartruter med få, men viktige pasienter. / Åpner et kart med fjerne prikker: hvert fly gir nye pasienttyper og nye vareruter. / Fly som henter pasienter fra kanten av kartet.",
+   "leads_to": [
+    "air_ambulance_helicopter",
+    "telemedicine",
+    "blood_drones",
+    "emergency_number",
+    "ambulance_drone_swarm",
+    "health_train"
+   ],
+   "source": "https://www.flyingdoctor.org.au/about-the-rfds/history/ ; https://en.wikipedia.org/wiki/Royal_Flying_Doctor_Service ; docs/research/18-institusjoner.md [26]",
+   "fiction": false
+  },
+  {
+   "id": "corkwood_duboisia",
+   "name_en": "Corkwood and Seasickness",
+   "kind": "medicine",
+   "from": 1940,
+   "to": null,
+   "region": "Oseania (Øst-Australia)",
+   "what_no": "Skopolamin fra det australske korktreet ble viktig mot sjøsyke under andre verdenskrig.",
+   "game_no": "Plante fra kysten løser et transportproblem på en helt annen kant av kartet. Andre ideer: Forsyningskrise: når handelen stenges, må du finne en lokal plante og spørre dem som kjenner den.",
+   "leads_to": [
+    "decompression_tables"
+   ],
+   "source": "https://www.publish.csiro.au/hr/HR06001",
+   "fiction": false
+  },
+  {
+   "id": "mexican_yam_steroids",
+   "name_en": "The Mexican Yam",
+   "kind": "discovery",
+   "from": 1942,
+   "to": 1975,
+   "region": "Mellom-Amerika (Mexico)",
+   "what_no": "Villyams ga råstoff til hormoner, og Syntex laget norethisteron i 1951.",
+   "game_no": "En rot fra jungelen starter en ny fabrikkgren. Andre ideer: Bønder graver fram røtter til fabrikken; gi dem andel eller møt streik.",
+   "leads_to": [
+    "birth_control_pill",
+    "joint_relief"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Syntex ; https://en.wikipedia.org/wiki/Mexican_barbasco_trade",
+   "fiction": false
+  },
+  {
+   "id": "yaws_campaign",
+   "name_en": "The Yaws Campaign",
+   "kind": "event",
+   "from": 1952,
+   "to": 1964,
+   "region": "Oseania, Afrika, Asia og Amerika",
+   "what_no": "Penicillin kuttet yaws kraftig, men sykdommen kom tilbake da innsatsen stanset.",
+   "game_no": "Stopper spilleren på 95 %, vokser sykdommen fram igjen.",
+   "leads_to": [
+    "smallpox_eradicated"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4177727/",
+   "fiction": false
+  },
+  {
+   "id": "polio_sugar_pill",
+   "name_en": "Polio Sugar Pill",
+   "kind": "vaccine",
+   "from": 1963,
+   "to": 2000,
+   "region": "Kina",
+   "what_no": "Gu Fangzhous team laget poliovaksine som sukkerpille, lettere å lagre og gi til barn.",
+   "game_no": "Vaksinelinje som blir en godterifabrikk: høyere fart og mindre svinn.",
+   "leads_to": [
+    "polio_eradication"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7093347/",
+   "fiction": false
+  },
+  {
+   "id": "barefoot_doctors",
+   "name_en": "Barefoot Doctors",
+   "kind": "profession",
+   "from": 1968,
+   "to": 1985,
+   "region": "Kina",
+   "what_no": "Bygdefolk fikk kort opplæring og tok seg av vanlig helse der det manglet leger.",
+   "game_no": "Valg: mange hjelpere med lavt nivå eller få spesialister. Andre ideer: Velg mange raske hjelpere i stedet for få spesialister.",
+   "leads_to": [
+    "community_health_aides",
+    "primary_care_network",
+    "alma_ata",
+    "community_health_redfern"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6124148/ ; https://en.wikipedia.org/wiki/Barefoot_doctor",
+   "fiction": false
+  },
+  {
+   "id": "community_health_aides",
+   "name_en": "Alaska Community Health Aides",
+   "kind": "profession",
+   "from": 1968,
+   "to": null,
+   "region": "Arktis (Alaska)",
+   "what_no": "Lokale helsearbeidere i små bygder vokste fram av kampen mot tuberkulose.",
+   "game_no": "Små utposter med radio som jobber når spilleren er borte.",
+   "leads_to": [
+    "telemedicine"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3417638/",
+   "fiction": false
+  },
+  {
+   "id": "artemisinin",
+   "name_en": "Tu Youyou and Artemisinin",
+   "kind": "cure",
+   "from": 1972,
+   "to": null,
+   "region": "Kina",
+   "what_no": "Tu Youyous gruppe fant malariamiddelet artemisinin med hjelp av en gammel tekst.",
+   "game_no": "Krever både gammel bok og moderne laboratorium: to spor møtes. Andre ideer: Biblioteket gir et nytt funn hvis spilleren tok vare på urteboka. / Arkivet betaler seg: bare spillere som har bevart gamle bøker får snarveien.",
+   "leads_to": [
+    "bed_nets",
+    "next_malaria_pill",
+    "hiv_combination",
+    "resistance_map"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4966551/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12108174/ ; https://en.wikipedia.org/wiki/Artemisinin",
+   "fiction": false
+  },
+  {
+   "id": "fistula_hospital",
+   "name_en": "Addis Ababa Fistula Hospital",
+   "kind": "place",
+   "from": 1974,
+   "to": null,
+   "region": "Øst-Afrika (Etiopia)",
+   "what_no": "Sykehuset for fødselsskader ble grunnlagt av Catherine og Reginald Hamlin.",
+   "game_no": "Spesialsykehus med liten inntekt, men svært høy tillit. Andre ideer: Spesialbygg med lav inntekt og svært høy tillit.",
+   "leads_to": [
+    "mamitu_gashe",
+    "birth_progress_chart"
+   ],
+   "source": "https://embryo.asu.edu/pages/hamlin-fistula-ethiopia-1974 ; https://en.wikipedia.org/wiki/Addis_Ababa_Fistula_Hospital",
+   "fiction": false
+  },
+  {
+   "id": "mamitu_gashe",
+   "name_en": "Mamitu Gashe",
+   "kind": "profession",
+   "from": 1974,
+   "to": null,
+   "region": "Øst-Afrika (Etiopia)",
+   "what_no": "Mamitu Gashe kom som pasient og ble en av verdens erfarne fistelkirurger.",
+   "game_no": "En frisk pasient kan bli ansatt og senere lærer.",
+   "leads_to": [
+    "birth_progress_chart"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Mamitu_Gashe",
+   "fiction": false
+  },
+  {
+   "id": "muyembe_ebola",
+   "name_en": "Muyembe and the Ebola Antibody",
+   "kind": "cure",
+   "from": 1976,
+   "to": 2020,
+   "region": "Sentral-Afrika (DR Kongo)",
+   "what_no": "Jean-Jacques Muyembe møtte ebola i 1976, og et antistoff fra en overlevende ble godkjent i 2020.",
+   "game_no": "Overlevende gir håp: friske pasienter samles til en ny kur.",
+   "leads_to": [
+    "ebola_vaccine"
+   ],
+   "source": "https://www.preventionweb.net/news/qa-jean-jacques-muyembe-lifetime-fighting-ebola",
+   "fiction": false
+  },
+  {
+   "id": "kangaroo_care",
+   "name_en": "Kangaroo Mother Care",
+   "kind": "practice",
+   "from": 1978,
+   "to": null,
+   "region": "Sør-Amerika (Colombia)",
+   "what_no": "Mangel på kuvøser i Bogotá førte til hud mot hud som pleie for små nyfødte.",
+   "game_no": "Mangel blir styrke: billig metode som avlaster kuvøsene. Andre ideer: Mangel på maskiner åpner en varm lavteknologisk gren som slår dyrt utstyr. / Lavteknologisk vei som slår maskinen på pris.",
+   "leads_to": [
+    "jaundice_light",
+    "warm_wrap"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC527708/ ; https://en.wikipedia.org/wiki/Kangaroo_care ; https://en.wikipedia.org/wiki/Kangaroo_care (artikkelen nevner presentasjon i 1983) ; startåret er ikke bekreftet av meg",
+   "fiction": false
+  },
+  {
+   "id": "ngangkari",
+   "name_en": "Ngangkari and Clinics Together",
+   "kind": "profession",
+   "from": 1998,
+   "to": null,
+   "region": "Oseania (Sentral-Australia)",
+   "what_no": "Anangu-healere arbeider sammen med klinikker og sykehus gjennom et program fra 1990-årene.",
+   "game_no": "Samarbeidsbonus når to tradisjoner deler ett venterom.",
+   "leads_to": [
+    "moral_treatment",
+    "community_health_redfern"
+   ],
+   "source": "https://www.mja.com.au/journal/2013/199/1/traditional-healers-help-close-gap",
+   "fiction": false
+  },
+  {
+   "id": "traditional_knowledge_library",
+   "name_en": "Traditional Knowledge Digital Library",
+   "kind": "discovery",
+   "from": 2001,
+   "to": null,
+   "region": "Sør-Asia (India)",
+   "what_no": "Etter et omstridt gurkemeiepatent samlet India gammel kunnskap i en database.",
+   "game_no": "Arkiv som beskytter spillerens gamle funn mot patentsnylting.",
+   "leads_to": [
+    "fair_share_deal"
+   ],
+   "source": "https://www.wipo.int/web/wipo-magazine/articles/protecting-indias-traditional-knowledge-37721",
+   "fiction": false
+  },
+  {
+   "id": "melon_school",
+   "name_en": "Melon School",
+   "kind": "practice",
+   "from": null,
+   "to": null,
+   "region": "Sør-Asia (India)",
+   "what_no": "Kirurgelever øvde snitt på gresskar, vannmelon og agurk.",
+   "game_no": "Første utdanningspad: frukt inn, dyktigere kirurg ut. Andre ideer: Skole uten pasienter: tregt nå, færre feil senere.",
+   "leads_to": [
+    "bimaristan",
+    "birth_machine",
+    "bronze_acupuncture_figure",
+    "resusci_anne"
+   ],
+   "source": "docs/research/05-historie-forhistorie-antikken.md",
+   "fiction": false
+  },
+  {
+   "id": "merit_ptah_mistake",
+   "name_en": "The Physician Who Never Was",
+   "kind": "mistake",
+   "from": null,
+   "to": null,
+   "region": "Egypt / moderne historieskriving",
+   "what_no": "Merit-Ptah ble lenge kalt historiens første kvinnelige lege, men fantes trolig aldri.",
+   "game_no": "Kort i historieboken som viser seg å være feil og gir bonus når spilleren retter det.",
+   "leads_to": [
+    "peseshet"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Merit-Ptah",
+   "fiction": false
+  },
+  {
+   "id": "african_healer_network",
+   "name_en": "Healers, Diviners and Midwives",
+   "kind": "profession",
+   "from": null,
+   "to": null,
+   "region": "Afrika",
+   "what_no": "Tradisjonelle afrikanske behandlere omfatter blant annet urtekyndige, spåkyndige og jordmødre.",
+   "game_no": "Nettverk av landsbyhjelpere som kan samarbeide med klinikken.",
+   "leads_to": [
+    "friendship_bench",
+    "primary_care_network"
+   ],
+   "source": "https://en.wikipedia.org/wiki/African_traditional_medicine",
+   "fiction": false
+  },
+  {
+   "id": "hamilton_naki",
+   "name_en": "Hamilton Naki",
+   "kind": "profession",
+   "from": null,
+   "to": null,
+   "region": "Sør-Afrika",
+   "what_no": "Naki gikk fra gartner til dyktig laboratoriekirurg, men deltok ikke i operasjonen i 1967.",
+   "game_no": "Ansatt med skjult talent: gi muligheter til alle og oppdag en mester.",
+   "leads_to": [
+    "ciclosporin"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Hamilton_Naki",
+   "fiction": false
+  },
+  {
+   "id": "inuit_midwives",
+   "name_en": "Inuit Midwives",
+   "kind": "profession",
+   "from": null,
+   "to": null,
+   "region": "Arktis",
+   "what_no": "Inuitiske jordmødre hjalp fødende i generasjoner, før fødslene ble flyttet bort fra bygdene.",
+   "game_no": "Valg: stort sykehus langt borte eller trygg fødsel hjemme.",
+   "leads_to": [
+    "birth_progress_chart"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": false
+  },
+  {
+   "id": "arctic_fresh_food",
+   "name_en": "Fresh Food against Scurvy",
+   "kind": "practice",
+   "from": null,
+   "to": null,
+   "region": "Arktis",
+   "what_no": "Fersk rå mat fra dyr kan gi vitamin C der det ikke vokser frukt.",
+   "game_no": "Oppdag at kosten på stedet virker bedre enn dyr import.",
+   "leads_to": [
+    "vitamin_discovery"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": false
+  },
+  {
+   "id": "noaidi",
+   "name_en": "Noaidi",
+   "kind": "profession",
+   "from": null,
+   "to": 1700,
+   "region": "Sápmi",
+   "what_no": "Noaidien var samenes tradisjonelle healer og rådgiver, og ble fortrengt av kirke og stat.",
+   "game_no": "Respektfullt historiekort, ikke en ansatt eller magisk evne.",
+   "leads_to": [
+    "sami_healing_today"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Noaidi",
+   "fiction": false
+  },
+  {
+   "id": "rongoa",
+   "name_en": "Rongoa Maori",
+   "kind": "practice",
+   "from": null,
+   "to": null,
+   "region": "Oseania (Aotearoa New Zealand)",
+   "what_no": "Rongoā er maorisk helsetradisjon med blant annet planter og samtale.",
+   "game_no": "Kunnskapshage som bare vokser når lokalsamfunnet er med på valget.",
+   "leads_to": [
+    "community_health_redfern"
+   ],
+   "source": "https://www.teara.govt.nz/en/rongoa-medicinal-use-of-plants/5",
+   "fiction": false
+  },
+  {
+   "id": "polynesian_canoe_plants",
+   "name_en": "Navigators' Medicine Chest",
+   "kind": "practice",
+   "from": null,
+   "to": null,
+   "region": "Oseania (Polynesia)",
+   "what_no": "Polynesiske sjøfolk tok med nytteplanter på lange reiser mellom øyene.",
+   "game_no": "Begrenset plass i kanoen: velg hvilke planter som blir med til neste øy.",
+   "leads_to": [
+    "garden_of_all_traditions"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Canoe_plants",
+   "fiction": false
+  },
+  {
+   "id": "lost_recipe_ai",
+   "name_en": "The Lost Recipe Engine",
+   "kind": "machine",
+   "from": 2060,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Oppdiktet maskin som leser alle bevarte legetekster og foreslår stoffer som bør testes.",
+   "game_no": "Alle samlede bøker fra tidligere epoker gir nå forskningsfart.",
+   "leads_to": [
+    "artemisinin",
+    "cure_compiler"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": true
+  },
+  {
+   "id": "garden_of_all_traditions",
+   "name_en": "Garden of All Traditions",
+   "kind": "place",
+   "from": 2090,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Oppdiktet hage der planter og kunnskap fra alle verdensdeler tas vare på med samtykke.",
+   "game_no": "Synlig sluttbygg som vokser etter hvilke tradisjoner spilleren valgte å respektere.",
+   "leads_to": [
+    "world_care_city"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": true
+  }
+ ]
+}

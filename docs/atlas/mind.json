@@ -1,0 +1,1706 @@
+{
+ "domain": "mind",
+ "entries": [
+  {
+   "id": "trepanation",
+   "name_en": "Trepanation",
+   "kind": "practice",
+   "from": -6500,
+   "to": null,
+   "region": "Hele verden, særlig Peru",
+   "what_no": "Mennesker laget hull i skallen i mange kulturer; hensikten er ofte ukjent, men noen skaller grodde.",
+   "game_no": "Et sjeldent og usikkert valg i første epoke: vis bare bandasjen, og lås opp Skull Lore. Andre ideer: Dristig tidlig valg: sjelden pasient med høy belønning, men usikkert utfall til bedre redskap kommer. / Sjelden og risikabel pasient tidlig i spillet; vis bare bandasjen.",
+   "leads_to": [
+    "gamma_knife",
+    "phrenology",
+    "andean_trepanation",
+    "deep_brain_stimulation",
+    "andean_tumi"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Trepanning ; docs/research/11-medisiner-og-utstyr.md",
+   "fiction": false
+  },
+  {
+   "id": "epilepsy",
+   "name_en": "Epilepsy",
+   "kind": "disease",
+   "from": -2000,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "En hjernesykdom med gjentatte anfall som er beskrevet siden oldtidens Mesopotamia.",
+   "game_no": "En tilstand som følger spilleren gjennom alle epoker, med bedre hjelp hver gang.",
+   "leads_to": [
+    "phenobarbital",
+    "keto_diet",
+    "eeg"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Epilepsy",
+   "fiction": false
+  },
+  {
+   "id": "migraine",
+   "name_en": "Migraine",
+   "kind": "disease",
+   "from": -1500,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "En nevrologisk sykdom med anfall av hodepine; den er omtalt i gamle egyptiske tekster.",
+   "game_no": "Dimme lys i rommet; triptaner og nyere medisin gir kortere anfall.",
+   "leads_to": [
+    "botulinum"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Migraine",
+   "fiction": false
+  },
+  {
+   "id": "hippocratic_epilepsy",
+   "name_en": "Not a Curse",
+   "kind": "discovery",
+   "from": -400,
+   "to": null,
+   "region": "Hellas",
+   "what_no": "Teksten «Om den hellige sykdommen» hevdet at epilepsi hadde naturlige årsaker og kom fra hjernen.",
+   "game_no": "Valgkort: tro på forbannelse gir ro nå, tro på natur gir forskning senere.",
+   "leads_to": [
+    "epilepsy",
+    "eeg"
+   ],
+   "source": "https://en.wikipedia.org/wiki/On_the_Sacred_Disease",
+   "fiction": false
+  },
+  {
+   "id": "dream_temple",
+   "name_en": "Dream Temple",
+   "kind": "place",
+   "from": -400,
+   "to": 400,
+   "region": "Hellas og Romerriket",
+   "what_no": "I Asklepios-templer sov syke i en egen sal og håpet på en helbredende drøm.",
+   "game_no": "En rolig og treg sal med mange plasser; oppgraderes til Sleep Clinic.",
+   "leads_to": [
+    "sleep_lab"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Incubation_(ritual)",
+   "fiction": false
+  },
+  {
+   "id": "heart_or_brain",
+   "name_en": "Heart or Brain?",
+   "kind": "mistake",
+   "from": -350,
+   "to": null,
+   "region": "Hellas",
+   "what_no": "Aristoteles mente at hjertet, ikke hjernen, var setet for tanke og følelse.",
+   "game_no": "Et veivalg: satse på Heart School eller Brain School, med ulik fart på senere forskning.",
+   "leads_to": [
+    "hippocratic_epilepsy",
+    "neuron_doctrine"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Cardiocentric_hypothesis",
+   "fiction": false
+  },
+  {
+   "id": "ayurveda_mind",
+   "name_en": "Ayurveda Mind Healing",
+   "kind": "practice",
+   "from": -300,
+   "to": null,
+   "region": "Sør-Asia",
+   "what_no": "Klassisk ayurveda har en egen gren for sinnslidelser og ånder, bhutavidya.",
+   "game_no": "En egen regional startvei med kryddersti og samtale.",
+   "leads_to": [
+    "reserpine"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Ayurveda",
+   "fiction": false
+  },
+  {
+   "id": "maristan_care",
+   "name_en": "Bimaristan Mind Ward",
+   "kind": "place",
+   "from": 800,
+   "to": 1500,
+   "region": "Bagdad, Kairo, Damaskus",
+   "what_no": "Bimaristanene hadde avdelinger for mennesker med psykisk sykdom lenge før det var vanlig i Europa.",
+   "game_no": "Fontene, lys og musikk gjør rommet til et vakkert midtpunkt i epoken.",
+   "leads_to": [
+    "moral_treatment",
+    "healing_music"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Bimaristan",
+   "fiction": false
+  },
+  {
+   "id": "healing_music",
+   "name_en": "Healing Music",
+   "kind": "practice",
+   "from": 900,
+   "to": null,
+   "region": "Den islamske verden",
+   "what_no": "Al-Farabi skrev om musikkens virkning på sjelen.",
+   "game_no": "Musikere går mellom sengene; hele salen beveger seg i takt.",
+   "leads_to": [
+    "music_therapy"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Music_therapy",
+   "fiction": false
+  },
+  {
+   "id": "al_balkhi",
+   "name_en": "Care for Body and Soul",
+   "kind": "discovery",
+   "from": 900,
+   "to": null,
+   "region": "Balkh (dagens Afghanistan)",
+   "what_no": "Abu Zayd al-Balkhi skrev om både kroppens og sjelens helse og skilte mellom ulike typer uro og tungsinn.",
+   "game_no": "En bok som gir bonus når Body-rom og Mind-rom står vegg i vegg.",
+   "leads_to": [
+    "cbt",
+    "who_founded"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Abu_Zayd_al-Balkhi",
+   "fiction": false
+  },
+  {
+   "id": "bethlem",
+   "name_en": "Bethlem Hospital",
+   "kind": "place",
+   "from": 1247,
+   "to": null,
+   "region": "London",
+   "what_no": "Et av Europas eldste sykehus for psykisk sykdom, senere kjent for dårlige forhold.",
+   "game_no": "Arve et gammelt hus: pusse det opp dyrt, eller bygge nytt og miste historiebonus.",
+   "leads_to": [
+    "moral_treatment"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Bethlem_Royal_Hospital",
+   "fiction": false
+  },
+  {
+   "id": "geel",
+   "name_en": "Geel, the Foster Town",
+   "kind": "place",
+   "from": 1300,
+   "to": null,
+   "region": "Belgia",
+   "what_no": "I Geel har familier i mange hundre år hatt mennesker med psykisk sykdom boende hjemme hos seg.",
+   "game_no": "Et sterkt alternativ til store hus: spre pasientene i byen og få varig trivsel.",
+   "leads_to": [
+    "peer_support",
+    "clubhouse"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Geel",
+   "fiction": false
+  },
+  {
+   "id": "valencia_hospital",
+   "name_en": "Valencia Mind Hospital",
+   "kind": "place",
+   "from": 1409,
+   "to": null,
+   "region": "Spania",
+   "what_no": "I Valencia ble det tidlig på 1400-tallet grunnlagt et eget sykehus etter at en prest så en mann bli plaget på gata.",
+   "game_no": "En hendelse på gata: grip inn, og et nytt hus åpner.",
+   "leads_to": [
+    "san_hipolito"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Juan_Gilaberto_Jofr%C3%A9",
+   "fiction": false
+  },
+  {
+   "id": "dancing_plague",
+   "name_en": "The Dancing Plague",
+   "kind": "event",
+   "from": 1518,
+   "to": 1518,
+   "region": "Strasbourg",
+   "what_no": "Sommeren 1518 danset mange mennesker i dagevis i Strasbourg; årsaken er fortsatt omstridt.",
+   "game_no": "En hel folkemengde danser gjennom byen; gi dem mer musikk eller et rolig sted? Ett av valgene hjelper.",
+   "leads_to": [
+    "long_covid"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Dancing_plague_of_1518",
+   "fiction": false
+  },
+  {
+   "id": "san_hipolito",
+   "name_en": "San Hipolito",
+   "kind": "place",
+   "from": 1567,
+   "to": null,
+   "region": "Mexico by",
+   "what_no": "Bernardino Álvarez startet på 1560-tallet et sykehus i Mexico by som regnes som det første i Amerika for psykisk sykdom.",
+   "game_no": "Første utpost på et nytt kontinent på verdenskartet.",
+   "leads_to": [
+    "moral_treatment"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Hospital_San_Hip%C3%B3lito,_Mexico_City; https://www.cambridge.org/core/journals/americas/article/abs/caring-for-pobres-dementesmadness-colonization-and-the-hospital-de-san-hipolito-in-mexico-city-15671700/14B65398C072BF78A041BE18472392DE (årstallet varierer: 1566-1577)",
+   "fiction": false
+  },
+  {
+   "id": "nostalgia",
+   "name_en": "Nostalgia, a Soldier's Illness",
+   "kind": "disease",
+   "from": 1688,
+   "to": 1900,
+   "region": "Sveits",
+   "what_no": "Johannes Hofer laget ordet «nostalgi» i 1688 som navn på sykelig hjemlengsel.",
+   "game_no": "Pasienten trenger et brev hjemmefra, ikke medisin; går igjen på romskipet.",
+   "leads_to": [
+    "loneliness",
+    "earth_sickness"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Nostalgia",
+   "fiction": false
+  },
+  {
+   "id": "mesmerism",
+   "name_en": "Mesmerism",
+   "kind": "mistake",
+   "from": 1775,
+   "to": null,
+   "region": "Østerrike og Frankrike",
+   "what_no": "Mesmer hevdet at en usynlig «dyrisk magnetisme» helbredet; en fransk kommisjon fant ingen slik kraft.",
+   "game_no": "Kjempepopulær show-stasjon med mye mynt og null forskning; blindtest den for å få noe bedre. Andre ideer: Behandler tjue om gangen og gir mye uro og sladder, men ingen helse.",
+   "leads_to": [
+    "blind_test",
+    "hypnosis",
+    "perkins_tractors"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Animal_magnetism ; https://en.wikipedia.org/wiki/Franz_Mesmer",
+   "fiction": false
+  },
+  {
+   "id": "blind_test",
+   "name_en": "The Blindfold Test",
+   "kind": "discovery",
+   "from": 1784,
+   "to": null,
+   "region": "Frankrike",
+   "what_no": "Kommisjonen som undersøkte mesmerisme lot folk ikke vite om de fikk behandling, en tidlig blindtest.",
+   "game_no": "En oppgradering som avslører hvilke av spillerens stasjoner som egentlig ikke virker.",
+   "leads_to": [
+    "placebo"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Blinded_experiment",
+   "fiction": false
+  },
+  {
+   "id": "moral_treatment",
+   "name_en": "Moral Treatment",
+   "kind": "practice",
+   "from": 1785,
+   "to": 1850,
+   "region": "Frankrike, Italia og England",
+   "what_no": "Pinel, Chiarugi og Tuke erstattet lenker med rutiner, arbeid og vennlighet, men også denne formen er kritisert.",
+   "game_no": "Stort valg: fjern stengslene. Lavere fart først, mye bedre tilfriskning etterpå.",
+   "leads_to": [
+    "york_retreat",
+    "patient_rights"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Moral_treatment",
+   "fiction": false
+  },
+  {
+   "id": "york_retreat",
+   "name_en": "The Retreat",
+   "kind": "place",
+   "from": 1796,
+   "to": null,
+   "region": "York, England",
+   "what_no": "Kvekerne åpnet et hjem der pasienter ble møtt med ro og respekt.",
+   "game_no": "Et hageanlegg med dyr og verksted som får nabobygg til å virke bedre.",
+   "leads_to": [
+    "moral_treatment"
+   ],
+   "source": "https://en.wikipedia.org/wiki/The_Retreat",
+   "fiction": false
+  },
+  {
+   "id": "phrenology",
+   "name_en": "Phrenology",
+   "kind": "mistake",
+   "from": 1796,
+   "to": 1900,
+   "region": "Europa og Nord-Amerika",
+   "what_no": "Gall hevdet at former på skallen viste evner og karakter; det var feil og ble også brukt til å rettferdiggjøre rasisme.",
+   "game_no": "En fristende, billig skanner som gir feil svar; kast den og behold ideen om at hjernen har områder.",
+   "leads_to": [
+    "broca_area"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Phrenology",
+   "fiction": false
+  },
+  {
+   "id": "placebo",
+   "name_en": "Placebo Effect",
+   "kind": "discovery",
+   "from": 1799,
+   "to": null,
+   "region": "Storbritannia",
+   "what_no": "John Haygarth viste i 1799 at juksetrekkstenger av tre hjalp omtrent like mye som de dyre av metall.",
+   "game_no": "Vis at trygghet teller: vennlig personale gir alle stasjoner en liten bonus. Andre ideer: Verktøy som avslører hvilke av dine egne medisiner som egentlig ikke virker.",
+   "leads_to": [
+    "comparison_trial",
+    "blind_trial"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Placebo",
+   "fiction": false
+  },
+  {
+   "id": "asylum_boom",
+   "name_en": "The Asylum Boom",
+   "kind": "mistake",
+   "from": 1800,
+   "to": 1955,
+   "region": "Europa, Nord-Amerika og koloniene",
+   "what_no": "Store anstalter ble bygd med gode hensikter, men mange ble overfylte og umenneskelige.",
+   "game_no": "Et hus som er billig per seng, men trivselen faller når det blir for stort.",
+   "leads_to": [
+    "peer_support",
+    "deinstitutionalisation"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Psychiatric_hospital",
+   "fiction": false
+  },
+  {
+   "id": "parkinsons",
+   "name_en": "Parkinson's Disease",
+   "kind": "disease",
+   "from": 1817,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "James Parkinson beskrev skjelving og langsomme bevegelser i 1817.",
+   "game_no": "En pasient som går sakte i køen; hvert nytt trinn gir jevnere og friere gange.",
+   "leads_to": [
+    "levodopa",
+    "deep_brain_stimulation"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Parkinson's_disease",
+   "fiction": false
+  },
+  {
+   "id": "opium_wars",
+   "name_en": "The Opium Wars",
+   "kind": "event",
+   "from": 1839,
+   "to": 1860,
+   "region": "Kina",
+   "what_no": "Storbritannia gikk til krig etter at Kina prøvde å stanse opiumshandelen.",
+   "game_no": "Et moralsk kart-valg: tjene på handelen, eller støtte byen som sier nei.",
+   "leads_to": [
+    "opioid_treatment"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Opium_Wars",
+   "fiction": false
+  },
+  {
+   "id": "soothing_syrup",
+   "name_en": "Soothing Syrup",
+   "kind": "mistake",
+   "from": 1845,
+   "to": 1930,
+   "region": "USA og Storbritannia",
+   "what_no": "Mrs. Winslow's sirup ble solgt for å roe småbarn, men inneholdt morfin og var farlig.",
+   "game_no": "Bestselger med skjult regning: inspektøren kommer senere, eller du velger merkede ingredienser nå. Andre ideer: Nøktern advarsel: valget gir ro og penger, og så en alvorlig sak man må rydde opp i. / Storselger som gir stille venterom, til avsløringen kommer.",
+   "leads_to": [
+    "label_law"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Mrs._Winslow's_Soothing_Syrup ; https://museum.dea.gov/museum-collection/collection-spotlight/artifact/soothing-syrup ; https://en.wikipedia.org/wiki/Mrs._Winslow%27s_Soothing_Syrup (startåret er ikke bekreftet av meg)",
+   "fiction": false
+  },
+  {
+   "id": "bipolar",
+   "name_en": "Bipolar Disorder",
+   "kind": "disease",
+   "from": 1850,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "En lidelse med perioder av mani og depresjon, beskrevet samlet i Frankrike på 1850-tallet.",
+   "game_no": "Målet er en jevnere bølge, ikke å fjerne personens farger.",
+   "leads_to": [
+    "lithium"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Bipolar_disorder",
+   "fiction": false
+  },
+  {
+   "id": "drapetomania",
+   "name_en": "Diagnosis Used as a Weapon",
+   "kind": "mistake",
+   "from": 1851,
+   "to": 1900,
+   "region": "USA",
+   "what_no": "En lege fant opp en «sykdom» for å stemple slaver som ønsket frihet; det var rasisme og ikke medisin.",
+   "game_no": "Ikke spillbart: et alvorlig kort som viser hvorfor Ethics Board finnes.",
+   "leads_to": [
+    "patient_rights"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Drapetomania",
+   "fiction": false
+  },
+  {
+   "id": "broca_area",
+   "name_en": "Broca's Discovery",
+   "kind": "discovery",
+   "from": 1861,
+   "to": null,
+   "region": "Frankrike",
+   "what_no": "Paul Broca knyttet tap av tale til et bestemt område i hjernen.",
+   "game_no": "Lyser opp første felt på et stort hjernekart som fylles gjennom hele spillet.",
+   "leads_to": [
+    "stroke_care",
+    "fmri"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Broca's_area",
+   "fiction": false
+  },
+  {
+   "id": "als",
+   "name_en": "ALS",
+   "kind": "disease",
+   "from": 1869,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Sykdommen gjør at nervecellene som styrer musklene gradvis svikter.",
+   "game_no": "Kan ikke kureres i vår tid: lag tale- og pustehjelp nå, og lås opp kur i fremtiden.",
+   "leads_to": [
+    "brain_computer_interface",
+    "gene_therapy_nerve"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Amyotrophic_lateral_sclerosis",
+   "fiction": false
+  },
+  {
+   "id": "huntingtons",
+   "name_en": "Huntington's Disease",
+   "kind": "disease",
+   "from": 1872,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "En arvelig hjernesykdom beskrevet i 1872; familier rundt Maracaibo-sjøen hjalp forskerne å finne genet i 1993.",
+   "game_no": "En familiekjede over flere generasjoner som bare løses hvis spilleren samarbeider med landsbyen.",
+   "leads_to": [
+    "gene_therapy_nerve"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Huntington's_disease",
+   "fiction": false
+  },
+  {
+   "id": "talking_cure",
+   "name_en": "The Talking Cure",
+   "kind": "practice",
+   "from": 1880,
+   "to": null,
+   "region": "Østerrike",
+   "what_no": "Bertha Pappenheim, kjent som «Anna O.», kalte samtalebehandlingen «the talking cure».",
+   "game_no": "To stoler og en lampe: billig rom som aldri går ut på dato, bare bytter metode.",
+   "leads_to": [
+    "cbt",
+    "psychoanalysis"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Anna_O.",
+   "fiction": false
+  },
+  {
+   "id": "narcolepsy",
+   "name_en": "Narcolepsy",
+   "kind": "disease",
+   "from": 1880,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Gélineau ga navn til tilstanden der søvn kommer brått om dagen.",
+   "game_no": "En blid pasient som sovner i køen; hypocretin-forskning holder ham våken.",
+   "leads_to": [
+    "body_clock"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Narcolepsy",
+   "fiction": false
+  },
+  {
+   "id": "psychiatric_nurse",
+   "name_en": "Mental Health Nurse",
+   "kind": "profession",
+   "from": 1882,
+   "to": null,
+   "region": "USA",
+   "what_no": "En av de første skolene for psykiatrisk sykepleie åpnet ved McLean i USA i 1882.",
+   "game_no": "Den faste personen på natt som gjør alle Mind-rom tryggere.",
+   "leads_to": [
+    "peer_support"
+   ],
+   "source": "https://www.apna.org/history/ (søkesammendrag)",
+   "fiction": false
+  },
+  {
+   "id": "neuron_doctrine",
+   "name_en": "The Neuron",
+   "kind": "discovery",
+   "from": 1888,
+   "to": null,
+   "region": "Spania",
+   "what_no": "Ramón y Cajal tegnet nerveceller og viste at hjernen består av atskilte celler.",
+   "game_no": "Vakre, voksende celletrær på skjermen; hver gren er en oppgradering.",
+   "leads_to": [
+    "levodopa",
+    "eeg"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Neuron_doctrine",
+   "fiction": false
+  },
+  {
+   "id": "sleeping_sickness",
+   "name_en": "African Sleeping Sickness",
+   "kind": "disease",
+   "from": 1896,
+   "to": null,
+   "region": "Afrika sør for Sahara",
+   "what_no": "En parasitt spredt av tsetsefluer angriper nervesystemet og forstyrrer søvnen.",
+   "game_no": "Fluefeller, testlag og piller i en tydelig trekjede som kan gi null tilfeller. Andre ideer: Mobile team leter tidlig. Bedre medisin bytter sprøyter med tabletter.",
+   "leads_to": [
+    "sleeping_sickness_tablet"
+   ],
+   "source": "https://en.wikipedia.org/wiki/African_trypanosomiasis ; https://www.who.int/news-room/fact-sheets/detail/trypanosomiasis-human-african-(sleeping-sickness)",
+   "fiction": false
+  },
+  {
+   "id": "psychoanalysis",
+   "name_en": "Psychoanalysis",
+   "kind": "practice",
+   "from": 1896,
+   "to": null,
+   "region": "Østerrike",
+   "what_no": "Freud utviklet en metode for å utforske det ubevisste; mye er omstridt, men den gjorde samtale til behandling.",
+   "game_no": "Lang behandling med få pasienter: treg inntekt, men mange historier.",
+   "leads_to": [
+    "cbt"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Psychoanalysis",
+   "fiction": false
+  },
+  {
+   "id": "antarctic_isolation",
+   "name_en": "Wintering in Antarctica",
+   "kind": "event",
+   "from": 1898,
+   "to": null,
+   "region": "Antarktis",
+   "what_no": "Overvintrere og romfarere lærer oss hva mørke, isolasjon og tett samliv gjør med folk.",
+   "game_no": "Treningsleir før romepoken: lys, matlaging og musikk gir bedre mannskap.",
+   "leads_to": [
+    "earth_sickness"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Belgian_Antarctic_Expedition",
+   "fiction": false
+  },
+  {
+   "id": "kuru",
+   "name_en": "Kuru",
+   "kind": "disease",
+   "from": 1900,
+   "to": 2009,
+   "region": "Papua Ny-Guinea",
+   "what_no": "En prionsykdom hos Fore-folket som avtok etter at en gravferdsskikk tok slutt; saken lærte verden om prioner.",
+   "game_no": "Lytt til lokalsamfunnet for å finne mønsteret; fortell med respekt og uten gru. Andre ideer: Ny type smitte som vanlig vask ikke stopper. Krever egen forskningsgren. / Forskningssak med svært lang ventetid, fortalt nøkternt i historieboken.",
+   "leads_to": [
+    "bse"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Kuru_(disease) ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12102735/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC4235695/",
+   "fiction": false
+  },
+  {
+   "id": "smoking_era",
+   "name_en": "The Smoking Era",
+   "kind": "mistake",
+   "from": 1900,
+   "to": 1964,
+   "region": "Hele verden",
+   "what_no": "Sigarettreklamer brukte leger som trygghetstegn før skadene ble offentlig slått fast.",
+   "game_no": "Sponsorpenger på bordet: ta dem og betal med lungesykdom senere.",
+   "leads_to": [
+    "nicotine_replacement"
+   ],
+   "source": "https://tobacco.stanford.edu/cigarettes/doctors-smoking/more-doctors-smoke-camels/",
+   "fiction": false
+  },
+  {
+   "id": "alzheimers",
+   "name_en": "Alzheimer's Disease",
+   "kind": "disease",
+   "from": 1906,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Alois Alzheimer beskrev pasienten Auguste Deter i 1906; sykdommen svekker gradvis hukommelsen.",
+   "game_no": "Minner som små lys: tidlig kan de bare vernes, i fremtiden kan nye holdes tent. Andre ideer: Pasient som trenger omsorg nå og forskning i flere epoker.",
+   "leads_to": [
+    "dementia_village",
+    "amyloid_antibodies"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Alzheimer's_disease ; https://en.wikipedia.org/wiki/Alzheimer%27s_disease",
+   "fiction": false
+  },
+  {
+   "id": "schizophrenia",
+   "name_en": "Schizophrenia",
+   "kind": "disease",
+   "from": 1908,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Eugen Bleuler laget navnet i 1908; det betyr ikke delt personlighet.",
+   "game_no": "Mål er et godt liv med bolig, arbeid og støtte, ikke bare en tom kø.",
+   "leads_to": [
+    "chlorpromazine",
+    "clubhouse"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Schizophrenia",
+   "fiction": false
+  },
+  {
+   "id": "phenobarbital",
+   "name_en": "Phenobarbital",
+   "kind": "medicine",
+   "from": 1912,
+   "to": null,
+   "region": "Tyskland",
+   "what_no": "Fenobarbital ble brukt mot epilepsi fra 1912 og er fortsatt viktig fordi det er rimelig.",
+   "game_no": "Billig medisin med verdensbonus: når frem til flest landsbyer.",
+   "leads_to": [
+    "epilepsy",
+    "keto_diet"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Phenobarbital",
+   "fiction": false
+  },
+  {
+   "id": "shell_shock",
+   "name_en": "Shell Shock",
+   "kind": "disease",
+   "from": 1915,
+   "to": 1918,
+   "region": "Vestfronten",
+   "what_no": "Soldater fikk alvorlige reaksjoner på krigen, men mange ble først møtt med mistro.",
+   "game_no": "Epokehendelse: velg streng disiplin eller samtale; bare den ene bygger tillit.",
+   "leads_to": [
+    "ptsd"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Shell_shock",
+   "fiction": false
+  },
+  {
+   "id": "encephalitis_lethargica",
+   "name_en": "The Sleeping Sickness Mystery",
+   "kind": "disease",
+   "from": 1916,
+   "to": 1930,
+   "region": "Hele verden",
+   "what_no": "En epidemi gjorde mange mennesker søvnige eller nesten urørlige; årsaken er fortsatt ukjent.",
+   "game_no": "En uløst gåte som kan åpnes igjen med fremtidens tidlige prøvearkiv. Andre ideer: Sjelden gåtepasient som sover i ventesengen til en senere epoke finner spor.",
+   "leads_to": [
+    "levodopa",
+    "pocket_sequencer"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Encephalitis_lethargica ; https://pmc.ncbi.nlm.nih.gov/articles/PMC13735527/",
+   "fiction": false
+  },
+  {
+   "id": "occupational_therapy",
+   "name_en": "Occupational Therapist",
+   "kind": "profession",
+   "from": 1917,
+   "to": null,
+   "region": "USA og Storbritannia",
+   "what_no": "Ergoterapi hjelper mennesker å klare det som er viktig i hverdagen.",
+   "game_no": "Verksted hvor pasienter bygger benker som brukes i resten av senteret.",
+   "leads_to": [
+    "clubhouse"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Occupational_therapy",
+   "fiction": false
+  },
+  {
+   "id": "morita_therapy",
+   "name_en": "Morita Therapy",
+   "kind": "practice",
+   "from": 1919,
+   "to": null,
+   "region": "Japan",
+   "what_no": "Shoma Morita utviklet en behandling med hvile, arbeid og aksept av følelser.",
+   "game_no": "Japansk gren: pasienter hviler, lager hage og hjelper så med driften.",
+   "leads_to": [
+    "cbt"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Morita_therapy",
+   "fiction": false
+  },
+  {
+   "id": "eeg",
+   "name_en": "EEG",
+   "kind": "machine",
+   "from": 1924,
+   "to": null,
+   "region": "Tyskland",
+   "what_no": "Hans Berger gjorde det første opptaket av menneskelige hjernebølger i 1924.",
+   "game_no": "Lysende bølger løper over veggen; åpner både søvn- og anfallssporet. Andre ideer: Nattskift som måler søvn mens spilleren er borte.",
+   "leads_to": [
+    "rem_sleep",
+    "sleep_lab",
+    "brain_computer_interface"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Electroencephalography ; docs/research/11-medisiner-og-utstyr.md",
+   "fiction": false
+  },
+  {
+   "id": "autism",
+   "name_en": "Autism",
+   "kind": "discovery",
+   "from": 1925,
+   "to": null,
+   "region": "Sovjetunionen, USA og Østerrike",
+   "what_no": "Grunja Sukhareva beskrev autistiske barn i 1925, før Kanner og Asperger ble kjent for det.",
+   "game_no": "Ikke noe å kurere: stille rom og tydelige skilt gjør hele sykehuset bedre.",
+   "leads_to": [
+    "quiet_wing"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Grunya_Sukhareva",
+   "fiction": false
+  },
+  {
+   "id": "insulin_coma",
+   "name_en": "Coma Therapy",
+   "kind": "mistake",
+   "from": 1927,
+   "to": 1960,
+   "region": "Østerrike og store deler av Vesten",
+   "what_no": "Insulin ble brukt til å gi pasienter koma; senere studier støttet ikke behandlingen, og den var farlig.",
+   "game_no": "Dyr avdeling med høy prestisje som en god studie viser er unødvendig.",
+   "leads_to": [
+    "comparison_trial",
+    "chlorpromazine"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Insulin_shock_therapy",
+   "fiction": false
+  },
+  {
+   "id": "alcoholics_anonymous",
+   "name_en": "Mutual Help Circle",
+   "kind": "practice",
+   "from": 1935,
+   "to": null,
+   "region": "USA",
+   "what_no": "To menn startet i 1935 en bevegelse der mennesker med alkoholproblemer hjelper hverandre.",
+   "game_no": "En ring av stoler der friske pasienter blir hjelpere: selvgående vekst.",
+   "leads_to": [
+    "peer_support"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Alcoholics_Anonymous",
+   "fiction": false
+  },
+  {
+   "id": "stress_selye",
+   "name_en": "The Discovery of Stress",
+   "kind": "discovery",
+   "from": 1936,
+   "to": null,
+   "region": "Canada",
+   "what_no": "Hans Selye beskrev hvordan kroppen reagerer likt på mange typer belastning.",
+   "game_no": "Åpner en Stress-måler for både pasienter og ansatte.",
+   "leads_to": [
+    "burnout"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Hans_Selye",
+   "fiction": false
+  },
+  {
+   "id": "ect",
+   "name_en": "ECT",
+   "kind": "machine",
+   "from": 1938,
+   "to": null,
+   "region": "Italia",
+   "what_no": "Elektrokonvulsiv behandling startet i 1938 og brukes fortsatt, nå i narkose, mot blant annet alvorlig depresjon.",
+   "game_no": "Et sjeldent eksempel på en metode som ble trygg gjennom forbedring; vis rolig rom, aldri selve støtet. Andre ideer: Bare i historieboka, med rolig og saklig tone.",
+   "leads_to": [
+    "magnetic_brain_coil"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Electroconvulsive_therapy",
+   "fiction": false
+  },
+  {
+   "id": "psychedelic_history",
+   "name_en": "The Psychedelic Return",
+   "kind": "discovery",
+   "from": 1943,
+   "to": null,
+   "region": "Sveits, USA, Australia m.fl.",
+   "what_no": "Forskning på psykedelika stoppet nesten opp rundt 1970, men er tatt opp igjen med strengere regler.",
+   "game_no": "En låst skuff i arkivet kan åpnes igjen epoker senere, bare med Ethics Board.",
+   "leads_to": [
+    "memory_guard"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Psychedelic_therapy",
+   "fiction": false
+  },
+  {
+   "id": "music_therapy",
+   "name_en": "Music Therapist",
+   "kind": "profession",
+   "from": 1944,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Musikkterapi ble et eget fag på 1900-tallet.",
+   "game_no": "En vandrende musiker gir bonus til rommet hun går forbi.",
+   "leads_to": [
+    "dementia_village"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Music_therapy",
+   "fiction": false
+  },
+  {
+   "id": "clubhouse",
+   "name_en": "The Clubhouse",
+   "kind": "place",
+   "from": 1948,
+   "to": null,
+   "region": "New York",
+   "what_no": "Fountain House startet i 1948 et fellesskap der medlemmer med psykisk sykdom arbeider sammen.",
+   "game_no": "Pasienter blir medlemmer og driver kafé som gir egen inntekt.",
+   "leads_to": [
+    "peer_support"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Fountain_House_(nonprofit_organization)",
+   "fiction": false
+  },
+  {
+   "id": "lithium",
+   "name_en": "Lithium",
+   "kind": "medicine",
+   "from": 1949,
+   "to": null,
+   "region": "Australia",
+   "what_no": "John Cade meldte i 1949 at litium hjalp mot mani.",
+   "game_no": "Et vanlig grunnstoff blir sjeldent funn; krever faste blodprøver for å være trygt. Andre ideer: Billig stoff ingen vil selge: lav inntekt, høy helse.",
+   "leads_to": [
+    "bipolar",
+    "chlorpromazine"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Lithium_(medication) ; https://pubmed.ncbi.nlm.nih.gov/19538681/",
+   "fiction": false
+  },
+  {
+   "id": "refrigerator_mother",
+   "name_en": "Blaming the Mothers",
+   "kind": "mistake",
+   "from": 1949,
+   "to": 1970,
+   "region": "USA",
+   "what_no": "En feil teori ga kalde mødre skylden for autisme.",
+   "game_no": "Bytt skyld mot foreldrestøtte og få familiene tilbake som hjelpere.",
+   "leads_to": [
+    "autism"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Refrigerator_mother_theory",
+   "fiction": false
+  },
+  {
+   "id": "reserpine",
+   "name_en": "Reserpine",
+   "kind": "medicine",
+   "from": 1950,
+   "to": null,
+   "region": "India og Sveits",
+   "what_no": "Reserpin ble isolert i 1952 og var et av de tidlige legemidlene mot psykose.",
+   "game_no": "Belønning for spillere som tok vare på gammel plantekunnskap. Andre ideer: Tradisjonsgren og laboratorium møtes: har du begge, får du blodtrykksmedisin billigere. / Gammel hageplante får ny verdi når laboratoriet er bygget.",
+   "leads_to": [
+    "chlorpromazine",
+    "statins",
+    "polypill"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Reserpine",
+   "fiction": false
+  },
+  {
+   "id": "chlorpromazine",
+   "name_en": "Chlorpromazine",
+   "kind": "medicine",
+   "from": 1952,
+   "to": null,
+   "region": "Frankrike",
+   "what_no": "Det første antipsykotiske legemidlet endret behandlingen av psykose, men hadde alvorlige bivirkninger.",
+   "game_no": "Stort skille: åpne dørene og flytt hjelpen ut, men bare hvis hjemhjelpen er bygd. Andre ideer: Lar pasienter flytte hjem, men bare hvis byen har bygd støtte rundt dem.",
+   "leads_to": [
+    "deinstitutionalisation",
+    "iproniazid"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Chlorpromazine ; https://psychnews.psychiatryonline.org/doi/10.1176/appi.pn.2020.3b7",
+   "fiction": false
+  },
+  {
+   "id": "iproniazid",
+   "name_en": "The Happy Accident",
+   "kind": "discovery",
+   "from": 1952,
+   "to": null,
+   "region": "USA",
+   "what_no": "Et middel laget mot tuberkulose viste seg å løfte humøret og ble starten på antidepressiva.",
+   "game_no": "En tilfeldig oppdagelse som bare skjer hvis lungeavdelingen er i drift. Andre ideer: Bivirkning-lotteri: noen feilslåtte medisiner får et nytt liv i en annen avdeling.",
+   "leads_to": [
+    "ssri",
+    "drug_recycling"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Iproniazid ; https://psychnews.psychiatryonline.org/doi/10.1176/appi.pn.2020.3b7",
+   "fiction": false
+  },
+  {
+   "id": "rem_sleep",
+   "name_en": "REM Sleep",
+   "kind": "discovery",
+   "from": 1953,
+   "to": null,
+   "region": "USA",
+   "what_no": "Aserinsky og Kleitman beskrev søvn med raske øyebevegelser i 1953.",
+   "game_no": "Drømmebobler over sengene gir bonus når spilleren kommer tilbake.",
+   "leads_to": [
+    "sleep_lab"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Rapid_eye_movement_sleep",
+   "fiction": false
+  },
+  {
+   "id": "crisis_line",
+   "name_en": "The Listening Line",
+   "kind": "practice",
+   "from": 1953,
+   "to": null,
+   "region": "England",
+   "what_no": "Chad Varah startet Samaritans i 1953 for at folk i krise kunne snakke med noen.",
+   "game_no": "En telefonsentral som er åpen når spilleren er borte; hold temaet varsomt.",
+   "leads_to": [
+    "ai_companion_trap"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Samaritans_(charity)",
+   "fiction": false
+  },
+  {
+   "id": "aro_village",
+   "name_en": "Aro Village System",
+   "kind": "place",
+   "from": 1954,
+   "to": null,
+   "region": "Abeokuta, Nigeria",
+   "what_no": "Thomas Lambo lot pasienter bo i landsbyer sammen med slektninger og kombinerte lokal og moderne hjelp.",
+   "game_no": "En bygd erstatter en sal: færre senger, mer trivsel og lavere driftskostnad.",
+   "leads_to": [
+    "peer_support",
+    "friendship_bench"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Thomas_Adeoye_Lambo",
+   "fiction": false
+  },
+  {
+   "id": "deinstitutionalisation",
+   "name_en": "Moving Care Home",
+   "kind": "event",
+   "from": 1955,
+   "to": null,
+   "region": "Nord-Amerika og Europa",
+   "what_no": "Store psykiatriske sykehus ble bygd ned, men mange steder manglet bolig og hjelp ute.",
+   "game_no": "God idé med felle: stenger du før Community Care er klart, øker hjemløsheten.",
+   "leads_to": [
+    "peer_support",
+    "clubhouse"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Deinstitutionalisation",
+   "fiction": false
+  },
+  {
+   "id": "benzodiazepines",
+   "name_en": "Calm Pills",
+   "kind": "mistake",
+   "from": 1960,
+   "to": null,
+   "region": "Sveits og USA",
+   "what_no": "Nye beroligende midler ble svært populære før faren for avhengighet ble tatt nok på alvor.",
+   "game_no": "Øyeblikkelig ro i køen, men dosen må økes; talking-rom virker saktere og varer.",
+   "leads_to": [
+    "cbt"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Benzodiazepine",
+   "fiction": false
+  },
+  {
+   "id": "soviet_psychiatry",
+   "name_en": "Political Psychiatry",
+   "kind": "mistake",
+   "from": 1960,
+   "to": 1989,
+   "region": "Sovjetunionen",
+   "what_no": "Friske politiske motstandere ble gitt diagnoser og sperret inne.",
+   "game_no": "En makthaver tilbyr penger for å ta imot friske folk: si nei og behold sjelen i huset.",
+   "leads_to": [
+    "patient_rights"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Political_abuse_of_psychiatry_in_the_Soviet_Union",
+   "fiction": false
+  },
+  {
+   "id": "cbt",
+   "name_en": "Cognitive Therapy",
+   "kind": "practice",
+   "from": 1960,
+   "to": null,
+   "region": "USA",
+   "what_no": "Aaron Beck utviklet en strukturert samtaleform som jobber med tanker og handlinger.",
+   "game_no": "Kort kurs med øvelser hjem: pasienten blir bedre også mens spillet er lukket.",
+   "leads_to": [
+    "ai_companion_trap",
+    "insomnia"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Cognitive_behavioral_therapy",
+   "fiction": false
+  },
+  {
+   "id": "levodopa",
+   "name_en": "Levodopa",
+   "kind": "medicine",
+   "from": 1961,
+   "to": null,
+   "region": "Sverige og Østerrike",
+   "what_no": "Levodopa gir hjernen råstoff til dopamin og ble et gjennombrudd ved Parkinsons sykdom.",
+   "game_no": "En pasient som har stått nesten stille reiser seg og går: et stort øyeblikk.",
+   "leads_to": [
+    "deep_brain_stimulation"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5586109; https://link.springer.com/10.1007/s00702-023-02692-9 (søkesammendrag)",
+   "fiction": false
+  },
+  {
+   "id": "tanganyika_laughter",
+   "name_en": "Tanganyika Laughter Epidemic",
+   "kind": "event",
+   "from": 1962,
+   "to": 1963,
+   "region": "Tanganyika (dagens Tanzania)",
+   "what_no": "En bølge av latter og uro spredte seg mellom skoler i 1962 og stengte flere av dem.",
+   "game_no": "Pasientene ler smittende; roen brer seg når skolen får pause.",
+   "leads_to": [
+    "long_covid"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Tanganyika_laughter_epidemic",
+   "fiction": false
+  },
+  {
+   "id": "opioid_treatment",
+   "name_en": "Recovery Medicine",
+   "kind": "medicine",
+   "from": 1964,
+   "to": null,
+   "region": "USA",
+   "what_no": "Metadon ble fra 1964 prøvd som fast behandling av opioidavhengighet.",
+   "game_no": "Medisin, bolig og samtale må stå sammen for full virkning. Andre ideer: Eneste måte å senke avhengighetsmåleren på; tar tid, men gir trofaste ansatte.",
+   "leads_to": [
+    "harm_reduction",
+    "opioid_crisis"
+   ],
+   "source": "docs/research/18-institusjoner.md [29]; https://pmc.ncbi.nlm.nih.gov/articles/PMC4781801",
+   "fiction": false
+  },
+  {
+   "id": "sleep_lab",
+   "name_en": "The Sleep Clinic",
+   "kind": "place",
+   "from": 1970,
+   "to": null,
+   "region": "USA",
+   "what_no": "William Dement åpnet en klinikk for søvnlidelser ved Stanford i 1970, trolig verdens første.",
+   "game_no": "Et natthus som arbeider best mens spilleren er offline.",
+   "leads_to": [
+    "cpap",
+    "insomnia"
+   ],
+   "source": "https://med.stanford.edu/news/all-news/2020/06/william-dement-giant-in-field-of-sleep-medicine-dies-at-91.html (søkesammendrag)",
+   "fiction": false
+  },
+  {
+   "id": "patient_rights",
+   "name_en": "Survivors Speak Up",
+   "kind": "event",
+   "from": 1970,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Brukere og overlevere av psykiatrien organiserte seg og krevde rettigheter og innflytelse.",
+   "game_no": "Et pasientråd som stemmer over oppgraderinger og gir uventet gode forslag.",
+   "leads_to": [
+    "peer_support"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Psychiatric_survivors_movement",
+   "fiction": false
+  },
+  {
+   "id": "rosenhan",
+   "name_en": "The Rosenhan Story",
+   "kind": "mistake",
+   "from": 1973,
+   "to": null,
+   "region": "USA",
+   "what_no": "Et kjent forsøk om falske pasienter utfordret diagnosene, men senere gransking har reist alvorlig tvil om forsøket selv.",
+   "game_no": "Dobbelt lærdom: revider avdelingen, og kontroller så kontrolløren.",
+   "leads_to": [
+    "homosexuality_removed"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Rosenhan_experiment",
+   "fiction": false
+  },
+  {
+   "id": "homosexuality_removed",
+   "name_en": "Love Is Not an Illness",
+   "kind": "event",
+   "from": 1973,
+   "to": 1990,
+   "region": "USA og hele verden",
+   "what_no": "Homofili ble tatt ut som diagnose i USA i 1973 og av WHO i 1990.",
+   "game_no": "Fjern en feil kø helt: folk går ut igjen friske, og tilliten øker i hele byen.",
+   "leads_to": [
+    "patient_rights"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Homosexuality_in_the_DSM",
+   "fiction": false
+  },
+  {
+   "id": "burnout",
+   "name_en": "Burnout",
+   "kind": "disease",
+   "from": 1974,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Utbrenthet er knyttet til langvarig arbeidsstress; WHO kaller det et yrkesfenomen, ikke en sykdom.",
+   "game_no": "Presser du personalet hele tiden, går de sakte; pauser gir høyere samlet fart.",
+   "leads_to": [
+    "garden_of_company"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Occupational_burnout",
+   "fiction": false
+  },
+  {
+   "id": "nicotine_replacement",
+   "name_en": "Quit-Smoking Gum",
+   "kind": "medicine",
+   "from": 1978,
+   "to": null,
+   "region": "Sverige og Sveits",
+   "what_no": "Nikotintyggegummi ble utviklet i Sverige for å hjelpe folk å slutte å røyke, og ble først godkjent i Sveits i 1978.",
+   "game_no": "Billig disk som gjør resten av sykehuset roligere mange epoker framover.",
+   "leads_to": [
+    "ai_companion_trap"
+   ],
+   "source": "https://tobaccoexhibits.musc.edu/wp-content/uploads/2021/02/History_of_Smoking_Cessation_Part_3.pdf (søkesammendrag)",
+   "fiction": false
+  },
+  {
+   "id": "basaglia_law",
+   "name_en": "Open the Doors",
+   "kind": "event",
+   "from": 1978,
+   "to": null,
+   "region": "Italia",
+   "what_no": "Basaglia-loven startet nedleggingen av Italias store psykiatriske sykehus.",
+   "game_no": "Rive murene i en stor animasjon; krever hjem og lokal hjelp først.",
+   "leads_to": [
+    "peer_support"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Basaglia_Law",
+   "fiction": false
+  },
+  {
+   "id": "cpap",
+   "name_en": "CPAP Mask",
+   "kind": "machine",
+   "from": 1980,
+   "to": null,
+   "region": "Australia",
+   "what_no": "Colin Sullivan laget rundt 1980 en maskin som holder luftveiene åpne ved søvnapné.",
+   "game_no": "Hele sovesalen snorker i takt til den klumpete prototypen blir en stille maske; stor offline-bonus. Andre ideer: Uthvilte pasienter gir hele byen bedre arbeidsfart.",
+   "leads_to": [
+    "icu_ventilator"
+   ],
+   "source": "https://www.sydney.edu.au/medicine/museum/mwmuseum/index.php/Sullivan,_Colin_Edward (søkesammendrag) ; https://en.wikipedia.org/wiki/Continuous_positive_airway_pressure",
+   "fiction": false
+  },
+  {
+   "id": "harm_reduction",
+   "name_en": "Harm Reduction",
+   "kind": "practice",
+   "from": 1980,
+   "to": null,
+   "region": "Europa, Australia, Canada m.fl.",
+   "what_no": "Tiltak som reduserer skade, også når en person ikke kan eller vil slutte med rus nå.",
+   "game_no": "Åpen dør uten krav: færre hastesaker i hele byen.",
+   "leads_to": [
+    "portugal_reform",
+    "naloxone"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Harm_reduction",
+   "fiction": false
+  },
+  {
+   "id": "ptsd",
+   "name_en": "PTSD",
+   "kind": "disease",
+   "from": 1980,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Posttraumatisk stresslidelse kom inn som egen diagnose i 1980.",
+   "game_no": "Trygghet må bygges før behandling: rekkefølgen på rommene betyr noe.",
+   "leads_to": [
+    "peer_support"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Post-traumatic_stress_disorder",
+   "fiction": false
+  },
+  {
+   "id": "ssri",
+   "name_en": "SSRI",
+   "kind": "medicine",
+   "from": 1986,
+   "to": null,
+   "region": "USA og Europa",
+   "what_no": "Fluoksetin kom i medisinsk bruk i 1986 og ble svært utbredt.",
+   "game_no": "Bred medisin med middels virkning; sterkest sammen med Talking Room.",
+   "leads_to": [
+    "cbt"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Fluoxetine",
+   "fiction": false
+  },
+  {
+   "id": "deep_brain_stimulation",
+   "name_en": "Deep Brain Stimulation",
+   "kind": "machine",
+   "from": 1987,
+   "to": null,
+   "region": "Frankrike",
+   "what_no": "En tynn elektrode og en liten strømkilde kan dempe skjelving ved enkelte sykdommer.",
+   "game_no": "Pasientens skjelvende strek på en skjerm blir rett. Andre ideer: Skjelvende strek blir rolig når bryteren slås på. / Skru på en bryter: den skjelvende hånden blir stille og tegner en rett strek.",
+   "leads_to": [
+    "brain_computer_interface",
+    "mind_link_chair"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Deep_brain_stimulation",
+   "fiction": false
+  },
+  {
+   "id": "fmri",
+   "name_en": "Brain Activity Scan",
+   "kind": "machine",
+   "from": 1992,
+   "to": null,
+   "region": "USA",
+   "what_no": "Fra 1992 kunne MR vise endringer i hjernens blodstrøm når folk gjorde oppgaver.",
+   "game_no": "Områder lyser opp når pasienten ser et bilde; viser riktig rom.",
+   "leads_to": [
+    "brain_computer_interface"
+   ],
+   "source": "docs/research/21-teknologikjeder.md (S7); https://www.nmr.mgh.harvard.edu/history-fMRI",
+   "fiction": false
+  },
+  {
+   "id": "opioid_crisis",
+   "name_en": "The Opioid Crisis",
+   "kind": "mistake",
+   "from": 1996,
+   "to": null,
+   "region": "USA og Canada",
+   "what_no": "Sterke smertestillende ble markedsført for optimistisk, og avhengighet og overdoser økte kraftig.",
+   "game_no": "Rask smertefri kø gir stor inntekt nå og en vanskelig epoke senere. Andre ideer: Bonusordning for solgte piller gir rask vekst; faktura og ansvar kommer en epoke senere. / Regningen for den lette veien: belønning per resept fyller avhengighetsmåleren og stenger bydeler.",
+   "leads_to": [
+    "naloxone",
+    "harm_reduction",
+    "non_opioid"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Opioid_epidemic_in_the_United_States ; https://en.wikipedia.org/wiki/Oxycodone ; https://pmc.ncbi.nlm.nih.gov/articles/PMC9272388",
+   "fiction": false
+  },
+  {
+   "id": "stroke_care",
+   "name_en": "Stroke Unit",
+   "kind": "place",
+   "from": 1996,
+   "to": null,
+   "region": "USA og Europa",
+   "what_no": "Fra 1996 ble proppløsende medisin godkjent mot slag i USA, og egne slagenheter ga bedre utfall.",
+   "game_no": "Løp mot klokka gjennom hele bygget; korte veier i planløsningen gir gevinst.",
+   "leads_to": [
+    "clot_retrieval",
+    "rehab_neuro"
+   ],
+   "source": "https://www.ninds.nih.gov/about-ninds/what-we-do/impact/ninds-contributions-approved-therapies/tissue-plasminogen-activator-acute-ischemic-stroke-alteplase-activaser; https://www.aafp.org/afp/1999/0515/p2828 (søkesammendrag)",
+   "fiction": false
+  },
+  {
+   "id": "hikikomori",
+   "name_en": "Hikikomori",
+   "kind": "disease",
+   "from": 1998,
+   "to": null,
+   "region": "Japan og flere land",
+   "what_no": "Et japansk ord for langvarig tilbaketrekning fra samfunnet, gjort kjent av Tamaki Saitō.",
+   "game_no": "Hjelpen går til døra og venter; tillit fylles sakte og kan ikke kjøpes fort.",
+   "leads_to": [
+    "social_prescribing"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Hikikomori",
+   "fiction": false
+  },
+  {
+   "id": "portugal_reform",
+   "name_en": "Portugal's Health Choice",
+   "kind": "event",
+   "from": 2001,
+   "to": null,
+   "region": "Portugal",
+   "what_no": "Portugal gjorde i 2001 bruk og små mengder narkotika til en sak for helsevesenet fremfor straff.",
+   "game_no": "En lov kan flytte folk fra fengselskøen til hjelpekøen.",
+   "leads_to": [
+    "harm_reduction"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Drug_policy_of_Portugal",
+   "fiction": false
+  },
+  {
+   "id": "brain_computer_interface",
+   "name_en": "Brain-Computer Interface",
+   "kind": "machine",
+   "from": 2004,
+   "to": null,
+   "region": "USA og Kina",
+   "what_no": "Implantater lar enkelte personer med lammelse styre utstyr; dette er i utprøving.",
+   "game_no": "Pasienten vinker med robotarm; samtykke og av-knapp er alltid synlig.",
+   "leads_to": [
+    "shared_dream"
+   ],
+   "source": "https://en.wikipedia.org/wiki/BrainGate (søkesammendrag); docs/research/09-fremtid.md",
+   "fiction": false
+  },
+  {
+   "id": "friendship_bench",
+   "name_en": "The Friendship Bench",
+   "kind": "practice",
+   "from": 2006,
+   "to": null,
+   "region": "Zimbabwe",
+   "what_no": "Opplærte bestemødre gir samtalehjelp på en benk; ideen ble startet av Dixon Chibanda.",
+   "game_no": "Billigste og kanskje beste stasjon i sin epoke: sett ut benker over hele verdenskartet. Andre ideer: En enkel trebenk som slår dyre maskiner på psykisk helse. / Eldre er en ressurs: beboere blir ansatte.",
+   "leads_to": [
+    "social_prescribing",
+    "moral_treatment"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Friendship_bench ; https://www.lshtm.ac.uk/newsevents/news/2016/friendship_bench_therapy_reduced_anxiety_depression.html ; https://abcnews.go.com/Health/wireStory/bench-grandmothers-ear-zimbabwes-mental-health-therapy-spreads-111685419 (søkesammendrag; årstallet er omtrentlig)",
+   "fiction": false
+  },
+  {
+   "id": "dementia_village",
+   "name_en": "Dementia Village",
+   "kind": "place",
+   "from": 2009,
+   "to": null,
+   "region": "Nederland",
+   "what_no": "Hogeweyk er bygd som et lite nabolag med butikk og kafé for mennesker med demens.",
+   "game_no": "En trygg miniatyrby inne i megabygget, der hukommelse ikke er krav for å ha en god dag. Andre ideer: Egen liten by i byen: frihet i stedet for låste dører. / Pleiehjem bygd som landsby: dyrere, men roligere beboere.",
+   "leads_to": [
+    "memory_guard",
+    "damp_home",
+    "city_of_all_care"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Hogeweyk",
+   "fiction": false
+  },
+  {
+   "id": "social_prescribing",
+   "name_en": "Social Prescribing",
+   "kind": "practice",
+   "from": 2016,
+   "to": null,
+   "region": "Storbritannia",
+   "what_no": "Helsepersonell kan henvise folk til fellesskap, kunst, natur og praktisk hjelp.",
+   "game_no": "Resepten er en kordag eller hagelag: sender folk til andre bygg og fyller dem med liv.",
+   "leads_to": [
+    "garden_of_company"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Social_prescribing",
+   "fiction": false
+  },
+  {
+   "id": "gaming_disorder",
+   "name_en": "Gaming Disorder",
+   "kind": "disease",
+   "from": 2018,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "WHO tok problematisk spilling inn i ICD-11; diagnosen er omdiskutert.",
+   "game_no": "Spillet får ta seg selv på kornet: en vennlig pausebonus når du legger det bort.",
+   "leads_to": [
+    "ai_companion_trap"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Gaming_disorder",
+   "fiction": false
+  },
+  {
+   "id": "gene_therapy_nerve",
+   "name_en": "Nerve Gene Therapy",
+   "kind": "cure",
+   "from": 2019,
+   "to": null,
+   "region": "USA",
+   "what_no": "En genbehandling mot spinal muskelatrofi ble godkjent i 2019; den kan bremse eller stanse tap, men gjenoppretter ikke alt.",
+   "game_no": "Svært dyr enkelthjelp: redd én nå eller bygg fabrikk som gjør neste billigere.",
+   "leads_to": [
+    "memory_guard"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Onasemnogene_abeparvovec",
+   "fiction": false
+  },
+  {
+   "id": "amyloid_antibodies",
+   "name_en": "Alzheimer's Antibodies",
+   "kind": "medicine",
+   "from": 2023,
+   "to": null,
+   "region": "USA, Japan og flere land",
+   "what_no": "Lecanemab kan bremse tidlig Alzheimers sykdom noe, men er ingen kur og har risiko.",
+   "game_no": "Lysene slukner litt saktere: første ærlige steg på en lang kjede.",
+   "leads_to": [
+    "memory_guard"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Lecanemab",
+   "fiction": false
+  },
+  {
+   "id": "meditation",
+   "name_en": "Meditation",
+   "kind": "practice",
+   "from": null,
+   "to": null,
+   "region": "India og Øst-Asia",
+   "what_no": "Å øve oppmerksomhet og ro har røtter blant annet i de gamle indiske Upanishadene.",
+   "game_no": "En matte som lades når spilleren er borte: perfekt idle-bonus.",
+   "leads_to": [
+    "cbt",
+    "ling_gymnastics"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Meditation",
+   "fiction": false
+  },
+  {
+   "id": "depression",
+   "name_en": "Depression",
+   "kind": "disease",
+   "from": null,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "En vanlig sykdom som tar energi og glede og kan behandles.",
+   "game_no": "Farger kommer tilbake i små steg; flere veier virker for ulike folk.",
+   "leads_to": [
+    "ssri",
+    "cbt",
+    "friendship_bench"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Major_depressive_disorder",
+   "fiction": false
+  },
+  {
+   "id": "insomnia",
+   "name_en": "Insomnia",
+   "kind": "disease",
+   "from": null,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Langvarig vansker med å sovne eller sove.",
+   "game_no": "Pasienten teller sauer som fyller skjermen; rytme og lys virker bedre enn bare piller.",
+   "leads_to": [
+    "sleep_lab"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Insomnia",
+   "fiction": false
+  },
+  {
+   "id": "san_healing_dance",
+   "name_en": "San Healing Dance",
+   "kind": "practice",
+   "from": null,
+   "to": null,
+   "region": "Sørlige Afrika",
+   "what_no": "Hos ju/'hoan-san er en felles helbredelsesdans en viktig del av omsorg og fellesskap.",
+   "game_no": "Alternativ til stasjon med én lege: hele ringen gir hjelp samtidig. Lag sammen med kulturkyndige.",
+   "leads_to": [
+    "peer_support"
+   ],
+   "source": "https://www.culturalsurvival.org/node/3874 (søkesammendrag)",
+   "fiction": false
+  },
+  {
+   "id": "peer_support",
+   "name_en": "Peer Worker",
+   "kind": "profession",
+   "from": null,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Mennesker med egen erfaring hjelper andre i samme situasjon.",
+   "game_no": "En tidligere pasient får jobb: billig opplæring og høy tillit.",
+   "leads_to": [
+    "clubhouse"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Peer_support_specialist",
+   "fiction": false
+  },
+  {
+   "id": "rehab_neuro",
+   "name_en": "Relearning to Walk",
+   "kind": "practice",
+   "from": null,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Hjernen kan endre seg gjennom øving, og trening er viktig etter skade og slag.",
+   "game_no": "En gangbane der hvert steg fyller hjernekartet igjen.",
+   "leads_to": [
+    "brain_computer_interface"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Neuroplasticity",
+   "fiction": false
+  },
+  {
+   "id": "loneliness",
+   "name_en": "Loneliness",
+   "kind": "disease",
+   "from": null,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Ensomhet er ingen diagnose, men langvarig ensomhet henger sammen med dårligere helse.",
+   "game_no": "Figurer med hver sin lille stille boble; et langbord får boblene til å smelte sammen.",
+   "leads_to": [
+    "social_prescribing",
+    "friendship_bench"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Loneliness",
+   "fiction": false
+  },
+  {
+   "id": "ai_companion_trap",
+   "name_en": "The Perfect Companion",
+   "kind": "mistake",
+   "from": 2040,
+   "to": null,
+   "region": "Fremtiden",
+   "what_no": "Spillfiksjon: En kunstig venn er så enkel at folk slutter å treffe hverandre.",
+   "game_no": "Fjerner ensomhetskøen straks, men torget tømmes; bruk den heller som bro til mennesker.",
+   "leads_to": [
+    "loneliness"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": true
+  },
+  {
+   "id": "memory_guard",
+   "name_en": "Memory Guardian",
+   "kind": "cure",
+   "from": 2060,
+   "to": null,
+   "region": "Fremtiden",
+   "what_no": "Spillfiksjon: Tidlig forebygging holder minnene trygge før sykdom merkes.",
+   "game_no": "Alle lysene i Memory Garden blir værende tent; kronen på hukommelseskjeden.",
+   "leads_to": [
+    "shared_dream"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": true
+  },
+  {
+   "id": "nerve_bridge",
+   "name_en": "Living Nerve Bridge",
+   "kind": "cure",
+   "from": 2065,
+   "to": null,
+   "region": "Fremtiden",
+   "what_no": "Spillfiksjon: Levende tråder vokser over skadede nerver og kobler dem sammen.",
+   "game_no": "Lysende tråder veves mellom to søyler til pasienten reiser seg.",
+   "leads_to": [
+    "shared_dream"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": true
+  },
+  {
+   "id": "dream_theatre",
+   "name_en": "Dream Theatre",
+   "kind": "machine",
+   "from": 2075,
+   "to": null,
+   "region": "Fremtiden",
+   "what_no": "Spillfiksjon: Mareritt kan gjøres om til trygge drømmer sammen med en veileder.",
+   "game_no": "Drømmene spilles som små verdener over sengene og gir offline-funn.",
+   "leads_to": [
+    "shared_dream"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": true
+  },
+  {
+   "id": "perfect_calm",
+   "name_en": "Perfect Calm",
+   "kind": "mistake",
+   "from": 2080,
+   "to": null,
+   "region": "Fremtiden",
+   "what_no": "Spillfiksjon: Et tilbud om å fjerne all sorg og uro viser seg å fjerne nysgjerrighet og kjærlighet også.",
+   "game_no": "Høyeste inntekt i spillet, men byen blir grå og oppdagelsene stopper; kan angres.",
+   "leads_to": [
+    "shared_dream"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": true
+  },
+  {
+   "id": "earth_sickness",
+   "name_en": "Earth Longing",
+   "kind": "disease",
+   "from": 2090,
+   "to": null,
+   "region": "Fremtiden",
+   "what_no": "Spillfiksjon: Reisende i rommet lengter etter hav, vind og jordlukt.",
+   "game_no": "Bygg et vindrom med regn og måker; gammel nostalgi-kunnskap gir rabatt.",
+   "leads_to": [
+    "shared_dream"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": true
+  },
+  {
+   "id": "shared_dream",
+   "name_en": "The Shared Dream",
+   "kind": "practice",
+   "from": 2120,
+   "to": null,
+   "region": "Fremtiden",
+   "what_no": "Spillfiksjon: Mennesker og romvesener forstår hverandre gjennom frivillige, felles drømmer.",
+   "game_no": "Endelig bro til vesener uten språk, og siste felt på hjernekartet.",
+   "leads_to": [
+    "hive_loneliness"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": true
+  },
+  {
+   "id": "hive_loneliness",
+   "name_en": "Lost Hive Mate",
+   "kind": "disease",
+   "from": 2150,
+   "to": null,
+   "region": "Fremtiden",
+   "what_no": "Spillfiksjon: Et vesen fra et kollektivt sinn er for første gang helt alene.",
+   "game_no": "Medisin virker ikke; bare fellesskapsrommene spilleren har bygd siden første epoke hjelper.",
+   "leads_to": [
+    "shared_dream"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": true
+  }
+ ]
+}

@@ -1,0 +1,2222 @@
+{
+ "domain": "research under way now, plausible future cures, and far future (city-size care, space medicine, alien patients)",
+ "entries": [
+  {
+   "id": "gene_therapy_setback",
+   "name_en": "The Trial That Stopped a Field",
+   "kind": "mistake",
+   "from": 1999,
+   "to": 2000,
+   "region": "Nord-Amerika (USA)",
+   "what_no": "En ung frivillig døde i et genterapiforsøk, og feltet ble bremset i årevis.",
+   "game_no": "Valg: forsk fort eller trygt. Hastverk kan fryse hele gen-grenen en stund.",
+   "leads_to": [
+    "one_patient_gene_fix",
+    "safety_board"
+   ],
+   "source": "https://www.sciencehistory.org/distillations/the-death-of-jesse-gelsinger-20-years-later",
+   "fiction": false
+  },
+  {
+   "id": "blood_drones",
+   "name_en": "Blood Drones",
+   "kind": "machine",
+   "from": 2016,
+   "to": null,
+   "region": "Øst-Afrika (Rwanda)",
+   "what_no": "Droner har levert blod til sykehus i Rwanda siden 2016, og en studie koblet det til færre dødsfall etter fødsel.",
+   "game_no": "Faller ned fra himmelen med fallskjerm og fyller tomme hyller. Andre ideer: Droner som suser over kartet og fyller tomme blodlagre. / Små fly slipper pakker i fallskjerm over landsbyene på kartet. / Små fallskjermer over kartet; et land hopper rett over en epoke. / Droner slipper pakker på pads og hopper over dårlige veier.",
+   "leads_to": [
+    "ambulance_drone_swarm",
+    "orbital_pharmacy",
+    "city_of_all_care"
+   ],
+   "source": "https://www.npr.org/2026/07/31/nx-s1-5867626/drone-delivery-helps-in-rwanda-but-only-so-much ; https://news.ubc.ca/2022/03/drones-get-blood-to-patients-faster-and-reduce-waste/ ; https://www.gavi.org/news/media-room/rwanda-launches-worlds-first-national-drone-delivery-service-powered-zipline ; https://en.wikipedia.org/wiki/Zipline_(drone_delivery_company)",
+   "fiction": false
+  },
+  {
+   "id": "artificial_womb",
+   "name_en": "Artificial Womb",
+   "kind": "machine",
+   "from": 2017,
+   "to": null,
+   "region": "Nord-Amerika (USA)",
+   "what_no": "Lam har levd i uker i væskefylte poser; en start på forsøk med for tidlig fødte barn er ikke funnet.",
+   "game_no": "Rolig rom med mykt lys der tid er den viktigste ressursen. Andre ideer: Stor lysende fremtidsmaskin med etikkvalg.",
+   "leads_to": [
+    "cradle_ward",
+    "star_nursery"
+   ],
+   "source": "https://www.scientificamerican.com/article/artificial-womb-trials-in-humans-could-start-soon/ ; https://en.wikipedia.org/wiki/Artificial_womb",
+   "fiction": false
+  },
+  {
+   "id": "edited_babies",
+   "name_en": "The Babies Who Were Edited",
+   "kind": "mistake",
+   "from": 2018,
+   "to": 2019,
+   "region": "Øst-Asia (Kina)",
+   "what_no": "En forsker kunngjorde genredigerte tvillinger i 2018 og ble dømt til tre års fengsel i 2019.",
+   "game_no": "Fristende snarvei: stor gevinst nå, men tilliten faller og nye regler stenger pads.",
+   "leads_to": [
+    "safety_board",
+    "one_patient_gene_fix"
+   ],
+   "source": "https://www.npr.org/2019/12/30/792340177/chinese-researcher-who-created-gene-edited-babies-sentenced-to-3-years-in-prison",
+   "fiction": false
+  },
+  {
+   "id": "phage_hunters",
+   "name_en": "Phage Hunters",
+   "kind": "practice",
+   "from": 2018,
+   "to": null,
+   "region": "Belgia og Georgia",
+   "what_no": "Virus som spiser bakterier brukes mot vanskelige infeksjoner; metoden er gammel, men Belgia fikk egen ordning for den i 2018.",
+   "game_no": "Glemt gren som våkner: samle prøver og finn viruset som passer.",
+   "leads_to": [
+    "living_medicine"
+   ],
+   "source": "https://ctv.veeva.com/study/bacteriophage-therapy-of-difficult-to-treat-infections og https://pmc.ncbi.nlm.nih.gov/articles/PMC5850371",
+   "fiction": false
+  },
+  {
+   "id": "orphaned_bionic_eyes",
+   "name_en": "The Orphaned Bionic Eyes",
+   "kind": "mistake",
+   "from": 2019,
+   "to": 2022,
+   "region": "Nord-Amerika og Europa",
+   "what_no": "Rundt 350 personer hadde fått et synsimplantat da firmaet sluttet å støtte det.",
+   "game_no": "Selger du implantater, må du også drive verksted. Ellers faller tilliten.",
+   "leads_to": [
+    "forever_workshop",
+    "sight_chip"
+   ],
+   "source": "https://spectrum.ieee.org/bionic-eye-obsolete",
+   "fiction": false
+  },
+  {
+   "id": "space_blood_clot",
+   "name_en": "Blood Clot in Orbit",
+   "kind": "event",
+   "from": 2020,
+   "to": 2020,
+   "region": "Lav jordbane",
+   "what_no": "En astronaut fikk påvist blodpropp på romstasjonen, og leger på jorda styrte behandlingen; saken ble publisert i 2020.",
+   "game_no": "Begrenset medisinskap: få det til å vare til neste forsyningsskip.",
+   "leads_to": [
+    "crew_medic",
+    "orbit_pharmacy"
+   ],
+   "source": "https://www.eurekalert.org/news-releases/824124",
+   "fiction": false
+  },
+  {
+   "id": "alarm_flood",
+   "name_en": "The Alarm Flood",
+   "kind": "mistake",
+   "from": 2021,
+   "to": 2021,
+   "region": "Nord-Amerika (USA)",
+   "what_no": "Et mye brukt varslingssystem for blodforgiftning traff dårlig da andre testet det, og varslet på nesten én av fem pasienter.",
+   "game_no": "Billig KI gir falske alarmer som drar ansatte bort fra køen.",
+   "leads_to": [
+    "triage_arch",
+    "safety_board"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8218233",
+   "fiction": false
+  },
+  {
+   "id": "organ_freezer",
+   "name_en": "Organ Freezer",
+   "kind": "machine",
+   "from": 2023,
+   "to": null,
+   "region": "Nord-Amerika (USA)",
+   "what_no": "Rottenyrer virket igjen etter opptil 100 dager på frys; det er ikke gjort med menneskeorganer i vanlig behandling.",
+   "game_no": "Lager for organer: spar til en stor bølge kommer.",
+   "leads_to": [
+    "organ_garden",
+    "sleep_travel"
+   ],
+   "source": "docs/research/09-fremtid.md",
+   "fiction": false
+  },
+  {
+   "id": "printed_windpipe",
+   "name_en": "Printed Windpipe Part",
+   "kind": "medicine",
+   "from": 2023,
+   "to": null,
+   "region": "Øst-Asia (Sør-Korea)",
+   "what_no": "En kvinne fikk satt inn en printet del av luftrøret i 2023.",
+   "game_no": "Første printede reservedel, starten på hele printergrenen.",
+   "leads_to": [
+    "organ_printer"
+   ],
+   "source": "docs/research/09-fremtid.md",
+   "fiction": false
+  },
+  {
+   "id": "whole_eye_transplant",
+   "name_en": "Whole-Eye Transplant",
+   "kind": "event",
+   "from": 2023,
+   "to": null,
+   "region": "Nord-Amerika (USA)",
+   "what_no": "Et helt øye ble transplantert i 2023; øyet holdt seg levende, men ga ikke syn.",
+   "game_no": "Halv suksess: åpner forskning selv om målet ikke nås.",
+   "leads_to": [
+    "sense_garden"
+   ],
+   "source": "https://nyulangone.org/news/worlds-first-whole-eye-partial-face-transplant-recipient-achieves-remarkable-recovery-viable-eye-one-year-after-landmark-surgery",
+   "fiction": false
+  },
+  {
+   "id": "printed_knee_orbit",
+   "name_en": "Knee Part Printed in Orbit",
+   "kind": "machine",
+   "from": 2023,
+   "to": null,
+   "region": "Lav jordbane",
+   "what_no": "En menisk ble printet av celler på romstasjonen i 2023, som forsøk.",
+   "game_no": "Vektløs printer lager former som faller sammen på jorda.",
+   "leads_to": [
+    "orbit_pharmacy"
+   ],
+   "source": "docs/research/09-fremtid.md",
+   "fiction": false
+  },
+  {
+   "id": "pig_kidney",
+   "name_en": "Gene-Edited Pig Kidney",
+   "kind": "medicine",
+   "from": 2024,
+   "to": null,
+   "region": "Nord-Amerika (USA)",
+   "what_no": "En kvinne har levd over ett år uten dialyse med en genredigert grisenyre, mens andre slike nyrer har sviktet etter rundt ni måneder.",
+   "game_no": "Rask bro ut av dialysekøen, men nyren må byttes igjen senere. Andre ideer: Merket «Trial»: dialysestolen blir ledig, men pasienten må følges nøye.",
+   "leads_to": [
+    "organ_garden",
+    "organ_printer"
+   ],
+   "source": "docs/research/09-fremtid.md og https://research.contrary.com/cutting-edges/2026/gene-edited-pig-kidneys-moving-one-off-cases-into ; docs/research/08-historie-1945-i-dag.md",
+   "fiction": false
+  },
+  {
+   "id": "titanium_heart",
+   "name_en": "Titanium Heart",
+   "kind": "machine",
+   "from": 2024,
+   "to": null,
+   "region": "Oseania (Australia) og Nord-Amerika",
+   "what_no": "En mann i Australia levde 105 dager med et titanhjerte, delvis hjemme, før han fikk donorhjerte.",
+   "game_no": "Bro-maskin: holder pasienten gående til et organ er klart. Andre ideer: Stille hjerte uten slag: bygget må lære en ny lyd.",
+   "leads_to": [
+    "never_stop_heart",
+    "self_healing_heart"
+   ],
+   "source": "https://www.monash.edu/news/articles/australias-first-durable-total-artificial-heart-implant-announced-as-a-success",
+   "fiction": false
+  },
+  {
+   "id": "germ_light",
+   "name_en": "Germ-Fading Light",
+   "kind": "tool",
+   "from": 2024,
+   "to": null,
+   "region": "Nord-Amerika (USA)",
+   "what_no": "UV-lys på 222 nm fjernet nesten alt smittsomt musevirus fra lufta i et rom i bruk; nytte på sykehus er ikke bevist.",
+   "game_no": "Lysgardin over køen som demper smitte uten at noen flyttes.",
+   "leads_to": [
+    "self_cleaning_ward"
+   ],
+   "source": "docs/research/09-fremtid.md",
+   "fiction": false
+  },
+  {
+   "id": "mirror_life_warning",
+   "name_en": "Mirror Life Warning",
+   "kind": "event",
+   "from": 2024,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Trettiåtte forskere advarte i 2024 mot å lage speilvendte bakterier, som kan slippe forbi immunforsvaret.",
+   "game_no": "Forbudt dør i laboratoriet: å la den stå lukket gir varig tillit.",
+   "leads_to": [
+    "safety_board"
+   ],
+   "source": "https://thebulletin.org/2024/12/scientists-urge-halt-to-research-on-creating-synthetic-mirror-bacteria/",
+   "fiction": false
+  },
+  {
+   "id": "new_teeth_drug",
+   "name_en": "New Teeth Drug",
+   "kind": "medicine",
+   "from": 2024,
+   "to": null,
+   "region": "Øst-Asia (Japan)",
+   "what_no": "Et middel som skal få nye tenner til å vokse prøves i Japan; ingen ny tann hos mennesker er vist ennå.",
+   "game_no": "Tannfrø som plantes, vannes og spretter fram med et plopp. Andre ideer: Fremtidsgren som konkurrerer med implantater.",
+   "leads_to": [
+    "tooth_garden"
+   ],
+   "source": "docs/research/10-tannhelse.md ; docs/research/10-tannhelse.md (TRG035)",
+   "fiction": false
+  },
+  {
+   "id": "robot_dentist",
+   "name_en": "Robot Dentist",
+   "kind": "machine",
+   "from": 2024,
+   "to": null,
+   "region": "Nord-Amerika",
+   "what_no": "En robot-prototype gjør klar en tann til krone på minutter; ingen amerikansk klarering er funnet.",
+   "game_no": "Én tannlege passer flere stoler samtidig.",
+   "leads_to": [
+    "auto_surgeon"
+   ],
+   "source": "docs/research/10-tannhelse.md",
+   "fiction": false
+  },
+  {
+   "id": "virtual_hospital",
+   "name_en": "Practice Hospital of AI Doctors",
+   "kind": "place",
+   "from": 2024,
+   "to": null,
+   "region": "Øst-Asia (Kina)",
+   "what_no": "Et universitet i Beijing bygde et virtuelt sykehus der KI-leger øver på KI-pasienter, og prøver det nå i ekte klinikker.",
+   "game_no": "Treningsrom der ansatte går opp i nivå mens spillet er lukket.",
+   "leads_to": [
+    "triage_arch",
+    "city_mind"
+   ],
+   "source": "https://www.scmp.com/tech/tech-trends/article/3289015/tsinghua-university-incubated-start-widen-test-virtual-hospital-ai-doctors",
+   "fiction": false
+  },
+  {
+   "id": "stem_cell_islets",
+   "name_en": "Lab-Grown Islets",
+   "kind": "cure",
+   "from": 2025,
+   "to": null,
+   "region": "Nord-Amerika",
+   "what_no": "I et lite forsøk trengte 10 av 12 med diabetes type 1 ikke insulin etter ett år, men de må ta dempende medisin.",
+   "game_no": "Vekstkar som gir én stor kur i stedet for tusen små besøk. Andre ideer: Siste steg i diabetesreisen: stamgjesten kommer ikke fordi han må, men for å takke.",
+   "leads_to": [
+    "organ_garden",
+    "organ_printer"
+   ],
+   "source": "docs/research/09-fremtid.md",
+   "fiction": false
+  },
+  {
+   "id": "one_patient_gene_fix",
+   "name_en": "One-Patient Gene Fix",
+   "kind": "cure",
+   "from": 2025,
+   "to": null,
+   "region": "Nord-Amerika (USA)",
+   "what_no": "Et spedbarn med en sjelden leversykdom fikk genredigering laget bare til seg; sykehuset sier det ikke er en full kur.",
+   "game_no": "Lang bygging for én pasient, men oppskriften gjør den neste billigere. Andre ideer: En hel avdeling jobber for én gjest: dårlig butikk, men uvurderlig kunnskap. / Månedens pasient: samle hele megabygget om én person.",
+   "leads_to": [
+    "gene_recipe_library",
+    "edited_cholesterol_shot",
+    "home_gene_kit",
+    "cure_compiler"
+   ],
+   "source": "https://www.chop.edu/news/one-year-anniversary-worlds-first-personalized-crispr-gene-therapy-child-rare-genetic-disease ; docs/research/09-fremtid.md ; docs/research/08-historie-1945-i-dag.md",
+   "fiction": false
+  },
+  {
+   "id": "store_anywhere_blood",
+   "name_en": "Store-Anywhere Blood",
+   "kind": "medicine",
+   "from": 2025,
+   "to": null,
+   "region": "Øst-Asia (Japan)",
+   "what_no": "Kunstig blod som ikke avhenger av blodtype prøves på friske frivillige i Japan.",
+   "game_no": "Fjerner fargematching og kjøleskap fra blodpaden. Andre ideer: Pulver i hyllen i stedet for kjøleskap: endelig blod på romskip.",
+   "leads_to": [
+    "ambulance_drone_swarm",
+    "blood_maker"
+   ],
+   "source": "docs/research/09-fremtid.md",
+   "fiction": false
+  },
+  {
+   "id": "solo_surgery_robot",
+   "name_en": "Robot That Works Alone",
+   "kind": "machine",
+   "from": 2025,
+   "to": null,
+   "region": "Nord-Amerika (USA)",
+   "what_no": "En robot gjorde én del av en galleoperasjon på åtte grisepreparater uten hjelp, men saktere enn en kirurg.",
+   "game_no": "Treg i starten, sover aldri: perfekt idle-oppgradering. Andre ideer: Lærling-robot som først er tregere enn alle, men aldri slutter å øve.",
+   "leads_to": [
+    "auto_surgeon"
+   ],
+   "source": "docs/research/09-fremtid.md",
+   "fiction": false
+  },
+  {
+   "id": "gene_recipe_library",
+   "name_en": "Gene Recipe Library",
+   "kind": "practice",
+   "from": 2025,
+   "to": null,
+   "region": "Nord-Amerika (USA)",
+   "what_no": "Forskere planlegger ett felles forsøk for sju gener, der bare styringsdelen byttes for hvert barn.",
+   "game_no": "Samle oppskrifter i en hylle. Hver ny plage bruker deler av de gamle.",
+   "leads_to": [
+    "home_gene_kit"
+   ],
+   "source": "https://www.scientificamerican.com/article/gene-editing-helped-one-baby-could-it-help-thousands/",
+   "fiction": false
+  },
+  {
+   "id": "edited_cholesterol_shot",
+   "name_en": "One-Time Cholesterol Edit",
+   "kind": "medicine",
+   "from": 2025,
+   "to": null,
+   "region": "Region ikke bekreftet",
+   "what_no": "Et lite forsøk med 15 personer senket kolesterolet med én genredigering, og virkningen varte i ett år.",
+   "game_no": "Forebygging: færre hjertepasienter i køen senere, men lavere inntekt nå.",
+   "leads_to": [
+    "healthy_years_meter"
+   ],
+   "source": "https://consultqd.clevelandclinic.org/effects-of-crispr-cas9-gene-editing-for-dyslipidemia-endure-1-year",
+   "fiction": false
+  },
+  {
+   "id": "in_body_cell_factory",
+   "name_en": "In-Body Cell Factory",
+   "kind": "medicine",
+   "from": 2025,
+   "to": null,
+   "region": "Asia og Europa",
+   "what_no": "Fem personer med lupus fikk en infusjon som lager behandlingscellene inne i kroppen; oppfølgingen er kort.",
+   "game_no": "Fjerner et helt laboratorierom fra kjeden og frigjør plass.",
+   "leads_to": [
+    "micro_medics"
+   ],
+   "source": "docs/research/09-fremtid.md",
+   "fiction": false
+  },
+  {
+   "id": "next_malaria_pill",
+   "name_en": "Next Malaria Pill",
+   "kind": "medicine",
+   "from": 2025,
+   "to": null,
+   "region": "Afrika og Europa",
+   "what_no": "Et nytt malariamiddel klarte sin store studie og ventes godkjent i 2027.",
+   "game_no": "Ny pille før den gamle slutter å virke: et kappløp mot resistens.",
+   "leads_to": [
+    "malaria_gone"
+   ],
+   "source": "https://www.clinicaltrialsarena.com/news/novartis-to-seek-approval-of-anti-malaria-drug-on-phase-iii-success/",
+   "fiction": false
+  },
+  {
+   "id": "one_dose_dengue_vaccine",
+   "name_en": "One-Dose Dengue Vaccine",
+   "kind": "vaccine",
+   "from": 2025,
+   "to": null,
+   "region": "Sør-Amerika (Brasil)",
+   "what_no": "Brasil godkjente i november 2025 en denguevaksine som bare trenger én dose.",
+   "game_no": "Én dose i stedet for to: halvert kø på vaksinepaden.",
+   "leads_to": [
+    "mosquito_factory"
+   ],
+   "source": "https://nihrecord.nih.gov/2026/01/16/brazil-approves-dengue-vaccine-developed-nih",
+   "fiction": false
+  },
+  {
+   "id": "mosquito_factory",
+   "name_en": "Helpful Mosquito Factory",
+   "kind": "place",
+   "from": 2025,
+   "to": null,
+   "region": "Sør-Amerika (Brasil)",
+   "what_no": "En fabrikk i Curitiba avler mygg med en bakterie som gjør at de sprer mindre dengue.",
+   "game_no": "Merkelig produksjonslinje: egg, kapsel, slipp. Kurer byen utenfor sykehuset.",
+   "leads_to": [
+    "mosquito_rewrite"
+   ],
+   "source": "https://www.worldmosquitoprogram.org/news-stories/brazil-opens-worlds-largest-mosquito-biofactory",
+   "fiction": false
+  },
+  {
+   "id": "halted_mosquito_project",
+   "name_en": "The Halted Mosquito Project",
+   "kind": "mistake",
+   "from": 2025,
+   "to": 2025,
+   "region": "Vest-Afrika (Burkina Faso)",
+   "what_no": "Et prosjekt med genendret mygg ble stanset av myndighetene kort tid etter et utslipp, med vekt på helse, miljø og etikk.",
+   "game_no": "Teknologi uten tillit stopper. Bygg folkemøte før laboratorium.",
+   "leads_to": [
+    "village_council",
+    "mosquito_rewrite"
+   ],
+   "source": "https://targetmalaria.org/target-malaria-activities-suspended-in-burkina-faso/",
+   "fiction": false
+  },
+  {
+   "id": "hiv_prevention_shot",
+   "name_en": "Twice-a-Year HIV Shot",
+   "kind": "medicine",
+   "from": 2025,
+   "to": null,
+   "region": "Sørlige Afrika (Eswatini, Zambia)",
+   "what_no": "En sprøyte to ganger i året forebygger hiv, og utrullingen startet i Eswatini og Zambia i 2025.",
+   "game_no": "To besøk i året i stedet for daglig pille: kalender-pad som fyller seg selv. Andre ideer: Én handling gir vern i lang tid, laget for spillere som er borte. / Bytter daglige besøk mot to i året og gir mye ledig plass.",
+   "leads_to": [
+    "hiv_free_blood",
+    "slow_release",
+    "last_case_hiv"
+   ],
+   "source": "https://aidsmap.com/news/jul-2026/nearly-200000-lenacapavir-shots-given-across-africa-supply-issues-pose-challenges ; https://www.who.int/news/item/14-07-2025-who-recommends-injectable-lenacapavir-for-hiv-prevention ; docs/research/08-historie-1945-i-dag.md",
+   "fiction": false
+  },
+  {
+   "id": "pandemic_agreement",
+   "name_en": "Pandemic Agreement",
+   "kind": "event",
+   "from": 2025,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Verdens helseforsamling vedtok en pandemiavtale i 2025, men et viktig vedlegg var ikke ferdig sommeren 2026.",
+   "game_no": "Del prøver og vaksiner med naboer: mindre lager nå, hjelp tilbake senere.",
+   "leads_to": [
+    "outbreak_radar"
+   ],
+   "source": "https://www.who.int/news/item/01-05-2026-who-member-states-agree-to-extend-negotiations-on-pathogen-access-and-benefit-sharing-annex",
+   "fiction": false
+  },
+  {
+   "id": "ai_designed_antibiotic",
+   "name_en": "AI-Designed Antibiotic",
+   "kind": "discovery",
+   "from": 2025,
+   "to": null,
+   "region": "Nord-Amerika (USA)",
+   "what_no": "Forskere lot KI tegne nye stoffer, og to av dem virket mot resistente bakterier i mus.",
+   "game_no": "Molekylpuslespill: maskinen foreslår, du velger hvilke som skal lages.",
+   "leads_to": [
+    "designer_medicine"
+   ],
+   "source": "https://www.broadinstitute.org/news/using-ai-researchers-design-new-compounds-kill-antibiotic-resistant-bacteria",
+   "fiction": false
+  },
+  {
+   "id": "broad_antivenom",
+   "name_en": "Broad Snake Antivenom",
+   "kind": "medicine",
+   "from": 2025,
+   "to": null,
+   "region": "Nord-Amerika; aktuelt for Afrika, Asia og Australia",
+   "what_no": "En blanding av to antistoffer og et legemiddel vernet mus helt mot 13 slangegifter og delvis mot seks til.",
+   "game_no": "Ett hetteglass i stedet for en hel slangehylle.",
+   "leads_to": [
+    "universal_antidote"
+   ],
+   "source": "https://www.eurekalert.org/news-releases/1081671",
+   "fiction": false
+  },
+  {
+   "id": "blood_type_swap",
+   "name_en": "Blood-Type Swap",
+   "kind": "discovery",
+   "from": 2025,
+   "to": null,
+   "region": "Øst-Asia (Kina) og Nord-Amerika (Canada)",
+   "what_no": "En nyre fikk blodtypen endret til O med enzymer og virket et par dager i en hjernedød mottaker.",
+   "game_no": "Omgjør feil farge til riktig farge i organkøen.",
+   "leads_to": [
+    "organ_garden"
+   ],
+   "source": "https://science.ubc.ca/news/2025-10/ubc-enzyme-technology-clears-first-human-test-toward-universal-donor-organs",
+   "fiction": false
+  },
+  {
+   "id": "printed_cornea",
+   "name_en": "Printed Cornea",
+   "kind": "medicine",
+   "from": 2025,
+   "to": null,
+   "region": "Vest-Asia (Israel)",
+   "what_no": "En printet hornhinnedel av dyrkede menneskeceller ble meldt satt inn i en pasient i 2025.",
+   "game_no": "Én donor gir hundrevis av linser: multiplikator på synskøen.",
+   "leads_to": [
+    "organ_printer"
+   ],
+   "source": "https://www.jpost.com/health-and-wellness/health-and-wellness-around-the-world/article-912604",
+   "fiction": false
+  },
+  {
+   "id": "bladder_transplant",
+   "name_en": "First Bladder Transplant",
+   "kind": "event",
+   "from": 2025,
+   "to": null,
+   "region": "Nord-Amerika (USA)",
+   "what_no": "Den første blæren ble transplantert til et menneske i mai 2025, sammen med en nyre; den andre pasientens blære måtte fjernes.",
+   "game_no": "Dobbel levering: to organer må fram samtidig.",
+   "leads_to": [
+    "organ_garden"
+   ],
+   "source": "https://www.uclahealth.org/news/release/ucla-health-study-documents-successful-one-year-outcome",
+   "fiction": false
+  },
+  {
+   "id": "voice_from_thought",
+   "name_en": "Voice From Thought",
+   "kind": "machine",
+   "from": 2025,
+   "to": null,
+   "region": "Nord-Amerika (USA)",
+   "what_no": "Et forskningsimplantat gjorde hjernesignaler om til tale nesten uten forsinkelse for én mann med ALS.",
+   "game_no": "Pasienten får stemmen sin tilbake, og den høres i spillet.",
+   "leads_to": [
+    "mind_link_chair"
+   ],
+   "source": "https://spectrum.ieee.org/bci-speech-synthesis",
+   "fiction": false
+  },
+  {
+   "id": "sight_chip",
+   "name_en": "Reading Chip",
+   "kind": "machine",
+   "from": 2025,
+   "to": null,
+   "region": "Europa",
+   "what_no": "En liten brikke under netthinnen hjalp 84 % i en studie å lese bokstaver, tall og ord igjen, og selges i Europa fra 2026.",
+   "game_no": "Uskarpt skjermhjørne blir skarpt når pasienten får synet.",
+   "leads_to": [
+    "sense_garden"
+   ],
+   "source": "https://www.ucl.ac.uk/news/2025/oct/pioneering-eye-device-restores-reading-vision-blind-eyes",
+   "fiction": false
+  },
+  {
+   "id": "alzheimer_blood_test",
+   "name_en": "Memory Blood Test",
+   "kind": "tool",
+   "from": 2025,
+   "to": null,
+   "region": "Nord-Amerika (USA)",
+   "what_no": "Den første blodprøven som hjelper til å påvise Alzheimer-forandringer ble klarert i USA i 2025.",
+   "game_no": "Finn pasienten før køen vokser, men du må ha noe å tilby etterpå.",
+   "leads_to": [
+    "memory_room"
+   ],
+   "source": "https://www.fda.gov/news-events/press-announcements/fda-clears-first-blood-test-used-diagnosing-alzheimers-disease",
+   "fiction": false
+  },
+  {
+   "id": "ocean_apart_surgery",
+   "name_en": "Ocean-Apart Surgery",
+   "kind": "practice",
+   "from": 2025,
+   "to": null,
+   "region": "Angola og USA",
+   "what_no": "En kirurg i Florida opererte en pasient i Angola ved hjelp av robot i 2025.",
+   "game_no": "Lån kirurgen til en fjern by når eget rom står tomt.",
+   "leads_to": [
+    "light_lag"
+   ],
+   "source": "docs/research/09-fremtid.md",
+   "fiction": false
+  },
+  {
+   "id": "magnet_microbot",
+   "name_en": "Magnet Microrobot",
+   "kind": "machine",
+   "from": 2025,
+   "to": null,
+   "region": "Europa",
+   "what_no": "En magnetstyrt kapsel fraktet medisin til riktig sted i modeller og dyr, ikke i mennesker.",
+   "game_no": "Styr en lysende prikk gjennom en labyrint av årer.",
+   "leads_to": [
+    "micro_medics"
+   ],
+   "source": "docs/research/09-fremtid.md",
+   "fiction": false
+  },
+  {
+   "id": "ai_crew_doctor",
+   "name_en": "Crew Doctor Assistant",
+   "kind": "tool",
+   "from": 2025,
+   "to": null,
+   "region": "Nord-Amerika og rommet",
+   "what_no": "NASA og et teknologiselskap tester en KI-assistent som skal hjelpe mannskap langt unna lege.",
+   "game_no": "Rådgiver som sier hvor sikker den er; du velger om du stoler på den.",
+   "leads_to": [
+    "crew_medic"
+   ],
+   "source": "https://www.space.com/technology/nasa-and-google-test-ai-medical-assistant-for-astronaut-missions-to-the-moon-and-mars",
+   "fiction": false
+  },
+  {
+   "id": "personal_cancer_vaccine",
+   "name_en": "Personal Cancer Vaccine",
+   "kind": "vaccine",
+   "from": 2026,
+   "to": null,
+   "region": "Flere verdensdeler",
+   "what_no": "En mRNA-vaksine laget etter pasientens egen føflekkreft ga 42 % lavere risiko for tilbakefall eller død i en stor studie, sammen med annen medisin.",
+   "game_no": "Prøve inn, personlig hetteglass ut. Hver pasient får sin egen farge. Andre ideer: Skriveren lager én unik ampulle per gjest, merket med gjestens eget mønster.",
+   "leads_to": [
+    "vaccine_printer",
+    "early_cancer_net",
+    "in_body_cell_factory"
+   ],
+   "source": "https://www.healio.com/news/hematology-oncology/20261023/personalized-mrna-vaccine-reduced-melanoma-recurrence-risk-42-after-surgery",
+   "fiction": false
+  },
+  {
+   "id": "hearing_gene",
+   "name_en": "Hearing Gene Treatment",
+   "kind": "cure",
+   "from": 2026,
+   "to": null,
+   "region": "Nord-Amerika (USA)",
+   "what_no": "Den første genterapien mot en arvelig form for døvhet fikk fremskyndet godkjenning i USA i april 2026.",
+   "game_no": "Når kuren virker, får rommet lyd: musikken slår inn lag for lag. Andre ideer: Sjelden gjest med høy verdi og stor scene.",
+   "leads_to": [
+    "sense_garden"
+   ],
+   "source": "docs/research/08-historie-1945-i-dag.md ; docs/research/08-historie-1945-i-dag.md (OTOF)",
+   "fiction": false
+  },
+  {
+   "id": "huntington_gene_drip",
+   "name_en": "Slow-the-Clock Gene Drip",
+   "kind": "medicine",
+   "from": 2026,
+   "to": null,
+   "region": "Nord-Amerika og Europa",
+   "what_no": "En genterapi mot Huntingtons sykdom ligger til vurdering i USA; dataene er få og kommer fra selskapet.",
+   "game_no": "Forskning med usikker utgang: vent på svar, eller bruk pengene et annet sted.",
+   "leads_to": [
+    "memory_room"
+   ],
+   "source": "https://www.neurologylive.com/view/fda-grants-priority-review-to-huntington-disease-gene-therapy-bla",
+   "fiction": false
+  },
+  {
+   "id": "nerve_cell_graft",
+   "name_en": "Dopamine Cell Graft",
+   "kind": "medicine",
+   "from": 2026,
+   "to": null,
+   "region": "Øst-Asia (Japan)",
+   "what_no": "Japan ga i mars 2026 betinget godkjenning til en stamcellebehandling mot Parkinson, bygd på en studie med sju pasienter.",
+   "game_no": "Tidlig godkjenning: tjen nå, men lever bevis innen fristen.",
+   "leads_to": [
+    "memory_room"
+   ],
+   "source": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/03/07/dopamine-producing-treatment-gets-green-light-in-worlds-first",
+   "fiction": false
+  },
+  {
+   "id": "heart_muscle_sheet",
+   "name_en": "Heart Muscle Sheets",
+   "kind": "medicine",
+   "from": 2026,
+   "to": null,
+   "region": "Øst-Asia (Japan)",
+   "what_no": "Tynne ark av dyrkede hjertemuskelceller fikk betinget godkjenning i Japan i 2026.",
+   "game_no": "Bær et bankende ark forsiktig over gulvet; for fort gir ny runde.",
+   "leads_to": [
+    "organ_garden"
+   ],
+   "source": "https://www.aabb.org/news-resources/news/article/2026/02/24/japanese-regulatory-panel-recommends-advancing-world-s-first-ipsc-based-therapies",
+   "fiction": false
+  },
+  {
+   "id": "safety_board",
+   "name_en": "Review Board",
+   "kind": "practice",
+   "from": 2026,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Nye behandlinger må vurderes før de tas i bruk, og i 2026 kom et amerikansk utkast til regler for skreddersydd genbehandling.",
+   "game_no": "Et bygg som gjør forskning tregere, men gjør store feil sjeldnere.",
+   "leads_to": [
+    "fair_queue"
+   ],
+   "source": "docs/research/08-historie-1945-i-dag.md",
+   "fiction": false
+  },
+  {
+   "id": "village_council",
+   "name_en": "Village Council",
+   "kind": "practice",
+   "from": 2026,
+   "to": null,
+   "region": "Vest-Afrika (Ghana)",
+   "what_no": "Eksperter fra 15 afrikanske land møttes i Accra i 2026 for å drøfte hvem som skal bestemme over slik myggteknologi.",
+   "game_no": "Gi folk en stemme: tregere start, men aldri stengt kart.",
+   "leads_to": [
+    "fair_queue"
+   ],
+   "source": "https://news-medical.net/news/20261102/African-nations-seek-decision-making-power-over-gene-drive-malaria-tools.aspx",
+   "fiction": false
+  },
+  {
+   "id": "hiv_free_blood",
+   "name_en": "The Few Who Were Freed",
+   "kind": "discovery",
+   "from": 2026,
+   "to": null,
+   "region": "Europa og Nord-Amerika",
+   "what_no": "Noen få er trolig kurert for hiv etter stamcelletransplantasjon for andre sykdommer; metoden er for risikabel for alle.",
+   "game_no": "Sjelden hendelse som gir et stort forskningshint, ikke en masseløsning.",
+   "leads_to": [
+    "last_case_hiv"
+   ],
+   "source": "https://www.aidsmap.com/news/jul-2026/two-more-people-cured-hiv-after-stem-cell-transplants-offering-more-clues-long-term",
+   "fiction": false
+  },
+  {
+   "id": "one_dose_sleeping_sickness",
+   "name_en": "One-Dose Sleeping Sickness Pill",
+   "kind": "cure",
+   "from": 2026,
+   "to": null,
+   "region": "Sentral- og Vest-Afrika",
+   "what_no": "En engangsbehandling mot afrikansk sovesyke fikk positiv vurdering fra EUs legemiddelbyrå i februar 2026.",
+   "game_no": "Feltklinikk uten senger: mobil båt med tabletter tømmer et helt område.",
+   "leads_to": [
+    "last_mile_clinic"
+   ],
+   "source": "https://www.global-health-edctp3.europa.eu/news-and-events/news/ema-issues-positive-opinion-new-treatment-against-sleeping-sickness-2026-02-27_en",
+   "fiction": false
+  },
+  {
+   "id": "any_germ_nasal_spray",
+   "name_en": "Any-Germ Nasal Spray",
+   "kind": "vaccine",
+   "from": 2026,
+   "to": null,
+   "region": "Nord-Amerika (USA)",
+   "what_no": "En nesespray vernet mus mot virus, bakterier og allergi i noen måneder; den er ikke prøvd på mennesker.",
+   "game_no": "Kort skjold for hele venteområdet, må fylles på ofte.",
+   "leads_to": [
+    "universal_shield"
+   ],
+   "source": "https://med.stanford.edu/news/all-news/2026/02/universal-vaccine.html",
+   "fiction": false
+  },
+  {
+   "id": "organ_printer",
+   "name_en": "Organ Printer",
+   "kind": "machine",
+   "from": 2026,
+   "to": null,
+   "region": "Nord-Amerika (USA)",
+   "what_no": "USA betaler forskerlag for å printe blant annet lever og nyre; ingen er kjent satt inn i mennesker.",
+   "game_no": "Langsom printer som jobber mens du er borte.",
+   "leads_to": [
+    "organ_garden"
+   ],
+   "source": "docs/research/09-fremtid.md",
+   "fiction": false
+  },
+  {
+   "id": "brain_implant_race",
+   "name_en": "Brain Implant Race",
+   "kind": "event",
+   "from": 2026,
+   "to": null,
+   "region": "Kina og USA",
+   "what_no": "Kina har godkjent ett hjerneimplantat, og i USA er en avgjørende studie med 20 deltakere klarert.",
+   "game_no": "Velg åpen standard eller eget lukket system: billig service senere eller penger nå.",
+   "leads_to": [
+    "mind_link_chair",
+    "orphaned_bionic_eyes"
+   ],
+   "source": "docs/research/09-fremtid.md",
+   "fiction": false
+  },
+  {
+   "id": "guided_trip_therapy",
+   "name_en": "Guided Psychedelic Therapy",
+   "kind": "practice",
+   "from": 2026,
+   "to": null,
+   "region": "Nord-Amerika og Europa",
+   "what_no": "Søknad om psilocybin mot alvorlig depresjon ble levert i USA i november 2026; middelet er ikke godkjent.",
+   "game_no": "Trenger rolig rom og utdannet følge, ikke bare en pille.",
+   "leads_to": [
+    "quiet_wing"
+   ],
+   "source": "https://www.psychiatrictimes.com/view/nda-submission-complete-comp360-psilocybin-for-treatment-resistant-depression",
+   "fiction": false
+  },
+  {
+   "id": "ai_mammogram_helper",
+   "name_en": "Second Pair of Eyes",
+   "kind": "tool",
+   "from": 2026,
+   "to": null,
+   "region": "Nord-Europa (Sverige)",
+   "what_no": "KI som støtte for radiologen ga 12 % færre kreftfunn mellom screeningene i én studie.",
+   "game_no": "Halverer bildekøen, men mennesket har siste stempel.",
+   "leads_to": [
+    "triage_arch"
+   ],
+   "source": "docs/research/08-historie-1945-i-dag.md",
+   "fiction": false
+  },
+  {
+   "id": "cancer_blood_screen",
+   "name_en": "Many-Cancer Blood Test",
+   "kind": "tool",
+   "from": 2026,
+   "to": null,
+   "region": "Europa (Storbritannia)",
+   "what_no": "En stor britisk studie av en blodprøve for mange kreftformer nådde ikke hovedmålet om færre sene kreftfunn.",
+   "game_no": "Dyr satsing som bare delvis virker: fortsett, juster eller stopp.",
+   "leads_to": [
+    "early_cancer_net"
+   ],
+   "source": "https://ascopost.com/articles/2026/10-october/multicancer-early-detection-screening-does-not-reduce-overall-late-stage-cancer-diagnosis/",
+   "fiction": false
+  },
+  {
+   "id": "ai_found_lung_drug",
+   "name_en": "AI-Found Lung Drug",
+   "kind": "medicine",
+   "from": 2026,
+   "to": null,
+   "region": "Øst-Asia (Kina)",
+   "what_no": "Et KI-utviklet middel mot lungefibrose gikk i 2026 inn i en stor studie med 320 deltakere.",
+   "game_no": "KI-laben foreslår ny kur hver natt; bare noen få overlever testen.",
+   "leads_to": [
+    "designer_medicine"
+   ],
+   "source": "https://www.news-medical.net/news/20260910/Generative-AI-driven-drug-Rentosertib-enters-Phase-III-trial-for-idiopathic-pulmonary-fibrosis.aspx",
+   "fiction": false
+  },
+  {
+   "id": "rescue_robot_contest",
+   "name_en": "Rescue Robot Contest",
+   "kind": "event",
+   "from": 2026,
+   "to": 2026,
+   "region": "Nord-Amerika (USA)",
+   "what_no": "Roboter og droner konkurrerte i november 2026 om å finne og sortere skadde i en øvelse.",
+   "game_no": "Hendelse der robotene dine løper en bane mot andre lag.",
+   "leads_to": [
+    "triage_arch"
+   ],
+   "source": "https://www.darpa.mil/news/2026/triage-finals-winners",
+   "fiction": false
+  },
+  {
+   "id": "eye_cell_reset",
+   "name_en": "Eye Cell Reset",
+   "kind": "medicine",
+   "from": 2026,
+   "to": null,
+   "region": "Region ikke bekreftet",
+   "what_no": "Den første deltakeren fikk i 2026 en behandling som skal gjøre øyeceller yngre; virkning er ikke vist.",
+   "game_no": "Første steg på livslengde-grenen, med stort spørsmålstegn over.",
+   "leads_to": [
+    "renewal_pod"
+   ],
+   "source": "docs/research/09-fremtid.md",
+   "fiction": false
+  },
+  {
+   "id": "dog_longevity_pill",
+   "name_en": "Dog Longevity Pill",
+   "kind": "medicine",
+   "from": 2026,
+   "to": null,
+   "region": "Nord-Amerika (USA)",
+   "what_no": "En pille som skal gi gamle hunder flere friske år har passert to av tre krav på vei mot betinget godkjenning.",
+   "game_no": "Senterets hund blir testpasient og går med deg resten av spillet.",
+   "leads_to": [
+    "renewal_pod",
+    "healthy_years_meter"
+   ],
+   "source": "https://www.dvm360.com/view/lifespan-extension-drug-in-development-for-senior-dogs-reaches-a-new-milestone",
+   "fiction": false
+  },
+  {
+   "id": "first_space_medevac",
+   "name_en": "First Medical Return From Orbit",
+   "kind": "event",
+   "from": 2026,
+   "to": 2026,
+   "region": "Lav jordbane",
+   "what_no": "I januar 2026 ble et mannskap for første gang hentet hjem fra romstasjonen av medisinske grunner.",
+   "game_no": "Ambulanse fra himmelen: gjør klart mottaket før kapselen lander.",
+   "leads_to": [
+    "orbit_clinic"
+   ],
+   "source": "https://www.npr.org/2026/01/15/nx-s1-5677647/nasa-spacex-crew-11-splashdown-return",
+   "fiction": false
+  },
+  {
+   "id": "reprogrammed_immune_cells",
+   "name_en": "Reprogrammed Immune Cells",
+   "kind": "medicine",
+   "from": null,
+   "to": null,
+   "region": "Europa (Tyskland)",
+   "what_no": "Omprogrammerte immunceller, kjent fra blodkreft, har gitt lovende svar i små studier av lupus og andre autoimmune sykdommer.",
+   "game_no": "Gjenbruk en gammel maskin på en ny pasientgruppe.",
+   "leads_to": [
+    "in_body_cell_factory"
+   ],
+   "source": "https://www.yalemedicine.org/news/car-t-cell-therapy-for-autoimmune-diseases",
+   "fiction": false
+  },
+  {
+   "id": "tb_vaccine_trial",
+   "name_en": "New TB Vaccine Trial",
+   "kind": "vaccine",
+   "from": null,
+   "to": null,
+   "region": "Sørlige og østlige Afrika, Indonesia",
+   "what_no": "En ny tuberkulosevaksine ga rundt 50 % vern i en tidligere studie og prøves nå i stor skala; svaret mangler.",
+   "game_no": "Langt løp med nedtelling: fyll studien med frivillige fra flere byer. Andre ideer: Fremtidsgren med lange forsøk som går mens spilleren er borte.",
+   "leads_to": [
+    "last_case_tb"
+   ],
+   "source": "https://www.cidrap.umn.edu/tuberculosis/tb-vaccine-candidate-shows-sustained-protection ; https://pmc.ncbi.nlm.nih.gov/articles/PMC13755382/",
+   "fiction": false
+  },
+  {
+   "id": "universal_flu_vaccine",
+   "name_en": "Universal Flu Vaccine",
+   "kind": "vaccine",
+   "from": null,
+   "to": null,
+   "region": "Flere verdensdeler",
+   "what_no": "Flere vaksiner mot mange influensatyper samtidig er i tidlige forsøk på mennesker.",
+   "game_no": "Slipp å gjette årets virus: vintersesongen blir roligere. Andre ideer: Avslutter den årlige influensabølgen, men krever dyr forskning.",
+   "leads_to": [
+    "universal_shield",
+    "smart_vaccines"
+   ],
+   "source": "https://ivr.cidrap.umn.edu/universal-influenza-vaccine-technology-landscape ; https://pmc.ncbi.nlm.nih.gov/articles/PMC13509219/",
+   "fiction": false
+  },
+  {
+   "id": "vaccine_maker_hub",
+   "name_en": "Regional Vaccine Makers",
+   "kind": "place",
+   "from": null,
+   "to": null,
+   "region": "Afrika",
+   "what_no": "Afrikanske land vil lage 60 % av sine egne vaksiner innen 2040, blant annet med hjelp av et mRNA-knutepunkt.",
+   "game_no": "Bygg egen fabrikk eller kjøp dyrt: uavhengighet mot fart.",
+   "leads_to": [
+    "vaccine_printer"
+   ],
+   "source": "https://www.semafor.com/article/07/02/2026/africa-moves-ahead-with-vaccine-manufacturing-ambitions",
+   "fiction": false
+  },
+  {
+   "id": "resistant_infection",
+   "name_en": "Rising Resistance",
+   "kind": "disease",
+   "from": null,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "En modell anslår over 39 millioner dødsfall av resistente bakterier fra 2025 til 2050.",
+   "game_no": "Skjult måler: hver unødvendig kur gjør neste bølge seigere.",
+   "leads_to": [
+    "ai_designed_antibiotic",
+    "phage_hunters",
+    "new_antibiotics"
+   ],
+   "source": "docs/research/09-fremtid.md",
+   "fiction": false
+  },
+  {
+   "id": "home_ward",
+   "name_en": "Hospital at Home",
+   "kind": "place",
+   "from": null,
+   "to": null,
+   "region": "Europa (England)",
+   "what_no": "Virtuelle sengeplasser lar pasienter følges opp hjemme; England har hatt tusenvis.",
+   "game_no": "Senger uten vegger: byen rundt senteret blir del av kartet.",
+   "leads_to": [
+    "town_wide_ward"
+   ],
+   "source": "https://www.england.nhs.uk/virtual-wards/",
+   "fiction": false
+  },
+  {
+   "id": "spin_bed_study",
+   "name_en": "Spin Bed Study",
+   "kind": "discovery",
+   "from": null,
+   "to": null,
+   "region": "Europa",
+   "what_no": "Tretti minutter daglig i sentrifuge hjalp musklene litt under langt sengeleie, men ikke kondisjonen.",
+   "game_no": "Seng som snurrer rolig; mer fart gir mer nytte, men kvalme.",
+   "leads_to": [
+    "spin_ward"
+   ],
+   "source": "docs/research/09-fremtid.md",
+   "fiction": false
+  },
+  {
+   "id": "sleep_travel_research",
+   "name_en": "Torpor Research",
+   "kind": "discovery",
+   "from": null,
+   "to": null,
+   "region": "Nord-Amerika (USA)",
+   "what_no": "NASA har støttet tidlig arbeid med dvalelignende søvn; ingen har fått det til i mennesker.",
+   "game_no": "Forskningsprosjekt med pinnsvin og bjørn som tegnede læremestre.",
+   "leads_to": [
+    "sleep_travel"
+   ],
+   "source": "docs/research/09-fremtid.md",
+   "fiction": false
+  },
+  {
+   "id": "clean_planet_rules",
+   "name_en": "Clean Planet Rules",
+   "kind": "practice",
+   "from": null,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Internasjonale regler skal hindre at romferder smitter andre verdener eller jorda.",
+   "game_no": "Sluse begge veier: beskytt gjesten og byen samtidig.",
+   "leads_to": [
+    "quarantine_ring"
+   ],
+   "source": "docs/research/20-romvesener-og-finale.md",
+   "fiction": false
+  },
+  {
+   "id": "one_drop_lab",
+   "name_en": "One-Drop Lab",
+   "kind": "machine",
+   "from": 2030,
+   "to": null,
+   "region": "Jorda",
+   "what_no": "En dråpe deler seg i hundre små prøver, denne gangen med ekte bevis bak.",
+   "game_no": "Hevn over svindelen: åpnes bare hvis du bygde Review Board. Andre ideer: Det Theranos lovet, bygd ærlig: krever at du valgte bevis før penger.",
+   "leads_to": [
+    "early_cancer_net",
+    "microbots"
+   ],
+   "source": "docs/research/21-teknologikjeder.md",
+   "fiction": true
+  },
+  {
+   "id": "triage_arch",
+   "name_en": "Triage Arch",
+   "kind": "machine",
+   "from": 2032,
+   "to": null,
+   "region": "Jorda",
+   "what_no": "En bue leser hvem som haster og tegner lysstier på gulvet.",
+   "game_no": "Køen sorterer seg i farger, men ny programvare kan ta feil hvis den ikke trenes.",
+   "leads_to": [
+    "city_mind"
+   ],
+   "source": "docs/research/09-fremtid.md",
+   "fiction": true
+  },
+  {
+   "id": "vaccine_printer",
+   "name_en": "Vaccine Printer",
+   "kind": "machine",
+   "from": 2036,
+   "to": null,
+   "region": "Jorda, alle regioner",
+   "what_no": "Hver by kan skrive ut egne vaksiner samme uke som smitten oppdages.",
+   "game_no": "Kort vei fra prøve til kur, men trenger åpne oppskrifter.",
+   "leads_to": [
+    "universal_shield"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": true
+  },
+  {
+   "id": "last_mile_clinic",
+   "name_en": "Last-Mile Clinic Boat",
+   "kind": "place",
+   "from": 2038,
+   "to": null,
+   "region": "Elver i Afrika, Amazonas og Sørøst-Asia",
+   "what_no": "En solbåt med hele klinikken om bord når landsbyer uten vei.",
+   "game_no": "Bygg bredt i stedet for høyt: små steder gir stabil inntekt og tillit.",
+   "leads_to": [
+    "town_wide_ward"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": true
+  },
+  {
+   "id": "designer_medicine",
+   "name_en": "Designer Medicine Desk",
+   "kind": "machine",
+   "from": 2040,
+   "to": null,
+   "region": "Jorda",
+   "what_no": "Medisin tegnes for én person mens hun venter.",
+   "game_no": "Dra tre former sammen til en nøkkel som passer pasientens lås.",
+   "leads_to": [
+    "home_gene_kit"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": true
+  },
+  {
+   "id": "universal_antidote",
+   "name_en": "Universal Antidote",
+   "kind": "medicine",
+   "from": 2042,
+   "to": null,
+   "region": "Jorda, først i tropene",
+   "what_no": "Ett middel virker mot de fleste bitt, stikk og gifter.",
+   "game_no": "Alle giftpasienter går i samme korte kø.",
+   "leads_to": [
+    "universal_shield"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": true
+  },
+  {
+   "id": "organ_garden",
+   "name_en": "Organ Garden",
+   "kind": "place",
+   "from": 2045,
+   "to": null,
+   "region": "Jorda",
+   "what_no": "Nye organer vokser i et drivhus av glass, laget av pasientens egne celler.",
+   "game_no": "Så, stell og høst mens du er borte. Donorkøen forsvinner.",
+   "leads_to": [
+    "renewal_pod",
+    "never_stop_heart"
+   ],
+   "source": "docs/research/09-fremtid.md",
+   "fiction": true
+  },
+  {
+   "id": "tooth_garden",
+   "name_en": "Tooth Garden",
+   "kind": "place",
+   "from": 2045,
+   "to": null,
+   "region": "Jorda",
+   "what_no": "Tannfrø settes i kjeven og vokser ferdig på noen uker.",
+   "game_no": "Tannfløyen bytter drill mot vannkanne. Andre ideer: Sene spill: rader av tenner spirer og høstes automatisk.",
+   "leads_to": [
+    "organ_garden"
+   ],
+   "source": "docs/research/09-fremtid.md ; docs/research/09-fremtid.md (Tooth Seed Lab, spillidé)",
+   "fiction": true
+  },
+  {
+   "id": "mosquito_rewrite",
+   "name_en": "The Mosquito Rewrite",
+   "kind": "practice",
+   "from": 2045,
+   "to": null,
+   "region": "Tropene",
+   "what_no": "Myggen endres slik at den ikke lenger bærer malaria, etter at folk har stemt over det.",
+   "game_no": "Stort valg: folkemøte først, eller slipp nå og ta følgene.",
+   "leads_to": [
+    "malaria_gone"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": true
+  },
+  {
+   "id": "ambulance_drone_swarm",
+   "name_en": "Drone Ambulance Swarm",
+   "kind": "machine",
+   "from": 2048,
+   "to": null,
+   "region": "Jorda",
+   "what_no": "Mange små droner løfter en båre mykt gjennom byen.",
+   "game_no": "Fjerner veiene mellom by og senter, men krever ladetårn.",
+   "leads_to": [
+    "town_wide_ward"
+   ],
+   "source": "docs/research/09-fremtid.md",
+   "fiction": true
+  },
+  {
+   "id": "forever_workshop",
+   "name_en": "Forever Workshop",
+   "kind": "place",
+   "from": 2050,
+   "to": null,
+   "region": "Jorda",
+   "what_no": "Et verksted som lover å reparere alle implantater så lenge eieren lever.",
+   "game_no": "Koster litt hver dag, men hindrer den største tillitskrisen.",
+   "leads_to": [
+    "mind_link_chair"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": true
+  },
+  {
+   "id": "crew_medic",
+   "name_en": "Crew Medic",
+   "kind": "profession",
+   "from": 2050,
+   "to": null,
+   "region": "Rommet",
+   "what_no": "Én person er kirurg, tannlege, psykolog og kokk på samme skip.",
+   "game_no": "Multiverktøy-ansatt: kan alt halvgodt, uten reserver.",
+   "leads_to": [
+    "orbit_clinic"
+   ],
+   "source": "docs/research/09-fremtid.md",
+   "fiction": true
+  },
+  {
+   "id": "outbreak_radar",
+   "name_en": "Outbreak Radar",
+   "kind": "machine",
+   "from": 2055,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Avløp, luft og dyr følges, så utbrudd oppdages dager før første pasient.",
+   "game_no": "Viser neste bølge på kartet hvis du deler data med naboene.",
+   "leads_to": [
+    "universal_shield"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": true
+  },
+  {
+   "id": "last_case_hiv",
+   "name_en": "Last Case: HIV",
+   "kind": "event",
+   "from": 2058,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "En trygg kur når alle som trenger den.",
+   "game_no": "Kuren er ferdig først når den siste landsbyen har fått den.",
+   "leads_to": [
+    "eradication_wall"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": true
+  },
+  {
+   "id": "eradication_wall",
+   "name_en": "The Goodbye Wall",
+   "kind": "place",
+   "from": 2060,
+   "to": null,
+   "region": "Senteret",
+   "what_no": "En vegg der hver utryddet sykdom får et lite, tomt pasientkort.",
+   "game_no": "Samleobjekt: hver sykdom du sletter gir varig bonus.",
+   "leads_to": [
+    "healthy_years_meter"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": true
+  },
+  {
+   "id": "last_case_tb",
+   "name_en": "Last Case: Tuberculosis",
+   "kind": "event",
+   "from": 2062,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Den siste tuberkulosepasienten blir frisk.",
+   "game_no": "Gammel fiende fra tidlige epoker forsvinner endelig.",
+   "leads_to": [
+    "eradication_wall"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": true
+  },
+  {
+   "id": "living_medicine",
+   "name_en": "Living Medicine",
+   "kind": "medicine",
+   "from": 2065,
+   "to": null,
+   "region": "Jorda",
+   "what_no": "Snille mikrober flytter inn i kroppen og lager medisin ved behov.",
+   "game_no": "Biologisk vei i stedet for robotvei: tregere start, nesten uten strøm.",
+   "leads_to": [
+    "city_microbiome"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": true
+  },
+  {
+   "id": "self_cleaning_ward",
+   "name_en": "Self-Cleaning Ward",
+   "kind": "place",
+   "from": 2065,
+   "to": null,
+   "region": "Senteret",
+   "what_no": "Vegger og gulv renser seg med lys og belegg mellom pasienter.",
+   "game_no": "Renholdere blir smittejegere i stedet for å vaske.",
+   "leads_to": [
+    "city_microbiome"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": true
+  },
+  {
+   "id": "town_wide_ward",
+   "name_en": "Town-Wide Ward",
+   "kind": "place",
+   "from": 2070,
+   "to": null,
+   "region": "Byen",
+   "what_no": "Hver leilighet kan bli sykerom på et minutt.",
+   "game_no": "Kartet snus: hus blir senger og gater blir ganger.",
+   "leads_to": [
+    "city_mind"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": true
+  },
+  {
+   "id": "mind_link_chair",
+   "name_en": "Mind Link Chair",
+   "kind": "machine",
+   "from": 2075,
+   "to": null,
+   "region": "Jorda",
+   "what_no": "En stol kobler tanke til arm, stemme eller rullestol, alltid med av-knapp.",
+   "game_no": "Pasienten styrer utstyret selv og blir hjelper i køen.",
+   "leads_to": [
+    "sense_garden"
+   ],
+   "source": "docs/research/09-fremtid.md",
+   "fiction": true
+  },
+  {
+   "id": "cradle_ward",
+   "name_en": "Cradle Ward",
+   "kind": "place",
+   "from": 2075,
+   "to": null,
+   "region": "Senteret",
+   "what_no": "De aller minste får vokse ferdig i ro, tett på familien.",
+   "game_no": "Myk fløy der stillhet gir fart.",
+   "leads_to": [
+    "garden_of_company"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": true
+  },
+  {
+   "id": "orbit_clinic",
+   "name_en": "Orbit Clinic",
+   "kind": "place",
+   "from": 2075,
+   "to": null,
+   "region": "Lav jordbane",
+   "what_no": "Klinikk der sengene henger i taket og pasientene bæres med én finger.",
+   "game_no": "Bæring er gratis i vektløshet, men alt må festes.",
+   "leads_to": [
+    "spin_ward",
+    "moon_dust_lung"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": true
+  },
+  {
+   "id": "micro_medics",
+   "name_en": "Micro Medics",
+   "kind": "machine",
+   "from": 2080,
+   "to": null,
+   "region": "Jorda og kroppen",
+   "what_no": "Svermer av små roboter løser propper og finner feil fra innsiden.",
+   "game_no": "Kuren går til pasienten; rommene må bygges om fra seng til ladehylle.",
+   "leads_to": [
+    "swarm_drift",
+    "universal_shield"
+   ],
+   "source": "docs/research/09-fremtid.md",
+   "fiction": true
+  },
+  {
+   "id": "orbit_pharmacy",
+   "name_en": "Orbit Pharmacy",
+   "kind": "place",
+   "from": 2080,
+   "to": null,
+   "region": "Lav jordbane",
+   "what_no": "Medisin dyrkes som perfekte krystaller uten tyngde.",
+   "game_no": "Sjelden vare som sendes ned i kapsel én gang per dag.",
+   "leads_to": [
+    "orbit_clinic"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": true
+  },
+  {
+   "id": "swarm_drift",
+   "name_en": "Swarm Drift",
+   "kind": "mistake",
+   "from": 2084,
+   "to": 2085,
+   "region": "Jorda",
+   "what_no": "Robotsvermen begynner å følge sin egen plan og pynter blodårene med små mønstre.",
+   "game_no": "Morsom krise: lokk dem hjem med magnet, eller lær dem nye triks.",
+   "leads_to": [
+    "micro_medics"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": true
+  },
+  {
+   "id": "home_gene_kit",
+   "name_en": "Home Gene Kit",
+   "kind": "tool",
+   "from": 2085,
+   "to": null,
+   "region": "Jorda",
+   "what_no": "Enkle genfeil kan rettes hjemme med veiledning.",
+   "game_no": "Pasientene kommer aldri inn. Du tjener på ettersyn i stedet for behandling.",
+   "leads_to": [
+    "copycat_kits"
+   ],
+   "source": "docs/research/09-fremtid.md",
+   "fiction": true
+  },
+  {
+   "id": "copycat_kits",
+   "name_en": "Copycat Kits",
+   "kind": "mistake",
+   "from": 2088,
+   "to": 2090,
+   "region": "Jorda",
+   "what_no": "Falske hjemmesett gir folk grønne ører og andre rare følger.",
+   "game_no": "Følge av å slippe settet fritt: en fargerik bølge i mottaket.",
+   "leads_to": [
+    "safety_board"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": true
+  },
+  {
+   "id": "healthy_years_meter",
+   "name_en": "Healthy Years Meter",
+   "kind": "tool",
+   "from": 2090,
+   "to": null,
+   "region": "Byen",
+   "what_no": "Byen måler friske leveår i stedet for antall behandlinger.",
+   "game_no": "Bytt pengemodell: forebygging lønner seg først når denne måleren står oppe.",
+   "leads_to": [
+    "fair_queue"
+   ],
+   "source": "docs/research/09-fremtid.md",
+   "fiction": true
+  },
+  {
+   "id": "sense_garden",
+   "name_en": "Sense Garden",
+   "kind": "place",
+   "from": 2090,
+   "to": null,
+   "region": "Senteret",
+   "what_no": "Her øver folk på nye øyne, ører og hender.",
+   "game_no": "Gir pasienter nye sanser som avslører skjulte ting på kartet.",
+   "leads_to": [
+    "listening_room"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": true
+  },
+  {
+   "id": "quiet_wing",
+   "name_en": "Quiet Wing",
+   "kind": "place",
+   "from": 2095,
+   "to": null,
+   "region": "Senteret",
+   "what_no": "En fløy uten maskiner for sorg, uro og ensomhet.",
+   "game_no": "Eneste rom som blir bedre av å ikke oppgraderes.",
+   "leads_to": [
+    "garden_of_company"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": true
+  },
+  {
+   "id": "never_stop_heart",
+   "name_en": "Never-Stop Heart",
+   "kind": "machine",
+   "from": 2095,
+   "to": null,
+   "region": "Jorda",
+   "what_no": "Et hjerte som lader seg av bevegelse og aldri må byttes.",
+   "game_no": "Pasienten blir løper på dine transportbaner etterpå.",
+   "leads_to": [
+    "living_ship_heart"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": true
+  },
+  {
+   "id": "moon_dust_lung",
+   "name_en": "Moon Dust Cough",
+   "kind": "disease",
+   "from": 2095,
+   "to": null,
+   "region": "Månen",
+   "what_no": "Skarpt månestøv gir oppdiktet hoste hos månefolk.",
+   "game_no": "Løses med støvdusj ved døra, ikke medisin.",
+   "leads_to": [
+    "red_clinic"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": true
+  },
+  {
+   "id": "fair_queue",
+   "name_en": "Fair Queue",
+   "kind": "practice",
+   "from": 2100,
+   "to": null,
+   "region": "Byen",
+   "what_no": "Nye kurer deles etter behov, ikke lommebok.",
+   "game_no": "Mindre penger per pasient, men hele verden sender folk og kunnskap.",
+   "leads_to": [
+    "world_care_city"
+   ],
+   "source": "docs/research/09-fremtid.md",
+   "fiction": true
+  },
+  {
+   "id": "golden_door",
+   "name_en": "The Golden Door",
+   "kind": "mistake",
+   "from": 2100,
+   "to": 2120,
+   "region": "Byen",
+   "what_no": "Senteret selger evig ungdom til de rikeste først.",
+   "game_no": "Rask rikdom, men byen utenfor blir stille, og ansatte slutter.",
+   "leads_to": [
+    "renewal_pod"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": true
+  },
+  {
+   "id": "spin_ward",
+   "name_en": "Spin Ward",
+   "kind": "machine",
+   "from": 2100,
+   "to": null,
+   "region": "Rommet",
+   "what_no": "En hel avdeling snurrer sakte for å lage tyngde.",
+   "game_no": "Farten er en bryter: riktig tyngde for riktig pasient.",
+   "leads_to": [
+    "red_clinic"
+   ],
+   "source": "docs/research/09-fremtid.md",
+   "fiction": true
+  },
+  {
+   "id": "garden_of_company",
+   "name_en": "Garden of Company",
+   "kind": "place",
+   "from": 2105,
+   "to": null,
+   "region": "Byen",
+   "what_no": "Ensomme, eldre, barn og dyr deler samme hage.",
+   "game_no": "Folk kurerer hverandre: jo flere naboer, desto høyere bonus.",
+   "leads_to": [
+    "world_care_city"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": true
+  },
+  {
+   "id": "renewal_pod",
+   "name_en": "Renewal Pod",
+   "kind": "machine",
+   "from": 2110,
+   "to": null,
+   "region": "Senteret",
+   "what_no": "Slitte celler stilles tilbake noen år, igjen og igjen.",
+   "game_no": "Pasienten går inn med stokk og ut med dansetrinn.",
+   "leads_to": [
+    "longlife_queue",
+    "memory_room"
+   ],
+   "source": "docs/research/09-fremtid.md",
+   "fiction": true
+  },
+  {
+   "id": "memory_room",
+   "name_en": "Memory Room",
+   "kind": "place",
+   "from": 2120,
+   "to": null,
+   "region": "Senteret",
+   "what_no": "Tapte minner øves fram igjen med lyd, lukt og kjente rom.",
+   "game_no": "Bygg rommet av ting fra tidligere epoker; riktige ting vekker minner.",
+   "leads_to": [
+    "quiet_wing"
+   ],
+   "source": "docs/research/09-fremtid.md",
+   "fiction": true
+  },
+  {
+   "id": "city_microbiome",
+   "name_en": "City Microbiome Garden",
+   "kind": "place",
+   "from": 2125,
+   "to": null,
+   "region": "Byen",
+   "what_no": "Byen dyrker nyttige mikrober på tak og vegger som holder smitte nede.",
+   "game_no": "Biologisk vern: vokser av seg selv, men tåler ikke for mye rengjøring.",
+   "leads_to": [
+    "living_ship_heart"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": true
+  },
+  {
+   "id": "universal_shield",
+   "name_en": "Universal Shield",
+   "kind": "vaccine",
+   "from": 2130,
+   "to": null,
+   "region": "Jorda",
+   "what_no": "Én vaksine lærer kroppen å kjenne igjen nesten all smitte.",
+   "game_no": "Avslutter smittebølger, så nye utfordringer må komme utenfra.",
+   "leads_to": [
+    "unknown_microbe"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": true
+  },
+  {
+   "id": "longlife_queue",
+   "name_en": "The Long-Life Queue",
+   "kind": "mistake",
+   "from": 2140,
+   "to": null,
+   "region": "Byen",
+   "what_no": "Alle lever lenger, og ingen gir fra seg plassen i køen.",
+   "game_no": "Suksess blir ny flaskehals: bygg hobbyhager og nye yrker for 150-åringer.",
+   "leads_to": [
+    "empty_ward",
+    "quiet_wing"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": true
+  },
+  {
+   "id": "city_mind",
+   "name_en": "The City Mind",
+   "kind": "machine",
+   "from": 2150,
+   "to": null,
+   "region": "Byen",
+   "what_no": "Ett felles system styrer senger, ambulanser og bestillinger i hele byen.",
+   "game_no": "Alt går fortere. Hvor mye bestemmer du selv etterpå?",
+   "leads_to": [
+    "the_quiet_day",
+    "world_care_city"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": true
+  },
+  {
+   "id": "the_quiet_day",
+   "name_en": "The Quiet Day",
+   "kind": "mistake",
+   "from": 2152,
+   "to": 2152,
+   "region": "Byen",
+   "what_no": "Alle systemer slukner én dag, og bare de som kan gamle håndgrep klarer jobben.",
+   "game_no": "Epoke 1-ferdigheter redder dagen. Lønner seg å ha beholdt gamle yrker.",
+   "leads_to": [
+    "old_ways_school"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": true
+  },
+  {
+   "id": "old_ways_school",
+   "name_en": "School of Old Ways",
+   "kind": "place",
+   "from": 2155,
+   "to": null,
+   "region": "Byen",
+   "what_no": "Unge lærer urter, håndvask, bandasje og trøst uten skjerm.",
+   "game_no": "Billig forsikring mot krise og nøkkel til finalen.",
+   "leads_to": [
+    "firstlight_healer"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": true
+  },
+  {
+   "id": "empty_ward",
+   "name_en": "The Empty Ward",
+   "kind": "event",
+   "from": 2160,
+   "to": null,
+   "region": "Senteret",
+   "what_no": "En fløy står tom fordi sykdommen er borte.",
+   "game_no": "Valg: museum, skole eller romhavn. Valget låser opp ulik gren.",
+   "leads_to": [
+    "eradication_wall",
+    "star_port"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": true
+  },
+  {
+   "id": "light_lag",
+   "name_en": "Light Lag",
+   "kind": "practice",
+   "from": 2160,
+   "to": null,
+   "region": "Mars",
+   "what_no": "Svar fra jorda bruker minutter, så folk på stedet må kunne selv.",
+   "game_no": "Ekspertråd kommer for sent; opplærte ansatte er gull.",
+   "leads_to": [
+    "red_clinic"
+   ],
+   "source": "docs/research/09-fremtid.md",
+   "fiction": true
+  },
+  {
+   "id": "red_clinic",
+   "name_en": "Red Clinic",
+   "kind": "place",
+   "from": 2160,
+   "to": null,
+   "region": "Mars",
+   "what_no": "Første sykehus på Mars, bygd under rød jord.",
+   "game_no": "Hver dråpe vann og reservedel teller. Eldre dokument vurderer å kutte denne epoken.",
+   "leads_to": [
+    "sleep_travel",
+    "greenhouse_healer"
+   ],
+   "source": "docs/research/09-fremtid.md",
+   "fiction": true
+  },
+  {
+   "id": "greenhouse_healer",
+   "name_en": "Greenhouse Healer",
+   "kind": "profession",
+   "from": 2170,
+   "to": null,
+   "region": "Mars",
+   "what_no": "Dyrker mat, medisin og godt humør i samme drivhus.",
+   "game_no": "Urtene fra første epoke kommer tilbake i nytt lys.",
+   "leads_to": [
+    "living_ship_heart"
+   ],
+   "source": "docs/research/09-fremtid.md",
+   "fiction": true
+  },
+  {
+   "id": "world_care_city",
+   "name_en": "World Care City",
+   "kind": "place",
+   "from": 2180,
+   "to": null,
+   "region": "Jorda",
+   "what_no": "Senteret er blitt en by der alt av helse bor sammen.",
+   "game_no": "Zoom ut: de gamle rommene er nå små lys i en levende by.",
+   "leads_to": [
+    "star_port"
+   ],
+   "source": "docs/research/00-KRAV-FRA-EIEREN.md",
+   "fiction": true
+  },
+  {
+   "id": "quarantine_ring",
+   "name_en": "Quarantine Ring",
+   "kind": "place",
+   "from": 2200,
+   "to": null,
+   "region": "Rommet",
+   "what_no": "En ring rundt havna der skip venter til de er trygge.",
+   "game_no": "Middelalderens karantene kommer tilbake i stort format. Andre ideer: Dubrovniks gamle idé kommer tilbake i romskala.",
+   "leads_to": [
+    "unknown_microbe",
+    "germ_library"
+   ],
+   "source": "docs/research/09-fremtid.md",
+   "fiction": true
+  },
+  {
+   "id": "sleep_travel",
+   "name_en": "Sleep Travel",
+   "kind": "practice",
+   "from": 2230,
+   "to": null,
+   "region": "Dypt rom",
+   "what_no": "Reisende sover i årevis på vei til neste stjerne.",
+   "game_no": "Perfekt forklaring på idle-tid: skipet reiser mens du er borte.",
+   "leads_to": [
+    "wake_up_bay"
+   ],
+   "source": "docs/research/09-fremtid.md",
+   "fiction": true
+  },
+  {
+   "id": "wake_up_bay",
+   "name_en": "Wake-Up Bay",
+   "kind": "place",
+   "from": 2235,
+   "to": null,
+   "region": "Dypt rom",
+   "what_no": "Mottar folk med oppdiktet vekkesyke: de tror det er feil århundre.",
+   "game_no": "Vis dem gjenstander i riktig rekkefølge gjennom epokene.",
+   "leads_to": [
+    "quarantine_ring"
+   ],
+   "source": "docs/research/09-fremtid.md",
+   "fiction": true
+  },
+  {
+   "id": "unknown_microbe",
+   "name_en": "Unknown Microbe",
+   "kind": "disease",
+   "from": 2245,
+   "to": null,
+   "region": "Rommet",
+   "what_no": "Et ukjent, blinkende småliv blir med et skip hjem og viser seg å være nysgjerrig, ikke farlig.",
+   "game_no": "Valg: rens bort, eller lytt. Lytting åpner romvesen-grenen tidligere.",
+   "leads_to": [
+    "listening_room"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": true
+  },
+  {
+   "id": "star_port",
+   "name_en": "Star Port",
+   "kind": "place",
+   "from": 2250,
+   "to": null,
+   "region": "Senteret",
+   "what_no": "En åpen krone av seks blader over byen tar imot skip fra andre stjerner.",
+   "game_no": "Nye kaiplasser gir nye arter og nye behov.",
+   "leads_to": [
+    "listening_room",
+    "climate_bay"
+   ],
+   "source": "docs/research/20-romvesener-og-finale.md",
+   "fiction": true
+  },
+  {
+   "id": "listening_room",
+   "name_en": "Listening Room",
+   "kind": "place",
+   "from": 2255,
+   "to": null,
+   "region": "Senteret",
+   "what_no": "Den første oversetteren viser tre bilder: hva, hvor lenge, og stopp når som helst.",
+   "game_no": "Lytt til tre pasienter før plagen får navn.",
+   "leads_to": [
+    "split_vote",
+    "climate_bay"
+   ],
+   "source": "docs/research/20-romvesener-og-finale.md",
+   "fiction": true
+  },
+  {
+   "id": "climate_bay",
+   "name_en": "Climate Bay",
+   "kind": "machine",
+   "from": 2260,
+   "to": null,
+   "region": "Senteret",
+   "what_no": "Rom der gass, tyngde, varme og lys kan stilles til hver art.",
+   "game_no": "Naborom lekker til hverandre, så plasseringen blir et puslespill.",
+   "leads_to": [
+    "climate_mixup",
+    "slow_medicine"
+   ],
+   "source": "docs/research/20-romvesener-og-finale.md",
+   "fiction": true
+  },
+  {
+   "id": "climate_mixup",
+   "name_en": "The Climate Mix-Up",
+   "kind": "mistake",
+   "from": 2261,
+   "to": 2261,
+   "region": "Senteret",
+   "what_no": "Noen bytter to klimakort, og isgjesten får syretåke i korridoren.",
+   "game_no": "Ufarlig rot: gjestene søker inn i egne bobler til du rydder.",
+   "leads_to": [
+    "climate_bay"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": true
+  },
+  {
+   "id": "split_vote",
+   "name_en": "Split Vote",
+   "kind": "disease",
+   "from": 2262,
+   "to": null,
+   "region": "Manyvale",
+   "what_no": "Tolv små Mirrimi er én kropp, men halvparten vil til venstre.",
+   "game_no": "Behandles ved et rundt bord der den minste snakker først.",
+   "leads_to": [
+    "weight_slip"
+   ],
+   "source": "docs/research/20-romvesener-og-finale.md",
+   "fiction": true
+  },
+  {
+   "id": "day_leak",
+   "name_en": "Day Leak",
+   "kind": "disease",
+   "from": 2264,
+   "to": null,
+   "region": "Evenring",
+   "what_no": "Hos Duskan siver lys over til nattsiden i små prikker.",
+   "game_no": "Flytt lamper og vegger til lyset faller riktig.",
+   "leads_to": [
+    "climate_bay"
+   ],
+   "source": "docs/research/20-romvesener-og-finale.md",
+   "fiction": true
+  },
+  {
+   "id": "inner_weather",
+   "name_en": "Inner Weather",
+   "kind": "disease",
+   "from": 2266,
+   "to": null,
+   "region": "Billow",
+   "what_no": "Veluun er levende lykter, og denne har fått et lite tordenvær inni seg.",
+   "game_no": "Gre skyene rolig. Rommet bruker taket som gulv.",
+   "leads_to": [
+    "weight_slip"
+   ],
+   "source": "docs/research/20-romvesener-og-finale.md",
+   "fiction": true
+  },
+  {
+   "id": "weight_slip",
+   "name_en": "Weight Slip",
+   "kind": "disease",
+   "from": 2268,
+   "to": null,
+   "region": "Heft",
+   "what_no": "Vekten til en Tunk står to skritt foran kroppen og lager egne bulker.",
+   "game_no": "Fang vekten med Mass Anchor før gulvet må skiftes.",
+   "leads_to": [
+    "echo_debt"
+   ],
+   "source": "docs/research/20-romvesener-og-finale.md",
+   "fiction": true
+  },
+  {
+   "id": "echo_debt",
+   "name_en": "Echo Debt",
+   "kind": "disease",
+   "from": 2270,
+   "to": null,
+   "region": "Underbell",
+   "what_no": "Lyden til en Thoom kommer en dag for sent, så den svarer på gårsdagen.",
+   "game_no": "Behandle i takt; svaret får du neste gang du åpner spillet.",
+   "leads_to": [
+    "second_arch"
+   ],
+   "source": "docs/research/20-romvesener-og-finale.md",
+   "fiction": true
+  },
+  {
+   "id": "second_arch",
+   "name_en": "Second Arch",
+   "kind": "disease",
+   "from": 2272,
+   "to": null,
+   "region": "Cinderhall",
+   "what_no": "En liten bue åpner seg i siden på Karrok, og det høres skritt der inne.",
+   "game_no": "Overskuddsvarmen varmer naborommene gratis.",
+   "leads_to": [
+    "flat_dream"
+   ],
+   "source": "docs/research/20-romvesener-og-finale.md",
+   "fiction": true
+  },
+  {
+   "id": "flat_dream",
+   "name_en": "Flat Dream",
+   "kind": "disease",
+   "from": 2274,
+   "to": null,
+   "region": "Slowrain",
+   "what_no": "En Issil har glemt dybde og ligger som et bilde på veggen.",
+   "game_no": "Brettepuslespill i kulde, med varer som må fram før de tiner.",
+   "leads_to": [
+    "home_static"
+   ],
+   "source": "docs/research/20-romvesener-og-finale.md",
+   "fiction": true
+  },
+  {
+   "id": "home_static",
+   "name_en": "Home Static",
+   "kind": "disease",
+   "from": 2276,
+   "to": null,
+   "region": "Sluknet stjerne",
+   "what_no": "En Ayra spiller radio fra en stjerne som ikke finnes lenger.",
+   "game_no": "Pasienten går i kabelen. Du tegner ruta.",
+   "leads_to": [
+    "long_wait"
+   ],
+   "source": "docs/research/20-romvesener-og-finale.md",
+   "fiction": true
+  },
+  {
+   "id": "slow_medicine",
+   "name_en": "Slow Medicine",
+   "kind": "practice",
+   "from": 2280,
+   "to": null,
+   "region": "Senteret",
+   "what_no": "Noen kurer kan ikke skyndes og varer i dager.",
+   "game_no": "Behandling som bare virker når spillet er lukket.",
+   "leads_to": [
+    "living_ship"
+   ],
+   "source": "docs/research/20-romvesener-og-finale.md",
+   "fiction": true
+  },
+  {
+   "id": "alien_guest_teacher",
+   "name_en": "Guest Teacher",
+   "kind": "profession",
+   "from": 2282,
+   "to": null,
+   "region": "Senteret",
+   "what_no": "En frisk gjest blir igjen og lærer bort sin måte å hele på.",
+   "game_no": "Hver art gir én egenskap som også hjelper jordas pasienter.",
+   "leads_to": [
+    "living_ship"
+   ],
+   "source": "docs/research/20-romvesener-og-finale.md",
+   "fiction": true
+  },
+  {
+   "id": "borrowed_cure",
+   "name_en": "The Borrowed Cure",
+   "kind": "mistake",
+   "from": 2284,
+   "to": 2285,
+   "region": "Senteret",
+   "what_no": "En romkur brukes på mennesker, og alle begynner å synge i kor.",
+   "game_no": "Snarvei med rar følge: mer glede, men ingen får sove.",
+   "leads_to": [
+    "safety_board"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": true
+  },
+  {
+   "id": "living_ship_heart",
+   "name_en": "Living Ship Heart",
+   "kind": "machine",
+   "from": 2290,
+   "to": null,
+   "region": "Star Port",
+   "what_no": "Skipets hjerte tennes med glør fra det aller første bålet.",
+   "game_no": "Bær gløden gjennom alle epokene du har bygd.",
+   "leads_to": [
+    "living_ship"
+   ],
+   "source": "docs/research/20-romvesener-og-finale.md",
+   "fiction": true
+  },
+  {
+   "id": "sick_planet",
+   "name_en": "The Planet With a Fever",
+   "kind": "disease",
+   "from": 2300,
+   "to": null,
+   "region": "Dypt rom",
+   "what_no": "En hel verden er pasient, og legen må finne årsaken i været, havet eller folket.",
+   "game_no": "Scan, Stabilise, Cure, Teach: hele spillet i ett kart.",
+   "leads_to": [
+    "firstlight_healer"
+   ],
+   "source": "docs/research/20-romvesener-og-finale.md",
+   "fiction": true
+  },
+  {
+   "id": "living_ship",
+   "name_en": "The Living Ship",
+   "kind": "place",
+   "from": 2300,
+   "to": null,
+   "region": "Universet",
+   "what_no": "Et sykehusskip som har vokst fram av senterets egne fløyer.",
+   "game_no": "Skipets form viser valgene dine: bio, robot, omsorg eller handel.",
+   "leads_to": [
+    "sick_planet",
+    "firstlight_healer"
+   ],
+   "source": "docs/research/20-romvesener-og-finale.md",
+   "fiction": true
+  },
+  {
+   "id": "firstlight_healer",
+   "name_en": "The Healer of Firstlight",
+   "kind": "profession",
+   "from": 2400,
+   "to": null,
+   "region": "Firstlight",
+   "what_no": "På en ung verden uten maskiner lærer du opp den første som vil hjelpe.",
+   "game_no": "Sirkelen sluttes: du starter igjen med bål, urter og én matte.",
+   "leads_to": [
+    "chewed_herbs"
+   ],
+   "source": "docs/research/20-romvesener-og-finale.md",
+   "fiction": true
+  },
+  {
+   "id": "long_wait",
+   "name_en": "Long Wait",
+   "kind": "disease",
+   "from": null,
+   "to": null,
+   "region": "Ved bålet fra første epoke",
+   "what_no": "Steinen Hoom har stått i kø siden spillet startet og er i utakt med alles tid.",
+   "game_no": "Hele byen stopper når det endelig blir dens tur.",
+   "leads_to": [
+    "slow_medicine",
+    "living_ship"
+   ],
+   "source": "docs/research/20-romvesener-og-finale.md",
+   "fiction": true
+  }
+ ]
+}

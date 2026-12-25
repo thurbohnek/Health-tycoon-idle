@@ -3,7 +3,7 @@
 - **Motor:** canvas 2D, Capacitor og `studio-kit`, med ny spillkode i små ES-moduler som bygges til én HTML-fil.
 - **Fire deler:** `sim` regner, `data` bestemmer, `render` tegner, `app` kobler sammen. Simuleringen vet ikke at skjermen finnes.
 - **Fast tidssteg, 30 ganger i sekundet.** Samme kode kjører i spillet og i Node, så boter kan spille timer på sekunder eller minutter.
-- **En ny æra er nye rader i `data/` og én tegnemappe.** Hver fil har én eier om gangen, så mange agenter kan jobbe samtidig.
+- **En ny æra eller et nytt hus er nye rader i `data/` og én tegnemappe.** Husene går på seks felles regeltyper (del 13). Hver fil har én eier om gangen, så mange agenter kan jobbe samtidig.
 - **Lagring har versjonsnummer.** En feil på `live` rettes framover, fordi eldre kode ikke kan lese nyere lagring.
 - **M0 avgjør tegningen:** 60 pasienter og 15 ansatte på ekte, rimelig Android. Holder det ikke 30 bilder/s, byttes bare tegnemotoren til PixiJS.
 - **Google Play får minnegrenser fra 15. februar 2027** [1]. Vi måler minne fra M0.
@@ -44,9 +44,10 @@ health-tycoon-idle/
 ├─ data/
 │  ├─ eras.json  ailments.json  treatments.json  items.json
 │  ├─ stations.json  staff.json  hygiene.json  economy.json
-│  ├─ facts.json  notices.json      (alle over finnes i dag)
+│  ├─ facts.json  notices.json
+│  ├─ institutions.json             sykehuset og alle hus (del 13)
 │  ├─ palettes.json                 lages i M0-06
-│  └─ maps/  schema/                lages i M1-01
+│  └─ maps/  schema/                bykart med tomter, lages i M1-01
 ├─ src/
 │  ├─ contracts/            typer: state, input, events, view, era
 │  ├─ sim/
@@ -56,7 +57,9 @@ health-tycoon-idle/
 │  │  ├─ staff/             roller, rang, HIRE, TRAIN, COURSE
 │  │  ├─ carry/             stabel, lager, varekjeder
 │  │  ├─ hygiene/           skitt, smittering, Outbreak
-│  │  ├─ economy/           coins, pads, trust, New Clinic
+│  │  ├─ institutions/      tomter, drift, nær/fjern, overføring, LINK
+│  │  │  └─ rules/          én fil per regeltype
+│  │  ├─ economy/           coins, pads, husandel, trust, New Clinic
 │  │  ├─ progress/          mål, gjentatte oppdrag, NEW ERA, Discoveries
 │  │  └─ nav/               rutenett, flytfelt, kollisjon
 │  ├─ save/                 lesing, reservekopi, migrations/
@@ -65,8 +68,9 @@ health-tycoon-idle/
 │  │  ├─ backend/           canvas2d.js, eventuelt pixi.js
 │  │  ├─ actors/            dukke, gange, atlas for folk
 │  │  ├─ fx/                mynter, ringer, skitt, smitte
-│  │  └─ eras/<era_id>/     gulv, utstyr, klær
-│  ├─ ui/                   HUD, kort, menyer, texts.en.json
+│  │  ├─ eras/<era_id>/     gulv, utstyr, klær, sykehusets fasade
+│  │  └─ houses/<id>/       ett hus: old, modern, future
+│  ├─ ui/                   HUD, kort, menyer, bykart, texts.en.json
 │  ├─ audio/                stemmer og lyd per æra
 │  ├─ kit/                  eneste sted som bruker window.Studio
 │  └─ app/                  oppstart, løkke, input, bildefrekvens
@@ -104,12 +108,13 @@ Rollene og mappene deres står under `roles` i `tasks/tasks.json`, og `next-task
 | Linje | 100 tegn | 120 tegn |
 | `sim`-mappe | 1 000 linjer | 1 500 linjer |
 | Æramappe med grafikk | 35 kB minifisert | 60 kB |
+| Husmappe med alle drakter | 12 kB minifisert | 20 kB |
 | Tabell i `data/` | Én rad per linje | 250 rader |
 | Ferdig side ved lansering | 1 MB, 400 kB gzip | 1,3 MB |
 
 Molten Mill er 2,78 MB (r04). Kitet tar 62 kB av den (målt).
 
-## 4. Data i stedet for æra-tester
+## 4. Data i stedet for æra- og hustester
 
 `eras.json` slik den er i dag, pluss feltene `M1-01` legger til (merket):
 
@@ -128,7 +133,7 @@ Molten Mill er 2,78 MB (r04). Kitet tar 62 kB av den (målt).
 
 De to siste feltene er nye i `M1-01`. Samme oppgave gir hver stasjon `workSec` og `slots`. `economy.json` peker på stasjonene med `station`, og bare de har pads.
 
-- Regler slås på og samles gjennom æraene. Koden spør `rules.has('clean_tools')`, aldri om æranummer. Et søk i CI stopper `era >=`.
+- Regler slås på og samles gjennom æraene. Koden spør `rules.has('clean_tools')`, aldri om æranummer. Et søk i CI stopper `era >=` og navnet på et bestemt hus i `src/sim/`.
 - `onLeave` sier hva gamle varer blir til. Mangler en vare, stopper bygget.
 - Skjemaet sjekker format. En test sjekker at ID-er finnes, stasjoner kan nås, og varekjeder har høyst tre stopp.
 
@@ -136,7 +141,7 @@ De to siste feltene er nye i `M1-01`. Samme oppgave gir hver stasjon `workSec` o
 
 | Del av `state` | Innhold | `New Clinic` |
 |---|---|---|
-| `run` | æra, `coins`, bygg, nivåer, ansatte, lager, mål | Nullstilles |
+| `run` | æra, `coins`, bygg, nivåer, ansatte, lager, mål, `houses` | Nullstilles |
 | `keep` | `knowledge`, `trust`, `discoveries`, statistikk | Beholdes |
 | `live` | figurer, stabler, framdrift, flytfelt | Lagres ikke direkte |
 
@@ -157,6 +162,7 @@ Prefikset `health.` er uavhengig av spillnavnet og må aldri endres etter lanser
 2. Les → sjekk → migrer stegvis → rydd ugyldige tall. Reservekopien overskrives først når spillet har startet.
 3. Hver utgitt versjon får eksempellagringer i `tests/saves/`, som alltid må kunne åpnes.
 4. ID-er slettes ikke. De får en erstatning i en liste.
+   Et nytt hus trenger ingen migrering: mangler det i lagringen, er det ikke bygd.
 5. Er lagringen nyere enn koden, skrives ingenting. Spillet viser `Update needed`.
 
 Punkt 5 gjelder også tilbakerulling: kitet godtar en ny side når versjonsnummeret er **likt** (`MM/studio-kit/runtime/50-live-update.js:42`). En gammel side kan altså møte en ny lagring.
@@ -183,9 +189,10 @@ Punkt 5 gjelder også tilbakerulling: kitet godtar en ny side når versjonsnumme
 
 ### Veifinning
 
-- Kart på høyst 64 × 96 ruter à 20 enheter. Ett flytfelt per mål deles av alle som skal dit.
-- Hvert felt lagrer bare retning: 6 144 byte. Molten Mill bruker 213 kB per felt (r04). Høyst 64 felt gir ca. 0,4 MB.
-- Egen prøve i Node: 0,25–0,32 ms per felt. 80 figurer brukte 0,14 s på én spilltime, men prøven hadde **bare gange**.
+- Ett kart på ca. 72 × 96 ruter à 20 enheter. Ett flytfelt per mål deles av alle som skal dit.
+- Hvert felt lagrer bare retning: 6 912 byte. Molten Mill bruker 213 kB per felt (r04). Høyst 64 felt gir ca. 0,44 MB.
+- Et hus trenger bare ett felt, til døra. Innenfor tomta går figurene faste linjer mellom dør, kø, plass og utgang.
+- Egen prøve i Node på 64 × 96 ruter: 0,25–0,32 ms per felt. Større kart måles i `M0-05`. 80 figurer brukte 0,14 s på én spilltime, men prøven hadde **bare gange**.
 - Felt lages på nytt når noe bygges. Trykk for å gå bruker samme felt.
 
 ## 7. Tegning
@@ -200,15 +207,15 @@ Punkt 5 gjelder også tilbakerulling: kitet godtar en ny side når versjonsnumme
 | 6 Skilt og flaskehals | Faste plasser |
 | 7 HUD og kort | HTML over canvas |
 
-`backend` har få kall: `loadAtlas`, `sprite`, `rect`, `text`, `flush`, `dispose`. Æramapper leverer bare tegnefunksjoner til bakingen, så PixiJS kan ta samme atlas.
+`backend` har få kall: `loadAtlas`, `sprite`, `rect`, `text`, `flush`, `dispose`. Æra- og husmapper leverer bare tegnefunksjoner til bakingen, så PixiJS kan ta samme atlas.
 
-**Baking:** folk, klær og hudtone settes sammen på forhånd, slik MDN anbefaler [6]. Arbeidet deles i biter på høyst 8 ms bak ærakortet. Gammelt atlas frigis etterpå.
+**Baking:** folk, klær og hudtone settes sammen på forhånd, slik MDN anbefaler [6]. Arbeidet deles i biter på høyst 8 ms bak ærakortet. Gammelt atlas frigis etterpå. Fjerne hus tegnes som ett ferdig bilde med skilt; stoler og folk bakes bare for nære hus.
 
 ## 8. Ytelse og batteri
 
 | Budsjett | Grense | Måles |
 |---|---:|---|
-| Ett `sim`-steg i Node, 60 pasienter | 0,1 ms i snitt | Hver endring |
+| Ett `sim`-steg i Node, 60 pasienter og 12 hus | 0,1 ms i snitt | Hver endring |
 | `sim` + tegning i JS på testtelefonen | 10 ms, 95 av 100 bilder | M0 og hver utgave |
 | Bilder/s ved bevegelse | Mål 60, minst 30 | M0 |
 | Bilder/s i ro, i menyer og kort | 30 | Automatisk test |
@@ -234,6 +241,7 @@ Punkt 5 gjelder også tilbakerulling: kitet godtar en ny side når versjonsnumme
 | Typer, grenser, størrelse, skjema | Ulovlige avhengigheter og feil ID | Hver endring |
 | Enhetstester per `sim`-mappe | Feil i reglene | Hver endring |
 | Invarianter | NaN, negative penger, mistet vare, pasient med to plasser, låst figur | Hvert steg i botkjøring |
+| Hus nær og fjern | Ulike `coins` eller tapt pasient når spilleren går fram og tilbake | Hver endring |
 | Alle æraskifter med fullt lager og full kø | Ting som blir liggende | Hver endring |
 | Lagre, last og spill videre fra alle tilstander | Tapt framgang | Hver endring |
 | Gamle lagringer | Migreringer | Hver endring |
@@ -243,7 +251,7 @@ Punkt 5 gjelder også tilbakerulling: kitet godtar en ny side når versjonsnumme
 
 | Bot | Spiller slik | Må vise |
 |---|---|---|
-| `active` | Kjøper det flaskehalsen peker på | Tempoet i del 9 i fasiten |
+| `active` | Kjøper det flaskehalsen peker på, og bygger neste hus når det åpner | Tempoet i del 9 i fasiten |
 | `casual` | Tre korte økter per dag | Borte-inntekt er nyttig, men hopper ikke over æraer |
 | `newbie` | Venter 2 s, går feil av og til | Første `healer` innen 60 s |
 | `clumsy` | Kjøper dårlig og lar skitt ligge | Kommer alltid videre |
@@ -270,7 +278,7 @@ Boter ser bare det spilleren ser. Æra 1–12 gir ca. 16–30 spilltimer. Med 0,
 1. `main` går til beta. Testet kode går til `live`, etter prøve på begge telefoner med lagring fra forrige utgave.
 2. `Games live` kopierer til nettsiden. Om den godtar `dist/index.html`, er **ikke sjekket**.
 3. Går noe galt, rett framover. Ikke legg ut kode med lavere lagringsversjon.
-4. Apple forbyr nedlastet kode som innfører eller endrer funksjoner [8]. Send nye æraer, systemer og plugins i ny butikkversjon. Bruk live til feil og balanse.
+4. Apple forbyr nedlastet kode som innfører eller endrer funksjoner [8]. Send nye æraer, hus, systemer og plugins i ny butikkversjon. Bruk live til feil og balanse.
 
 **Ønske til kit-eieren:** siden lastes helt ned hvert 10. minutt (`50-live-update.js:67`). En liten versjonsfil ville spart data og batteri.
 
@@ -302,13 +310,75 @@ Boter ser bare det spilleren ser. Æra 1–12 gir ca. 16–30 spilltimer. Med 0,
 | Steg | Kan gå samtidig | Ferdig når |
 |---|---|---|
 | 1 Kontrakter, bygg, grensesjekk | Nei, én agent | Tom app bygger og testes |
-| 2 M0: atlas og 60 figurer | Tegnemotor + veifinning | Målt på to telefoner |
-| 3 M1: æra 1 | Alle `sim`-eiere, grensesnitt, lagring | Bot og ekte ny spiller klarer æra 2 |
-| 4 M2: æra 2–3 | Først data (én agent), så én grafikkagent per æra | Kravene i del 12 i fasiten |
+| 2 M0: atlas, 60 figurer og bykart | Tegnemotor + veifinning | Målt på to telefoner |
+| 3 M1: æra 1 med `Tooth Tent` | Alle `sim`-eiere, grensesnitt, lagring | Bot og ekte ny spiller klarer æra 2 |
+| 4 M2: æra 2–3 med `Tooth Stall` | Først data (én agent), så én grafikkagent per æra og én for husene | Kravene i del 12 i fasiten |
+| 5 M3: `residents` og `rounds` | Regeltyper og husgrafikk | `Care Home` og `Prison Clinic` går selv i bot |
+| 6 Husoppdateringer | Ett hus om gangen | Ingen ny kode når regeltypen finnes |
 
-Ikke start mange æra-agenter før steg 3 er godkjent. Ellers må samme feil rettes mange steder.
+Ikke start mange æra-agenter før steg 3 er godkjent. Ellers må samme feil rettes mange steder. Det samme gjelder hus: `Tooth Stall` godkjennes før neste hus bygges.
 
 **Trengs fra eieren:** repoet privat før spillkode, én rimelig Android og én eldre iPhone.
+
+## 13. Helsebyen: hus fra data
+
+Hva husene er, står i fasiten del 4. Dette er hvordan de lages. Sykehuset (`hub`) bruker vanlig kode i `sim`; alt annet med eget bygg er et «hus». Rader merket som avdeling lager ikke noe hus.
+
+### Data
+
+Én rad per institusjon i `data/institutions.json`. Alle 29 står der. `status` er `connected` når stasjoner og plager er koblet på, ellers `planned`.
+
+| Felt | Brukes til |
+|---|---|
+| `id`, `stages`, `from`, `release` | Navn og plasser i hver æra, og når `BUILD` vises |
+| `placement` | Eget hus på en tomt, eller avdeling i sykehuset |
+| `rule` | Regeltype (`type`) og tallene den trenger (`params`) |
+| `stations`, `roles`, `items`, `ailments`, `pads` | Peker på felles kode og andre tabeller |
+| `links` | Hvem som sendes hvor, og den ene virkningen av `LINK` |
+| `adOffers` | Om reklametilbud er lov |
+
+Øverst i fila ligger felles grenser (`defaults`) og hvilke æraer hver drakt gjelder (`skins`).
+
+Priser og andeler står i `economy.json`. En tomt i `data/maps/` har rute, dør, skilt, køpunkter og utgang. Tomtene er like store, så et hus kan flyttes uten ny kode.
+
+### Regeltyper
+
+| Type | Egen tilstand | Lages i |
+|---|---|---|
+| `visit` | Plass opptatt, resttid | M1 |
+| `residents` | Beboere, `Comfort` | M3 |
+| `rounds` | Innhold i bagen, neste stopp | M3 |
+| `dispatch` | Oppdrag, plass, tid igjen | H1 |
+| `steps` | Pasientens trinn og faste ansatt | H2 |
+| `supply` | Skittent inn, rent ut | H4 |
+
+Hver fil i `rules/` har de samme funksjonene: `init`, `step` (nær), `capacity` (fjern), `enter` og `leave`. Kø, pads, ansatte, varer og skitt kommer fra de andre `sim`-mappene. Trenger et hus noe eget, blir det et tall i `rule`, aldri en `if` på husets navn.
+
+### Nær og fjern
+
+| | Nær | Fjern |
+|---|---|---|
+| Når | Spilleren er innen ca. 24 ruter, og til han er 28 unna (må prøves) | Ellers |
+| Regning | Figurer, hvert steg | Kapasitet × tid, én gang i sekundet. Brøkdeler spares |
+| Vises | Folk, kø og plasser | Fasade, skilt og status |
+
+1. Avstanden regnes i `sim`. Kamera og zoom påvirker aldri resultatet. Sykehuset er alltid nær.
+2. `leave` gjør figurer om til tall, og `enter` gjør tall om til figurer på faste plasser. Ingen pasient, beboer eller vare forsvinner.
+3. Taket på 60 pasienter gjelder sykehuset og nære hus samlet.
+4. `sim/economy` legger husets andel på sykehusets inntekt etter `economy.json`. Andelen er lik nær og fjern, så det lønner seg aldri å gå vekk. Taket for alle hus sjekkes samme sted.
+5. Et hus uten nok ansatte venter når spilleren er borte. Status blir `Queue`, aldri tap.
+6. Borte-inntekt bruker samme andel. Overføringer og smitte står stille.
+
+### Overføring og `LINK`
+
+- **Ved ankomst:** plagen peker på et hus. Er huset bygd og har plass, går pasienten dit. Ellers går tannpasienter til vanlig matte.
+- **Etter behandling:** plassen reserveres før pasienten går. Er den opptatt, går pasienten hjem. Et flagg hindrer mer enn ett stopp.
+- **Underveis til fjernt hus:** en post med mål og ankomsttid, ikke en figur. Den lagres som ventende hos målet.
+- **`LINK`:** virkningene samles per steg i sykehuset og kuttes ved grensen i fasiten. Virkningen gjelder så lenge huset er bemannet, også når det er fullt.
+
+**Lagres per hus:** byggsteg, nivå, ansatte, `LINK`, ventende, lager og regeltypens egen tilstand.
+
+**Nytt hus:** rad, stasjoner, pris, tomt, drakt, tekst med kilde, tonesjekk (r18 del 4) og botkjøring.
 
 ## Kilder
 
@@ -323,4 +393,4 @@ Hentet 24.12.2026.
 7. Google Play, trege økter: https://developer.android.com/google/play/vitals/slow-session
 8. Apple 2.5.2: https://developer.apple.com/app-store/review/guidelines/
 
-Lokalt: `MM` på v7.18.2, `docs/01-BESLUTNINGER.md`, og r04, r14, r16 og r17. Veifinningsprøven var et midlertidig skript og ligger ikke i repoet.
+Lokalt: `MM` på v7.18.2, `docs/01-BESLUTNINGER.md`, og r04, r14, r16, r17 og r18. Veifinningsprøven var et midlertidig skript og ligger ikke i repoet.

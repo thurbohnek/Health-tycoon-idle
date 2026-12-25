@@ -1,0 +1,1302 @@
+{
+ "domain": "Senses and life course: teeth, eyes, ears, skin, birth, children, women's health, old age, disability, prosthetics, rehabilitation, palliative care",
+ "entries": [
+  {
+   "id": "stone_tooth_drill",
+   "name_en": "Stone Tooth Drill",
+   "kind": "tool",
+   "from": -7000,
+   "to": -5500,
+   "region": "Sør-Asia (Mehrgarh, Pakistan)",
+   "what_no": "Elleve jeksler hos ni voksne ble boret med flintspiss.",
+   "game_no": "Første tannstasjon: langsom boring som spilleren driver selv. Andre ideer: Første tannverktøy: treg håndboring som gir en egen liten tannkø. / Skaftet ruller mellom hendene og tannkøen beveger seg for første gang.",
+   "leads_to": [
+    "air_turbine_drill",
+    "beeswax_filling",
+    "tooth_worm",
+    "fauchard_drill",
+    "treadle_drill"
+   ],
+   "source": "docs/research/05-historie-forhistorie-antikken.md (Mehrgarh) ; docs/research/05-historie-forhistorie-antikken.md",
+   "fiction": false
+  },
+  {
+   "id": "cared_for_in_stone_age",
+   "name_en": "Cared For at Man Bac",
+   "kind": "event",
+   "from": -2000,
+   "to": -1500,
+   "region": "Sørøst-Asia (Vietnam)",
+   "what_no": "En lam ung mann levde til rundt 25 år, trolig fordi gruppen stelte ham.",
+   "game_no": "Åpning: omsorg kommer før medisin.",
+   "leads_to": [
+    "wheeled_chair"
+   ],
+   "source": "https://archaeology.org/news/2012/12/23/vietnam-prehistoric-health-care/ (søkesammendrag; tolkning)",
+   "fiction": false
+  },
+  {
+   "id": "tooth_worm",
+   "name_en": "The Tooth Worm",
+   "kind": "mistake",
+   "from": -1800,
+   "to": 1728,
+   "region": "Midtøsten, senere hele verden",
+   "what_no": "I lang tid ga folk en orm skylden for tannverk; en babylonsk leirtavle forteller historien.",
+   "game_no": "Valg: billig besvergelse roer køen, men pasienten kommer tilbake. Andre ideer: Blindvei: ormejakten roer køen, men stopper ikke hullene.",
+   "leads_to": [
+    "surgeon_dentist_book"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Tooth_worm ; docs/research/10-tannhelse.md (årstallene er grove) ; docs/research/10-tannhelse.md",
+   "fiction": false
+  },
+  {
+   "id": "silphium",
+   "name_en": "Silphium",
+   "kind": "medicine",
+   "from": -600,
+   "to": 100,
+   "region": "Nord-Afrika (Cyrene)",
+   "what_no": "Antikkens etterspurte plante ble beskrevet som utryddet allerede i romertiden.",
+   "game_no": "Høst for mye og ressursen forsvinner for alltid. Andre ideer: Naturressurs som gir mest når den overhøstes, men kan bli borte for alltid.",
+   "leads_to": [
+    "seed_bank",
+    "cinchona_smuggling"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Silphium (årstallene er omtrentlige) ; https://en.wikipedia.org/wiki/Silphium_(antiquity)",
+   "fiction": false
+  },
+  {
+   "id": "wandering_womb",
+   "name_en": "The Wandering Womb",
+   "kind": "mistake",
+   "from": -500,
+   "to": 1980,
+   "region": "Europa, Midtøsten",
+   "what_no": "Mange plager hos kvinner ble forklart med en livmor på vandring og senere med «hysteri».",
+   "game_no": "Feil diagnose sender pasienter i ring; lytting låser opp riktig stasjon.",
+   "leads_to": [
+    "salerno_womens_healer"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Female_hysteria",
+   "fiction": false
+  },
+  {
+   "id": "cataract_couching",
+   "name_en": "Cataract Couching",
+   "kind": "practice",
+   "from": -250,
+   "to": 1750,
+   "region": "Asia, Afrika, Europa",
+   "what_no": "Den uklare linsen ble skjøvet unna med en nål; synet kom delvis tilbake.",
+   "game_no": "Rask, men usikker øyekø. Kan brukes lenge eller byttes tidlig. Andre ideer: Rask øyestol med lav kvalitet, som senere erstattes helt.",
+   "leads_to": [
+    "hollow_eye_needle",
+    "lens_extraction",
+    "assembly_line_eye_hospital"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Cataract_surgery (startåret er omtrentlig) ; docs/research/06-historie-middelalder-1800.md",
+   "fiction": false
+  },
+  {
+   "id": "elixir_of_life",
+   "name_en": "Mercury Elixir",
+   "kind": "mistake",
+   "from": -220,
+   "to": 1735,
+   "region": "Øst-Asia (China)",
+   "what_no": "Alkymister ga keisere udødelighetsdrikk med blant annet kvikksølv.",
+   "game_no": "Rik kunde vil ha udødelighet: si nei, eller ta sjansen. Andre ideer: Fristende forsterker: enorm inntekt nå, men stor straff senere. / Fristende blindvei: enorm pris, null effekt, men uventede kjemifunn på veien.",
+   "leads_to": [
+    "monkey_glands",
+    "poison_centre",
+    "healthy_years_meter",
+    "metal_medicines",
+    "distillery"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Elixir_of_life (årstallene er omtrentlige) ; https://en.wikipedia.org/wiki/Chinese_alchemical_elixir_poisoning",
+   "fiction": false
+  },
+  {
+   "id": "moche_foot_cup",
+   "name_en": "Moche Foot Cup",
+   "kind": "tool",
+   "from": 100,
+   "to": 800,
+   "region": "Sør-Amerika (Peru)",
+   "what_no": "Moche-keramikk viser mennesker som tar på en kopplignende fotprotese.",
+   "game_no": "Pottemakergren til proteser: andre materialer, samme mål.",
+   "leads_to": [
+    "jaipur_foot"
+   ],
+   "source": "https://hekint.org/2024/07/11/bioarchaeological-findings-support-ancient-representations-of-surgical-limb-amputation-part-two-examples-from-the-new-world/ (søkesammendrag)",
+   "fiction": false
+  },
+  {
+   "id": "wheeled_chair",
+   "name_en": "Wheeled Chair",
+   "kind": "tool",
+   "from": 525,
+   "to": null,
+   "region": "Øst-Asia (China)",
+   "what_no": "Kinesisk kunst viser stoler på hjul som bærer mennesker rundt år 525.",
+   "game_no": "Pasienter flyttes raskere mellom stasjoner.",
+   "leads_to": [
+    "self_driven_chair"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Wheelchair",
+   "fiction": false
+  },
+  {
+   "id": "blackened_teeth",
+   "name_en": "Ohaguro",
+   "kind": "practice",
+   "from": 900,
+   "to": 1870,
+   "region": "Øst-Asia (Japan)",
+   "what_no": "Farging av tennene svarte var mote og beskyttet samtidig mot hull.",
+   "game_no": "Overraskende valg: mote som også forebygger.",
+   "leads_to": [
+    "tooth_implant"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Ohaguro",
+   "fiction": false
+  },
+  {
+   "id": "hollow_eye_needle",
+   "name_en": "Hollow Eye Needle",
+   "kind": "tool",
+   "from": 1000,
+   "to": null,
+   "region": "Midtøsten (Mosul, Kairo)",
+   "what_no": "Ammar al-Mawsili sugde ut grå stær med en hul nål.",
+   "game_no": "Oppdagelse som kommer lenge før sprøyten: belønner en Bagdad-gren. Andre ideer: Tidlig prototype: høy gevinst, men upålitelig til den oppgraderes. / Dristig snarvei i øyegrenen: stor gevinst, usikkert utfall.",
+   "leads_to": [
+    "lens_extraction",
+    "hypodermic_syringe",
+    "low_cost_lens"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Ammar_al-Mawsili (årstallet er omtrentlig) ; https://legacy.djo.harvard.edu/files/3379.pdf ; https://en.wikipedia.org/wiki/Ammar_al-Mawsili",
+   "fiction": false
+  },
+  {
+   "id": "house_for_the_dying",
+   "name_en": "Early Hospices",
+   "kind": "place",
+   "from": 1065,
+   "to": null,
+   "region": "Mediterranean, senere hele verden",
+   "what_no": "Hospitser tok først imot reisende og syke; 1800-tallets hus ble mer rettet mot døende.",
+   "game_no": "Lite hus med lampe i vinduet som kan plasseres tidlig.",
+   "leads_to": [
+    "hospice"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Hospice",
+   "fiction": false
+  },
+  {
+   "id": "salerno_womens_healer",
+   "name_en": "Trota of Salerno",
+   "kind": "profession",
+   "from": 1100,
+   "to": null,
+   "region": "Europa (Salerno)",
+   "what_no": "Trota behandlet kvinner og knyttes til en av middelalderens viktigste tekster om kvinnehelse.",
+   "game_no": "Første helbreder med egen kvinnegren.",
+   "leads_to": [
+    "song_womens_medicine"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Trotula",
+   "fiction": false
+  },
+  {
+   "id": "song_womens_medicine",
+   "name_en": "Song Women's Medicine",
+   "kind": "discovery",
+   "from": 1237,
+   "to": null,
+   "region": "Øst-Asia (China)",
+   "what_no": "Chen Zimings store verk samlet kunnskap om kvinnesykdommer og fødsel.",
+   "game_no": "Lærebok som gjør kvinnehelse til eget fag tidlig i en asiatisk gren.",
+   "leads_to": [
+    "birth_progress_chart"
+   ],
+   "source": "https://en.chinaculture.org/info/2013-04/25/content_456643.htm (søkesammendrag; kilder spriker 1236-1238)",
+   "fiction": false
+  },
+  {
+   "id": "reading_glasses",
+   "name_en": "Reading Glasses",
+   "kind": "tool",
+   "from": 1290,
+   "to": null,
+   "region": "Europa (Italia)",
+   "what_no": "Briller ble laget i Nord-Italia rundt 1290 og ga eldre håndverkere lesesynet tilbake.",
+   "game_no": "Friske eldre går tilbake til jobb: hele byen tjener mer. Andre ideer: Ansatte med briller holder seg i jobb: varig bonus til hele laget.",
+   "leads_to": [
+    "reading_glasses_for_all",
+    "brass_microscope",
+    "snellen_chart"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Glasses ; docs/research/11-medisiner-og-utstyr.md",
+   "fiction": false
+  },
+  {
+   "id": "palace_signs",
+   "name_en": "Palace Sign Language",
+   "kind": "practice",
+   "from": 1500,
+   "to": 1900,
+   "region": "Midtøsten (Ottoman Empire)",
+   "what_no": "Ved hoffet i Istanbul brukte døve ansatte et eget tegnspråk.",
+   "game_no": "Stille avdeling: ansatte med tegnspråk jobber uforstyrret av støy.",
+   "leads_to": [
+    "deaf_school"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Ottoman_Sign_Language (årstall omtrentlig)",
+   "fiction": false
+  },
+  {
+   "id": "lead_face_powder",
+   "name_en": "White Lead Face Powder",
+   "kind": "mistake",
+   "from": 1500,
+   "to": 1800,
+   "region": "Europa",
+   "what_no": "Blyhvit sminke skadet huden og forgiftet brukerne.",
+   "game_no": "Luksussalg med skjult regning: tjen nå eller advar kundene.",
+   "leads_to": [
+    "label_law"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Venetian_ceruse (sluttåret er omtrentlig)",
+   "fiction": false
+  },
+  {
+   "id": "self_driven_chair",
+   "name_en": "The Watchmaker's Chair",
+   "kind": "machine",
+   "from": 1655,
+   "to": null,
+   "region": "Europa (Tyskland)",
+   "what_no": "Urmakeren Stephan Farffler bygde sin egen håndsveivede trehjulsstol.",
+   "game_no": "Brukeren er oppfinneren: selvgående pasienter trenger ingen portør.",
+   "leads_to": [
+    "curb_cut",
+    "stoke_games"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Stephan_Farffler",
+   "fiction": false
+  },
+  {
+   "id": "island_signs",
+   "name_en": "The Island Where Everyone Signed",
+   "kind": "practice",
+   "from": 1700,
+   "to": 1952,
+   "region": "Nord-Amerika",
+   "what_no": "På Martha's Vineyard brukte mange innbyggere tegnspråk fordi døvhet var vanlig.",
+   "game_no": "Alternativ vei: lær byen tegn i stedet for å behandle personen.",
+   "leads_to": [
+    "deaf_school"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Martha%27s_Vineyard_Sign_Language",
+   "fiction": false
+  },
+  {
+   "id": "surgeon_dentist_book",
+   "name_en": "The Surgeon Dentist",
+   "kind": "discovery",
+   "from": 1728,
+   "to": null,
+   "region": "Europa (Frankrike)",
+   "what_no": "Pierre Fauchards lærebok gjorde tannpleie til et eget fag og avviste tannormen.",
+   "game_no": "Åpner tannlegeutdanning og fjerner ormekuren.",
+   "leads_to": [
+    "school_dental_nurse",
+    "air_turbine_drill"
+   ],
+   "source": "docs/research/10-tannhelse.md (Fauchard 1728)",
+   "fiction": false
+  },
+  {
+   "id": "lens_extraction",
+   "name_en": "Lens Extraction",
+   "kind": "discovery",
+   "from": 1750,
+   "to": null,
+   "region": "Europa (Frankrike)",
+   "what_no": "Jacques Daviel tok den uklare linsen ut i stedet for å skyve den unna.",
+   "game_no": "Tregere enn nålen, men færre kommer tilbake.",
+   "leads_to": [
+    "artificial_lens"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Cataract_surgery",
+   "fiction": false
+  },
+  {
+   "id": "deaf_school",
+   "name_en": "School for the Deaf",
+   "kind": "place",
+   "from": 1760,
+   "to": null,
+   "region": "Europa (Paris)",
+   "what_no": "Charles-Michel de l'Épée åpnet en skole som underviste med tegn.",
+   "game_no": "Skole mot apparat: to måter å investere på som begge er gyldige.",
+   "leads_to": [
+    "sign_ban",
+    "new_language"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Charles-Michel_de_l%27%C3%89p%C3%A9e",
+   "fiction": false
+  },
+  {
+   "id": "school_for_blind",
+   "name_en": "School for the Blind",
+   "kind": "place",
+   "from": 1785,
+   "to": null,
+   "region": "Europa (Paris)",
+   "what_no": "Valentin Haüy åpnet den første skolen for blinde.",
+   "game_no": "Bruker blir ansatt: elever blir lærere og musikere.",
+   "leads_to": [
+    "raised_dot_writing"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Valentin_Ha%C3%BCy",
+   "fiction": false
+  },
+  {
+   "id": "raised_dot_writing",
+   "name_en": "Braille",
+   "kind": "discovery",
+   "from": 1824,
+   "to": null,
+   "region": "Europa (Frankrike)",
+   "what_no": "Louis Braille var 15 år da han forenklet en eldre nattskrift til punktskrift.",
+   "game_no": "En elev i din egen skole gjør oppfinnelsen hvis skolen er god nok. Andre ideer: Tilgjengelighet som åpner skole og ansatte som ellers ble stengt ute.",
+   "leads_to": [
+    "tactile_paving",
+    "white_cane"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Braille",
+   "fiction": false
+  },
+  {
+   "id": "stolen_consent",
+   "name_en": "Surgery Without Consent",
+   "kind": "mistake",
+   "from": 1845,
+   "to": 1849,
+   "region": "Nord-Amerika",
+   "what_no": "J. Marion Sims øvde på slavebundne kvinner som ikke fritt kunne si nei.",
+   "game_no": "Kan bare leses i arkivet; åpner etikkrådet, aldri en handling i spillet.",
+   "leads_to": [
+    "consent_desk",
+    "fistula_hospital"
+   ],
+   "source": "https://en.wikipedia.org/wiki/J._Marion_Sims (årstallene er ikke bekreftet av meg)",
+   "fiction": false
+  },
+  {
+   "id": "exercise_machines",
+   "name_en": "Steam-Age Gym",
+   "kind": "machine",
+   "from": 1865,
+   "to": 1920,
+   "region": "Europa (Stockholm)",
+   "what_no": "Gustav Zander bygde treningsapparater for behandling lenge før dagens treningssenter.",
+   "game_no": "Hall full av bevegelige maskiner, perfekt for idle-animasjon. Andre ideer: Sal full av hjul og vektstenger: bevegelse blir egen fløy.",
+   "leads_to": [
+    "feeling_limb"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Gustav_Zander (årstallene er omtrentlige) ; https://en.wikipedia.org/wiki/Gustav_Zander",
+   "fiction": false
+  },
+  {
+   "id": "skin_graft",
+   "name_en": "Skin Graft",
+   "kind": "discovery",
+   "from": 1869,
+   "to": null,
+   "region": "Europa",
+   "what_no": "Reverdin flyttet små hudbiter for å dekke sår.",
+   "game_no": "Åpner brannskadeavdelingen.",
+   "leads_to": [
+    "face_rebuild_ward"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Skin_grafting",
+   "fiction": false
+  },
+  {
+   "id": "baby_incubator",
+   "name_en": "Baby Incubator",
+   "kind": "machine",
+   "from": 1880,
+   "to": null,
+   "region": "Europa (Paris)",
+   "what_no": "Stéphane Tarnier varmet for tidlig fødte i en kuvøse.",
+   "game_no": "Varm, lysende kjernemaskin på nyfødtavdelingen. Andre ideer: Varmt lys og liten hånd som vinker; plass er viktigere enn fart.",
+   "leads_to": [
+    "oxygen_blindness",
+    "incubator_sideshow",
+    "kangaroo_care",
+    "artificial_womb",
+    "warm_wrap"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Neonatal_intensive_care_unit ; docs/research/21-teknologikjeder.md",
+   "fiction": false
+  },
+  {
+   "id": "sign_ban",
+   "name_en": "The Milan Sign Ban",
+   "kind": "mistake",
+   "from": 1880,
+   "to": 2010,
+   "region": "Europa, hele verden",
+   "what_no": "En kongress forkastet tegnspråk i døveskolene; skaden ble offentlig beklaget i 2010.",
+   "game_no": "Følg flertallet eller behold tegnlærerne: straff nå, stor belønning senere.",
+   "leads_to": [
+    "new_language"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Second_International_Congress_on_Education_of_the_Deaf",
+   "fiction": false
+  },
+  {
+   "id": "old_age_pension",
+   "name_en": "Old-Age Pension",
+   "kind": "event",
+   "from": 1889,
+   "to": null,
+   "region": "Europa (Tyskland)",
+   "what_no": "Tyskland innførte den første nasjonale alderstrygden, med aldersgrense 70 år.",
+   "game_no": "Politikk som gir jevne betalinger fra eldre pasienter.",
+   "leads_to": [
+    "geriatric_ward"
+   ],
+   "source": "https://www.ssa.gov/history/ottob.html (søkesammendrag)",
+   "fiction": false
+  },
+  {
+   "id": "electric_hearing_aid",
+   "name_en": "Electric Hearing Aid",
+   "kind": "machine",
+   "from": 1898,
+   "to": null,
+   "region": "Nord-Amerika",
+   "what_no": "Elektriske apparater forsterket lyd og ble etter hvert små nok til øret.",
+   "game_no": "Klassisk kjede: bord, lomme, bak øret, inni øret.",
+   "leads_to": [
+    "cochlear_implant"
+   ],
+   "source": "docs/research/21-teknologikjeder.md (hearing)",
+   "fiction": false
+  },
+  {
+   "id": "focal_infection",
+   "name_en": "Pull Every Tooth",
+   "kind": "mistake",
+   "from": 1900,
+   "to": 1940,
+   "region": "Nord-Amerika, Europa",
+   "what_no": "Leger trakk friske tenner fordi de trodde skjulte betennelser ga sykdom ellers i kroppen.",
+   "game_no": "Trend som gir rask inntekt, men mange tannløse gjester senere.",
+   "leads_to": [
+    "tooth_implant"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Focal_infection_theory",
+   "fiction": false
+  },
+  {
+   "id": "hot_pack_nurse",
+   "name_en": "The Hot Pack Nurse",
+   "kind": "profession",
+   "from": 1911,
+   "to": 1952,
+   "region": "Australia, Nord-Amerika",
+   "what_no": "Elizabeth Kenny brukte varme omslag og bevegelse ved polio når leger valgte stive skinner.",
+   "game_no": "Ansett outsideren: legene protesterer, men flere kan gå.",
+   "leads_to": [
+    "spinal_unit"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Elizabeth_Kenny",
+   "fiction": false
+  },
+  {
+   "id": "guide_dog",
+   "name_en": "Guide Dog School",
+   "kind": "practice",
+   "from": 1916,
+   "to": null,
+   "region": "Europa (Tyskland)",
+   "what_no": "Under første verdenskrig ble det laget skoler for førerhunder til soldater som mistet synet.",
+   "game_no": "Hunder går rundt i sentret og følger gjester raskere.",
+   "leads_to": [
+    "white_cane"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Guide_dog (nøyaktig startår ikke bekreftet av meg)",
+   "fiction": false
+  },
+  {
+   "id": "face_rebuild_ward",
+   "name_en": "Face Rebuilding Ward",
+   "kind": "place",
+   "from": 1917,
+   "to": null,
+   "region": "Europa (England)",
+   "what_no": "Harold Gillies bygget opp ansiktene til krigsskadde i et eget sykehus med over 1000 plasser.",
+   "game_no": "Krever samarbeid: låses opp bare når tann, kirurgi og verksted er på nivå.",
+   "leads_to": [
+    "guinea_pig_club"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Harold_Gillies",
+   "fiction": false
+  },
+  {
+   "id": "monkey_glands",
+   "name_en": "Monkey Glands",
+   "kind": "mistake",
+   "from": 1920,
+   "to": 1935,
+   "region": "Europa (Frankrike)",
+   "what_no": "Serge Voronoff solgte kjertelvev fra aper som foryngelse; arbeidet ble avvist.",
+   "game_no": "Kjendistrend: rik kø i én epoke, så pinlig avsløring. Andre ideer: Rik VIP krever evig ungdom: si nei og behold tilliten, eller ta pengene.",
+   "leads_to": [
+    "pig_kidney",
+    "renewal_pod"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Serge_Voronoff (tidsrommet er omtrentlig) ; https://en.wikipedia.org/wiki/Serge_Voronoff (noe detalj eller årstall ikke bekreftet)",
+   "fiction": false
+  },
+  {
+   "id": "shoe_xray",
+   "name_en": "Shoe Shop X-Ray",
+   "kind": "mistake",
+   "from": 1920,
+   "to": 1970,
+   "region": "Nord-Amerika, Europa",
+   "what_no": "Skobutikker brukte røntgen på kundenes føtter uten medisinsk grunn.",
+   "game_no": "Morsom publikumsmagnet som senere må fjernes for strålevern. Andre ideer: Gøy maskin som selger godt; valg om du slår den av når faren er kjent.",
+   "leads_to": [
+    "radiographer"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Shoe-fitting_fluoroscope",
+   "fiction": false
+  },
+  {
+   "id": "school_dental_nurse",
+   "name_en": "School Dental Nurse",
+   "kind": "profession",
+   "from": 1920,
+   "to": null,
+   "region": "Oseania (New Zealand)",
+   "what_no": "New Zealand vedtok å la opplærte tannpleiere behandle barn på skolen.",
+   "game_no": "Billig yrke som sendes ut og stopper køen ved kilden.",
+   "leads_to": [
+    "fluoride_water"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Dental_therapist",
+   "fiction": false
+  },
+  {
+   "id": "horseback_midwives",
+   "name_en": "Horseback Midwives",
+   "kind": "profession",
+   "from": 1925,
+   "to": null,
+   "region": "Nord-Amerika (Kentucky)",
+   "what_no": "Frontier Nursing Service ga jordmorhjelp til avsidesliggende familier.",
+   "game_no": "Hester bærer fødehjelp ut på kartet; blir til bil og drone.",
+   "leads_to": [
+    "birth_progress_chart"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Frontier_Nursing_Service",
+   "fiction": false
+  },
+  {
+   "id": "pap_test",
+   "name_en": "Pap Test",
+   "kind": "discovery",
+   "from": 1928,
+   "to": null,
+   "region": "Nord-Amerika, Europa",
+   "what_no": "Papanikolaou og Babeș fant hver for seg at celler kan avsløre livmorhalskreft tidlig.",
+   "game_no": "Screening gjør store oppdrag til små. Andre ideer: Små prøver på løpende bånd: mange friske svar, og noen få liv reddet tidlig.",
+   "leads_to": [
+    "hpv_vaccine",
+    "triage_arch"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Pap_test (artikkelen oppgir 1920-årene) ; https://en.wikipedia.org/wiki/Pap_test",
+   "fiction": false
+  },
+  {
+   "id": "frog_test",
+   "name_en": "The Frog Test",
+   "kind": "practice",
+   "from": 1930,
+   "to": 1965,
+   "region": "Sørlige Afrika, Europa",
+   "what_no": "Frosker la egg når de fikk hormoner fra urinen til en gravid.",
+   "game_no": "Froskedam som levende laboratorium; dyrene pensjoneres i neste epoke. Andre ideer: Dam med frosker gir raske svar, men naturen betaler til striptesten kommer.",
+   "leads_to": [
+    "home_pregnancy_test",
+    "lateral_flow_test"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Pregnancy_tests_using_animals (årstallene er omtrentlige) ; https://en.wikipedia.org/wiki/Pregnancy_tests_using_animals",
+   "fiction": false
+  },
+  {
+   "id": "geriatric_ward",
+   "name_en": "Geriatric Rehabilitation",
+   "kind": "discovery",
+   "from": 1935,
+   "to": null,
+   "region": "Europa (England)",
+   "what_no": "Marjory Warren sorterte sengeliggende gamle, trente dem og fikk mange hjem.",
+   "game_no": "Oppussing frigjør senger uten å bygge nye.",
+   "leads_to": [
+    "dementia_village"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Marjory_Warren",
+   "fiction": false
+  },
+  {
+   "id": "killing_programme",
+   "name_en": "The Crime Against Disabled People",
+   "kind": "event",
+   "from": 1939,
+   "to": 1945,
+   "region": "Europa (Nazi Tyskland)",
+   "what_no": "Nazistene drepte rundt 200 000 syke og funksjonshemmede i Tyskland og Østerrike.",
+   "game_no": "Ikke spillmekanikk: høyst en stille minnetavle med alder- og etikkvurdering.",
+   "leads_to": [
+    "disability_rights"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Aktion_T4",
+   "fiction": false
+  },
+  {
+   "id": "oxygen_blindness",
+   "name_en": "Too Much Oxygen",
+   "kind": "mistake",
+   "from": 1940,
+   "to": 1955,
+   "region": "Nord-Amerika, Europa, Australia",
+   "what_no": "For mye oksygen i kuvøsene gjorde for tidlig fødte blinde; Kate Campbell viste sammenhengen i 1951.",
+   "game_no": "Kuvøsen har et nivå som er for høyt: mer er ikke alltid bedre.",
+   "leads_to": [
+    "artificial_womb",
+    "kangaroo_care"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Retinopathy_of_prematurity (tidsrommet er omtrentlig)",
+   "fiction": false
+  },
+  {
+   "id": "rubella_detective",
+   "name_en": "The Rubella Detective",
+   "kind": "discovery",
+   "from": 1941,
+   "to": null,
+   "region": "Australia",
+   "what_no": "Øyelegen Norman Gregg så at babyer med grå stær hadde mødre som hadde hatt røde hunder.",
+   "game_no": "Mønster på tvers av øye- og barneavdeling låser opp vaksine.",
+   "leads_to": [
+    "measles_vaccine"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Congenital_rubella_syndrome",
+   "fiction": false
+  },
+  {
+   "id": "spinal_unit",
+   "name_en": "Spinal Recovery Unit",
+   "kind": "place",
+   "from": 1944,
+   "to": null,
+   "region": "Europa (Stoke Mandeville, England)",
+   "what_no": "Ludwig Guttmann ga ryggmargsskadde trening og fremtid i stedet for bare sengeleie.",
+   "game_no": "Rehab-fløy med små mål som fyller en stolpe. Andre ideer: Treningssal der pasienter blir utøvere og senere hjelpere.",
+   "leads_to": [
+    "stoke_games"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Ludwig_Guttmann ; docs/research/18-institusjoner.md [27]",
+   "fiction": false
+  },
+  {
+   "id": "fluoride_water",
+   "name_en": "Fluoride Water",
+   "kind": "discovery",
+   "from": 1945,
+   "to": null,
+   "region": "Nord-Amerika",
+   "what_no": "Grand Rapids tilsatte fluor i drikkevannet, og barn fikk langt færre hull.",
+   "game_no": "Byoppgradering: færre tannpasienter overalt; debatt i byrådet.",
+   "leads_to": [
+    "toothbrush_nylon"
+   ],
+   "source": "docs/research/10-tannhelse.md (1945)",
+   "fiction": false
+  },
+  {
+   "id": "caramel_study",
+   "name_en": "The Caramel Study",
+   "kind": "mistake",
+   "from": 1945,
+   "to": 1955,
+   "region": "Europa (Vipeholm, Sverige)",
+   "what_no": "Forsøk på institusjonsbeboere viste at klebrig sukker gir hull, men de hadde ikke gitt gyldig samtykke.",
+   "game_no": "Etikkvalg: rask kunnskap mot tap av tillit.",
+   "leads_to": [
+    "consent_desk",
+    "fluoride_water"
+   ],
+   "source": "docs/research/10-tannhelse.md (Vipeholm; samtykkedetaljen er ikke bekreftet av meg)",
+   "fiction": false
+  },
+  {
+   "id": "curb_cut",
+   "name_en": "Curb Cut",
+   "kind": "discovery",
+   "from": 1945,
+   "to": null,
+   "region": "Nord-Amerika",
+   "what_no": "Små ramper i fortauskanten hjelper rullestoler, barnevogner og varevogner.",
+   "game_no": "Liten rampe som gjør alle raskere, også ansatte.",
+   "leads_to": [
+    "independent_living"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Curb_cut",
+   "fiction": false
+  },
+  {
+   "id": "closed_institution",
+   "name_en": "The Great Institution",
+   "kind": "mistake",
+   "from": 1947,
+   "to": 1987,
+   "region": "Nord-Amerika",
+   "what_no": "Willowbrook tok inn barn med utviklingshemming; dårlige forhold ble avslørt i 1972.",
+   "game_no": "Stort og billig på papiret, men tilsyn og skandale kommer.",
+   "leads_to": [
+    "independent_living"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Willowbrook_State_School",
+   "fiction": false
+  },
+  {
+   "id": "newborn_score",
+   "name_en": "Newborn Score",
+   "kind": "discovery",
+   "from": 1952,
+   "to": null,
+   "region": "Nord-Amerika",
+   "what_no": "Virginia Apgar laget en rask poengskala for nyfødte.",
+   "game_no": "Fem lys rundt vuggen viser hvem som trenger hjelp først. Andre ideer: Et lite kort kan slå en dyr maskin: billig, varig oppgradering.",
+   "leads_to": [
+    "artificial_womb",
+    "kangaroo_care",
+    "surgery_checklist"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Apgar_score",
+   "fiction": false
+  },
+  {
+   "id": "cochlear_implant",
+   "name_en": "Cochlear Implant",
+   "kind": "machine",
+   "from": 1957,
+   "to": null,
+   "region": "Europa, Nord-Amerika, Australia",
+   "what_no": "Et implantat stimulerer hørselsnerven; flere land utviklet det side om side.",
+   "game_no": "Avansert gren med verdivalg: tilbud, ikke krav. Andre ideer: Tilbud pasienten velger selv, ved siden av en tegnspråkskole.",
+   "leads_to": [
+    "hearing_gene",
+    "brain_computer_interface"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Cochlear_implant ; docs/research/21-teknologikjeder.md",
+   "fiction": false
+  },
+  {
+   "id": "pregnancy_ultrasound",
+   "name_en": "Pregnancy Ultrasound",
+   "kind": "machine",
+   "from": 1958,
+   "to": null,
+   "region": "Europa (Scotland)",
+   "what_no": "Ian Donald brukte ultralyd fra industrien til å se fosteret.",
+   "game_no": "Bytt inn fabrikkutstyr og få sykehusmaskin. Andre ideer: Industrigrenen låner bort en maskin til helse: krysskobling mellom grener.",
+   "leads_to": [
+    "artificial_womb",
+    "ai_image_helper"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Medical_ultrasound ; docs/research/08-historie-1945-i-dag.md",
+   "fiction": false
+  },
+  {
+   "id": "birth_control_pill",
+   "name_en": "Birth Control Pill",
+   "kind": "medicine",
+   "from": 1960,
+   "to": null,
+   "region": "Nord-Amerika, hele verden",
+   "what_no": "P-pillen ga kvinner ny kontroll over egne svangerskap.",
+   "game_no": "Færre fødsler, flere kvinner i utdanning: hele byen skifter kurve. Andre ideer: Samfunnskort: flere får utdanning, og nye ansatte blir tilgjengelige.",
+   "leads_to": [
+    "patient_leaflet"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Combined_oral_contraceptive_pill",
+   "fiction": false
+  },
+  {
+   "id": "stubborn_reviewer",
+   "name_en": "The Stubborn Reviewer",
+   "kind": "profession",
+   "from": 1960,
+   "to": 1962,
+   "region": "Nord-Amerika",
+   "what_no": "Frances Kelsey nektet å godkjenne thalidomid uten bedre bevis.",
+   "game_no": "Ansatt som bremser salg, men stopper katastrofer. Andre ideer: Gi inspektøren tid: tapt omsetning nå hindrer katastrofe. / Ansatt som er upopulær fordi hun bremser, og som en dag redder hele byen.",
+   "leads_to": [
+    "thalidomide",
+    "proof_law"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Frances_Oldham_Kelsey",
+   "fiction": false
+  },
+  {
+   "id": "tooth_implant",
+   "name_en": "Titanium Tooth Implant",
+   "kind": "tool",
+   "from": 1965,
+   "to": null,
+   "region": "Europa (Sverige)",
+   "what_no": "Brånemark fant at titan gror fast i bein, og satte tenner i sin første pasient.",
+   "game_no": "Åpner både faste tenner og beinfestede proteser.",
+   "leads_to": [
+    "second_skin_limb",
+    "new_teeth_drug"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Osseointegration",
+   "fiction": false
+  },
+  {
+   "id": "tactile_paving",
+   "name_en": "Tactile Paving",
+   "kind": "discovery",
+   "from": 1967,
+   "to": null,
+   "region": "Øst-Asia (Okayama, Japan)",
+   "what_no": "Seiichi Miyakes knotteblokker leder blinde trygt langs gaten.",
+   "game_no": "Gulvflis som gjør alle ganger raskere og er vakker å se vokse.",
+   "leads_to": [
+    "curb_cut"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Tactile_paving",
+   "fiction": false
+  },
+  {
+   "id": "home_pregnancy_test",
+   "name_en": "Home Pregnancy Test",
+   "kind": "tool",
+   "from": 1967,
+   "to": null,
+   "region": "Nord-Amerika",
+   "what_no": "Designeren Margaret Crane laget hjemmetesten, men den måtte vente rundt ti år på salg.",
+   "game_no": "Gi kontrollen til folk: mindre kø, men legene protesterer.",
+   "leads_to": [
+    "lateral_flow_test"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Margaret_Crane",
+   "fiction": false
+  },
+  {
+   "id": "risky_iud",
+   "name_en": "The Untested Shield",
+   "kind": "mistake",
+   "from": 1971,
+   "to": 1974,
+   "region": "Nord-Amerika",
+   "what_no": "En spiral ble solgt til millioner før infeksjonsfaren var avklart; saken førte til strengere regler.",
+   "game_no": "Hopp over testing og lanser først, eller vent og unngå tilbakekalling.",
+   "leads_to": [
+    "drug_agency"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Dalkon_Shield",
+   "fiction": false
+  },
+  {
+   "id": "birth_progress_chart",
+   "name_en": "Birth Progress Chart",
+   "kind": "tool",
+   "from": 1972,
+   "to": null,
+   "region": "Sørlige Afrika (Zimbabwe)",
+   "what_no": "Philpott og Castle laget et enkelt skjema som viser når en fødsel trenger hjelp.",
+   "game_no": "Papirark som gir tidlig varsel og bedre prioritering.",
+   "leads_to": [
+    "bleeding_drape"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Partogram",
+   "fiction": false
+  },
+  {
+   "id": "independent_living",
+   "name_en": "Independent Living Center",
+   "kind": "place",
+   "from": 1972,
+   "to": null,
+   "region": "Nord-Amerika (Berkeley)",
+   "what_no": "Funksjonshemmede aktivister startet et senter der de selv bestemte hjelpen.",
+   "game_no": "La brukerne styre: mindre kontroll, mye mer tillit.",
+   "leads_to": [
+    "disability_rights"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Independent_living",
+   "fiction": false
+  },
+  {
+   "id": "new_language",
+   "name_en": "A Brand New Language",
+   "kind": "event",
+   "from": 1977,
+   "to": null,
+   "region": "Mellom-Amerika (Nicaragua)",
+   "what_no": "Da døve barn endelig ble samlet på skole, skapte de et eget språk.",
+   "game_no": "Uventet belønning når nok elever møtes.",
+   "leads_to": [
+    "island_signs"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Nicaraguan_Sign_Language",
+   "fiction": false
+  },
+  {
+   "id": "formula_boycott",
+   "name_en": "The Formula Boycott",
+   "kind": "event",
+   "from": 1977,
+   "to": 1981,
+   "region": "Nord-Amerika, hele verden",
+   "what_no": "Folk boikottet et stort selskap for salgsmetodene for morsmelkerstatning, og WHO laget regler.",
+   "game_no": "Rykte slår inntekt: byen kan slutte å handle hos deg.",
+   "leads_to": [
+    "breast_pump"
+   ],
+   "source": "https://en.wikipedia.org/wiki/1977_Nestl%C3%A9_boycott",
+   "fiction": false
+  },
+  {
+   "id": "test_tube_baby",
+   "name_en": "IVF",
+   "kind": "discovery",
+   "from": 1978,
+   "to": null,
+   "region": "Europa (England), Sør-Asia (India)",
+   "what_no": "Louise Brown ble født etter befruktning utenfor kroppen; et barn i India kom 70 dager senere.",
+   "game_no": "Kappløp mellom to land, samme oppdagelse.",
+   "leads_to": [
+    "artificial_womb"
+   ],
+   "source": "https://en.wikipedia.org/wiki/In_vitro_fertilisation",
+   "fiction": false
+  },
+  {
+   "id": "vitamin_a_capsule",
+   "name_en": "Vitamin A Capsule",
+   "kind": "medicine",
+   "from": 1986,
+   "to": null,
+   "region": "Sørøst-Asia (Aceh, Indonesia)",
+   "what_no": "Et stort forsøk viste at A-vitamin beskyttet både syn og liv hos barn med mangel.",
+   "game_no": "Svært billig kapsel med stor virkning på barnekøen.",
+   "leads_to": [
+    "food_fortification"
+   ],
+   "source": "https://laskerfoundation.org/alfred-sommer-discovering-a-two-cent-remedy-that-saves-childrens-lives/ (søkesammendrag)",
+   "fiction": false
+  },
+  {
+   "id": "community_hospice",
+   "name_en": "Neighbourhood Care Network",
+   "kind": "practice",
+   "from": 1993,
+   "to": null,
+   "region": "Sør-Asia (Kerala, India)",
+   "what_no": "Naboer og frivillige hjelper alvorlig syke hjemme sammen med fagfolk.",
+   "game_no": "Omsorg uten bygg: nettverk av lys brer seg på kartet.",
+   "leads_to": [
+    "home_ward"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5813368 (søkesammendrag; nettverket fikk navn 1999-2000)",
+   "fiction": false
+  },
+  {
+   "id": "uganda_morphine",
+   "name_en": "Affordable Pain Relief in Uganda",
+   "kind": "practice",
+   "from": 1993,
+   "to": null,
+   "region": "Øst-Afrika (Uganda)",
+   "what_no": "Hospice Africa Uganda bygde en rimelig modell for lindring.",
+   "game_no": "Rimelig lokal modell låser opp lindring i alle byer.",
+   "leads_to": [
+    "community_hospice"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Hospice_Africa_Uganda",
+   "fiction": false
+  },
+  {
+   "id": "upright_birth",
+   "name_en": "Upright Birth Room",
+   "kind": "practice",
+   "from": 1999,
+   "to": 2007,
+   "region": "Sør-Amerika (Ayacucho, Peru)",
+   "what_no": "Tau, benk og quechua-språk fikk andelen klinikkfødsler fra 6 til 83 prosent.",
+   "game_no": "Tilpass rommet til folk, så kommer køen av seg selv.",
+   "leads_to": [
+    "rural_midwife_registry"
+   ],
+   "source": "https://scielosp.org/article/bwho/2009.v87n9/724-729 (søkesammendrag)",
+   "fiction": false
+  },
+  {
+   "id": "cork_trick",
+   "name_en": "The Cork Trick",
+   "kind": "tool",
+   "from": 2006,
+   "to": null,
+   "region": "Sør-Amerika (Argentina)",
+   "what_no": "En bilmekaniker fikk ideen til et fødselsredskap av et korktriks med vinflaske.",
+   "game_no": "Oppfinner kan komme fra verkstedet: gi alle ansatte ideboks.",
+   "leads_to": [
+    "vacuum_extractor"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Odon_device",
+   "fiction": false
+  },
+  {
+   "id": "low_cost_pads",
+   "name_en": "The Pad Machine",
+   "kind": "machine",
+   "from": 2006,
+   "to": null,
+   "region": "Sør-Asia (India)",
+   "what_no": "Arunachalam Muruganantham laget en rimelig maskin for bind.",
+   "game_no": "Selg maskinen til kvinnegrupper og få mange små fabrikker.",
+   "leads_to": [
+    "menstrual_products"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Arunachalam_Muruganantham (årstallet er ikke bekreftet av meg)",
+   "fiction": false
+  },
+  {
+   "id": "disability_rights",
+   "name_en": "Disability Rights Convention",
+   "kind": "event",
+   "from": 2006,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "FN vedtok en konvensjon om like rettigheter for mennesker med funksjonsnedsettelse.",
+   "game_no": "Global standard: alle bygg må ha rampe, tegn og punktskrift.",
+   "leads_to": [
+    "patient_voice"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Convention_on_the_Rights_of_Persons_with_Disabilities",
+   "fiction": false
+  },
+  {
+   "id": "retina_implant",
+   "name_en": "Retinal Implant",
+   "kind": "machine",
+   "from": 2011,
+   "to": 2019,
+   "region": "Europa, Nord-Amerika",
+   "what_no": "Argus II var det første godkjente netthinneimplantatet.",
+   "game_no": "Valg med ansvar: støtter du implantatet når produsenten slutter?",
+   "leads_to": [
+    "orphaned_bionic_eyes",
+    "sight_chip"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Retinal_implant (sluttåret er ikke bekreftet av meg)",
+   "fiction": false
+  },
+  {
+   "id": "sight_gene_therapy",
+   "name_en": "Sight Gene Therapy",
+   "kind": "cure",
+   "from": 2017,
+   "to": null,
+   "region": "Nord-Amerika",
+   "what_no": "En genterapi mot en arvelig øyesykdom ble godkjent i USA.",
+   "game_no": "Svært dyr, sjelden pasient som åpner genlaboratoriet.",
+   "leads_to": [
+    "hearing_gene"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Voretigene_neparvovec",
+   "fiction": false
+  },
+  {
+   "id": "bleeding_drape",
+   "name_en": "Bleeding Alarm Drape",
+   "kind": "tool",
+   "from": 2023,
+   "to": null,
+   "region": "Afrika, Sør-Asia",
+   "what_no": "Et måleduk og en fast tiltakspakke ga 60 prosent færre alvorlige blødninger etter fødsel.",
+   "game_no": "Billig pakke slår dyr maskin.",
+   "leads_to": [
+    "cradle_ward"
+   ],
+   "source": "https://www.who.int/news/item/09-05-2023-lifesaving-solution-dramatically-reduces-severe-bleeding-after-childbirth (søkesammendrag)",
+   "fiction": false
+  },
+  {
+   "id": "reading_glasses_for_all",
+   "name_en": "Glasses for Every Worker",
+   "kind": "event",
+   "from": 2024,
+   "to": null,
+   "region": "Sør-Asia (Bangladesh)",
+   "what_no": "Et forsøk ga gratis lesebriller til arbeidere, og inntekten deres økte med omtrent en tredel.",
+   "game_no": "Bistandsoppdrag som gjør byen rikere etterpå.",
+   "leads_to": [
+    "low_cost_lens"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10990163/ (søkesammendrag)",
+   "fiction": false
+  },
+  {
+   "id": "trachoma",
+   "name_en": "Trachoma",
+   "kind": "disease",
+   "from": 2026,
+   "to": null,
+   "region": "Afrika, Midtøsten, Asia",
+   "what_no": "Smittsom øyesykdom som bekjempes med kirurgi, antibiotika, ansiktsvask og rent miljø; 34 land er kvitt den som folkehelseproblem.",
+   "game_no": "Rent vann og klinikk må bygges sammen for å vinne regionen. Andre ideer: Pakke av fire små oppgraderinger som bare virker fullt sammen. / Land lyser opp på verdenskartet ett etter ett.",
+   "leads_to": [
+    "river_blindness_drug",
+    "clean_water_choice",
+    "eradication_wall"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Trachoma ; https://www.who.int/news-room/fact-sheets/detail/trachoma ; https://www.who.int/news/item/23-04-2026-algeria-eliminates-trachoma-as-a-public-health-problem",
+   "fiction": false
+  },
+  {
+   "id": "chewing_stick",
+   "name_en": "Chewing Stick",
+   "kind": "practice",
+   "from": null,
+   "to": null,
+   "region": "Midtøsten, Afrika, Sør-Asia",
+   "what_no": "Kvisten miswak fra Salvadora-treet brukes til å rense tenner.",
+   "game_no": "Billig forebygging: hver kvist ut gir færre tannpasienter senere.",
+   "leads_to": [
+    "school_dental_nurse",
+    "fluoride_water"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Miswak",
+   "fiction": false
+  },
+  {
+   "id": "noma",
+   "name_en": "Noma",
+   "kind": "disease",
+   "from": null,
+   "to": null,
+   "region": "Mest Afrika sør for Sahara",
+   "what_no": "En alvorlig munnsykdom som særlig rammer underernærte barn; på WHOs liste over forsømte sykdommer fra 2023.",
+   "game_no": "Oppdrag: mat, munnstell og tidlig hjelp stopper den. Vises aldri nært.",
+   "leads_to": [
+    "school_dental_nurse",
+    "penicillin"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Noma_(disease)",
+   "fiction": false
+  },
+  {
+   "id": "smoke_baby_welcome",
+   "name_en": "Smoking Ceremony for Newborns",
+   "kind": "practice",
+   "from": null,
+   "to": null,
+   "region": "Australia (Aboriginal peoples)",
+   "what_no": "Noen aboriginske folk ønsker nyfødte velkommen med røyk fra innfødte planter.",
+   "game_no": "Kulturgren som gir trygghet; må lages sammen med folk som eier skikken.",
+   "leads_to": [
+    "upright_birth"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Smoking_ceremony (søkesammendrag)",
+   "fiction": false
+  },
+  {
+   "id": "childbed_fever",
+   "name_en": "Childbed Fever",
+   "kind": "disease",
+   "from": null,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Alexander Gordon skrev i 1795 at leger og jordmødre bar smitten; Semmelweis innførte håndvask i 1847.",
+   "game_no": "Bevis kommer tidlig, men ansatte tror deg først når ryktet er høyt nok.",
+   "leads_to": [
+    "semmelweis"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Postpartum_infections ; docs/research/07-historie-1800-1945.md (1847)",
+   "fiction": false
+  },
+  {
+   "id": "month_of_rest",
+   "name_en": "Sitting the Month",
+   "kind": "practice",
+   "from": null,
+   "to": null,
+   "region": "Øst-Asia, hele verden",
+   "what_no": "Mange kulturer lar den nybakte moren hvile i rundt en måned.",
+   "game_no": "Valg: lange opphold og høy ro, eller rask utskriving.",
+   "leads_to": [
+    "cradle_ward"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Postpartum_confinement",
+   "fiction": false
+  },
+  {
+   "id": "barley_pregnancy_test",
+   "name_en": "Barley Pregnancy Test",
+   "kind": "practice",
+   "from": null,
+   "to": null,
+   "region": "Nord-Afrika (Egypt)",
+   "what_no": "I det gamle Egypt ble korn vannet med urin for å se om en kvinne var gravid.",
+   "game_no": "Potter spirer på benken mens spilleren venter på svar. Andre ideer: Morsom test med spirende korn: treg, billig og bare delvis pålitelig.",
+   "leads_to": [
+    "frog_test",
+    "home_pregnancy_test"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Pregnancy_test ; docs/research/05-historie-forhistorie-antikken.md",
+   "fiction": false
+  },
+  {
+   "id": "feeling_limb",
+   "name_en": "Feeling Limb",
+   "kind": "machine",
+   "from": 2075,
+   "to": null,
+   "region": "Overalt",
+   "what_no": "En tenkt protese gir full følelse tilbake.",
+   "game_no": "Pasienten kjenner gresset; sluttnivå i protesekjeden.",
+   "leads_to": [],
+   "source": "docs/research/21-teknologikjeder.md (fiksjon)",
+   "fiction": true
+  },
+  {
+   "id": "star_nursery",
+   "name_en": "Star Nursery",
+   "kind": "place",
+   "from": 2200,
+   "to": null,
+   "region": "Space",
+   "what_no": "En tenkt barselavdeling for mange arter med ulik varme, luft og tyngde.",
+   "game_no": "Hver vugge har egen planetinnstilling.",
+   "leads_to": [],
+   "source": "fiksjon, egen idé",
+   "fiction": true
+  }
+ ]
+}

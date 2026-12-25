@@ -1,0 +1,2404 @@
+{
+ "domain": "machines-tools",
+ "entries": [
+  {
+   "id": "neanderthal_tooth_pick",
+   "name_en": "Stone Tooth Pick",
+   "kind": "tool",
+   "from": -57000,
+   "to": null,
+   "region": "Nord-Asia (Sibir)",
+   "what_no": "Et hull i en neandertalerjeksel fra Chagyrskaya-hulen er trolig boret med en steinspiss.",
+   "game_no": "Det aller første tannredskapet: mange raske trykk gir én glad pasient.",
+   "leads_to": [
+    "stone_tooth_drill"
+   ],
+   "source": "docs/research/05-historie-forhistorie-antikken.md",
+   "fiction": false
+  },
+  {
+   "id": "mortar_pestle",
+   "name_en": "Mortar and Pestle",
+   "kind": "tool",
+   "from": -35000,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Stein som knuser urter og andre stoffer til pulver, brukt fram til i dag.",
+   "game_no": "Første maskin som lager varer; hver epoke bytter materiale, men støtet i takt består. Andre ideer: Første stasjon man går bort til; hvert nivå bytter stein mot bronse, porselen og motor.",
+   "leads_to": [
+    "albarello_jar",
+    "pill_press",
+    "clay_prescriptions",
+    "first_pills"
+   ],
+   "source": "docs/research/11-medisiner-og-utstyr.md",
+   "fiction": false
+  },
+  {
+   "id": "beeswax_filling",
+   "name_en": "Beeswax Filling",
+   "kind": "tool",
+   "from": -4500,
+   "to": null,
+   "region": "Europa (Slovenia)",
+   "what_no": "En sprukket tann fra Lonche har bivoks på seg, kanskje lagt på før døden.",
+   "game_no": "Bikube ved siden av tannplassen: billig fylling som må fornyes ofte. Andre ideer: Første vare som bæres fra hylle til tannstol.",
+   "leads_to": [
+    "silver_paste"
+   ],
+   "source": "docs/research/05-historie-forhistorie-antikken.md ; docs/research/05-historie-forhistorie-antikken.md (Lonche)",
+   "fiction": false
+  },
+  {
+   "id": "artificial_eye",
+   "name_en": "Artificial Eye",
+   "kind": "tool",
+   "from": -2900,
+   "to": null,
+   "region": "Vest-Asia (Shahr-e Sukhteh, Iran)",
+   "what_no": "En kvinne ble gravlagt med et kunstig øye, det eldste kjente funnet av sitt slag.",
+   "game_no": "Lite verksted med lav fart og høy verdi per ferdige øye.",
+   "leads_to": [
+    "wooden_toe",
+    "artificial_lens"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Ocular_prosthesis",
+   "fiction": false
+  },
+  {
+   "id": "obsidian_blade",
+   "name_en": "Obsidian Blade",
+   "kind": "tool",
+   "from": -2100,
+   "to": null,
+   "region": "Vest-Asia (Tyrkia)",
+   "what_no": "Skalpeller av vulkansk glass eldre enn 2100 f.Kr. er funnet i en bosetning fra bronsealderen.",
+   "game_no": "Skarpest av alle kniver, men sprø: raskere arbeid mot hyppig bytte.",
+   "leads_to": [
+    "bronze_lancet",
+    "electrosurgery"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Obsidian",
+   "fiction": false
+  },
+  {
+   "id": "bronze_lancet",
+   "name_en": "Bronze Lancet",
+   "kind": "tool",
+   "from": -1750,
+   "to": null,
+   "region": "Vest-Asia (Mesopotamia)",
+   "what_no": "Hammurabis lov nevner lege, bronselansett og både lønn og straff.",
+   "game_no": "Valg: høy pris og høy risiko, eller lav pris og trygghet.",
+   "leads_to": [
+    "scarificator",
+    "hypodermic_syringe"
+   ],
+   "source": "docs/research/05-historie-forhistorie-antikken.md",
+   "fiction": false
+  },
+  {
+   "id": "steam_brick",
+   "name_en": "Steam Brick",
+   "kind": "tool",
+   "from": -1550,
+   "to": null,
+   "region": "Nord-Afrika (Egypt)",
+   "what_no": "Urter ble varmet på stein, og dampen ble pustet inn mot tung pust.",
+   "game_no": "Glødende stein med dampsky: start på en hel pustelinje. Andre ideer: Synlig dampstasjon med kort kø for tung pust. / Liten dampstasjon med egen kort kø og fin animasjon.",
+   "leads_to": [
+    "mudge_inhaler",
+    "inhaler"
+   ],
+   "source": "docs/research/05-historie-forhistorie-antikken.md",
+   "fiction": false
+  },
+  {
+   "id": "birthing_chair",
+   "name_en": "Birthing Chair",
+   "kind": "tool",
+   "from": -1450,
+   "to": null,
+   "region": "Nord-Afrika (Egypt)",
+   "what_no": "Fødestolen kan spores tilbake til Egypt.",
+   "game_no": "Første møbel i fødeavdelingen; valg mellom stol og seng gir ulik fart og ro. Andre ideer: Første fødestasjon; sittende fødsel kan velges igjen senere.",
+   "leads_to": [
+    "birth_machine",
+    "birthing_forceps",
+    "upright_birth"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Birthing_chair",
+   "fiction": false
+  },
+  {
+   "id": "gold_band_teeth",
+   "name_en": "Gold-Band Teeth",
+   "kind": "tool",
+   "from": -630,
+   "to": null,
+   "region": "Sør-Europa (etruskerne)",
+   "what_no": "Gullbånd holdt løse eller erstattede tenner på plass.",
+   "game_no": "Luksusvare som gir mye penger, men få behandlede.",
+   "leads_to": [
+    "wooden_dentures",
+    "tooth_implant"
+   ],
+   "source": "docs/research/10-tannhelse.md",
+   "fiction": false
+  },
+  {
+   "id": "moxa_cone",
+   "name_en": "Moxa Burner",
+   "kind": "tool",
+   "from": -500,
+   "to": null,
+   "region": "Øst-Asia",
+   "what_no": "Tørket burot brennes på eller nær bestemte punkter på kroppen.",
+   "game_no": "Duftende røyk senker uro i køen, uten å kurere smitte.",
+   "leads_to": [
+    "acupuncture"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Moxibustion",
+   "fiction": false
+  },
+  {
+   "id": "hippocratic_bench",
+   "name_en": "Stretching Bench",
+   "kind": "machine",
+   "from": -400,
+   "to": null,
+   "region": "Sør-Europa (Hellas)",
+   "what_no": "Benk med strekk som skulle rette brudd og ledd ute av stilling.",
+   "game_no": "Sveiv og tau: første behandlingsmaskin spilleren drar i selv.",
+   "leads_to": [
+    "thomas_splint",
+    "ilizarov_frame"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Hippocratic_bench",
+   "fiction": false
+  },
+  {
+   "id": "andean_tumi",
+   "name_en": "Andean Skull Surgery Kit",
+   "kind": "tool",
+   "from": -400,
+   "to": 1500,
+   "region": "Sør-Amerika (Andesfjellene)",
+   "what_no": "Hodeskaller fra inkatiden tyder på at 75–83 % overlevde slik kirurgi, bedre enn i den amerikanske borgerkrigen.",
+   "game_no": "Ekspertgren i Andes: øving over århundrer gjør et farlig inngrep trygt.",
+   "leads_to": [
+    "ligature"
+   ],
+   "source": "https://www.smithsonianmag.com/smart-news/inca-head-crackers-had-better-success-rates-civil-war-surgeons-180969324/",
+   "fiction": false
+  },
+  {
+   "id": "capua_leg",
+   "name_en": "Capua Leg",
+   "kind": "tool",
+   "from": -300,
+   "to": null,
+   "region": "Sør-Europa (Italia)",
+   "what_no": "Et av de eldste kjente kunstige beina kommer fra en grav i Capua.",
+   "game_no": "Neste protesetrinn: bronseplater hamres i takt.",
+   "leads_to": [
+    "iron_hand",
+    "hanger_limb"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Capua_Leg",
+   "fiction": false
+  },
+  {
+   "id": "roman_instrument_set",
+   "name_en": "Roman Surgeon Set",
+   "kind": "tool",
+   "from": 200,
+   "to": 260,
+   "region": "Sør-Europa (Rimini)",
+   "what_no": "Rundt 150 kirurgiske redskaper er funnet i et romersk legehus; årene her er omtrentlige og ikke bekreftet.",
+   "game_no": "Verktøyvegg som fylles bit for bit og øker variasjonen i pasienter.",
+   "leads_to": [
+    "al_zahrawi_tools"
+   ],
+   "source": "docs/research/05-historie-forhistorie-antikken.md",
+   "fiction": false
+  },
+  {
+   "id": "urine_flask",
+   "name_en": "Urine Flask",
+   "kind": "tool",
+   "from": 600,
+   "to": 1700,
+   "region": "Bysants, Midtøsten og Europa",
+   "what_no": "Glasskolbe for å lese sykdom av farge og bunnfall; årene er omtrentlige.",
+   "game_no": "Fargesortering av kolber: rask diagnose, men ofte feil rom.",
+   "leads_to": [
+    "colour_wheel",
+    "glucose_meter"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Uroscopy",
+   "fiction": false
+  },
+  {
+   "id": "hog_bristle_brush",
+   "name_en": "Bristle Toothbrush",
+   "kind": "tool",
+   "from": 619,
+   "to": null,
+   "region": "Øst-Asia (Kina)",
+   "what_no": "Tannbørste med griseblust er knyttet til Tang-dynastiet (619–907).",
+   "game_no": "Forebygging: færre tannpasienter, altså mindre inntekt, men høyere folkehelse.",
+   "leads_to": [
+    "fluoride_water"
+   ],
+   "source": "docs/research/11-medisiner-og-utstyr.md",
+   "fiction": false
+  },
+  {
+   "id": "silver_paste",
+   "name_en": "Silver Paste Filling",
+   "kind": "tool",
+   "from": 659,
+   "to": null,
+   "region": "Øst-Asia (Kina)",
+   "what_no": "En tidlig sølvmasse for tenner er omtalt i Kina under Tang-tiden.",
+   "game_no": "Kina finner fyllingen lenge før Europa: belønning for å velge østlig spor.",
+   "leads_to": [
+    "fauchard_drill",
+    "tooth_implant"
+   ],
+   "source": "docs/research/11-medisiner-og-utstyr.md",
+   "fiction": false
+  },
+  {
+   "id": "brass_vessel_salve",
+   "name_en": "Brass Vessel Eye Salve",
+   "kind": "tool",
+   "from": 900,
+   "to": null,
+   "region": "Nord-Europa (England)",
+   "what_no": "Balds øyesalve sto ni netter i messingkar og drepte bakterier i moderne laboratorietester.",
+   "game_no": "Produksjon som tar ni netter: perfekt vare å høste etter en pause.",
+   "leads_to": [
+    "deep_tank"
+   ],
+   "source": "docs/research/06-historie-middelalder-1800.md",
+   "fiction": false
+  },
+  {
+   "id": "al_zahrawi_tools",
+   "name_en": "The 200 Tools",
+   "kind": "tool",
+   "from": 1000,
+   "to": null,
+   "region": "Sør-Europa (Córdoba)",
+   "what_no": "Al-Zahrawi beskrev og tegnet over 200 kirurgiske redskaper.",
+   "game_no": "Smie og tegnebord: tegn et redskap én gang, bruk det for alltid. Andre ideer: Verktøyvegg som fylles, der hvert redskap åpner en ny plage.",
+   "leads_to": [
+    "lithotrite",
+    "birthing_forceps",
+    "sabuncuoglu_atlas"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Al-Tasrif ; docs/research/06-historie-middelalder-1800.md",
+   "fiction": false
+  },
+  {
+   "id": "bronze_acupuncture_figure",
+   "name_en": "Bronze Training Figure",
+   "kind": "tool",
+   "from": 1027,
+   "to": null,
+   "region": "Øst-Asia (Kina)",
+   "what_no": "Wang Weiyi fikk støpt to bronsefigurer i kroppsstørrelse for å lære bort nålepunktene.",
+   "game_no": "Skolestatue med lysende punkter; alle ansatte lærer samtidig. Andre ideer: Lysende treningsdukke som hever de ansattes nivå.",
+   "leads_to": [
+    "birth_machine",
+    "resusci_anne"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Wang_Weiyi_(physician)",
+   "fiction": false
+  },
+  {
+   "id": "camel_hospital",
+   "name_en": "Camel Hospital",
+   "kind": "machine",
+   "from": 1100,
+   "to": null,
+   "region": "Vest-Asia (Seldsjukkriket)",
+   "what_no": "Kilder forteller om et reisende sykehus båret av rundt 40 kameler.",
+   "game_no": "Karavane som henter pasienter fra kartet mens spilleren er borte.",
+   "leads_to": [
+    "hospital_train",
+    "field_xray_car"
+   ],
+   "source": "https://www.aramcoworld.com/articles/2017/the-islamic-roots-of-the-modern-hospital",
+   "fiction": false
+  },
+  {
+   "id": "albarello_jar",
+   "name_en": "Apothecary Jar",
+   "kind": "tool",
+   "from": 1344,
+   "to": null,
+   "region": "Middelhavet",
+   "what_no": "Innsvinget keramikkrukke for medisiner, lett å gripe fra en full hylle.",
+   "game_no": "Vegg av fargede krukker som viser lageret uten tall.",
+   "leads_to": [
+    "gelatin_capsule"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Albarello",
+   "fiction": false
+  },
+  {
+   "id": "horse_cart_ambulance",
+   "name_en": "Horse Cart Ambulance",
+   "kind": "machine",
+   "from": 1487,
+   "to": null,
+   "region": "Sør-Europa (Spania)",
+   "what_no": "Vogner hentet sårede fra slagmarken.",
+   "game_no": "Første henting utenfra: køen kommer til deg i puljer.",
+   "leads_to": [
+    "flying_ambulance_triage"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Ambulance",
+   "fiction": false
+  },
+  {
+   "id": "wooden_dentures",
+   "name_en": "Wooden Dentures",
+   "kind": "tool",
+   "from": 1500,
+   "to": 1900,
+   "region": "Øst-Asia (Japan)",
+   "what_no": "Hele gebisser av tre ble laget i Japan fra tidlig 1500-tall.",
+   "game_no": "Treskjærerverksted: billig og godt lenge før porselen. Andre ideer: Håndverksgren: snekkeren blir tanntekniker.",
+   "leads_to": [
+    "tooth_implant"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Dentures",
+   "fiction": false
+  },
+  {
+   "id": "goa_stone",
+   "name_en": "Goa Stone",
+   "kind": "mistake",
+   "from": 1550,
+   "to": 1835,
+   "region": "Sør-Asia (Goa, India)",
+   "what_no": "Kunstig mirakelstein solgt dyrt mot gift og sykdom.",
+   "game_no": "Fristelsen: stor inntekt nå, tapt tillit når laboratoriet åpner.",
+   "leads_to": [
+    "theriac",
+    "radium_water"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Goa_stone",
+   "fiction": false
+  },
+  {
+   "id": "rolling_chair",
+   "name_en": "Rolling Chair",
+   "kind": "machine",
+   "from": 1595,
+   "to": null,
+   "region": "Sør-Europa (Spania)",
+   "what_no": "En stol på hjul ble laget for en konge lenge før vanlige folk fikk en.",
+   "game_no": "Starter som luksus for én, blir hverdagsfart for alle.",
+   "leads_to": [
+    "folding_wheelchair"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Wheelchair",
+   "fiction": false
+  },
+  {
+   "id": "birthing_forceps",
+   "name_en": "Secret Birthing Forceps",
+   "kind": "tool",
+   "from": 1600,
+   "to": null,
+   "region": "Nord-Europa (England)",
+   "what_no": "Familien Chamberlen holdt fødselstangen hemmelig i rundt 150 år.",
+   "game_no": "Stort valg: hold oppfinnelsen hemmelig for penger, eller del den og løft alle. Andre ideer: Hold oppfinnelsen hemmelig for penger, eller del den og redd flere.",
+   "leads_to": [
+    "vacuum_extractor",
+    "cork_trick"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Obstetrical_forceps ; docs/research/11-medisiner-og-utstyr.md (Birthing Forceps) ; https://en.wikipedia.org/wiki/Obstetrical_forceps (hemmeligholdet er ikke bekreftet av meg)",
+   "fiction": false
+  },
+  {
+   "id": "pulsilogium",
+   "name_en": "Pulse Pendulum",
+   "kind": "tool",
+   "from": 1602,
+   "to": null,
+   "region": "Sør-Europa (Italia)",
+   "what_no": "Santorio målte pulsen med en pendel.",
+   "game_no": "Første tall i spillet: pendelen gjør en følelse om til en måling.",
+   "leads_to": [
+    "sphygmograph",
+    "ecg_machine"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Santorio_Santorio",
+   "fiction": false
+  },
+  {
+   "id": "hospital_ship",
+   "name_en": "Hospital Ship",
+   "kind": "machine",
+   "from": 1608,
+   "to": null,
+   "region": "Middelhavet og verdenshavene",
+   "what_no": "Goodwill fulgte en britisk flåte og kan ha vært landets første sykehusskip.",
+   "game_no": "Flytende avdeling som seiler til nye regioner og åpner nye sykdommer.",
+   "leads_to": [
+    "mercy_ship"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Hospital_ship",
+   "fiction": false
+  },
+  {
+   "id": "thermoscope",
+   "name_en": "Thermoscope",
+   "kind": "tool",
+   "from": 1611,
+   "to": null,
+   "region": "Sør-Europa (Italia)",
+   "what_no": "Santorio satte måleskala på et varmerør og brukte det på mennesker.",
+   "game_no": "Lang glasspiral der væsken kryper opp; treg, men avslører feber.",
+   "leads_to": [
+    "clinical_thermometer"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Medical_thermometer",
+   "fiction": false
+  },
+  {
+   "id": "weighing_chair",
+   "name_en": "Weighing Chair",
+   "kind": "machine",
+   "from": 1614,
+   "to": null,
+   "region": "Sør-Europa (Italia)",
+   "what_no": "Santorio veide seg selv, maten og avfallet for å forstå kroppen.",
+   "game_no": "Forskeren bor på vekten og gir jevn kunnskap mens du er borte.",
+   "leads_to": [
+    "thermoscope"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Santorio_Santorio",
+   "fiction": false
+  },
+  {
+   "id": "brass_microscope",
+   "name_en": "Brass Microscope",
+   "kind": "tool",
+   "from": 1620,
+   "to": null,
+   "region": "Nord-Europa (Nederland)",
+   "what_no": "Linser i rør åpnet en verden øyet ikke kunne se.",
+   "game_no": "Gir først bare undring; to epoker senere låser den opp hele smittegrenen.",
+   "leads_to": [
+    "electron_microscope",
+    "foldscope"
+   ],
+   "source": "docs/research/11-medisiner-og-utstyr.md",
+   "fiction": false
+  },
+  {
+   "id": "ear_trumpet",
+   "name_en": "Ear Trumpet",
+   "kind": "tool",
+   "from": 1634,
+   "to": 1900,
+   "region": "Europa",
+   "what_no": "Trakt som samler lyd for den som hører dårlig, tidlig beskrevet av Jean Leurechon.",
+   "game_no": "Trakter i alle former på en vegg; velges etter pasientens humør. Andre ideer: Første hørselsvare; blir morsom å se på i flere størrelser.",
+   "leads_to": [
+    "electric_hearing_aid"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Ear_trumpet ; https://en.wikipedia.org/wiki/Ear_trumpet (sluttåret er omtrentlig)",
+   "fiction": false
+  },
+  {
+   "id": "bath_sedan_chair",
+   "name_en": "Spa Sedan Chair",
+   "kind": "machine",
+   "from": 1650,
+   "to": null,
+   "region": "Nord-Europa (Bath)",
+   "what_no": "Badegjester ble båret i lukket stol for å unngå trekk.",
+   "game_no": "To bærere frakter rike kurgjester: treg, men gir tips.",
+   "leads_to": [
+    "rolling_chair"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Litter_(vehicle)",
+   "fiction": false
+  },
+  {
+   "id": "henshaw_air_room",
+   "name_en": "Air Pressure Room",
+   "kind": "machine",
+   "from": 1662,
+   "to": null,
+   "region": "Nord-Europa (England)",
+   "what_no": "Nathaniel Henshaw foreslo et trykkammer for behandling; om det ble bygd, er usikkert.",
+   "game_no": "Idé som ligger ubrukt i skuffen til riktig teknikk finnes.",
+   "leads_to": [
+    "hyperbaric_chamber"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Hyperbaric_medicine",
+   "fiction": false
+  },
+  {
+   "id": "fauchard_drill",
+   "name_en": "Hand Drill Chair",
+   "kind": "tool",
+   "from": 1728,
+   "to": null,
+   "region": "Vest-Europa (Frankrike)",
+   "what_no": "Fauchard brukte håndbor drevet med streng og beskrev tannpleie som eget fag.",
+   "game_no": "Tannlegen skiller lag med barbereren og får egen gren.",
+   "leads_to": [
+    "treadle_drill"
+   ],
+   "source": "docs/research/06-historie-middelalder-1800.md",
+   "fiction": false
+  },
+  {
+   "id": "electric_shock_jar",
+   "name_en": "Electric Cure Jar",
+   "kind": "machine",
+   "from": 1743,
+   "to": null,
+   "region": "Sentral- og Nord-Europa",
+   "what_no": "Elektrisitet ble prøvd på pasienter, og noen kalte det en kur mot alt.",
+   "game_no": "Gnister trekker publikum; grenen kan bli tull eller bli hjertestarter.",
+   "leads_to": [
+    "perkins_tractors",
+    "defibrillator"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Electrotherapy",
+   "fiction": false
+  },
+  {
+   "id": "birth_machine",
+   "name_en": "The Birth Machine",
+   "kind": "tool",
+   "from": 1759,
+   "to": null,
+   "region": "Vest-Europa (Frankrike)",
+   "what_no": "Jordmor Angélique du Coudray lærte bort fødsler med en stoffdukke i full størrelse; årstallet er ikke sjekket her.",
+   "game_no": "Reisende lærer med dukke: hver landsby på kartet får egen jordmor.",
+   "leads_to": [
+    "resusci_anne"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Angélique_du_Coudray",
+   "fiction": false
+  },
+  {
+   "id": "straitjacket",
+   "name_en": "Straitjacket",
+   "kind": "mistake",
+   "from": 1770,
+   "to": null,
+   "region": "Vest-Europa (Frankrike)",
+   "what_no": "Tvangsdrakt ment som vern, men også brukt som straff.",
+   "game_no": "Bare i historieboka: velg tid og omsorg i stedet, så vokser tilliten.",
+   "leads_to": [
+    "quiet_wing"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Straitjacket",
+   "fiction": false
+  },
+  {
+   "id": "mudge_inhaler",
+   "name_en": "Mudge Inhaler",
+   "kind": "tool",
+   "from": 1778,
+   "to": null,
+   "region": "Nord-Europa (England)",
+   "what_no": "John Mudge laget en tidlig inhalator.",
+   "game_no": "Tinnkrus med damp: gammel murstein blir håndholdt utstyr.",
+   "leads_to": [
+    "steam_nebuliser",
+    "inhaler"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Inhaler",
+   "fiction": false
+  },
+  {
+   "id": "bone_chain_saw",
+   "name_en": "Surgeon Chain Saw",
+   "kind": "tool",
+   "from": 1785,
+   "to": null,
+   "region": "Nord-Europa (Skottland)",
+   "what_no": "Kjedesagens forløper var et lite håndredskap for leger, ikke for skogen.",
+   "game_no": "Overraskende faktakort: helse oppfinner noe som andre bransjer betaler for.",
+   "leads_to": [
+    "plaster_cast"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Chainsaw",
+   "fiction": false
+  },
+  {
+   "id": "safety_coffin",
+   "name_en": "Safety Coffin",
+   "kind": "mistake",
+   "from": 1792,
+   "to": null,
+   "region": "Sentral-Europa (Tyskland)",
+   "what_no": "Kister med luft eller klokkesnor skulle redde folk som var begravet ved en feil.",
+   "game_no": "Morsom bjelle på kirkegården som forsvinner når stetoskopet kommer.",
+   "leads_to": [
+    "wooden_stethoscope"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Safety_coffin",
+   "fiction": false
+  },
+  {
+   "id": "perkins_tractors",
+   "name_en": "Metal Tractors",
+   "kind": "mistake",
+   "from": 1796,
+   "to": 1810,
+   "region": "Nord-Amerika og Storbritannia",
+   "what_no": "To metallstaver solgt som smertekur ble avslørt i en tidlig placebotest; sluttåret er omtrentlig.",
+   "game_no": "Selg staver for raske penger, eller test dem og lås opp ærlig forskning.",
+   "leads_to": [
+    "blind_test"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Elisha_Perkins",
+   "fiction": false
+  },
+  {
+   "id": "scarificator",
+   "name_en": "Spring Scarificator",
+   "kind": "mistake",
+   "from": 1800,
+   "to": 1900,
+   "region": "Europa og Nord-Amerika",
+   "what_no": "Fjærdrevet boks med mange små blader gjorde årelating raskere; årene er omtrentlige.",
+   "game_no": "Tekniske framskritt på feil idé: raskere maskin, ikke friskere folk.",
+   "leads_to": [
+    "leech_barometer",
+    "blood_bank"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Bloodletting",
+   "fiction": false
+  },
+  {
+   "id": "light_conductor",
+   "name_en": "Light Conductor",
+   "kind": "tool",
+   "from": 1804,
+   "to": null,
+   "region": "Sentral-Europa (Tyskland)",
+   "what_no": "Philipp Bozzini laget et instrument med lys for å se inn i kroppen.",
+   "game_no": "Femti år for tidlig: svak nytte nå, men halv pris på skopgrenen senere.",
+   "leads_to": [
+    "camera_capsule"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Philipp_Bozzini",
+   "fiction": false
+  },
+  {
+   "id": "wooden_stethoscope",
+   "name_en": "Wooden Stethoscope",
+   "kind": "tool",
+   "from": 1816,
+   "to": null,
+   "region": "Vest-Europa (Frankrike)",
+   "what_no": "Laennecs papirrull ble til et trerør for å lytte på hjerte og lunger.",
+   "game_no": "Synlige hjerteslag i takt; hver epoke gjør lyden klarere.",
+   "leads_to": [
+    "pinard_horn",
+    "ecg_machine"
+   ],
+   "source": "docs/research/07-historie-1800-1945.md",
+   "fiction": false
+  },
+  {
+   "id": "lithotrite",
+   "name_en": "Stone Crusher",
+   "kind": "tool",
+   "from": 1832,
+   "to": null,
+   "region": "Vest-Europa (Frankrike)",
+   "what_no": "Jean Civiale knuste blærestein uten åpen operasjon.",
+   "game_no": "Første skånsomme kirurgi; peker rett mot sjokkbølgene.",
+   "leads_to": [
+    "shockwave_lithotripter"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Lithotripsy",
+   "fiction": false
+  },
+  {
+   "id": "saline_drip",
+   "name_en": "Saline Drip",
+   "kind": "tool",
+   "from": 1832,
+   "to": null,
+   "region": "Nord-Europa (Skottland)",
+   "what_no": "Saltvann rett i blodåren ble prøvd under kolera.",
+   "game_no": "For tidlig ute: virker, men må oppdages på nytt.",
+   "leads_to": [
+    "oral_rehydration",
+    "infusion_pump"
+   ],
+   "source": "docs/research/11-medisiner-og-utstyr.md",
+   "fiction": false
+  },
+  {
+   "id": "water_spirometer",
+   "name_en": "Water Spirometer",
+   "kind": "machine",
+   "from": 1846,
+   "to": null,
+   "region": "Nord-Europa (England)",
+   "what_no": "John Hutchinson målte pusten til over 4000 personer; årstallet er ikke sjekket i kilden.",
+   "game_no": "Pust løfter en klokke i vann og gir poeng etter høyde.",
+   "leads_to": [
+    "icu_ventilator"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Spirometer",
+   "fiction": false
+  },
+  {
+   "id": "ether_inhaler",
+   "name_en": "Ether Inhaler",
+   "kind": "machine",
+   "from": 1846,
+   "to": null,
+   "region": "Nord-Amerika (Boston)",
+   "what_no": "Eterdamp gjorde det mulig å operere sovende pasienter.",
+   "game_no": "Stort epokeskifte: kirurgi går fra kappløp til håndverk.",
+   "leads_to": [
+    "gas_trolley"
+   ],
+   "source": "docs/research/07-historie-1800-1945.md",
+   "fiction": false
+  },
+  {
+   "id": "kymograph",
+   "name_en": "Drawing Drum",
+   "kind": "machine",
+   "from": 1847,
+   "to": null,
+   "region": "Sentral-Europa (Tyskland)",
+   "what_no": "Carl Ludwigs trommel lot kroppen tegne sin egen kurve; 1840-årene er bekreftet, ikke nøyaktig år.",
+   "game_no": "Sotet papir ruller hele natten og gir kunnskap ved morgenkaffen.",
+   "leads_to": [
+    "sphygmograph",
+    "ecg_machine"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Kymograph",
+   "fiction": false
+  },
+  {
+   "id": "leech_barometer",
+   "name_en": "Leech Barometer",
+   "kind": "mistake",
+   "from": 1851,
+   "to": null,
+   "region": "Nord-Europa (Whitby)",
+   "what_no": "Tolv igler i flasker skulle varsle storm ved å ringe i en bjelle.",
+   "game_no": "Sprø sideoppfinnelse: igler du ikke trenger lenger, varsler neste hendelse.",
+   "leads_to": [
+    "outbreak_radar"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Tempest_prognosticator",
+   "fiction": false
+  },
+  {
+   "id": "eye_mirror",
+   "name_en": "Eye Mirror",
+   "kind": "tool",
+   "from": 1851,
+   "to": null,
+   "region": "Sentral-Europa (Tyskland)",
+   "what_no": "Et lite speil lot legen se inn i et levende øye.",
+   "game_no": "Oransje solnedgang i øyet: vakkert bilde og ny diagnosegren.",
+   "leads_to": [
+    "slit_lamp",
+    "ai_image_helper"
+   ],
+   "source": "docs/research/11-medisiner-og-utstyr.md",
+   "fiction": false
+  },
+  {
+   "id": "hypodermic_syringe",
+   "name_en": "Hypodermic Syringe",
+   "kind": "tool",
+   "from": 1853,
+   "to": null,
+   "region": "Vest-Europa",
+   "what_no": "Hul nål og stempel førte medisin rett under huden.",
+   "game_no": "Alle medisiner virker raskere, men gjenbruk øker smitte. Andre ideer: Ny leveringsmåte: virker raskere enn piller, men krever rene nåler.",
+   "leads_to": [
+    "bifurcated_needle",
+    "auto_disable_syringe",
+    "insulin",
+    "injection_pen"
+   ],
+   "source": "docs/research/11-medisiner-og-utstyr.md",
+   "fiction": false
+  },
+  {
+   "id": "singing_mirror",
+   "name_en": "Singing Teacher Mirror",
+   "kind": "tool",
+   "from": 1854,
+   "to": null,
+   "region": "Vest-Europa",
+   "what_no": "Sanglæreren Manuel García så sine egne stemmebånd med speil og sollys.",
+   "game_no": "En oppfinner som ikke er lege kommer på besøk og gir en uventet gren.",
+   "leads_to": [
+    "light_conductor",
+    "camera_capsule"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Laryngoscopy",
+   "fiction": false
+  },
+  {
+   "id": "sphygmograph",
+   "name_en": "Pulse Writer",
+   "kind": "machine",
+   "from": 1854,
+   "to": null,
+   "region": "Sentral- og Vest-Europa",
+   "what_no": "Vierordts maskin tegnet pulsen, og Marey gjorde den bærbar i 1863.",
+   "game_no": "Vektstang skriver bølger på papir; tegningene kan samles.",
+   "leads_to": [
+    "ecg_machine",
+    "holter_monitor"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Sphygmograph",
+   "fiction": false
+  },
+  {
+   "id": "breast_pump",
+   "name_en": "Breast Pump",
+   "kind": "tool",
+   "from": 1854,
+   "to": null,
+   "region": "Nord-Amerika",
+   "what_no": "Et amerikansk patent på brystpumpe ble gitt i 1854.",
+   "game_no": "Støtte til mødre gir jevn vekst i barneavdelingen.",
+   "leads_to": [
+    "warm_wrap"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Breast_pump",
+   "fiction": false
+  },
+  {
+   "id": "hospital_train",
+   "name_en": "Hospital Train",
+   "kind": "machine",
+   "from": 1855,
+   "to": null,
+   "region": "Øst-Europa (Krim)",
+   "what_no": "Under Krimkrigen ble syke og sårede kjørt med jernbane til havnen.",
+   "game_no": "Tog med vogner du kjøper én og én; hver vogn er en avdeling.",
+   "leads_to": [
+    "lifeline_express"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Hospital_train",
+   "fiction": false
+  },
+  {
+   "id": "steam_nebuliser",
+   "name_en": "Powered Inhaler",
+   "kind": "machine",
+   "from": 1858,
+   "to": null,
+   "region": "Vest-Europa (Frankrike)",
+   "what_no": "Sales-Girons laget en inhalator med trykk, og en dampdrevet kom i Tyskland i 1864.",
+   "game_no": "Dampmaskin i miniatyr som deler kraft med vaskeriet.",
+   "leads_to": [
+    "inhaler"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Nebulizer",
+   "fiction": false
+  },
+  {
+   "id": "hanger_limb",
+   "name_en": "Hinged Leg",
+   "kind": "tool",
+   "from": 1861,
+   "to": null,
+   "region": "Nord-Amerika",
+   "what_no": "James Hanger mistet beinet i borgerkrigen og startet et selskap for proteser.",
+   "game_no": "Pasienten blir oppfinner og ansatt: en kur som gir et nytt menneske på laget.",
+   "leads_to": [
+    "feeling_limb",
+    "jaipur_foot"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Hanger,_Inc.",
+   "fiction": false
+  },
+  {
+   "id": "snellen_chart",
+   "name_en": "Eye Chart",
+   "kind": "tool",
+   "from": 1862,
+   "to": null,
+   "region": "Nord-Europa (Nederland)",
+   "what_no": "Herman Snellens bokstavtavle gjorde syn til noe man kan måle.",
+   "game_no": "Minispill på sekunder: riktig bokstav, riktig brille.",
+   "leads_to": [
+    "slit_lamp"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Snellen_chart",
+   "fiction": false
+  },
+  {
+   "id": "clinical_thermometer",
+   "name_en": "Pocket Thermometer",
+   "kind": "tool",
+   "from": 1867,
+   "to": null,
+   "region": "Nord-Europa (England)",
+   "what_no": "Allbutts korte termometer målte feber på fem minutter, mot tjue før.",
+   "game_no": "Fire ganger raskere sjekk i mottaket.",
+   "leads_to": [
+    "pulse_oximeter"
+   ],
+   "source": "docs/research/07-historie-1800-1945.md",
+   "fiction": false
+  },
+  {
+   "id": "carbolic_spray",
+   "name_en": "Carbolic Spray",
+   "kind": "machine",
+   "from": 1871,
+   "to": 1890,
+   "region": "Nord-Europa (Skottland)",
+   "what_no": "Listers tåke skulle drepe bakterier under operasjon; sluttåret er omtrentlig.",
+   "game_no": "Halvriktig løsning: redder pasienter, sliter på ansatte, og byttes når damp kommer. Andre ideer: Gul tåke i salen: færre infeksjoner, men ansatte får såre hender til du finner hansker.",
+   "leads_to": [
+    "steam_autoclave",
+    "rubber_gloves"
+   ],
+   "source": "docs/research/07-historie-1800-1945.md",
+   "fiction": false
+  },
+  {
+   "id": "treadle_drill",
+   "name_en": "Treadle Drill",
+   "kind": "machine",
+   "from": 1871,
+   "to": 1957,
+   "region": "Nord-Amerika og Europa",
+   "what_no": "Tannlegen drev boret med foten; sluttåret er når turbinboret kom, ikke når tråboret forsvant.",
+   "game_no": "Spilleren tramper for fart til strømmen kommer.",
+   "leads_to": [
+    "air_turbine_drill"
+   ],
+   "source": "docs/research/10-tannhelse.md",
+   "fiction": false
+  },
+  {
+   "id": "chamberland_filter",
+   "name_en": "Porcelain Water Filter",
+   "kind": "tool",
+   "from": 1884,
+   "to": null,
+   "region": "Vest-Europa (Frankrike)",
+   "what_no": "Porselensfilter holdt bakterier tilbake, men noe enda mindre slapp gjennom.",
+   "game_no": "Filteret feiler, og feilen oppdager virus: et uhell som åpner en ny gren.",
+   "leads_to": [
+    "electron_microscope",
+    "straw_filter"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Chamberland_filter",
+   "fiction": false
+  },
+  {
+   "id": "petri_dish",
+   "name_en": "Petri Dish",
+   "kind": "tool",
+   "from": 1887,
+   "to": null,
+   "region": "Sentral-Europa (Tyskland)",
+   "what_no": "En flat skål med lokk gjorde det lett å dyrke bakterier.",
+   "game_no": "Vokser mens du sover; noen ganger dukker det opp mugg.",
+   "leads_to": [
+    "deep_tank"
+   ],
+   "source": "docs/research/11-medisiner-og-utstyr.md",
+   "fiction": false
+  },
+  {
+   "id": "reflex_hammer",
+   "name_en": "Reflex Hammer",
+   "kind": "tool",
+   "from": 1888,
+   "to": null,
+   "region": "Nord-Amerika",
+   "what_no": "Liten hammer som sjekker om nervene svarer.",
+   "game_no": "Ett trykk, ett spark: enkel og morsom nervetest.",
+   "leads_to": [
+    "eeg"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Reflex_hammer",
+   "fiction": false
+  },
+  {
+   "id": "contact_lens",
+   "name_en": "Contact Lens",
+   "kind": "tool",
+   "from": 1888,
+   "to": null,
+   "region": "Sentral-Europa",
+   "what_no": "Tidlige linser av glass ble lagt rett på øyet.",
+   "game_no": "Valg i øyegrenen: usynlig, men krever mer renhold.",
+   "leads_to": [
+    "artificial_lens"
+   ],
+   "source": "docs/research/21-teknologikjeder.md",
+   "fiction": false
+  },
+  {
+   "id": "pinard_horn",
+   "name_en": "Pinard Horn",
+   "kind": "tool",
+   "from": 1895,
+   "to": null,
+   "region": "Vest-Europa (Frankrike)",
+   "what_no": "Et lite horn lar jordmoren høre fosterets hjerte uten strøm.",
+   "game_no": "Virker i alle epoker og ved strømbrudd: gammelt utstyr med varig verdi.",
+   "leads_to": [
+    "pregnancy_ultrasound"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Pinard_horn",
+   "fiction": false
+  },
+  {
+   "id": "xray_tube",
+   "name_en": "X-Ray Room",
+   "kind": "machine",
+   "from": 1895,
+   "to": null,
+   "region": "Sentral-Europa (Tyskland)",
+   "what_no": "Röntgens stråler viste bein uten et eneste snitt.",
+   "game_no": "Stort øyeblikk: lyset går, og knokkelbildet kommer sakte fram.",
+   "leads_to": [
+    "field_xray_car",
+    "shoe_xray",
+    "ct_scanner"
+   ],
+   "source": "docs/research/07-historie-1800-1945.md",
+   "fiction": false
+  },
+  {
+   "id": "finsen_lamp",
+   "name_en": "Light Cure Lamp",
+   "kind": "machine",
+   "from": 1896,
+   "to": null,
+   "region": "Nord-Europa (Danmark)",
+   "what_no": "Færøyfødte Niels Finsen behandlet hudtuberkulose med konsentrert lys og fikk Nobelprisen i 1903; startåret er ikke sjekket her.",
+   "game_no": "Mange pasienter rundt én stor lampe; nordisk spor inn i lysbehandling.",
+   "leads_to": [
+    "jaundice_light"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Niels_Ryberg_Finsen",
+   "fiction": false
+  },
+  {
+   "id": "incubator_sideshow",
+   "name_en": "The Incubator Sideshow",
+   "kind": "event",
+   "from": 1896,
+   "to": 1943,
+   "region": "Europa og Nord-Amerika (Coney Island)",
+   "what_no": "Martin Couney viste for tidlig fødte fram på tivoli, og billettene betalte pleien; årene er omtrentlige.",
+   "game_no": "Moralsk valg: publikum betaler for å redde barn sykehuset ikke har råd til. Andre ideer: Uvanlig finansiering: billettinntekt når sykehusene sier nei.",
+   "leads_to": [
+    "warm_wrap",
+    "artificial_womb",
+    "kangaroo_care"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Martin_A._Couney ; https://en.wikipedia.org/wiki/Martin_A._Couney (årstallene er ikke bekreftet av meg)",
+   "fiction": false
+  },
+  {
+   "id": "motor_ambulance",
+   "name_en": "Motor Ambulance",
+   "kind": "machine",
+   "from": 1899,
+   "to": null,
+   "region": "Nord-Amerika",
+   "what_no": "Elektriske og bensindrevne biler erstattet hesten.",
+   "game_no": "Dobbel fart, men krever strøm eller drivstoff fra egen linje.",
+   "leads_to": [
+    "air_ambulance_helicopter"
+   ],
+   "source": "docs/research/21-teknologikjeder.md",
+   "fiction": false
+  },
+  {
+   "id": "ecg_machine",
+   "name_en": "Heart Machine",
+   "kind": "machine",
+   "from": 1901,
+   "to": null,
+   "region": "Nord-Europa (Nederland)",
+   "what_no": "Einthovens apparat veide rundt 270 kilo og trengte fem operatører.",
+   "game_no": "Starter som hel sal med fem ansatte, ender på et håndledd.",
+   "leads_to": [
+    "holter_monitor",
+    "ecg_watch"
+   ],
+   "source": "docs/research/07-historie-1800-1945.md",
+   "fiction": false
+  },
+  {
+   "id": "radium_needles",
+   "name_en": "Radium Applicator",
+   "kind": "tool",
+   "from": 1901,
+   "to": null,
+   "region": "Vest-Europa (Paris)",
+   "what_no": "Pierre Curie foreslo å legge en strålekilde rett i svulsten.",
+   "game_no": "Farlig, men nyttig: uten stråleverntrinn blir ansatte syke.",
+   "leads_to": [
+    "cobalt_unit"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Brachytherapy",
+   "fiction": false
+  },
+  {
+   "id": "surgical_stapler",
+   "name_en": "Surgical Stapler",
+   "kind": "machine",
+   "from": 1908,
+   "to": null,
+   "region": "Øst-Europa (Ungarn)",
+   "what_no": "Hümér Hültls første stiftemaskin tok to timer å sette sammen og lade.",
+   "game_no": "Treg å lade, lynrask å bruke: planlegg før rushet.",
+   "leads_to": [
+    "keyhole_tower"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Surgical_staple",
+   "fiction": false
+  },
+  {
+   "id": "intrauterine_ring",
+   "name_en": "Intrauterine Device",
+   "kind": "tool",
+   "from": 1909,
+   "to": null,
+   "region": "Sentral-Europa (Tyskland)",
+   "what_no": "Den første spiralen ble utviklet av Richard Richter.",
+   "game_no": "Familieplanlegging gir folk valg og endrer hvilke pasienter som kommer.",
+   "leads_to": [
+    "birth_control_pill"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Intrauterine_device",
+   "fiction": false
+  },
+  {
+   "id": "oscillation_box",
+   "name_en": "Diagnosis Black Box",
+   "kind": "mistake",
+   "from": 1909,
+   "to": 1924,
+   "region": "Nord-Amerika",
+   "what_no": "Albert Abrams påsto at bokser leste sykdom som frekvenser; en gransking i 1924 fant dem ubrukelige.",
+   "game_no": "Boks med blinkende lys som alltid svarer noe; avsløres av kontrolltest.",
+   "leads_to": [
+    "fake_blood_test"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Radionics",
+   "fiction": false
+  },
+  {
+   "id": "field_xray_car",
+   "name_en": "Little Curie Car",
+   "kind": "machine",
+   "from": 1914,
+   "to": 1918,
+   "region": "Vest-Europa (Frankrike)",
+   "what_no": "Marie Curie organiserte rundt 20 røntgenbiler ved fronten.",
+   "game_no": "Dyr maskin på hjul: velg om den skal stå hjemme eller reise ut. Andre ideer: Bygg biler som kjører ut fra senteret og tar maskinen dit skadene skjer.",
+   "leads_to": [
+    "mercy_ship",
+    "bedside_mri",
+    "mash",
+    "mobile_blood"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Marie_Curie ; https://phys.org/news/2017-10-marie-curie-x-ray-vehicles-contribution.pdf",
+   "fiction": false
+  },
+  {
+   "id": "gas_mask",
+   "name_en": "Gas Mask",
+   "kind": "tool",
+   "from": 1915,
+   "to": null,
+   "region": "Vest-Europa",
+   "what_no": "Gassangrep i første verdenskrig førte til raske nye masker.",
+   "game_no": "Krise som presser fram utstyr; filteret blir senere verneutstyr.",
+   "leads_to": [
+    "n95_respirator"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Gas_mask",
+   "fiction": false
+  },
+  {
+   "id": "gas_trolley",
+   "name_en": "Gas Trolley",
+   "kind": "machine",
+   "from": 1917,
+   "to": null,
+   "region": "Nord-Europa (England)",
+   "what_no": "Boyles apparat samlet gass, ventiler og målere på ett stativ.",
+   "game_no": "Bobler følger pusten; bedre blanding gir kortere oppvåkning.",
+   "leads_to": [
+    "icu_ventilator"
+   ],
+   "source": "docs/research/21-teknologikjeder.md",
+   "fiction": false
+  },
+  {
+   "id": "white_cane",
+   "name_en": "White Cane",
+   "kind": "tool",
+   "from": 1921,
+   "to": null,
+   "region": "Europa og Nord-Amerika",
+   "what_no": "James Biggs i Bristol malte stokken hvit for å bli sett i trafikken.",
+   "game_no": "Nesten gratis, og den åpner byen for flere besøkende. Andre ideer: Nesten gratis oppgradering med stor virkning.",
+   "leads_to": [
+    "cochlear_implant",
+    "tactile_paving"
+   ],
+   "source": "https://en.wikipedia.org/wiki/White_cane",
+   "fiction": false
+  },
+  {
+   "id": "ultracentrifuge",
+   "name_en": "Ultracentrifuge",
+   "kind": "machine",
+   "from": 1924,
+   "to": null,
+   "region": "Nord-Europa (Sverige)",
+   "what_no": "Theodor Svedbergs sentrifuge skilte svært små partikler med enorm fart.",
+   "game_no": "Fart som ressurs: hold ladningen i balanse for beste utbytte.",
+   "leads_to": [
+    "paper_centrifuge"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Ultracentrifuge",
+   "fiction": false
+  },
+  {
+   "id": "electrosurgery",
+   "name_en": "Electric Knife",
+   "kind": "machine",
+   "from": 1926,
+   "to": null,
+   "region": "Nord-Amerika (Boston)",
+   "what_no": "Strøm kunne skjære og stanse blødning samtidig.",
+   "game_no": "Slår sammen to steg i operasjonskøen.",
+   "leads_to": [
+    "keyhole_tower"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Electrosurgery",
+   "fiction": false
+  },
+  {
+   "id": "iron_lung",
+   "name_en": "Iron Lung",
+   "kind": "machine",
+   "from": 1928,
+   "to": 1960,
+   "region": "Nord-Amerika og verden",
+   "what_no": "Undertrykk i et stort kar hjalp poliopasienter å puste; sluttåret er omtrentlig.",
+   "game_no": "Rekke av sylindre som puster i takt til vaksinen gjør salen tom. Andre ideer: Stor, rytmisk maskin som er fin å se på og langsomt erstattes.",
+   "leads_to": [
+    "plywood_respirator",
+    "hand_pump",
+    "icu_ventilator"
+   ],
+   "source": "docs/research/07-historie-1800-1945.md ; docs/research/21-teknologikjeder.md",
+   "fiction": false
+  },
+  {
+   "id": "heart_catheter",
+   "name_en": "Heart Catheter",
+   "kind": "tool",
+   "from": 1929,
+   "to": null,
+   "region": "Sentral-Europa (Tyskland)",
+   "what_no": "Werner Forssmann førte et rør til sitt eget hjerte og tok røntgenbilde.",
+   "game_no": "Forskeren tar selv risikoen: straff nå, Nobelpris senere. Andre ideer: Ansatt vil bryte regelen: gi lov og ta tillitstap nå, eller si nei og vente et tiår på hjertegrenen.",
+   "leads_to": [
+    "balloon_angioplasty",
+    "angioplasty",
+    "valve_by_catheter"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Werner_Forssmann",
+   "fiction": false
+  },
+  {
+   "id": "blood_bank",
+   "name_en": "Blood Bank",
+   "kind": "machine",
+   "from": 1930,
+   "to": null,
+   "region": "Øst-Europa (Sovjetunionen)",
+   "what_no": "Blod på kjøl betydde at giveren ikke måtte ligge ved siden av pasienten.",
+   "game_no": "Lager som må fylles før ulykken kommer. Andre ideer: Lager som gjør ulykker mulige å planlegge for; gående givere kommer fra egne friske pasienter.",
+   "leads_to": [
+    "blood_drones",
+    "blood_maker",
+    "mobile_blood",
+    "golden_arm"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Blood_bank ; docs/research/11-medisiner-og-utstyr.md",
+   "fiction": false
+  },
+  {
+   "id": "electron_microscope",
+   "name_en": "Electron Microscope",
+   "kind": "machine",
+   "from": 1931,
+   "to": null,
+   "region": "Sentral-Europa (Tyskland)",
+   "what_no": "Elektroner i stedet for lys gjorde virus synlige.",
+   "game_no": "Høy søyle som tegner linje for linje; svarer på gåten fra vannfilteret.",
+   "leads_to": [
+    "foldscope"
+   ],
+   "source": "docs/research/21-teknologikjeder.md",
+   "fiction": false
+  },
+  {
+   "id": "folding_wheelchair",
+   "name_en": "Folding Wheelchair",
+   "kind": "machine",
+   "from": 1933,
+   "to": null,
+   "region": "Nord-Amerika",
+   "what_no": "En lett stol som kunne slås sammen og tas med i bil.",
+   "game_no": "Ramper pluss stol gjør at pasienter flytter seg selv.",
+   "leads_to": [
+    "feeling_limb"
+   ],
+   "source": "docs/research/11-medisiner-og-utstyr.md",
+   "fiction": false
+  },
+  {
+   "id": "plywood_respirator",
+   "name_en": "Plywood Respirator",
+   "kind": "machine",
+   "from": 1937,
+   "to": null,
+   "region": "Oseania (Australia)",
+   "what_no": "Edward Both laget en billig pustemaskin under polioepidemien; kildene sier 1937 eller 1938.",
+   "game_no": "Åpen tegning: billig kopi redder flere enn én perfekt maskin.",
+   "leads_to": [
+    "low_cost_lens"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Both_respirator",
+   "fiction": false
+  },
+  {
+   "id": "defibrillator",
+   "name_en": "Heart Starter",
+   "kind": "machine",
+   "from": 1947,
+   "to": null,
+   "region": "Nord-Amerika",
+   "what_no": "Et elektrisk støt kan få et hjerte ut av farlig rytme.",
+   "game_no": "Lad opp, stå klar, én varm puls gjennom rommet.",
+   "leads_to": [
+    "cpr",
+    "paramedic"
+   ],
+   "source": "docs/research/11-medisiner-og-utstyr.md",
+   "fiction": false
+  },
+  {
+   "id": "vacuum_blood_tube",
+   "name_en": "Vacuum Blood Tube",
+   "kind": "tool",
+   "from": 1949,
+   "to": null,
+   "region": "Nord-Amerika",
+   "what_no": "Et lufttomt glass fyller seg selv med blod.",
+   "game_no": "Fargede lokk sorterer prøver til riktig maskin.",
+   "leads_to": [
+    "blood_analyser"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Vacutainer",
+   "fiction": false
+  },
+  {
+   "id": "gastrocamera",
+   "name_en": "Stomach Camera",
+   "kind": "tool",
+   "from": 1950,
+   "to": null,
+   "region": "Øst-Asia (Japan)",
+   "what_no": "En lege og ingeniører hos Olympus laget et kamera som tok bilder inne i magen.",
+   "game_no": "Filmrull må fremkalles, så svaret kommer neste gang du åpner spillet.",
+   "leads_to": [
+    "camera_capsule"
+   ],
+   "source": "https://jsme.or.jp/kikaiisan/heritage_019_en.html",
+   "fiction": false
+  },
+  {
+   "id": "microplate",
+   "name_en": "Well Plate",
+   "kind": "tool",
+   "from": 1951,
+   "to": null,
+   "region": "Øst-Europa (Ungarn)",
+   "what_no": "En plate med mange små brønner gjorde det mulig å teste mye samtidig.",
+   "game_no": "Én handling blir til mange: første store hopp i forskningsfart.",
+   "leads_to": [
+    "robot_screening"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Microplate",
+   "fiction": false
+  },
+  {
+   "id": "cobalt_unit",
+   "name_en": "Cobalt Unit",
+   "kind": "machine",
+   "from": 1951,
+   "to": null,
+   "region": "Nord-Amerika (Canada)",
+   "what_no": "Radioaktivt kobolt gjorde sterk strålebehandling tilgjengelig for flere.",
+   "game_no": "Billig og robust mot dyr og presis: velg stråleretning.",
+   "leads_to": [
+    "proton_beam"
+   ],
+   "source": "docs/research/11-medisiner-og-utstyr.md",
+   "fiction": false
+  },
+  {
+   "id": "hand_pump",
+   "name_en": "Student Hand Pump",
+   "kind": "practice",
+   "from": 1952,
+   "to": 1953,
+   "region": "Nord-Europa (København)",
+   "what_no": "Studenter klemte luft inn i poliopasienter døgnet rundt.",
+   "game_no": "Spilleren pumper selv, ansetter studenter og bygger så maskinen.",
+   "leads_to": [
+    "icu_ventilator"
+   ],
+   "source": "docs/research/08-historie-1945-i-dag.md",
+   "fiction": false
+  },
+  {
+   "id": "proton_beam",
+   "name_en": "Proton Beam",
+   "kind": "machine",
+   "from": 1954,
+   "to": null,
+   "region": "Nord-Amerika (Berkeley)",
+   "what_no": "Protoner kan gi mest stråling i ett bestemt dyp.",
+   "game_no": "Megabygg som tar hele kvartalet, for få, men vanskelige pasienter.",
+   "leads_to": [
+    "micro_medics"
+   ],
+   "source": "docs/research/21-teknologikjeder.md",
+   "fiction": false
+  },
+  {
+   "id": "micropipette",
+   "name_en": "Micropipette",
+   "kind": "tool",
+   "from": 1957,
+   "to": null,
+   "region": "Sentral-Europa (Tyskland)",
+   "what_no": "Heinrich Schnitger tok patent på presis måling av bitte små dråper.",
+   "game_no": "Mindre råstoff per prøve; stille helt i laboratoriet.",
+   "leads_to": [
+    "robot_screening"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Pipette",
+   "fiction": false
+  },
+  {
+   "id": "gamma_camera",
+   "name_en": "Gamma Camera",
+   "kind": "machine",
+   "from": 1957,
+   "to": null,
+   "region": "Nord-Amerika",
+   "what_no": "Hal Anger laget et kamera som ser sporstoff inne i kroppen.",
+   "game_no": "Pasienten lyser svakt på skjermen: ser hva organene gjør, ikke bare form.",
+   "leads_to": [
+    "pet_scan"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Gamma_camera",
+   "fiction": false
+  },
+  {
+   "id": "air_turbine_drill",
+   "name_en": "Air Drill",
+   "kind": "machine",
+   "from": 1957,
+   "to": null,
+   "region": "Nord-Amerika",
+   "what_no": "Luftdrevet turbin gjorde tannboring langt raskere.",
+   "game_no": "Stort fartshopp med vannstråle og syngende lyd. Andre ideer: Stort fartshopp etter fotpedal og elektrisk motor.",
+   "leads_to": [
+    "crown_mill"
+   ],
+   "source": "docs/research/10-tannhelse.md ; docs/research/10-tannhelse.md (1957)",
+   "fiction": false
+  },
+  {
+   "id": "blood_analyser",
+   "name_en": "Blood Analyser",
+   "kind": "machine",
+   "from": 1957,
+   "to": null,
+   "region": "Nord-Amerika",
+   "what_no": "AutoAnalyzer kjørte prøver automatisk på rad.",
+   "game_no": "Karusell med rør som aldri stopper.",
+   "leads_to": [
+    "robot_screening"
+   ],
+   "source": "docs/research/11-medisiner-og-utstyr.md",
+   "fiction": false
+  },
+  {
+   "id": "pacemaker",
+   "name_en": "Implanted Pacemaker",
+   "kind": "machine",
+   "from": 1958,
+   "to": null,
+   "region": "Nord-Europa (Sverige)",
+   "what_no": "Den første virket i tre timer og var støpt i en skokremboks.",
+   "game_no": "Tre timer, tre dager, tre år: oppgraderinger måles i batteritid. Andre ideer: Første versjon ryker nesten med en gang; hver ny versjon holder synlig lenger.",
+   "leads_to": [
+    "never_stop_heart",
+    "statins",
+    "titanium_heart"
+   ],
+   "source": "docs/research/08-historie-1945-i-dag.md",
+   "fiction": false
+  },
+  {
+   "id": "jaundice_light",
+   "name_en": "Jaundice Light",
+   "kind": "machine",
+   "from": 1958,
+   "to": null,
+   "region": "Nord-Europa (England)",
+   "what_no": "En avdelingssykepleier så at sollys bleknet gulsott hos nyfødte, og Cremer prøvde lampe.",
+   "game_no": "La en pleier observere: ansatte kan finne opp ting uten laboratorium.",
+   "leads_to": [
+    "warm_wrap"
+   ],
+   "source": "https://embryo.asu.edu/pages/light-therapy-neonatal-jaundice",
+   "fiction": false
+  },
+  {
+   "id": "resusci_anne",
+   "name_en": "Rescue Doll",
+   "kind": "tool",
+   "from": 1960,
+   "to": null,
+   "region": "Nord-Europa (Norge)",
+   "what_no": "Åsmund Lærdals førstehjelpsdukke lærte folk å gi hjerte- og lungeredning.",
+   "game_no": "Norsk gren: hver opplært innbygger redder pasienter før de når deg.",
+   "leads_to": [
+    "defibrillator"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Resusci_Anne",
+   "fiction": false
+  },
+  {
+   "id": "heart_valve",
+   "name_en": "Caged Ball Valve",
+   "kind": "machine",
+   "from": 1960,
+   "to": null,
+   "region": "Nord-Amerika",
+   "what_no": "En kule i bur ble en virksom kunstig hjerteklaff.",
+   "game_no": "Klikk, klikk: liten del med ekte lyd og lang levetid.",
+   "leads_to": [
+    "artificial_heart"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Artificial_heart_valve",
+   "fiction": false
+  },
+  {
+   "id": "jet_injector",
+   "name_en": "Jet Injector",
+   "kind": "mistake",
+   "from": 1960,
+   "to": 1997,
+   "region": "Hele verden",
+   "what_no": "Sprøyte uten nål vaksinerte mange raskt, men kunne overføre hepatitt B; årene er omtrentlige.",
+   "game_no": "Ekstrem fart i massevaksinering mot skjult smittefare.",
+   "leads_to": [
+    "auto_disable_syringe",
+    "vaccine_printer"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Jet_injector",
+   "fiction": false
+  },
+  {
+   "id": "holter_monitor",
+   "name_en": "Wearable Heart Recorder",
+   "kind": "machine",
+   "from": 1962,
+   "to": null,
+   "region": "Nord-Amerika",
+   "what_no": "En bærbar opptaker fulgte hjertet gjennom en vanlig dag.",
+   "game_no": "Pasienten går hjem, og data tikker inn mens du er borte.",
+   "leads_to": [
+    "ecg_watch"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Holter_monitor",
+   "fiction": false
+  },
+  {
+   "id": "balloon_angioplasty",
+   "name_en": "Artery Balloon",
+   "kind": "tool",
+   "from": 1964,
+   "to": null,
+   "region": "Nord-Amerika",
+   "what_no": "Charles Dotter åpnet en trang åre uten vanlig operasjon.",
+   "game_no": "Første gang radiologen kurerer: bildefløyen får egne pasienter.",
+   "leads_to": [
+    "stent"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Angioplasty",
+   "fiction": false
+  },
+  {
+   "id": "flow_cytometer",
+   "name_en": "Cell Sorter",
+   "kind": "machine",
+   "from": 1965,
+   "to": null,
+   "region": "Nord-Amerika og Europa",
+   "what_no": "Celler løper forbi en detektor én og én og blir sortert.",
+   "game_no": "Hypnotisk sorteringsspill der fargede dråper faller i riktig rør.",
+   "leads_to": [
+    "trained_cells"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Flow_cytometry",
+   "fiction": false
+  },
+  {
+   "id": "ct_scanner",
+   "name_en": "CT Scanner",
+   "kind": "machine",
+   "from": 1971,
+   "to": null,
+   "region": "Nord-Europa (England)",
+   "what_no": "Mange røntgenmålinger ble satt sammen til snittbilder.",
+   "game_no": "Ringen snurrer, og kroppen blir en bunke lysende skiver. Andre ideer: Køen for gåtepasienter løses endelig i gigantskanneren.",
+   "leads_to": [
+    "photon_ct",
+    "fmri"
+   ],
+   "source": "docs/research/08-historie-1945-i-dag.md ; docs/research/08-historie-1945-i-dag.md [13][15]; https://en.wikipedia.org/wiki/CT_scan",
+   "fiction": false
+  },
+  {
+   "id": "pulse_oximeter",
+   "name_en": "Finger Light",
+   "kind": "tool",
+   "from": 1972,
+   "to": null,
+   "region": "Øst-Asia (Japan)",
+   "what_no": "Takuo Aoyagi og Michio Kishi målte oksygen med lys; målingen kan bomme på mørk hud.",
+   "game_no": "Rødt glimt på hver finger, og en oppgradering som gjør den riktig for alle.",
+   "leads_to": [
+    "ecg_watch"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Pulse_oximetry",
+   "fiction": false
+  },
+  {
+   "id": "mri_scanner",
+   "name_en": "MRI Scanner",
+   "kind": "machine",
+   "from": 1977,
+   "to": null,
+   "region": "Nord-Amerika og Europa",
+   "what_no": "Første kroppsskann tok nesten fem timer for ett bilde.",
+   "game_no": "Nøkler svever ved døra; hver oppgradering halverer ventetiden.",
+   "leads_to": [
+    "bedside_mri"
+   ],
+   "source": "docs/research/08-historie-1945-i-dag.md",
+   "fiction": false
+  },
+  {
+   "id": "mercy_ship",
+   "name_en": "Charity Hospital Ship",
+   "kind": "machine",
+   "from": 1978,
+   "to": null,
+   "region": "Afrika og verdenshavene",
+   "what_no": "Et gammelt passasjerskip ble ombygd til sykehus og seilte senere til Afrika.",
+   "game_no": "Kjøp skrap, pusse opp og seil: et flytende megabygg.",
+   "leads_to": [
+    "orbital_ward"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Mercy_Ships",
+   "fiction": false
+  },
+  {
+   "id": "shockwave_lithotripter",
+   "name_en": "Shockwave Stone Breaker",
+   "kind": "machine",
+   "from": 1980,
+   "to": null,
+   "region": "Sentral-Europa (Tyskland)",
+   "what_no": "Militært betalt forskning på sjokkbølger førte til en maskin som knuser nyrestein.",
+   "game_no": "Bølger i vannbad knuser stein uten snitt. Andre ideer: Lydbølger ruller gjennom rommet og steinen blir til sand, helt uten snitt.",
+   "leads_to": [
+    "pregnancy_ultrasound"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Extracorporeal_shockwave_therapy",
+   "fiction": false
+  },
+  {
+   "id": "artificial_heart",
+   "name_en": "Artificial Heart",
+   "kind": "machine",
+   "from": 1982,
+   "to": null,
+   "region": "Nord-Amerika",
+   "what_no": "Jarvik-7 ble satt inn i et menneske som erstatning for hjertet.",
+   "game_no": "Mekanisk pumpe eller dyrket hjerte: to veier mot samme mål. Andre ideer: Hjertet virker, men pasienten kan ikke gå fra maskinen: valget mellom mer tid og mer frihet.",
+   "leads_to": [
+    "grown_heart",
+    "titanium_heart"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Artificial_heart ; https://en.wikipedia.org/wiki/Artificial_heart (noe detalj eller årstall ikke bekreftet)",
+   "fiction": false
+  },
+  {
+   "id": "pcr_machine",
+   "name_en": "DNA Copier",
+   "kind": "machine",
+   "from": 1983,
+   "to": null,
+   "region": "Nord-Amerika",
+   "what_no": "PCR lager enormt mange kopier av litt DNA.",
+   "game_no": "To, fire, åtte: idle-vekst du kan se.",
+   "leads_to": [
+    "gene_test_box"
+   ],
+   "source": "docs/research/11-medisiner-og-utstyr.md",
+   "fiction": false
+  },
+  {
+   "id": "software_overdose",
+   "name_en": "The Faulty Ray Machine",
+   "kind": "mistake",
+   "from": 1985,
+   "to": 1987,
+   "region": "Nord-Amerika",
+   "what_no": "Programfeil i Therac-25 ga minst seks farlige overdoser stråling.",
+   "game_no": "Kutt i testing gir fart nå; sikkerhetslås koster, men verner tilliten.",
+   "leads_to": [
+    "surgery_checklist"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Therac-25",
+   "fiction": false
+  },
+  {
+   "id": "magnetic_brain_coil",
+   "name_en": "Magnetic Brain Coil",
+   "kind": "machine",
+   "from": 1985,
+   "to": null,
+   "region": "Nord-Europa (Sheffield)",
+   "what_no": "En magnetspole kan påvirke hjernen utenfra uten snitt.",
+   "game_no": "Skånsom vei i sinnsgrenen som erstatter gamle feilgrep.",
+   "leads_to": [
+    "brain_computer_interface"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Transcranial_magnetic_stimulation",
+   "fiction": false
+  },
+  {
+   "id": "keyhole_tower",
+   "name_en": "Keyhole Tower",
+   "kind": "machine",
+   "from": 1985,
+   "to": null,
+   "region": "Vest-Europa",
+   "what_no": "Kamera og lange redskaper gjorde snittene små.",
+   "game_no": "Mindre plass i sengesalen brukes, men skopene krever mer vask.",
+   "leads_to": [
+    "surgical_robot"
+   ],
+   "source": "docs/research/11-medisiner-og-utstyr.md",
+   "fiction": false
+  },
+  {
+   "id": "lifeline_express",
+   "name_en": "Lifeline Express",
+   "kind": "machine",
+   "from": 1991,
+   "to": null,
+   "region": "Sør-Asia (India)",
+   "what_no": "Et sykehustog har kjørt til indiske bygder siden 1991.",
+   "game_no": "Tog i rute: velg neste stasjon og hva vognene skal kunne.",
+   "leads_to": [
+    "blood_drones"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Lifeline_Express",
+   "fiction": false
+  },
+  {
+   "id": "retina_light_scan",
+   "name_en": "Light Slice Scanner",
+   "kind": "machine",
+   "from": 1991,
+   "to": null,
+   "region": "Nord-Amerika",
+   "what_no": "OCT bruker lys til å vise tynne lag i øyet.",
+   "game_no": "Øyet blir et landskap i lag, som en geologisk utgraving.",
+   "leads_to": [
+    "ai_image_helper"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Optical_coherence_tomography",
+   "fiction": false
+  },
+  {
+   "id": "hippo_roller",
+   "name_en": "Water Roller",
+   "kind": "tool",
+   "from": 1991,
+   "to": null,
+   "region": "Sørlige Afrika",
+   "what_no": "En rullende tønne gjør det lettere å hente mye vann.",
+   "game_no": "Vannhenting går fortere, så familier får tid til skole og helse.",
+   "leads_to": [
+    "straw_filter"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Hippo_water_roller",
+   "fiction": false
+  },
+  {
+   "id": "low_cost_lens",
+   "name_en": "Ten-Dollar Lens",
+   "kind": "machine",
+   "from": 1992,
+   "to": null,
+   "region": "Sør-Asia (Madurai, India)",
+   "what_no": "Aurolab senket prisen på øyelinser fra rundt 100 til 10 dollar.",
+   "game_no": "Egen fabrikk: lav pris og høyt volum slår luksusklinikken.",
+   "leads_to": [
+    "printed_hand"
+   ],
+   "source": "https://aao.org/young-ophthalmologists/yo-info/article/aurolab-india-revolution-affordable-eye-care-one",
+   "fiction": false
+  },
+  {
+   "id": "auto_disable_syringe",
+   "name_en": "Lock-Once Syringe",
+   "kind": "tool",
+   "from": 1996,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Stempelet låser seg etter én bruk så sprøyten ikke kan brukes på nytt.",
+   "game_no": "Et lite klikk som fjerner en hel smittevei.",
+   "leads_to": [
+    "vaccine_printer"
+   ],
+   "source": "https://www.weforum.org/organizations/the-safepoint-trust",
+   "fiction": false
+  },
+  {
+   "id": "vaccine_colour_dot",
+   "name_en": "Heat Colour Dot",
+   "kind": "tool",
+   "from": 1996,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Et merke på flasken skifter farge når vaksinen har vært for varm.",
+   "game_no": "Lager uten tall: du ser på fargen hva som må brukes først.",
+   "leads_to": [
+    "blood_drones"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Vaccine_vial_monitor",
+   "fiction": false
+  },
+  {
+   "id": "camera_capsule",
+   "name_en": "Camera Capsule",
+   "kind": "tool",
+   "from": 2001,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Pasienten svelger et lite kamera i stedet for en slange.",
+   "game_no": "Følg kapselen gjennom et tunnelkart.",
+   "leads_to": [
+    "microbots"
+   ],
+   "source": "docs/research/21-teknologikjeder.md",
+   "fiction": false
+  },
+  {
+   "id": "seal_robot",
+   "name_en": "Therapy Seal Robot",
+   "kind": "machine",
+   "from": 2001,
+   "to": null,
+   "region": "Øst-Asia (Japan)",
+   "what_no": "Selroboten Paro er laget for å gi ro og kontakt.",
+   "game_no": "Glad robotsel på eldrehjemmet; støtter pleieren, men erstatter ikke.",
+   "leads_to": [
+    "smart_home_care"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Paro_(robot)",
+   "fiction": false
+  },
+  {
+   "id": "straw_filter",
+   "name_en": "Drinking Straw Filter",
+   "kind": "tool",
+   "from": 2005,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Personlig vannfilter brukt etter blant annet jordskjelvet på Haiti i 2010; startåret er ikke sjekket.",
+   "game_no": "Deles ut i kriser og stopper køen før den oppstår.",
+   "leads_to": [
+    "clean_water_choice"
+   ],
+   "source": "https://en.wikipedia.org/wiki/LifeStraw",
+   "fiction": false
+  },
+  {
+   "id": "warm_wrap",
+   "name_en": "Warm Baby Wrap",
+   "kind": "tool",
+   "from": 2008,
+   "to": null,
+   "region": "Sør-Asia",
+   "what_no": "Embrace laget varmepose med voksinnlegg for steder uten sikker strøm.",
+   "game_no": "Smelt, varm, byt: enkel rytme som virker uten strøm.",
+   "leads_to": [
+    "growing_nest"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Embrace_Innovations",
+   "fiction": false
+  },
+  {
+   "id": "gene_test_box",
+   "name_en": "TB Gene Test Box",
+   "kind": "machine",
+   "from": 2010,
+   "to": null,
+   "region": "Afrika, Asia og verden",
+   "what_no": "WHO anbefalte en automatisk gentest for tuberkulose i 2010.",
+   "game_no": "Kassett inn, svar ut: laboratorium i landsbyen.",
+   "leads_to": [
+    "one_drop_lab"
+   ],
+   "source": "https://en.wikipedia.org/wiki/GeneXpert_MTB/RIF",
+   "fiction": false
+  },
+  {
+   "id": "moto_ambulance",
+   "name_en": "Village Motorcycle Ambulance",
+   "kind": "machine",
+   "from": 2010,
+   "to": null,
+   "region": "Øst-Afrika (Uganda)",
+   "what_no": "Motorsykler med vogn henter pasienter der vanlige biler ikke kommer fram.",
+   "game_no": "Rask og billig enhet på dårlige veier; slår stor ambulanse på noen ruter.",
+   "leads_to": [
+    "blood_drones"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Motorcycle_ambulance",
+   "fiction": false
+  },
+  {
+   "id": "printed_hand",
+   "name_en": "Printed Hand",
+   "kind": "tool",
+   "from": 2011,
+   "to": null,
+   "region": "Sørlige Afrika og verden",
+   "what_no": "En dukkemaker og en sørafrikansk snekker samarbeidet om hånden som ble starten på e-NABLE.",
+   "game_no": "Del tegningen gratis, og byer på kartet lager dem selv.",
+   "leads_to": [
+    "feeling_limb"
+   ],
+   "source": "https://en.wikipedia.org/wiki/E-NABLE",
+   "fiction": false
+  },
+  {
+   "id": "foldscope",
+   "name_en": "Paper Microscope",
+   "kind": "tool",
+   "from": 2014,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Et mikroskop som brettes av papir og koster svært lite.",
+   "game_no": "Gi ett til hver skole og få kunnskap fra tusen små forskere.",
+   "leads_to": [
+    "one_drop_lab"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Foldscope",
+   "fiction": false
+  },
+  {
+   "id": "pocket_sequencer",
+   "name_en": "Pocket DNA Reader",
+   "kind": "machine",
+   "from": 2014,
+   "to": null,
+   "region": "Nord-Europa (England)",
+   "what_no": "En leser på størrelse med en lomme gjør det mulig å lese DNA utenfor laboratoriet.",
+   "game_no": "Reis til utbruddet og finn navnet på fienden på stedet.",
+   "leads_to": [
+    "outbreak_radar"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Nanopore_sequencing",
+   "fiction": false
+  },
+  {
+   "id": "paper_centrifuge",
+   "name_en": "Paper Centrifuge",
+   "kind": "tool",
+   "from": 2017,
+   "to": null,
+   "region": "Afrika og Nord-Amerika",
+   "what_no": "En leke på snor inspirerte en sentrifuge til 20 cent uten strøm.",
+   "game_no": "Dra i snora: gammel leke blir laboratorium.",
+   "leads_to": [
+    "one_drop_lab"
+   ],
+   "source": "https://news.stanford.edu/2017/01/10/whirligig-toy-bioengineers-develop-20-cent-hand-powered-blood-centrifuge/",
+   "fiction": false
+  },
+  {
+   "id": "ecg_watch",
+   "name_en": "Heart Watch",
+   "kind": "machine",
+   "from": 2018,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "En klokke kan ta en enkel hjertemåling på håndleddet.",
+   "game_no": "270 kilo krympet til et armbånd: vis gammel og ny side om side.",
+   "leads_to": [
+    "smart_home_care"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Apple_Watch",
+   "fiction": false
+  },
+  {
+   "id": "bedside_mri",
+   "name_en": "Bedside MRI",
+   "kind": "machine",
+   "from": 2020,
+   "to": null,
+   "region": "Nord-Amerika",
+   "what_no": "En MR på hjul kan kjøres til pasienten.",
+   "game_no": "Maskinen går i kø til pasienten, ikke omvendt.",
+   "leads_to": [
+    "walk_through_scan"
+   ],
+   "source": "docs/research/21-teknologikjeder.md",
+   "fiction": false
+  },
+  {
+   "id": "photon_ct",
+   "name_en": "Photon-Counting CT",
+   "kind": "machine",
+   "from": 2021,
+   "to": null,
+   "region": "Europa og Nord-Amerika",
+   "what_no": "Detektoren teller enkelte lyspartikler og gir skarpere bilder.",
+   "game_no": "Bildet bygges av prikker som teller opp.",
+   "leads_to": [
+    "walk_through_scan"
+   ],
+   "source": "docs/research/21-teknologikjeder.md",
+   "fiction": false
+  },
+  {
+   "id": "printed_ear",
+   "name_en": "Printed Living Ear",
+   "kind": "machine",
+   "from": 2022,
+   "to": null,
+   "region": "Nord-Amerika",
+   "what_no": "Et ytre øre printet med pasientens egne celler ble prøvd i en klinisk studie.",
+   "game_no": "Printer som tegner levende lag, første dør til organfabrikken.",
+   "leads_to": [
+    "grown_heart"
+   ],
+   "source": "https://en.wikipedia.org/wiki/3D_bioprinting",
+   "fiction": false
+  },
+  {
+   "id": "ai_image_helper",
+   "name_en": "AI Image Helper",
+   "kind": "machine",
+   "from": 2023,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "KI kan støtte bildelesing, men en studie så at ferdigheter falt uten hjelpen.",
+   "game_no": "Raskere kø, men ansatte må øve ellers glemmer de faget.",
+   "leads_to": [
+    "triage_arch"
+   ],
+   "source": "docs/research/08-historie-1945-i-dag.md",
+   "fiction": false
+  },
+  {
+   "id": "space_surgery_robot",
+   "name_en": "Space Station Robot",
+   "kind": "machine",
+   "from": 2024,
+   "to": null,
+   "region": "Jordbane",
+   "what_no": "En robot på romstasjonen skar i gummistrikker, styrt fra jorda med litt forsinkelse.",
+   "game_no": "Første bro mellom sykehuset og romskipet. Andre ideer: Styr med forsinkelse: du må tenke ett trekk fram.",
+   "leads_to": [
+    "orbital_ward",
+    "light_lag"
+   ],
+   "source": "https://news.unl.edu/article/surgical-robot-passes-space-test-with-flying-colors ; docs/research/09-fremtid.md",
+   "fiction": false
+  },
+  {
+   "id": "aztec_surgeon_kit",
+   "name_en": "Obsidian Knife and Hair Suture",
+   "kind": "tool",
+   "from": null,
+   "to": 1521,
+   "region": "Mellom-Amerika (aztekerne)",
+   "what_no": "Aztekiske behandlere brukte obsidiankniver og sydde sår med plantefiber eller hår.",
+   "game_no": "Eget regionspor der glass, fiber og urter erstatter metall.",
+   "leads_to": [
+    "surgical_suture"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Aztec_medicine",
+   "fiction": false
+  },
+  {
+   "id": "ancient_crutch",
+   "name_en": "Crutch",
+   "kind": "tool",
+   "from": null,
+   "to": null,
+   "region": "Nord-Afrika (Egypt)",
+   "what_no": "Krykker var i bruk allerede i det gamle Egypt; nøyaktig alder er ikke sjekket.",
+   "game_no": "Billig oppgradering: skadde pasienter går selv, og bærerne blir ledige.",
+   "leads_to": [
+    "rolling_chair",
+    "feeling_limb"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Crutch",
+   "fiction": false
+  },
+  {
+   "id": "baby_bottle_clay",
+   "name_en": "Clay Baby Bottle",
+   "kind": "tool",
+   "from": null,
+   "to": null,
+   "region": "Europa (forhistorisk)",
+   "what_no": "Rester i gamle keramikkflasker viser at små barn fikk dyremelk; alderen er ikke sjekket her.",
+   "game_no": "Startvare for barneavdelingen, senere erstattet av glass som kan vaskes.",
+   "leads_to": [
+    "breast_pump",
+    "steam_autoclave"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Baby_bottle",
+   "fiction": false
+  },
+  {
+   "id": "sushruta_tools",
+   "name_en": "The 121 Instruments",
+   "kind": "tool",
+   "from": null,
+   "to": null,
+   "region": "Sør-Asia (India)",
+   "what_no": "Sushruta Samhita beskriver 101 butte og 20 skarpe instrumenter; tekstens alder er omstridt.",
+   "game_no": "Samlealbum der hvert nytt redskap åpner én ny behandling.",
+   "leads_to": [
+    "melon_school",
+    "al_zahrawi_tools"
+   ],
+   "source": "docs/research/05-historie-forhistorie-antikken.md",
+   "fiction": false
+  },
+  {
+   "id": "spoon_of_diocles",
+   "name_en": "Arrow Spoon",
+   "kind": "tool",
+   "from": null,
+   "to": null,
+   "region": "Sør-Europa (Hellas)",
+   "what_no": "Redskap tilskrevet Diokles fra Karystos, laget for å ta ut piler.",
+   "game_no": "Spesialredskap for krigspasienter: verdifullt i ufred, støver ned i fred.",
+   "leads_to": [
+    "al_zahrawi_tools"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Spoon_of_Diocles",
+   "fiction": false
+  },
+  {
+   "id": "cupping_horn",
+   "name_en": "Cupping Horn",
+   "kind": "tool",
+   "from": null,
+   "to": null,
+   "region": "Afrika, Asia og Europa",
+   "what_no": "Horn, bambus eller glass suges fast på huden med undertrykk.",
+   "game_no": "Koppen går fra horn til glass; pasientene liker det, men virkningen er omstridt.",
+   "leads_to": [
+    "vacuum_dressing"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Cupping_therapy",
+   "fiction": false
+  },
+  {
+   "id": "roman_aqueduct_bath",
+   "name_en": "Aqueduct and Bath",
+   "kind": "machine",
+   "from": null,
+   "to": 400,
+   "region": "Romerriket",
+   "what_no": "Vannrør og bad så rene ut, men lus og tarmorm holdt seg.",
+   "game_no": "Tveegget bygg: vann overalt, men mer smitte om badevannet ikke skiftes.",
+   "leads_to": [
+    "flush_toilet",
+    "chamberland_filter"
+   ],
+   "source": "docs/research/05-historie-forhistorie-antikken.md",
+   "fiction": false
+  },
+  {
+   "id": "therapy_ship",
+   "name_en": "Navy Sick Ship",
+   "kind": "place",
+   "from": null,
+   "to": null,
+   "region": "Middelhavet (Athen og Roma)",
+   "what_no": "Navnene på to antikke skip, Therapia og Aesculapius, kan tyde på at de var sykehusskip.",
+   "game_no": "Usikkert funn i historieboka som låser opp havnegrenen.",
+   "leads_to": [
+    "hospital_ship"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Hospital_ship",
+   "fiction": false
+  },
+  {
+   "id": "colour_wheel",
+   "name_en": "Urine Colour Wheel",
+   "kind": "tool",
+   "from": null,
+   "to": null,
+   "region": "Europa (middelalder)",
+   "what_no": "Et hjul koblet urinens farge til en bestemt sykdom.",
+   "game_no": "Vakkert hjul å snurre; gir selvsikre svar som laboratoriet senere avslører.",
+   "leads_to": [
+    "glucose_meter",
+    "blood_analyser"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Uroscopy",
+   "fiction": false
+  },
+  {
+   "id": "smart_home_care",
+   "name_en": "Home Care House",
+   "kind": "place",
+   "from": 2035,
+   "to": null,
+   "region": "Fremtid",
+   "what_no": "Tenkt hjem som følger med på helsen med samtykke.",
+   "game_no": "Færre i kø, men et valg om personvern styrer tilliten.",
+   "leads_to": [
+    "triage_arch"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": true
+  },
+  {
+   "id": "growing_nest",
+   "name_en": "Growing Nest",
+   "kind": "machine",
+   "from": 2045,
+   "to": null,
+   "region": "Fremtid",
+   "what_no": "Tenkt kunstig livmor; bare prøvd på lam i virkeligheten.",
+   "game_no": "Myk boble i varmt lys som vokser mens du er borte.",
+   "leads_to": [],
+   "source": "docs/research/21-teknologikjeder.md",
+   "fiction": true
+  },
+  {
+   "id": "grown_heart",
+   "name_en": "Grown Heart",
+   "kind": "machine",
+   "from": 2050,
+   "to": null,
+   "region": "Fremtid",
+   "what_no": "Tenkt hjerte dyrket fra pasientens egne celler.",
+   "game_no": "Banker første gang i tanken: stor belønning for den biologiske veien.",
+   "leads_to": [
+    "blood_maker"
+   ],
+   "source": "docs/research/09-fremtid.md",
+   "fiction": true
+  },
+  {
+   "id": "microbots",
+   "name_en": "Microbot Swarm",
+   "kind": "machine",
+   "from": 2075,
+   "to": null,
+   "region": "Fremtid",
+   "what_no": "Tenkte små hjelpere som svømmer til riktig sted.",
+   "game_no": "Sverm av lysprikker som spilleren leder gjennom kroppen.",
+   "leads_to": [
+    "auto_surgeon"
+   ],
+   "source": "docs/research/09-fremtid.md",
+   "fiction": true
+  },
+  {
+   "id": "walk_through_scan",
+   "name_en": "Walk-Through Scan",
+   "kind": "machine",
+   "from": 2075,
+   "to": null,
+   "region": "Fremtid",
+   "what_no": "Tenkt bue som skanner deg mens du går.",
+   "game_no": "Køen blir selve undersøkelsen.",
+   "leads_to": [],
+   "source": "docs/research/21-teknologikjeder.md",
+   "fiction": true
+  },
+  {
+   "id": "orbital_ward",
+   "name_en": "Orbital Ward",
+   "kind": "place",
+   "from": 2090,
+   "to": null,
+   "region": "Fremtid",
+   "what_no": "Tenkt sykehus i bane rundt jorda.",
+   "game_no": "Karavane, tog og skip ender her: transportgrenens siste stopp.",
+   "leads_to": [],
+   "source": "ikke bekreftet",
+   "fiction": true
+  }
+ ]
+}

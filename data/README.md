@@ -1,9 +1,9 @@
 ## Kort sagt
 
-- Innholdet i spillet ligger her som data: 15 æraer, 73 plager, 116 behandlinger, 106 stasjoner, 8 roller, 17 kurs, 31 hygienetiltak og 57 faktakort. Disse flate filene er formatet; de skal ikke deles opp per æra.
+- Innholdet i spillet ligger her som data: 15 æraer, 75 plager, 119 behandlinger, 113 stasjoner, 8 roller, 17 kurs, 33 hygienetiltak og 61 faktakort. Disse flate filene er formatet; de skal ikke deles opp per æra.
 - Id-ene følger `docs/01-BESLUTNINGER.md`. Tekst i spillet er engelsk. `note` er til oss og vises aldri.
 - Alt som bygger på historie eller forskning, har lenke til en kilde som står i `docs/research/`.
-- **71 av 124 behandlinger, tiltak og kurs med kilde er med i faktasjekken i researchen. 53 er det ikke** (`check: source_only`). De må sjekkes før spillet omtaler dem som ekte historie.
+- **71 av 126 behandlinger, tiltak og kurs med kilde er med i faktasjekken i researchen. 55 er det ikke** (`check: source_only`). De må sjekkes før spillet omtaler dem som ekte historie.
 - Priser og andre økonomitall ligger bare i `economy.json`. Den peker på stasjonene her med `station` og `keyBuildings`.
 - Kjør `node tools/validate-data.mjs` etter hver endring.
 - **Ingen utgave slippes** før `--release N` er grønn for æraene som er med.
@@ -75,7 +75,7 @@ Hver fil har `"schema": 1` og én rad per linje, så endringer er lette å lese.
 | `items` | `origin`: `maker` lages, `wash` vaskes, `patient` tas av pasienten, `any` oppstår i drift. `hasDirtyState` |
 | `variants` | `item`, `eras` |
 | `departments` | `from` |
-| `stations` | `department`, `kind`, `role`, `replaces`, `makes` |
+| `stations` | `department`, `kind`, `role`, `replaces`, `makes`, `institution` (huset den hører til), `houseKind` (`comfort` eller `pack`: hva stasjonen gjør i huset. `kind` har den nærmeste vanlige typen) |
 | `ranks` | `treats`: vanskegradene rangen klarer |
 | `roles` | `job`, `titles` (ett navn i hver æra) |
 | `courses` | `era`, `roles`, `taughtAt`, `unlocks` |

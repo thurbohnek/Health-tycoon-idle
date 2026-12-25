@@ -1,0 +1,2825 @@
+{
+ "domain": "Body and surgery: surgery, anatomy, organs, heart, cancer, diabetes and other chronic disease, blood, transplants, pain relief, emergency and war medicine",
+ "entries": [
+  {
+   "id": "borneo_amputation",
+   "name_en": "The First Amputation",
+   "kind": "event",
+   "from": -29000,
+   "to": null,
+   "region": "Borneo, Sørøst-Asia",
+   "what_no": "Et skjelett viser at noen fikk fjernet nedre venstre bein for minst 31 000 år siden og levde 6–9 år til.",
+   "game_no": "Åpningsfunn i oppdagelsesboken: omsorg over år er den første kraften spilleren har, før noe redskap.",
+   "leads_to": [
+    "edwin_smith_papyrus",
+    "wooden_toe"
+   ],
+   "source": "docs/research/05-historie-forhistorie-antikken.md",
+   "fiction": false
+  },
+  {
+   "id": "poppy_remedy",
+   "name_en": "Poppy Remedy",
+   "kind": "medicine",
+   "from": -3400,
+   "to": null,
+   "region": "Mesopotamia",
+   "what_no": "Sumererne dyrket opiumsvalmue og kalte den gledesplanten.",
+   "game_no": "Smertelindring roer hele køen, men bruk uten kontroll fyller en avhengighetsmåler senere i spillet. Andre ideer: Sterk snarvei: roer hele køen nå, men øker en skjult avhengighetsmåler.",
+   "leads_to": [
+    "laudanum",
+    "morphine",
+    "opioid_crisis"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Opium ; docs/research/11-medisiner-og-utstyr.md",
+   "fiction": false
+  },
+  {
+   "id": "otzi_tattoos",
+   "name_en": "Iceman's Marks",
+   "kind": "practice",
+   "from": -3300,
+   "to": null,
+   "region": "Alpene",
+   "what_no": "Ismannen Ötzi hadde 61 tatoveringer laget med sot, og noen forskere mener de var behandling, noe som er omstridt.",
+   "game_no": "Kosmetisk merke på ansatte som gir litt ro, med teksten «maybe medicine».",
+   "leads_to": [
+    "acupuncture"
+   ],
+   "source": "https://en.wikipedia.org/wiki/%C3%96tzi (noe detalj eller årstall ikke bekreftet)",
+   "fiction": false
+  },
+  {
+   "id": "surgical_suture",
+   "name_en": "Needle and Thread",
+   "kind": "tool",
+   "from": -3000,
+   "to": null,
+   "region": "Egypt og resten av verden",
+   "what_no": "Sår har vært sydd med lin, hår, sener og silke i tusenvis av år.",
+   "game_no": "Første oppgraderingspad for sår: hver ny trådtype gir færre gjenbesøk. Andre ideer: Rolig sy-animasjon som lukker sår og gir færre gjenbesøk.",
+   "leads_to": [
+    "catgut_stitches",
+    "vessel_suture",
+    "adhesive_bandage",
+    "ligature",
+    "surgical_stapler"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Surgical_suture",
+   "fiction": false
+  },
+  {
+   "id": "edwin_smith_papyrus",
+   "name_en": "Treat, Fight or Let Go",
+   "kind": "discovery",
+   "from": -1600,
+   "to": null,
+   "region": "Egypt",
+   "what_no": "En egyptisk papyrus deler 48 skader i «behandles», «kjempes med» og «behandles ikke», og nevner også hjernen.",
+   "game_no": "Sorteringsmatte som deler køen i tre spor; spilleren velger hvilket spor som får flest hender. Andre ideer: En skriftrull som gir første poeng til hjernesporet. / Første sorteringsmatte: deler én kø i tre.",
+   "leads_to": [
+    "flying_ambulance_triage",
+    "cancer_first_record",
+    "neuron_doctrine",
+    "heart_or_brain",
+    "bimaristan",
+    "mash"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Edwin_Smith_Papyrus ; docs/research/05-historie-forhistorie-antikken.md",
+   "fiction": false
+  },
+  {
+   "id": "cancer_first_record",
+   "name_en": "The Old Lump",
+   "kind": "disease",
+   "from": -1600,
+   "to": null,
+   "region": "Egypt",
+   "what_no": "Edwin Smith-papyrusen beskriver også svulster, blant de eldste kjente tekstene om slikt.",
+   "game_no": "Lang gåte som følger spilleren gjennom alle epoker: hver epoke gir én ny brikke, aldri en enkel kur.",
+   "leads_to": [
+    "radical_mastectomy",
+    "chemo_first_remission",
+    "checkpoint_drugs"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Edwin_Smith_Papyrus",
+   "fiction": false
+  },
+  {
+   "id": "colchicum_gout",
+   "name_en": "Crocus for Gout",
+   "kind": "medicine",
+   "from": -1500,
+   "to": null,
+   "region": "Egypt og Bysants",
+   "what_no": "Tidløs (Colchicum) er nevnt i Ebers-papyrusen og ble brukt mot urinsyregikt fra rundt år 550; stoffet brukes fortsatt.",
+   "game_no": "Urt som aldri går ut på dato: et av få tidlige kort som blir med helt til fremtiden.",
+   "leads_to": [
+    "theriac"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Colchicine",
+   "fiction": false
+  },
+  {
+   "id": "wooden_toe",
+   "name_en": "Wooden Toe",
+   "kind": "tool",
+   "from": -950,
+   "to": -710,
+   "region": "Egypt",
+   "what_no": "En stortå av tre og lær ble festet til foten og gjorde det lettere å gå.",
+   "game_no": "Første protesepad: pasienten går ut med synlig lykkelig gange. Andre ideer: Første protese, laget av håndverker. / Pasienten går ut på egne bein; første ledd i protesekjeden. / Pasienten halter inn og går lett ut igjen: tydelig belønning.",
+   "leads_to": [
+    "iron_hand",
+    "jaipur_foot",
+    "capua_leg"
+   ],
+   "source": "docs/research/05-historie-forhistorie-antikken.md ; docs/research/05-historie-forhistorie-antikken.md (950-710 f.Kr.)",
+   "fiction": false
+  },
+  {
+   "id": "sweet_urine_diabetes",
+   "name_en": "Honey Urine",
+   "kind": "disease",
+   "from": -500,
+   "to": null,
+   "region": "India",
+   "what_no": "Indiske leger merket at urinen smakte søtt og kalte sykdommen madhumeha, honningurin.",
+   "game_no": "Kronisk gjest som kommer igjen og igjen: først kan du bare gjenkjenne den, mye senere leve godt med den.",
+   "leads_to": [
+    "insulin",
+    "metformin"
+   ],
+   "source": "https://en.wikipedia.org/wiki/History_of_diabetes",
+   "fiction": false
+  },
+  {
+   "id": "sushruta_nose",
+   "name_en": "The New Nose",
+   "kind": "practice",
+   "from": -500,
+   "to": null,
+   "region": "India",
+   "what_no": "Sushruta Samhita beskriver hvordan en ny nese lages av en hudlapp fra kinnet; dateringen er omstridt.",
+   "game_no": "Tidlig vei mot rekonstruksjon: velger du kunsthåndverk her, låses hudtransplantasjon opp tidligere. Andre ideer: Indisk kirurgigren som gir plastisk kirurgi svært tidlig. / Sen, sjelden operasjon med svært høy verdi i oldtiden.",
+   "leads_to": [
+    "tagliacozzi_nose",
+    "skin_graft",
+    "tube_pedicle",
+    "face_rebuild_ward"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Sushruta_Samhita ; https://en.wikipedia.org/wiki/Rhinoplasty ; docs/research/05-historie-forhistorie-antikken.md",
+   "fiction": false
+  },
+  {
+   "id": "bloodletting",
+   "name_en": "Bloodletting",
+   "kind": "mistake",
+   "from": -400,
+   "to": 1900,
+   "region": "Europa, Midtøsten, Asia",
+   "what_no": "Blodtapping ble brukt i over to tusen år for å rette kroppens væsker, som regel uten nytte.",
+   "game_no": "Fristelsen: køen går raskt, men gjenbesøkene øker til du våger å telle resultatene. Andre ideer: Rask og godt betalt behandling som gjør neste besøk lengre.",
+   "leads_to": [
+    "leech_craze",
+    "louis_counts"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Bloodletting ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12264203/",
+   "fiction": false
+  },
+  {
+   "id": "herophilos_dissection",
+   "name_en": "The First Dissections",
+   "kind": "discovery",
+   "from": -280,
+   "to": null,
+   "region": "Alexandria, Egypt",
+   "what_no": "Herofilos var den første som systematisk undersøkte menneskekroppen innvendig.",
+   "game_no": "Valg: kunnskap mot tillit. Forskning går fortere, men folk i byen blir urolige.",
+   "leads_to": [
+    "galen_animal_error",
+    "mondino_public_dissection"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Herophilos",
+   "fiction": false
+  },
+  {
+   "id": "mithridate",
+   "name_en": "The King's Antidote",
+   "kind": "mistake",
+   "from": -100,
+   "to": null,
+   "region": "Pontos ved Svartehavet",
+   "what_no": "Kong Mithridates VI tok små doser gift for å tåle mer, og ga navn til en berømt motgift.",
+   "game_no": "Rar vare med svak virkning som likevel selger svært godt. Andre ideer: Et risikabelt valg: smak litt gift hver dag for å bli immun mot en katastrofehendelse.",
+   "leads_to": [
+    "theriac"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Mithridatism",
+   "fiction": false
+  },
+  {
+   "id": "acupuncture",
+   "name_en": "Needle Practice",
+   "kind": "practice",
+   "from": -100,
+   "to": null,
+   "region": "Kina, senere hele verden",
+   "what_no": "Nålebehandling har røtter i gammel kinesisk medisin og ble en vestlig mote etter 1971; virkningen er omdiskutert.",
+   "game_no": "Rolig rom som senker uro og ventestress, uten å love kurer. Andre ideer: Egen tradisjonsgren som styrker ro og hvile i stedet for fart. / Rolig rom som senker uroen i køen, uten løfte om helbredelse.",
+   "leads_to": [
+    "hospice",
+    "bronze_acupuncture_figure",
+    "non_opioid"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Acupuncture ; docs/research/05-historie-forhistorie-antikken.md",
+   "fiction": false
+  },
+  {
+   "id": "galen_animal_error",
+   "name_en": "Galen's Mistake",
+   "kind": "mistake",
+   "from": 160,
+   "to": 1543,
+   "region": "Romerriket",
+   "what_no": "Galen studerte aper og griser, og feilene om menneskekroppen ble stående til 1500-tallet.",
+   "game_no": "Gammelt kart: alt går litt fortere nå, men skjulte feil må rettes med en dyr oppgradering senere.",
+   "leads_to": [
+    "vesalius_fabrica",
+    "ibn_al_nafis"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Galen",
+   "fiction": false
+  },
+  {
+   "id": "hua_tuo_mafeisan",
+   "name_en": "Sleepy Wine",
+   "kind": "medicine",
+   "from": 200,
+   "to": null,
+   "region": "Kina",
+   "what_no": "Kirurgen Hua Tuo skal ha brukt vin med mafeisan som bedøvelse, men oppskriften er tapt.",
+   "game_no": "Tapt oppskrift: finn bruddstykker i flere løp og få narkose hele epoker før tiden. Andre ideer: Tapt oppskrift: spilleren finner biter og kan låse opp smertefri kirurgi tidlig. / Legende-gjenstand man leter etter; gir kort smertefri operasjon.",
+   "leads_to": [
+    "hanaoka_anaesthesia",
+    "ether_day"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Hua_Tuo ; docs/research/05-historie-forhistorie-antikken.md",
+   "fiction": false
+  },
+  {
+   "id": "catgut_stitches",
+   "name_en": "Vanishing Thread",
+   "kind": "tool",
+   "from": 1000,
+   "to": null,
+   "region": "Córdoba, al-Andalus",
+   "what_no": "Al-Zahrawi brukte tråd av dyretarm til indre sting, og kroppen løser den opp selv.",
+   "game_no": "Sting som forsvinner selv, så pasienten slipper å komme tilbake og køen blir kortere.",
+   "leads_to": [
+    "ligature",
+    "vessel_suture"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Al-Zahrawi",
+   "fiction": false
+  },
+  {
+   "id": "barber_surgeon",
+   "name_en": "Barber-Surgeon",
+   "kind": "profession",
+   "from": 1000,
+   "to": 1745,
+   "region": "Europa",
+   "what_no": "Barberen klippet hår, trakk tenner, tappet blod og stelte sår i samme stol.",
+   "game_no": "Allsidig ansatt som gjør fem jobber middels; kan senere deles i tre spesialister.",
+   "leads_to": [
+    "gentle_dressing",
+    "bloodletting"
+   ],
+   "source": "docs/research/06-historie-middelalder-1800.md",
+   "fiction": false
+  },
+  {
+   "id": "ibn_zuhr_goat",
+   "name_en": "The Goat Test",
+   "kind": "discovery",
+   "from": 1150,
+   "to": null,
+   "region": "al-Andalus",
+   "what_no": "Ibn Zuhr prøvde luftrørsåpning på en geit før han anbefalte det for mennesker.",
+   "game_no": "Åpner regelen «prøv først»: litt tregere, men nye behandlinger feiler sjeldnere.",
+   "leads_to": [
+    "sham_surgery"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Ibn_Zuhr",
+   "fiction": false
+  },
+  {
+   "id": "ibn_al_nafis",
+   "name_en": "Ibn al-Nafis and the Lungs",
+   "kind": "discovery",
+   "from": 1242,
+   "to": null,
+   "region": "Kairo, Egypt",
+   "what_no": "Ibn al-Nafis var den første som beskrev at blodet går gjennom lungene, lenge før Harvey.",
+   "game_no": "Skjult snarvei: et oversettelseshus lar deg hente oppdagelsen fra Kairo før Europa finner den. Andre ideer: Sjelden forskningsfunn som kan bli glemt hvis ingen bok lagrer det.",
+   "leads_to": [
+    "harvey_circulation"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Ibn_al-Nafis ; docs/research/06-historie-middelalder-1800.md",
+   "fiction": false
+  },
+  {
+   "id": "song_ci_forensics",
+   "name_en": "Washing Away of Wrongs",
+   "kind": "discovery",
+   "from": 1247,
+   "to": null,
+   "region": "Kina",
+   "what_no": "Song Ci skrev en håndbok for dem som undersøkte dødsfall, der fluer avslørte hvilken sigd som var brukt.",
+   "game_no": "Detektivoppdrag: løs hvorfor folk blir syke, og få varig bonus til diagnose. Andre ideer: Sidespor for etterforskning: løs årsaken og stopp neste utbrudd.",
+   "leads_to": [
+    "cell_pathology",
+    "mondino_public_dissection"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Collected_Cases_of_Injustice_Rectified",
+   "fiction": false
+  },
+  {
+   "id": "mondino_public_dissection",
+   "name_en": "The Public Lesson",
+   "kind": "event",
+   "from": 1315,
+   "to": null,
+   "region": "Bologna, Italia",
+   "what_no": "Mondino holdt offentlig undervisning i anatomi og skrev en lærebok i 1316.",
+   "game_no": "Lærertrapp der publikum fyller benkene; flere tilskuere gir raskere opplæring.",
+   "leads_to": [
+    "vesalius_fabrica"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Mondino_de_Luzzi",
+   "fiction": false
+  },
+  {
+   "id": "sabuncuoglu_atlas",
+   "name_en": "Imperial Surgery",
+   "kind": "discovery",
+   "from": 1465,
+   "to": null,
+   "region": "Amasya, Det osmanske riket",
+   "what_no": "Sabuncuoğlu tegnet et kirurgisk atlas som også viste kvinnelige kirurger i arbeid.",
+   "game_no": "Bildebok som lar nyansatte lære dobbelt så fort, og som åpner for kvinnelige kirurger tidlig. Andre ideer: Hver ferdig operasjon tegner en ny side i atlaset.",
+   "leads_to": [
+    "vesalius_fabrica"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Sabuncuo%C4%9Flu_%C5%9Eerafeddin",
+   "fiction": false
+  },
+  {
+   "id": "iron_hand",
+   "name_en": "The Iron Hand",
+   "kind": "tool",
+   "from": 1504,
+   "to": null,
+   "region": "Tyskland",
+   "what_no": "Ridderen Götz von Berlichingen fikk laget en mekanisk hånd som kunne holde både tøyler og fjærpenn.",
+   "game_no": "Verkstedvare: smed og healer deler pad, og hånden får synlige fingre som lukker seg. Andre ideer: Fjærer og tannhjul: smia og helse deler produksjonslinje. / Fjærer og tannhjul: urmakeren blir proteselager.",
+   "leads_to": [
+    "wooden_toe",
+    "feeling_limb",
+    "hanger_limb"
+   ],
+   "source": "https://en.wikipedia.org/wiki/G%C3%B6tz_von_Berlichingen ; https://en.wikipedia.org/wiki/Götz_von_Berlichingen ; https://en.wikipedia.org/wiki/G%C3%B6tz_von_Berlichingen (årstallet gjelder slaget; mekanikken er ikke bekreftet av meg)",
+   "fiction": false
+  },
+  {
+   "id": "laudanum",
+   "name_en": "Laudanum",
+   "kind": "medicine",
+   "from": 1530,
+   "to": 1900,
+   "region": "Europa",
+   "what_no": "Paracelsus prøvde ut opiumsblandinger, og på 1660-tallet gjorde Sydenham en opiumsdråpe populær.",
+   "game_no": "Universalflaske som demper smerte overalt, men lager faste kunder du får ansvar for senere. Andre ideer: Billig og populær flaske som gjør kundene glade og faste, med regning senere.",
+   "leads_to": [
+    "morphine",
+    "opioid_crisis",
+    "soothing_syrup"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Laudanum ; docs/research/11-medisiner-og-utstyr.md",
+   "fiction": false
+  },
+  {
+   "id": "gentle_dressing",
+   "name_en": "The Night the Oil Ran Out",
+   "kind": "discovery",
+   "from": 1537,
+   "to": null,
+   "region": "Italia og Frankrike",
+   "what_no": "Feltkirurgen Paré gikk tom for kokende olje, brukte mild salve i stedet, og pasientene klarte seg bedre.",
+   "game_no": "Hendelse: et lager går tomt, og det du må finne på i stedet, viser seg å være bedre. Andre ideer: Gå tom for olje og oppdag noe bedre: mangel som starter en oppfinnelse.",
+   "leads_to": [
+    "ligature",
+    "carbolic_spray",
+    "honey_dressing"
+   ],
+   "source": "docs/research/06-historie-middelalder-1800.md",
+   "fiction": false
+  },
+  {
+   "id": "vesalius_fabrica",
+   "name_en": "The Great Body Book",
+   "kind": "discovery",
+   "from": 1543,
+   "to": null,
+   "region": "Padova og Basel",
+   "what_no": "Vesalius ga ut et praktverk om kroppen og rettet mange av Galens feil.",
+   "game_no": "Nullstill-valg: riv det gamle kartet, mist litt fart nå og få høyere tak på alt etterpå.",
+   "leads_to": [
+    "harvey_circulation",
+    "kaitai_shinsho"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Andreas_Vesalius",
+   "fiction": false
+  },
+  {
+   "id": "ligature",
+   "name_en": "Thread Ties",
+   "kind": "practice",
+   "from": 1564,
+   "to": null,
+   "region": "Frankrike",
+   "what_no": "Paré bandt av blodårer med tråd i stedet for å brenne dem.",
+   "game_no": "Rolig løkkeanimasjon som erstatter brennjernet; uroen i rommet faller synlig. Andre ideer: Valg mellom rask varme og langsom tråd som gir færre komplikasjoner.",
+   "leads_to": [
+    "vessel_suture",
+    "tourniquet",
+    "electrosurgery"
+   ],
+   "source": "docs/research/06-historie-middelalder-1800.md",
+   "fiction": false
+  },
+  {
+   "id": "tagliacozzi_nose",
+   "name_en": "The Italian Method",
+   "kind": "practice",
+   "from": 1597,
+   "to": null,
+   "region": "Bologna, Italia",
+   "what_no": "Tagliacozzi laget nye neser med hud fra overarmen, og armen måtte holdes fast til nesen.",
+   "game_no": "Pasienten opptar en seng lenge, men betaler svært godt: test av om du har plass til tålmodighet.",
+   "leads_to": [
+    "skin_graft",
+    "tube_pedicle"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Gaspare_Tagliacozzi",
+   "fiction": false
+  },
+  {
+   "id": "weapon_salve",
+   "name_en": "Powder of Sympathy",
+   "kind": "mistake",
+   "from": 1600,
+   "to": 1700,
+   "region": "Europa",
+   "what_no": "Man smurte middel på våpenet i stedet for på såret, i troen på at såret ville bli bedre.",
+   "game_no": "Humoristisk kort: salven gjør ingenting, men lærer spilleren at noen sår gror best når de får være i fred.",
+   "leads_to": [
+    "louis_counts",
+    "sham_surgery"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Powder_of_sympathy",
+   "fiction": false
+  },
+  {
+   "id": "harvey_circulation",
+   "name_en": "The Heart Is a Pump",
+   "kind": "discovery",
+   "from": 1628,
+   "to": null,
+   "region": "England",
+   "what_no": "Harvey viste at hjertet pumper det samme blodet rundt og rundt.",
+   "game_no": "Bryter i kunnskapstreet: åpner hele hjertegrenen og får rørene i bygget til å pulsere i takt.",
+   "leads_to": [
+    "lamb_transfusion",
+    "blood_pressure_gauge",
+    "heart_catheter"
+   ],
+   "source": "docs/research/06-historie-middelalder-1800.md",
+   "fiction": false
+  },
+  {
+   "id": "lamb_transfusion",
+   "name_en": "Lamb's Blood",
+   "kind": "mistake",
+   "from": 1667,
+   "to": 1668,
+   "region": "Frankrike",
+   "what_no": "Denys ga lammeblod til en gutt på 15 år, lenge før noen visste om blodtyper.",
+   "game_no": "Modig forsøk som kan gå bra én gang; satser du videre uten blodtyper, kommer et forbud.",
+   "leads_to": [
+    "blundell_transfusion",
+    "blood_types"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Jean-Baptiste_Denys",
+   "fiction": false
+  },
+  {
+   "id": "tourniquet",
+   "name_en": "The Screw Strap",
+   "kind": "tool",
+   "from": 1718,
+   "to": null,
+   "region": "Frankrike",
+   "what_no": "Petit laget en skruestropp som stanset blodstrømmen mens kirurgen arbeidet.",
+   "game_no": "Billig redskap som gir ekstra sekunder i hver hastesak, og kommer tilbake i ny form flere epoker senere. Andre ideer: Kjøper tid: hastepasienten venter tryggere i køen.",
+   "leads_to": [
+    "combat_care",
+    "ligature"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Tourniquet ; docs/research/11-medisiner-og-utstyr.md",
+   "fiction": false
+  },
+  {
+   "id": "smoke_enema",
+   "name_en": "The Smoke Bellows",
+   "kind": "mistake",
+   "from": 1745,
+   "to": 1811,
+   "region": "England",
+   "what_no": "Tobakksrøyk blåst inn bakfra ble brukt for å vekke folk som nesten hadde druknet.",
+   "game_no": "Morsomt blindspor ved elven; bytter du belgen til luft i lungene, får du førstehjelp tidlig. Andre ideer: Feil behandling, god idé: utstyr ved elva blir senere til hjertestarter på veggen.",
+   "leads_to": [
+    "rescue_society",
+    "cpr",
+    "defibrillator"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Tobacco_smoke_enema",
+   "fiction": false
+  },
+  {
+   "id": "hunter_tooth_transplant",
+   "name_en": "Borrowed Teeth",
+   "kind": "mistake",
+   "from": 1764,
+   "to": null,
+   "region": "London",
+   "what_no": "Kirurgen John Hunter var med på å flytte tenner fra ett menneske til et annet.",
+   "game_no": "Etisk valg: kjøpte deler gir rask gevinst, men tilliten faller.",
+   "leads_to": [
+    "organ_trade",
+    "ciclosporin"
+   ],
+   "source": "https://en.wikipedia.org/wiki/John_Hunter_(surgeon) (noe detalj eller årstall ikke bekreftet)",
+   "fiction": false
+  },
+  {
+   "id": "rescue_society",
+   "name_en": "The Rescue Society",
+   "kind": "event",
+   "from": 1767,
+   "to": null,
+   "region": "Amsterdam og London",
+   "what_no": "Amsterdam fikk en forening for druknede i 1767, og London fikk sin i 1774.",
+   "game_no": "Frivillige: vanlige folk i byen begynner å redde pasienter før de når porten.",
+   "leads_to": [
+    "first_aid",
+    "cpr"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Royal_Humane_Society",
+   "fiction": false
+  },
+  {
+   "id": "kaitai_shinsho",
+   "name_en": "The New Anatomy Book",
+   "kind": "discovery",
+   "from": 1774,
+   "to": null,
+   "region": "Japan",
+   "what_no": "Sugita Genpaku ga ut en oversatt anatomibok som ga japanske leger et nytt bilde av kroppen.",
+   "game_no": "Bygg et oversetterbord: kunnskap fra ett land blir bonus i et annet. Andre ideer: Oversettelsesprosjekt som åpner et fremmed teknologitre.",
+   "leads_to": [
+    "hanaoka_anaesthesia",
+    "cell_pathology"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Kaitai_Shinsho ; https://www.ndl.go.jp/nichiran/e/data/R/042/042-001r.html",
+   "fiction": false
+  },
+  {
+   "id": "soot_cancer",
+   "name_en": "The Chimney Clue",
+   "kind": "discovery",
+   "from": 1775,
+   "to": null,
+   "region": "London",
+   "what_no": "Percivall Pott så at skorsteinsfeiere som ble utsatt for sot, oftere fikk en bestemt kreft.",
+   "game_no": "Finn kilden i byen: rens pipene og se en hel pasienttype bli sjeldnere. Andre ideer: Første gang et yrke blir satt på årsakskartet.",
+   "leads_to": [
+    "coal_tar_test",
+    "smoking_cancer",
+    "radium_girls"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Percivall_Pott",
+   "fiction": false
+  },
+  {
+   "id": "foxglove",
+   "name_en": "Foxglove Drops",
+   "kind": "medicine",
+   "from": 1785,
+   "to": null,
+   "region": "England",
+   "what_no": "Withering beskrev hvordan revebjelle hjalp mot vann i kroppen ved hjertesvikt.",
+   "game_no": "Plante der mengden er alt: en liten balansemåler gir stor nytte i riktig sone. Andre ideer: Smalt grønt felt på dosemåleren: treff gir stor bonus, bom gir skade.",
+   "leads_to": [
+    "reserpine",
+    "harvey_circulation",
+    "dose_ladder"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Digoxin ; docs/research/11-medisiner-og-utstyr.md",
+   "fiction": false
+  },
+  {
+   "id": "flying_ambulance_triage",
+   "name_en": "Flying Ambulance",
+   "kind": "tool",
+   "from": 1792,
+   "to": null,
+   "region": "Frankrike",
+   "what_no": "Larrey hentet sårede med lette vogner og behandlet dem etter alvor, ikke rang eller nasjon.",
+   "game_no": "Oppgradering med holdning: velg «alvor først» eller «betaling først», og byen husker valget. Andre ideer: Fart på veien gir ny regel: de sykeste går først.",
+   "leads_to": [
+    "motor_ambulance",
+    "mash",
+    "freedom_house"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Dominique_Jean_Larrey ; docs/research/21-teknologikjeder.md",
+   "fiction": false
+  },
+  {
+   "id": "hanaoka_anaesthesia",
+   "name_en": "Tsusensan",
+   "kind": "medicine",
+   "from": 1804,
+   "to": null,
+   "region": "Japan",
+   "what_no": "Hanaoka opererte brystkreft under full narkose, over 40 år før eter i Boston.",
+   "game_no": "Egen japansk gren: spillere som velger urter kan nå smertefri kirurgi uten å gå via eter. Andre ideer: Alternativ vei til narkose før eteren finnes. / Tidlig narkose for spillere som valgte urtegrenen framfor kjemi.",
+   "leads_to": [
+    "ether_day",
+    "propofol",
+    "sleep_gas"
+   ],
+   "source": "docs/research/06-historie-middelalder-1800.md",
+   "fiction": false
+  },
+  {
+   "id": "morphine",
+   "name_en": "Morphine",
+   "kind": "medicine",
+   "from": 1804,
+   "to": null,
+   "region": "Tyskland",
+   "what_no": "Sertürner skilte ut morfin fra opium og testet det blant annet på seg selv.",
+   "game_no": "Første rene stoff: jevn virkning per flaske og starten på et eget laboratorium. Andre ideer: Første rene virkestoff: halv plass på lageret og nøyaktig dose.",
+   "leads_to": [
+    "heroin_cough",
+    "opioid_crisis",
+    "hospice",
+    "first_drug_factory"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Friedrich_Sert%C3%BCrner ; docs/research/11-medisiner-og-utstyr.md",
+   "fiction": false
+  },
+  {
+   "id": "mcdowell_belly",
+   "name_en": "The Christmas Operation",
+   "kind": "event",
+   "from": 1809,
+   "to": null,
+   "region": "Kentucky, USA",
+   "what_no": "McDowell fjernet en stor svulst fra Jane Crawfords mage uten bedøvelse, og hun overlevde.",
+   "game_no": "Grensebrytende operasjon som åpner «inni kroppen» som ny avdeling, med stor risiko.",
+   "leads_to": [
+    "keyhole_surgery",
+    "ether_day"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Ephraim_McDowell",
+   "fiction": false
+  },
+  {
+   "id": "blundell_transfusion",
+   "name_en": "Human to Human",
+   "kind": "event",
+   "from": 1818,
+   "to": 1830,
+   "region": "London",
+   "what_no": "Fødselslegen Blundell ga blod fra menneske til menneske; noen overlevde og andre ikke, uten at noen visste hvorfor.",
+   "game_no": "Myntkast til blodtyper er oppdaget: pasienten blir enten strålende eller må få hjelp på nytt.",
+   "leads_to": [
+    "blood_types"
+   ],
+   "source": "docs/research/07-historie-1800-1945.md",
+   "fiction": false
+  },
+  {
+   "id": "barry_caesarean",
+   "name_en": "The Cape Operation",
+   "kind": "event",
+   "from": 1826,
+   "to": null,
+   "region": "Cape Town, Sør-Afrika",
+   "what_no": "James Barry gjorde i 1826 et av de første kjente keisersnittene i Afrika utført av en europeisk lege der både mor og barn overlevde.",
+   "game_no": "Sjelden dobbeltpasient: to fornøyde gjester går ut fra én operasjon.",
+   "leads_to": [
+    "bunyoro_caesarean"
+   ],
+   "source": "https://en.wikipedia.org/wiki/James_Barry_(surgeon) (årstallet 1826 er ikke bekreftet)",
+   "fiction": false
+  },
+  {
+   "id": "body_snatchers",
+   "name_en": "Night Diggers",
+   "kind": "mistake",
+   "from": 1828,
+   "to": 1832,
+   "region": "Storbritannia",
+   "what_no": "Mangel på kropper til undervisning ga et svart marked, til en lov i 1832 tillot frivillige gaver.",
+   "game_no": "Valg uten blod på skjermen: kjøp i mørket, eller vent og åpne et lovlig givermottak.",
+   "leads_to": [
+    "plastination",
+    "organ_donation_spain"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Anatomy_Act_1832 (noe detalj eller årstall ikke bekreftet)",
+   "fiction": false
+  },
+  {
+   "id": "leech_craze",
+   "name_en": "The Leech Craze",
+   "kind": "mistake",
+   "from": 1830,
+   "to": 1840,
+   "region": "Frankrike",
+   "what_no": "Franskmennene importerte titalls millioner igler i året for medisinsk bruk.",
+   "game_no": "Boble: iglene gir penger til markedet er tomt, og da står du igjen med tomme krukker.",
+   "leads_to": [
+    "leeches_return",
+    "louis_counts"
+   ],
+   "source": "docs/research/07-historie-1800-1945.md",
+   "fiction": false
+  },
+  {
+   "id": "louis_counts",
+   "name_en": "The Man Who Counted",
+   "kind": "discovery",
+   "from": 1830,
+   "to": null,
+   "region": "Paris, Frankrike",
+   "what_no": "Pierre Louis telte pasienter og viste at blodtapping ikke hjalp mot lungebetennelse.",
+   "game_no": "Åpner tavlen «Results»: fra nå ser du hvilke av dine egne pads som faktisk ikke virker.",
+   "leads_to": [
+    "sham_surgery",
+    "surgery_checklist"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Bloodletting",
+   "fiction": false
+  },
+  {
+   "id": "ether_day",
+   "name_en": "Ether Day",
+   "kind": "discovery",
+   "from": 1842,
+   "to": 1846,
+   "region": "USA",
+   "what_no": "Crawford Long brukte eter i 1842, men verden fikk vite det da Morton viste det i Boston i 1846.",
+   "game_no": "Stort epokeskifte: hele operasjonssalen blir stille, men flere operasjoner gir også flere infeksjoner.",
+   "leads_to": [
+    "carbolic_spray",
+    "nurse_anaesthetist",
+    "spinal_block"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Ether_Dome",
+   "fiction": false
+  },
+  {
+   "id": "wells_failed_demo",
+   "name_en": "The Failed Show",
+   "kind": "mistake",
+   "from": 1845,
+   "to": null,
+   "region": "Boston, USA",
+   "what_no": "Wells viste lystgass, men gassen ble gitt feil og pasienten skrek, så publikum trodde det var bløff.",
+   "game_no": "Lanserer du for tidlig, mister du tillit og åpner døren for en rival.",
+   "leads_to": [
+    "ether_day"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Horace_Wells",
+   "fiction": false
+  },
+  {
+   "id": "pirogov_field_ether",
+   "name_en": "Ether at the Front",
+   "kind": "practice",
+   "from": 1847,
+   "to": null,
+   "region": "Russland",
+   "what_no": "Pirogov var den første som brukte narkose i en feltoperasjon, og han gipset brudd.",
+   "game_no": "Felthus som ekstra bane: ta en ferdig oppfinnelse ut til dem som ikke kan komme til deg.",
+   "leads_to": [
+    "mash",
+    "flying_ambulance_triage"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Nikolay_Pirogov",
+   "fiction": false
+  },
+  {
+   "id": "first_aid",
+   "name_en": "First Aid Class",
+   "kind": "practice",
+   "from": 1870,
+   "to": null,
+   "region": "Preussen",
+   "what_no": "Esmarch lærte soldater førstehjelp og ga ideen et navn.",
+   "game_no": "Kurs i torget: hver utdannet innbygger gjør at noen pasienter kommer ferdig stabilisert.",
+   "leads_to": [
+    "cpr",
+    "defibrillator"
+   ],
+   "source": "https://en.wikipedia.org/wiki/First_aid",
+   "fiction": false
+  },
+  {
+   "id": "milk_transfusion",
+   "name_en": "Milk in the Veins",
+   "kind": "mistake",
+   "from": 1870,
+   "to": 1880,
+   "region": "USA",
+   "what_no": "På 1870-tallet prøvde leger å gi melk i blodårene som erstatning for blod.",
+   "game_no": "Blindspor som åpner et sidekapittel: salt vann først, kunstig blod hundre år senere.",
+   "leads_to": [
+    "store_anywhere_blood"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Blood_substitute",
+   "fiction": false
+  },
+  {
+   "id": "goitre_surgeon",
+   "name_en": "The Goitre Master",
+   "kind": "event",
+   "from": 1870,
+   "to": 1909,
+   "region": "Bern, Sveits",
+   "what_no": "Kocher gjorde strumaoperasjoner så trygge at under 1 % døde, og fikk Nobelprisen i 1909.",
+   "game_no": "Repetisjonsbonus: jo flere like inngrep teamet gjør, desto tryggere og raskere går det.",
+   "leads_to": [
+    "iodised_salt"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Emil_Theodor_Kocher",
+   "fiction": false
+  },
+  {
+   "id": "steam_autoclave",
+   "name_en": "Steam Autoclave",
+   "kind": "machine",
+   "from": 1879,
+   "to": null,
+   "region": "Frankrike",
+   "what_no": "Chamberland laget autoklaven, som gjør utstyr sterilt med damp under trykk.",
+   "game_no": "Ny ring i bygget: brukt utstyr må gjennom dampen før neste operasjon, og ringen kan automatiseres. Andre ideer: Flaskehalsen alle grener må gjennom; ratt, trykk og stor sky.",
+   "leads_to": [
+    "rubber_gloves",
+    "who_hand_rub"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Autoclave ; docs/research/07-historie-1800-1945.md",
+   "fiction": false
+  },
+  {
+   "id": "blood_pressure_gauge",
+   "name_en": "The Pressure Cuff",
+   "kind": "tool",
+   "from": 1881,
+   "to": 1896,
+   "region": "Østerrike og Italia",
+   "what_no": "Blodtrykket kunne måles utenfra fra 1881, og enklere fra 1896.",
+   "game_no": "Finner stille sykdom i køen: flere pasienter å hjelpe, men tidligere og billigere.",
+   "leads_to": [
+    "reserpine",
+    "framingham"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Sphygmomanometer",
+   "fiction": false
+  },
+  {
+   "id": "cocaine_eye",
+   "name_en": "Numbing Drops",
+   "kind": "discovery",
+   "from": 1884,
+   "to": null,
+   "region": "Wien, Østerrike",
+   "what_no": "Karl Koller viste at kokain kunne bedøve et sted på kroppen mens pasienten var våken.",
+   "game_no": "Pasienten kan sitte i stolen og prate, så sengen blir ledig; senere må stoffet byttes ut. Andre ideer: Pasienten kan gå rett hjem etter småinngrep; dobler farten på tannlege og øye.",
+   "leads_to": [
+    "spinal_block",
+    "day_surgery_kit"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Karl_Koller_(ophthalmologist)",
+   "fiction": false
+  },
+  {
+   "id": "rubber_gloves",
+   "name_en": "Rubber Gloves",
+   "kind": "tool",
+   "from": 1889,
+   "to": null,
+   "region": "Baltimore, USA",
+   "what_no": "Hansker kom i operasjonssalen fordi sykepleier Caroline Hampton fikk vond hud av midlene.",
+   "game_no": "Oppgradering kjøpt for å hjelpe en ansatt gir uventet stor gevinst for pasientene.",
+   "leads_to": [
+    "surgery_checklist"
+   ],
+   "source": "https://en.wikipedia.org/wiki/William_Stewart_Halsted",
+   "fiction": false
+  },
+  {
+   "id": "coley_toxins",
+   "name_en": "Coley's Gamble",
+   "kind": "mistake",
+   "from": 1893,
+   "to": 1936,
+   "region": "New York, USA",
+   "what_no": "Coley ga kreftpasienter bakteriestoffer for å vekke kroppens forsvar; ideen ble en forløper for immunterapi.",
+   "game_no": "Forlatt idé i arkivet: hent den fram igjen hundre år senere og få rabatt på immunterapi.",
+   "leads_to": [
+    "checkpoint_drugs",
+    "bcg_bladder"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Coley's_toxins",
+   "fiction": false
+  },
+  {
+   "id": "hale_williams",
+   "name_en": "Close to the Heart",
+   "kind": "event",
+   "from": 1893,
+   "to": null,
+   "region": "Chicago, USA",
+   "what_no": "Daniel Hale Williams reparerte hjerteposen til en knivstukket mann.",
+   "game_no": "Rekke av tre små hjertemål som må nås før hjerteavdelingen åpner.",
+   "leads_to": [
+    "rehn_heart_stitch"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Daniel_Hale_Williams",
+   "fiction": false
+  },
+  {
+   "id": "radical_mastectomy",
+   "name_en": "More Is Better",
+   "kind": "mistake",
+   "from": 1894,
+   "to": 1977,
+   "region": "USA",
+   "what_no": "I flere tiår fjernet kirurger svært mye vev ved brystkreft, til en studie i 1977 viste at mindre inngrep ga like god overlevelse.",
+   "game_no": "«Større» er ikke alltid bedre: bytt til små inngrep og få kortere liggetid med samme resultat.",
+   "leads_to": [
+    "tamoxifen",
+    "brca1"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Radical_mastectomy",
+   "fiction": false
+  },
+  {
+   "id": "rehn_heart_stitch",
+   "name_en": "The First Heart Stitch",
+   "kind": "event",
+   "from": 1896,
+   "to": null,
+   "region": "Frankfurt, Tyskland",
+   "what_no": "Ludwig Rehn sydde et sår i et bankende hjerte, og gartneren overlevde.",
+   "game_no": "Rytmeøyeblikk: trykk i takt med hjertet for bonus, eller la kirurgen gjøre det rolig selv.",
+   "leads_to": [
+    "heart_lung_machine"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Ludwig_Rehn",
+   "fiction": false
+  },
+  {
+   "id": "heroin_cough",
+   "name_en": "The Wrong Cough Medicine",
+   "kind": "mistake",
+   "from": 1898,
+   "to": 1914,
+   "region": "Tyskland",
+   "what_no": "Heroin ble solgt som hostemedisin og som et trygt alternativ til morfin, noe det ikke var.",
+   "game_no": "Reklameplakat som lover alt: velg «Sell now» eller «Test first». Andre ideer: Kort historisk advarsel: et nytt middel må testes lenge nok før salget åpner. / Bare som leksikonkort: god omtale i starten, så brå tilbaketrekking.",
+   "leads_to": [
+    "opioid_crisis",
+    "naloxone",
+    "opioid_treatment",
+    "narcotic_ledger"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Heroin ; docs/research/07-historie-1800-1945.md",
+   "fiction": false
+  },
+  {
+   "id": "spinal_block",
+   "name_en": "The Awake Operation",
+   "kind": "practice",
+   "from": 1898,
+   "to": null,
+   "region": "Kiel, Tyskland",
+   "what_no": "August Bier gjorde den første operasjonen med bedøvelse i ryggen.",
+   "game_no": "Alternativ til narkose: kortere oppvåkning, men krever en mer erfaren ansatt.",
+   "leads_to": [
+    "twilight_sleep"
+   ],
+   "source": "https://en.wikipedia.org/wiki/August_Bier",
+   "fiction": false
+  },
+  {
+   "id": "colon_craze",
+   "name_en": "The Bad Bowel Theory",
+   "kind": "mistake",
+   "from": 1900,
+   "to": 1925,
+   "region": "London",
+   "what_no": "Kirurgen Arbuthnot Lane fjernet tykktarmer fordi han trodde treg mage forgiftet kroppen.",
+   "game_no": "Moteoperasjon som gir høy inntekt; tar du den, koster det omdømme når teorien faller.",
+   "leads_to": [
+    "louis_counts"
+   ],
+   "source": "https://pubmed.ncbi.nlm.nih.gov/2668399/ (noe detalj eller årstall ikke bekreftet)",
+   "fiction": false
+  },
+  {
+   "id": "blood_types",
+   "name_en": "Blood Types",
+   "kind": "discovery",
+   "from": 1901,
+   "to": null,
+   "region": "Wien, Østerrike",
+   "what_no": "Landsteiner viste at blod kommer i ulike typer og forklarte hvorfor noen overføringer gikk galt.",
+   "game_no": "Lite sorteringsspill med fire merker som gjør myntkastet om til en sikker tjeneste.",
+   "leads_to": [
+    "citrate_blood",
+    "blood_bank",
+    "anti_d"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Karl_Landsteiner",
+   "fiction": false
+  },
+  {
+   "id": "vessel_suture",
+   "name_en": "Stitching Tubes",
+   "kind": "discovery",
+   "from": 1902,
+   "to": 1912,
+   "region": "Frankrike og USA",
+   "what_no": "Alexis Carrel lærte å sy blodårer sammen og fikk Nobelprisen i 1912.",
+   "game_no": "Nøkkelferdighet som alene låser opp tre grener: replantasjon, transplantasjon og hjertekirurgi.",
+   "leads_to": [
+    "kidney_twins",
+    "hand_replantation",
+    "bypass"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Alexis_Carrel",
+   "fiction": false
+  },
+  {
+   "id": "twilight_sleep",
+   "name_en": "Twilight Sleep",
+   "kind": "mistake",
+   "from": 1902,
+   "to": 1960,
+   "region": "Tyskland og USA",
+   "what_no": "Fødende fikk en blanding som mest av alt fikk dem til å glemme smerten.",
+   "game_no": "Fornøyde anmeldelser, men skjult uro: poengsum og sannhet spriker til du undersøker. Andre ideer: Høy tilfredshet i starten, men tilliten faller når sannheten kommer.",
+   "leads_to": [
+    "spinal_block"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Twilight_sleep ; https://en.wikipedia.org/wiki/Twilight_sleep (sluttåret er omtrentlig)",
+   "fiction": false
+  },
+  {
+   "id": "cornea_transplant",
+   "name_en": "The New Window",
+   "kind": "event",
+   "from": 1905,
+   "to": null,
+   "region": "Olomouc, Tsjekkia",
+   "what_no": "Eduard Zirm gjorde den første vellykkede hornhinnetransplantasjonen.",
+   "game_no": "Første overføring mellom mennesker som virker: skjermen går fra tåke til klart bilde.",
+   "leads_to": [
+    "tooth_in_eye",
+    "kidney_twins"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Eduard_Zirm",
+   "fiction": false
+  },
+  {
+   "id": "sickle_cell",
+   "name_en": "Sickle Cells",
+   "kind": "disease",
+   "from": 1910,
+   "to": null,
+   "region": "Særlig Afrika, India, Midtøsten og Amerika",
+   "what_no": "Arvelig sykdom der blodcellene blir sigdformede; den ble beskrevet i USA i 1910.",
+   "game_no": "Lang pasientreise: lindring, så blod, så genredigering, med samme familie i hver epoke.",
+   "leads_to": [
+    "gene_edited_blood"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Sickle_cell_disease",
+   "fiction": false
+  },
+  {
+   "id": "citrate_blood",
+   "name_en": "Blood That Waits",
+   "kind": "discovery",
+   "from": 1914,
+   "to": null,
+   "region": "Buenos Aires og Brussel",
+   "what_no": "Hustin og Agote fant hver for seg ut at sitrat hindrer blod i å levre seg.",
+   "game_no": "To verdensdeler finner det samme samme år: velg lab, eller la begge gi halv bonus.",
+   "leads_to": [
+    "blood_bank"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Luis_Agote",
+   "fiction": false
+  },
+  {
+   "id": "coal_tar_test",
+   "name_en": "The Tar Test",
+   "kind": "discovery",
+   "from": 1915,
+   "to": null,
+   "region": "Tokyo, Japan",
+   "what_no": "Yamagiwa og Ichikawa viste at steinkulltjære kan gi kreft.",
+   "game_no": "Beviskort: gjør en gammel mistanke om til en regel som beskytter hele byen.",
+   "leads_to": [
+    "smoking_cancer"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Yamagiwa_Katsusabur%C5%8D",
+   "fiction": false
+  },
+  {
+   "id": "thomas_splint",
+   "name_en": "The Thomas Splint",
+   "kind": "tool",
+   "from": 1916,
+   "to": null,
+   "region": "Wales, brukt på Vestfronten",
+   "what_no": "En enkel skinne holdt lårbrudd i ro og kuttet dødeligheten kraftig, selv om tallene spriker.",
+   "game_no": "Bevis på at billig og enkelt kan slå dyrt: liten pris, stor effekt. Andre ideer: Enkelt stativ med stor virkning før pasienten når operasjonsbordet.",
+   "leads_to": [
+    "marrow_nail",
+    "ilizarov_frame"
+   ],
+   "source": "docs/research/07-historie-1800-1945.md",
+   "fiction": false
+  },
+  {
+   "id": "tube_pedicle",
+   "name_en": "Faces Again",
+   "kind": "practice",
+   "from": 1917,
+   "to": null,
+   "region": "England",
+   "what_no": "Harold Gillies bygde opp ansikter til skadde soldater med egen hud.",
+   "game_no": "Avdeling der tilfredshet teller mer enn fart, og der hver pasient får gå ut med rak rygg.",
+   "leads_to": [
+    "guinea_pig_club",
+    "face_transplant"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Harold_Gillies",
+   "fiction": false
+  },
+  {
+   "id": "insulin",
+   "name_en": "Insulin",
+   "kind": "medicine",
+   "from": 1922,
+   "to": null,
+   "region": "Toronto, Canada",
+   "what_no": "Leonard Thompson på 13 år fikk den første insulinsprøyten 11. januar 1922.",
+   "game_no": "Største snupunkt i kronisk omsorg: gjester som før forsvant, blir glade stamgjester for livet. Andre ideer: Faste gjengangere: kjøleskapet må aldri gå tomt, men gir stabil inntekt og glede.",
+   "leads_to": [
+    "shanghai_insulin",
+    "human_insulin",
+    "closed_loop",
+    "injection_pen"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Leonard_Thompson_(diabetic) ; docs/research/07-historie-1800-1945.md",
+   "fiction": false
+  },
+  {
+   "id": "metformin",
+   "name_en": "Metformin",
+   "kind": "medicine",
+   "from": 1922,
+   "to": 1957,
+   "region": "Irland og Frankrike",
+   "what_no": "Stoffet ble beskrevet i 1922, men ble først medisin i 1957.",
+   "game_no": "Glemt funn i skuffen: kjøp arkivet og finn en god kur som lå klar hele tiden.",
+   "leads_to": [
+    "glp1"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Metformin",
+   "fiction": false
+  },
+  {
+   "id": "iodised_salt",
+   "name_en": "Salt for a Whole Country",
+   "kind": "practice",
+   "from": 1922,
+   "to": null,
+   "region": "Sveits og USA",
+   "what_no": "Litt jod i vanlig salt ble brukt for å hindre struma i hele befolkninger.",
+   "game_no": "Velg mellom struma-kirurgen og saltet: saltet fjerner køen og tar inntekten med seg. Andre ideer: Billig byoppgradering uten kø og med enorm langtidsvirkning på læring. / Bitte liten tilsetning som stille fjerner en hel kø.",
+   "leads_to": [
+    "goitre_surgeon",
+    "polypill",
+    "alma_ata",
+    "food_fortification"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Iodised_salt",
+   "fiction": false
+  },
+  {
+   "id": "liver_diet",
+   "name_en": "A Plate of Liver",
+   "kind": "cure",
+   "from": 1926,
+   "to": null,
+   "region": "USA",
+   "what_no": "Dødelig blodmangel kunne plutselig holdes i sjakk med store mengder lever.",
+   "game_no": "Kjøkkenet blir en behandlingspad, til laboratoriet lager et sterkt uttrekk.",
+   "leads_to": [
+    "sickle_cell"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Pernicious_anemia",
+   "fiction": false
+  },
+  {
+   "id": "maggots",
+   "name_en": "Helpful Maggots",
+   "kind": "practice",
+   "from": 1931,
+   "to": null,
+   "region": "USA",
+   "what_no": "Larver renser døde deler av sår; kirurgen Baer hadde sett det på slagmarken og tok det i bruk.",
+   "game_no": "Rar, men ærlig hjelper: ser ekkelt ut for køen, virker utmerket på sår.",
+   "leads_to": [
+    "leeches_return"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Maggot_therapy (noe detalj eller årstall ikke bekreftet)",
+   "fiction": false
+  },
+  {
+   "id": "voronyi_kidney",
+   "name_en": "The First Kidney Attempt",
+   "kind": "mistake",
+   "from": 1933,
+   "to": null,
+   "region": "Kherson, Ukraina",
+   "what_no": "Yurii Voronyi flyttet en nyre til en pasient, som døde to dager senere fordi kroppen avviste den.",
+   "game_no": "For tidlig ute: forsøket mislykkes, men gir forskningspoeng ingen andre har.",
+   "leads_to": [
+    "kidney_twins",
+    "ciclosporin"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Yurii_Voronyi",
+   "fiction": false
+  },
+  {
+   "id": "lobotomy",
+   "name_en": "The Quick Fix",
+   "kind": "mistake",
+   "from": 1935,
+   "to": null,
+   "region": "Portugal, USA og mange land",
+   "what_no": "Inngrep i hjernen ble solgt som løsning på psykisk sykdom og fikk til og med Nobelpris i 1949.",
+   "game_no": "Kun som advarsel i historieboken: en pris og en kort kø er ikke bevis på god behandling. Andre ideer: Kan aldri utføres av spilleren: vises som et minnesmerke som åpner Patient Rights. / Ikke spillbart: en minnetavle om at ros ikke er bevis.",
+   "leads_to": [
+    "deep_brain_stimulation",
+    "sham_surgery",
+    "patient_rights",
+    "quiet_wing"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Lobotomy",
+   "fiction": false
+  },
+  {
+   "id": "mobile_blood",
+   "name_en": "Blood on Wheels",
+   "kind": "practice",
+   "from": 1936,
+   "to": null,
+   "region": "Spania",
+   "what_no": "Norman Bethune organiserte blod som ble kjørt ut til de sårede i den spanske borgerkrigen.",
+   "game_no": "Blodbil på rute: korte leveranser gir ferskt lager, lange ruter hjelper flere.",
+   "leads_to": [
+    "blood_bank",
+    "blood_drones"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Norman_Bethune",
+   "fiction": false
+  },
+  {
+   "id": "emergency_number",
+   "name_en": "Call 999",
+   "kind": "event",
+   "from": 1937,
+   "to": null,
+   "region": "London",
+   "what_no": "London fikk verdens første nødnummer.",
+   "game_no": "Telefonen ringer i mottaket: spilleren ser hvem som kommer og kan gjøre rommet klart.",
+   "leads_to": [
+    "freedom_house"
+   ],
+   "source": "https://en.wikipedia.org/wiki/999_(emergency_telephone_number)",
+   "fiction": false
+  },
+  {
+   "id": "marrow_nail",
+   "name_en": "The Marrow Nail",
+   "kind": "tool",
+   "from": 1939,
+   "to": null,
+   "region": "Tyskland",
+   "what_no": "Küntscher satte en stang inn i lårbeinet slik at pasienten kom raskere på beina.",
+   "game_no": "Bytt lang strekkseng mot kort operasjon og frigjør en hel sal. Andre ideer: Dyrere enn gips, men sengen blir ledig langt tidligere.",
+   "leads_to": [
+    "hip_joint",
+    "ilizarov_frame"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Intramedullary_rod",
+   "fiction": false
+  },
+  {
+   "id": "shanghai_insulin",
+   "name_en": "The Basement Insulin",
+   "kind": "event",
+   "from": 1941,
+   "to": 1945,
+   "region": "Shanghai, Kina",
+   "what_no": "Flyktningen Eva Saxl laget insulin av vannbøffel i en kjeller da forsyningene stoppet under krigen.",
+   "game_no": "Krisekapittel: forsyningen er stengt, og du må lage kuren selv med det som finnes.",
+   "leads_to": [
+    "human_insulin"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Eva_Saxl",
+   "fiction": false
+  },
+  {
+   "id": "guinea_pig_club",
+   "name_en": "The Guinea Pig Club",
+   "kind": "event",
+   "from": 1941,
+   "to": null,
+   "region": "East Grinstead, England",
+   "what_no": "Brannskadde flygere dannet en egen klubb som holdt sammen lenge etter krigen.",
+   "game_no": "Tidligere pasienter kommer tilbake som frivillige og løfter humøret i hele bygget.",
+   "leads_to": [
+    "artificial_skin"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Archibald_McIndoe (noe detalj eller årstall ikke bekreftet)",
+   "fiction": false
+  },
+  {
+   "id": "curare_anaesthesia",
+   "name_en": "From Arrow to Theatre",
+   "kind": "medicine",
+   "from": 1942,
+   "to": null,
+   "region": "Amazonas og Montreal",
+   "what_no": "Griffith og Johnson brukte pilgiften curare fra Sør-Amerika for å slappe av musklene under narkose.",
+   "game_no": "Kunnskap fra regnskogen blir operasjonshjelp, men bare hvis du har et rettferdig handelsspor dit. Andre ideer: Overraskende kobling: jaktverktøy blir operasjonsmedisin.",
+   "leads_to": [
+    "heart_lung_machine",
+    "propofol"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Curare ; https://www.mcgill.ca/oss/article/medical-history/jungle-operating-room",
+   "fiction": false
+  },
+  {
+   "id": "drum_dialyser",
+   "name_en": "Drum Dialyser",
+   "kind": "machine",
+   "from": 1943,
+   "to": null,
+   "region": "Nederland",
+   "what_no": "Kolff bygde en dialysemaskin av juicebokser, bildeler og pølseskinn, og reddet en pasient i 1945.",
+   "game_no": "Bygg en maskin av skrap spilleren har samlet på veien; den ruller synlig i badekaret. Andre ideer: Bygg av rester fra andre maskiner når butikken er tom.",
+   "leads_to": [
+    "scribner_shunt",
+    "artificial_heart"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Willem_Johan_Kolff ; docs/research/08-historie-1945-i-dag.md",
+   "fiction": false
+  },
+  {
+   "id": "blue_baby",
+   "name_en": "The Blue Baby Operation",
+   "kind": "event",
+   "from": 1944,
+   "to": null,
+   "region": "Baltimore, USA",
+   "what_no": "Vivien Thomas utviklet metoden bak operasjonen som ga små barn med hjertefeil mer oksygen.",
+   "game_no": "Gi æren til riktig ansatt: skjult talent på laget låser opp barnehjerter.",
+   "leads_to": [
+    "heart_lung_machine"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Vivien_Thomas",
+   "fiction": false
+  },
+  {
+   "id": "chemo_first_remission",
+   "name_en": "The First Remission",
+   "kind": "discovery",
+   "from": 1947,
+   "to": null,
+   "region": "Boston, USA",
+   "what_no": "Farber prøvde aminopterin på 16 barn med leukemi, og 10 fikk en periode uten tegn til sykdom.",
+   "game_no": "Et lys tennes på veggen: ikke en seier, men beviset på at grenen kan åpnes.",
+   "leads_to": [
+    "choriocarcinoma_cure",
+    "periwinkle"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Sidney_Farber",
+   "fiction": false
+  },
+  {
+   "id": "stoke_games",
+   "name_en": "The Wheelchair Games",
+   "kind": "event",
+   "from": 1948,
+   "to": null,
+   "region": "Stoke Mandeville, England",
+   "what_no": "Guttmann startet idrettsleker for ryggskadde samme dag som OL i London åpnet.",
+   "game_no": "Arrangement i hagen: pasienter i opptrening blir stjerner og trekker besøkende. Andre ideer: Fast stor idrettsfest som gir bonus til alle rehabiliteringsrom. / Gjentatt festival som gir rykte over hele kartet.",
+   "leads_to": [
+    "feeling_limb",
+    "sports_medicine",
+    "curb_cut"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Ludwig_Guttmann ; https://en.wikipedia.org/wiki/Stoke_Mandeville_Games ; https://en.wikipedia.org/wiki/Paralympic_Games ; https://en.wikipedia.org/wiki/Ludwig_Guttmann",
+   "fiction": false
+  },
+  {
+   "id": "framingham",
+   "name_en": "The Town That Was Watched",
+   "kind": "discovery",
+   "from": 1948,
+   "to": null,
+   "region": "Framingham, USA",
+   "what_no": "En hel by ble fulgt i tiår, og ordet «risk factor» kom fra studien.",
+   "game_no": "Forskning som bare gir noe etter lang tid, men da får alle hjertepads varig bonus.",
+   "leads_to": [
+    "statins",
+    "smoking_cancer"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Framingham_Heart_Study",
+   "fiction": false
+  },
+  {
+   "id": "artificial_lens",
+   "name_en": "Artificial Lens",
+   "kind": "tool",
+   "from": 1949,
+   "to": null,
+   "region": "London",
+   "what_no": "Harold Ridley satte den første kunstige linsen inn i et øye.",
+   "game_no": "Tåkete skjermkant blir skarp, og pasienten ser bygget ditt i farger. Andre ideer: Pasienten går ut uten tykke briller. / Tåken letter: en av spillets mest synlige kurer.",
+   "leads_to": [
+    "assembly_line_eye_hospital",
+    "reading_glasses_for_all",
+    "low_cost_lens"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Intraocular_lens ; docs/research/21-teknologikjeder.md (Lens Implant) ; docs/research/21-teknologikjeder.md",
+   "fiction": false
+  },
+  {
+   "id": "smoking_cancer",
+   "name_en": "The Smoking Study",
+   "kind": "discovery",
+   "from": 1950,
+   "to": null,
+   "region": "London",
+   "what_no": "Doll og Hill viste sammenhengen mellom røyking og lungekreft, og Doll sluttet selv å røyke.",
+   "game_no": "Selg reklameplass til tobakk, eller tap inntekten og se lungekøen krympe en epoke senere.",
+   "leads_to": [
+    "checkpoint_drugs"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Richard_Doll",
+   "fiction": false
+  },
+  {
+   "id": "mash",
+   "name_en": "The Tent Hospital",
+   "kind": "place",
+   "from": 1950,
+   "to": 2006,
+   "region": "Korea",
+   "what_no": "Over 97 % av de alvorlig sårede som nådde et feltsykehus i Korea-krigen i live, overlevde.",
+   "game_no": "Flyttbart senter: pakk alt i telt, flytt, og bygg opp igjen på tid.",
+   "leads_to": [
+    "combat_care",
+    "freedom_house"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Mobile_Army_Surgical_Hospital",
+   "fiction": false
+  },
+  {
+   "id": "hela_cells",
+   "name_en": "Cells Without a Yes",
+   "kind": "mistake",
+   "from": 1951,
+   "to": null,
+   "region": "Baltimore, USA",
+   "what_no": "Henrietta Lacks' celler ble brukt i forskning over hele verden uten at hun ble spurt.",
+   "game_no": "Samtykkeregel: uten den får du raskere forskning nå, men stor gjeld til byen senere.",
+   "leads_to": [
+    "organ_chip",
+    "trained_cells"
+   ],
+   "source": "https://en.wikipedia.org/wiki/HeLa",
+   "fiction": false
+  },
+  {
+   "id": "ilizarov_frame",
+   "name_en": "The Ring Frame",
+   "kind": "tool",
+   "from": 1951,
+   "to": null,
+   "region": "Kurgan, Sibir",
+   "what_no": "Ilizarov laget en ringramme som får bein til å gro og til og med bli lengre.",
+   "game_no": "Pasienten skrur en liten bit hver dag: ekte idle-behandling som går mens du er borte. Andre ideer: Små skruer hver dag gir vekst over tid, som skapt for idle.",
+   "leads_to": [
+    "feeling_limb",
+    "printed_knee_orbit"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8384611 ; https://en.wikipedia.org/wiki/Ilizarov_apparatus",
+   "fiction": false
+  },
+  {
+   "id": "heart_lung_machine",
+   "name_en": "Heart-Lung Machine",
+   "kind": "machine",
+   "from": 1953,
+   "to": null,
+   "region": "Philadelphia, USA",
+   "what_no": "Gibbon brukte en maskin som tok over for hjerte og lunger under en vellykket operasjon.",
+   "game_no": "Stor maskin med tre roller som må stå klare samtidig; når den går, står hjertet stille og rommet holder pusten. Andre ideer: Tre roller må samarbeide før hjertegrenen åpner.",
+   "leads_to": [
+    "cross_circulation",
+    "heart_transplant",
+    "bypass",
+    "ecmo",
+    "artificial_heart"
+   ],
+   "source": "https://en.wikipedia.org/wiki/John_Heysham_Gibbon ; docs/research/08-historie-1945-i-dag.md",
+   "fiction": false
+  },
+  {
+   "id": "cross_circulation",
+   "name_en": "Two on One Heartbeat",
+   "kind": "mistake",
+   "from": 1954,
+   "to": 1955,
+   "region": "Minnesota, USA",
+   "what_no": "Lillehei koblet pasienten til en frisk giver; 32 av 44 overlevde, men også giveren var i fare.",
+   "game_no": "Midlertidig løsning uten maskin: låser en frisk innbygger fast mens operasjonen varer.",
+   "leads_to": [
+    "heart_lung_machine"
+   ],
+   "source": "https://en.wikipedia.org/wiki/C._Walton_Lillehei",
+   "fiction": false
+  },
+  {
+   "id": "kidney_twins",
+   "name_en": "The Twin Kidney",
+   "kind": "event",
+   "from": 1954,
+   "to": null,
+   "region": "Boston, USA",
+   "what_no": "En nyre fra enegget tvilling ble ikke avvist, og transplantasjon var bevist mulig.",
+   "game_no": "Oppdrag der to pasienter må være klare samtidig, og bare perfekte par virker.",
+   "leads_to": [
+    "ciclosporin",
+    "kidney_chain"
+   ],
+   "source": "docs/research/08-historie-1945-i-dag.md",
+   "fiction": false
+  },
+  {
+   "id": "golden_arm",
+   "name_en": "The Golden Arm",
+   "kind": "event",
+   "from": 1954,
+   "to": 2018,
+   "region": "Australia",
+   "what_no": "James Harrison ga blodplasma 1173 ganger og hjalp fram medisin til millioner av doser.",
+   "game_no": "Stamgiver med eget navneskilt som blir eldre gjennom epokene; feir ham når han pensjonerer seg.",
+   "leads_to": [
+    "store_anywhere_blood"
+   ],
+   "source": "https://en.wikipedia.org/wiki/James_Harrison_(blood_donor)",
+   "fiction": false
+  },
+  {
+   "id": "periwinkle",
+   "name_en": "The Pink Flower",
+   "kind": "medicine",
+   "from": 1954,
+   "to": null,
+   "region": "Madagaskar",
+   "what_no": "Vinkristin ble funnet i rosegravmyrt fra Madagaskar og ble godkjent kreftmedisin i 1963.",
+   "game_no": "Botanisk reise: planter fra ulike land åpner ulike kreftmedisiner, og regnskog må vernes. Andre ideer: Enorme åkrer for ett gram medisin, og et valg om opphavslandet skal få sin del.",
+   "leads_to": [
+    "yew_bark",
+    "fair_share_deal"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Vincristine ; https://jic.ac.uk/blog/vinblastine-and-vincristine-life-saving-drugs-from-a-periwinkle/",
+   "fiction": false
+  },
+  {
+   "id": "choriocarcinoma_cure",
+   "name_en": "Treat Until Truly Gone",
+   "kind": "cure",
+   "from": 1956,
+   "to": null,
+   "region": "USA",
+   "what_no": "Min Chiu Li ga cellegift lenge etter at svulsten så borte ut, og en spredt kreftsykdom ble kurert.",
+   "game_no": "Knapp «Stop now» eller «Keep going»: fristelsen er å tømme sengen for tidlig.",
+   "leads_to": [
+    "testis_platinum"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Min_Chiu_Li (noe detalj eller årstall ikke bekreftet)",
+   "fiction": false
+  },
+  {
+   "id": "inhaler",
+   "name_en": "The Pocket Puff",
+   "kind": "tool",
+   "from": 1956,
+   "to": null,
+   "region": "USA",
+   "what_no": "Den første lommeinhalatoren ga riktig dose astmamedisin i ett pust.",
+   "game_no": "Bærbar vare som gjør at gjester løser anfallet selv og ikke fyller hastekøen. Andre ideer: Oppgradering som flytter pustepasienter ut av sengene.",
+   "leads_to": [
+    "antibody_drugs",
+    "smart_pill"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Metered-dose_inhaler",
+   "fiction": false
+  },
+  {
+   "id": "marrow_transplant",
+   "name_en": "New Marrow",
+   "kind": "practice",
+   "from": 1958,
+   "to": null,
+   "region": "USA",
+   "what_no": "Thomas og laget hans ga beinmarg fra en enegget tvilling til en jente med leukemi; metoden ble senere moden og ga Nobelpris.",
+   "game_no": "Isolasjonsrom med lang ventetid, men en av få varige kurer i kreftgrenen.",
+   "leads_to": [
+    "trained_cells",
+    "gene_edited_blood"
+   ],
+   "source": "https://www.fredhutch.org/en/news/center-news/2007/09/pioneering-paper-turns-50.html",
+   "fiction": false
+  },
+  {
+   "id": "seat_belt",
+   "name_en": "The Three-Point Belt",
+   "kind": "tool",
+   "from": 1959,
+   "to": null,
+   "region": "Sverige",
+   "what_no": "Volvo innførte trepunktsbeltet i 1959.",
+   "game_no": "Støtt bilfabrikken: færre skadde kommer inn, og senteret må leve av noe annet enn ulykker.",
+   "leads_to": [
+    "freedom_house"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Seat_belt",
+   "fiction": false
+  },
+  {
+   "id": "sham_surgery",
+   "name_en": "The Pretend Operation",
+   "kind": "discovery",
+   "from": 1959,
+   "to": null,
+   "region": "USA",
+   "what_no": "En hjerteoperasjon virket like godt når kirurgen bare laget snittet, og metoden ble forlatt.",
+   "game_no": "Betal for en ærlig test av egen avdeling: den kan stenge en god inntekt, men gir varig kvalitet.",
+   "leads_to": [
+    "surgery_checklist"
+   ],
+   "source": "https://journalofethics.ama-assn.org/article/sham-surgery/2012-03",
+   "fiction": false
+  },
+  {
+   "id": "scribner_shunt",
+   "name_en": "The Lifeline Tube",
+   "kind": "tool",
+   "from": 1960,
+   "to": null,
+   "region": "Seattle, USA",
+   "what_no": "En fast slange i armen gjorde det mulig å få dialyse om og om igjen, men plassene var få.",
+   "game_no": "Faste stoler på timeplan; spilleren bygger flere plasser og velger aldri hvem som er verdt det.",
+   "leads_to": [
+    "kidney_chain",
+    "pig_kidney"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Belding_Hibbard_Scribner",
+   "fiction": false
+  },
+  {
+   "id": "cpr",
+   "name_en": "CPR",
+   "kind": "practice",
+   "from": 1960,
+   "to": null,
+   "region": "Baltimore, USA",
+   "what_no": "Brystkompresjoner og innblåsing ble satt sammen til hjerte-lunge-redning rundt 1960.",
+   "game_no": "Lær bort til hele byen: hvert kurs gir flere hjertepasienter som når fram i live.",
+   "leads_to": [
+    "defibrillator"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Cardiopulmonary_resuscitation",
+   "fiction": false
+  },
+  {
+   "id": "tooth_in_eye",
+   "name_en": "Tooth in the Eye",
+   "kind": "practice",
+   "from": 1960,
+   "to": null,
+   "region": "Roma, Italia",
+   "what_no": "Strampelli brukte en bit av pasientens egen tann som ramme for en ny linse i øyet.",
+   "game_no": "Sprø kombinasjon som bare åpnes hvis både tannlege- og øyegrenen er bygd.",
+   "leads_to": [
+    "artificial_lens"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Osteo-odonto-keratoprosthesis",
+   "fiction": false
+  },
+  {
+   "id": "self_surgery",
+   "name_en": "Alone in Antarctica",
+   "kind": "event",
+   "from": 1961,
+   "to": null,
+   "region": "Antarktis",
+   "what_no": "Leonid Rogozov var eneste lege på stasjonen og fjernet sin egen blindtarm.",
+   "game_no": "Ekspedisjonsoppdrag med én ansatt og nesten ikke utstyr; forberedelsene avgjør. Andre ideer: Bonusbane: én ansatt, ingen hjelp, bare det du har i kofferten.",
+   "leads_to": [
+    "telesurgery",
+    "orbit_clinic",
+    "crew_medic"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Leonid_Rogozov",
+   "fiction": false
+  },
+  {
+   "id": "naloxone",
+   "name_en": "The Wake-Up Spray",
+   "kind": "medicine",
+   "from": 1961,
+   "to": null,
+   "region": "USA",
+   "what_no": "Nalokson kan oppheve en opioidoverdose og ble godkjent i 1971.",
+   "game_no": "Gi boksen gratis til byen: ingen inntekt, men stor tillit. Andre ideer: En liten nesespray i hele byen som gjør ambulansene raskere nok til å redde flere. / Skap på gatehjørnet som gir vanlige folk en redderrolle.",
+   "leads_to": [
+    "non_opioid",
+    "harm_reduction",
+    "opioid_treatment"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Naloxone",
+   "fiction": false
+  },
+  {
+   "id": "hip_joint",
+   "name_en": "The New Hip",
+   "kind": "tool",
+   "from": 1962,
+   "to": null,
+   "region": "Wrightington, England",
+   "what_no": "John Charnley fant en varig løsning for kunstig hofte, etter at Gluck hadde prøvd elfenben i 1891.",
+   "game_no": "Eldre gjester går inn med stokk og danser ut; stabil inntekt i alle senere epoker. Andre ideer: Elfenben, metall og plast som tydelige nivåer.",
+   "leads_to": [
+    "feeling_limb"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Hip_replacement",
+   "fiction": false
+  },
+  {
+   "id": "tranexamic_acid",
+   "name_en": "The Clot Keeper",
+   "kind": "medicine",
+   "from": 1962,
+   "to": null,
+   "region": "Japan",
+   "what_no": "Ekteparet Okamoto laget et stoff som hjelper blodet å beholde sin egen propp.",
+   "game_no": "Billig medisin som ble oversett lenge: velger du den, sparer du blodlageret.",
+   "leads_to": [
+    "combat_care"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Tranexamic_acid",
+   "fiction": false
+  },
+  {
+   "id": "hand_replantation",
+   "name_en": "The Hand Reattached",
+   "kind": "event",
+   "from": 1963,
+   "to": null,
+   "region": "Shanghai, Kina",
+   "what_no": "Chen Zhongwei satte tilbake den avkuttede hånden til fabrikkarbeideren Wang Cunbo.",
+   "game_no": "Mikroverksted der presisjon og ro teller mer enn fart.",
+   "leads_to": [
+    "hand_transplant",
+    "leeches_return"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Chen_Zhongwei",
+   "fiction": false
+  },
+  {
+   "id": "liver_transplant",
+   "name_en": "The Spare Liver",
+   "kind": "event",
+   "from": 1963,
+   "to": 1967,
+   "region": "Denver, USA",
+   "what_no": "Thomas Starzl mislyktes i 1963, men i 1967 levde en liten jente mer enn et år med ny lever.",
+   "game_no": "Seriemål der hvert mislykket forsøk øker sjansen for neste.",
+   "leads_to": [
+    "ciclosporin"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Liver_transplantation",
+   "fiction": false
+  },
+  {
+   "id": "heart_transplant",
+   "name_en": "The New Heart",
+   "kind": "event",
+   "from": 1967,
+   "to": null,
+   "region": "Cape Town, Sør-Afrika",
+   "what_no": "Barnard gjorde den første hjertetransplantasjonen mellom mennesker; pasienten levde i 18 dager.",
+   "game_no": "Verden ser på: stor berømmelse straks, men resultatene blir gode først med riktig medisin. Andre ideer: Stor milepæl: hele sykehuset stopper opp og jubler.",
+   "leads_to": [
+    "ciclosporin",
+    "titanium_heart",
+    "pig_kidney"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Christiaan_Barnard ; https://sahistory.org.za/people/hamilton-naki",
+   "fiction": false
+  },
+  {
+   "id": "bypass",
+   "name_en": "The Detour",
+   "kind": "practice",
+   "from": 1967,
+   "to": null,
+   "region": "Argentina og USA",
+   "what_no": "Argentinske René Favaloro utviklet metoden der en åre fra beinet leder blodet forbi en tett hjerteåre.",
+   "game_no": "Rørpuslespill: legg en omvei så strømmen kommer fram.",
+   "leads_to": [
+    "angioplasty"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Ren%C3%A9_Favaloro",
+   "fiction": false
+  },
+  {
+   "id": "freedom_house",
+   "name_en": "Freedom House Crew",
+   "kind": "event",
+   "from": 1967,
+   "to": 1975,
+   "region": "Pittsburgh, USA",
+   "what_no": "Et ambulanselag av svarte amerikanere ble de første i USA med ekte paramedisinerutdanning.",
+   "game_no": "Ansett folk fra bydelen alle andre overser, og få det beste ambulanselaget i spillet.",
+   "leads_to": [
+    "defibrillator",
+    "combat_care"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Freedom_House_Ambulance_Service",
+   "fiction": false
+  },
+  {
+   "id": "gamma_knife",
+   "name_en": "The Helmet of Light",
+   "kind": "machine",
+   "from": 1967,
+   "to": null,
+   "region": "Stockholm, Sverige",
+   "what_no": "Lars Leksell og kolleger laget en hjelm der mange svake stråler møtes i ett punkt.",
+   "game_no": "Mange tynne lysstråler møtes i et treffpunkt: operasjon helt uten snitt.",
+   "leads_to": [
+    "proton_beam"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Radiosurgery",
+   "fiction": false
+  },
+  {
+   "id": "hospice",
+   "name_en": "A Quiet House",
+   "kind": "place",
+   "from": 1967,
+   "to": null,
+   "region": "London",
+   "what_no": "Cicely Saunders åpnet St Christopher's, det første bygget som var laget for lindring.",
+   "game_no": "Rom uten kø, klokke eller betaling per person; gir tillit til hele senteret. Andre ideer: Ingen klokke, inntekt eller reklame; gir tillit til hele byen.",
+   "leads_to": [
+    "community_hospice"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Cicely_Saunders ; docs/research/18-institusjoner.md (hospice)",
+   "fiction": false
+  },
+  {
+   "id": "jaipur_foot",
+   "name_en": "The Jaipur Foot",
+   "kind": "tool",
+   "from": 1968,
+   "to": null,
+   "region": "Jaipur, India",
+   "what_no": "En håndverker og en kirurg laget en billig gummifot som passer for å gå barbeint og i ulendt terreng.",
+   "game_no": "Velg billig og til mange, eller dyrt og til få: begge valg gir hver sin by. Andre ideer: Verksted med lav pris og enormt volum; håndverker og lege må jobbe sammen. / Valg: noen få høyteknologiske bein, eller tusenvis av gode og billige. / Billig og mange, eller avansert og få: to protesespor.",
+   "leads_to": [
+    "feeling_limb",
+    "assembly_line_eye_hospital",
+    "printed_hand"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Jaipur_foot ; https://blog.sciencemuseum.org.uk/jaipur-foot-the-low-cost-prosthetic-that-revolutionised-medical-care-in-india-and-beyond",
+   "fiction": false
+  },
+  {
+   "id": "anti_d",
+   "name_en": "The Silent Shield",
+   "kind": "medicine",
+   "from": 1968,
+   "to": null,
+   "region": "USA",
+   "what_no": "En sprøyte til gravide hindrer at mors blod angriper et senere barn.",
+   "game_no": "Usynlig bragd: en hel sykdom slutter å komme i døren.",
+   "leads_to": [
+    "golden_arm"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Rho(D)_immune_globulin",
+   "fiction": false
+  },
+  {
+   "id": "leeches_return",
+   "name_en": "The Leech Comeback",
+   "kind": "practice",
+   "from": 1970,
+   "to": null,
+   "region": "Verden, FDA-godkjent i USA 2004",
+   "what_no": "Igler kom tilbake for å hjelpe blodstrømmen etter fine operasjoner.",
+   "game_no": "Har du spart på iglekrukken fra gamle dager, blir den plutselig verdifull igjen.",
+   "leads_to": [
+    "hand_transplant"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Hirudo_medicinalis",
+   "fiction": false
+  },
+  {
+   "id": "ciclosporin",
+   "name_en": "The Peace Fungus",
+   "kind": "medicine",
+   "from": 1971,
+   "to": 1983,
+   "region": "Norge og Sveits",
+   "what_no": "Stoffet fra en sopp dempet avstøting og gjorde transplantasjon til vanlig behandling fra 1983.",
+   "game_no": "Ett lite funn gjør at fem gamle forsøk plutselig virker, men infeksjonsfaren øker.",
+   "leads_to": [
+    "liver_transplant",
+    "hand_transplant",
+    "uterus_transplant"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Ciclosporin",
+   "fiction": false
+  },
+  {
+   "id": "arsenic_leukaemia",
+   "name_en": "Poison Turned Cure",
+   "kind": "cure",
+   "from": 1972,
+   "to": null,
+   "region": "Harbin, Kina",
+   "what_no": "Zhang Tingdong testet en folkeoppskrift del for del og fant at arsenikk virker mot en type leukemi.",
+   "game_no": "Ta en mystisk oppskrift fra hverandre: tre av fire deler er unyttige, én er en skatt.",
+   "leads_to": [
+    "targeted_pill"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Zhang_Tingdong",
+   "fiction": false
+  },
+  {
+   "id": "tamoxifen",
+   "name_en": "Block the Signal",
+   "kind": "medicine",
+   "from": 1973,
+   "to": null,
+   "region": "Storbritannia",
+   "what_no": "Tamoxifen kom på markedet mot brystkreft og virker ved å stenge for et hormonsignal.",
+   "game_no": "Lang tablettkur hjemme i stedet for seng: pasienten bruker nesten ikke plass.",
+   "leads_to": [
+    "targeted_pill"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Tamoxifen",
+   "fiction": false
+  },
+  {
+   "id": "statins",
+   "name_en": "The Mould Hunter",
+   "kind": "medicine",
+   "from": 1973,
+   "to": null,
+   "region": "Japan",
+   "what_no": "Akira Endo lette i sopp og fant stoffet som ble starten på statinene.",
+   "game_no": "Letespill i muggskåler: tusen nitter, så ett funn som endrer hjertegrenen. Andre ideer: Forebygging: usynlig effekt nå, kortere hjertekø om en time.",
+   "leads_to": [
+    "polypill",
+    "glp1"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Akira_Endo_(biochemist) (noe detalj eller årstall ikke bekreftet) ; docs/research/11-medisiner-og-utstyr.md",
+   "fiction": false
+  },
+  {
+   "id": "assembly_line_eye_hospital",
+   "name_en": "Assembly-Line Eye Hospital",
+   "kind": "place",
+   "from": 1976,
+   "to": null,
+   "region": "Madurai, India",
+   "what_no": "Aravind behandler øyne i enormt antall og hadde gjort 4 millioner operasjoner innen 2012.",
+   "game_no": "Samlebånd med hjerte: de som kan betale, finansierer dem som ikke kan. Andre ideer: Perfekt idle-fabrikk: betalende pasienter finansierer gratiskøen. / Reelt idle-ideal: betalende pasienter finansierer gratis pasienter.",
+   "leads_to": [
+    "jaipur_foot",
+    "low_cost_lens",
+    "reading_glasses_for_all"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Aravind_Eye_Hospitals ; https://pmc.ncbi.nlm.nih.gov/articles/PMC2580063/ ; https://en.wikipedia.org/wiki/Aravind_Eye_Hospitals (betalingsmodellen er ikke bekreftet av meg)",
+   "fiction": false
+  },
+  {
+   "id": "angioplasty",
+   "name_en": "The Tiny Balloon",
+   "kind": "practice",
+   "from": 1977,
+   "to": null,
+   "region": "Zürich, Sveits",
+   "what_no": "Grüntzig åpnet en tett hjerteåre med en liten ballong mens pasienten var våken.",
+   "game_no": "Ny konkurrent til bypass i eget hus: velg hvilken avdeling som får vokse.",
+   "leads_to": [
+    "stent",
+    "valve_by_catheter"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Andreas_Gruentzig",
+   "fiction": false
+  },
+  {
+   "id": "plastination",
+   "name_en": "Bodies That Teach",
+   "kind": "discovery",
+   "from": 1977,
+   "to": null,
+   "region": "Heidelberg, Tyskland",
+   "what_no": "Vann og fett byttes ut med plast, så kroppsdeler kan brukes til undervisning i årevis.",
+   "game_no": "Læremuseum i senteret: gir inntekt og raskere opplæring, men bare med frivillige givere.",
+   "leads_to": [
+    "safety_twin"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Plastination",
+   "fiction": false
+  },
+  {
+   "id": "bcg_bladder",
+   "name_en": "The Borrowed Vaccine",
+   "kind": "cure",
+   "from": 1977,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "Vaksinen mot tuberkulose brukes også mot kreft i urinblæren.",
+   "game_no": "Synergi: tuberkulosegrenen gir uventet en kreftbehandling gratis.",
+   "leads_to": [
+    "checkpoint_drugs"
+   ],
+   "source": "https://en.wikipedia.org/wiki/BCG_vaccine",
+   "fiction": false
+  },
+  {
+   "id": "testis_platinum",
+   "name_en": "The Platinum Drug",
+   "kind": "cure",
+   "from": 1978,
+   "to": null,
+   "region": "USA",
+   "what_no": "Cisplatin, oppdaget ved en tilfeldighet i 1965 i et strømforsøk, ble godkjent i 1978.",
+   "game_no": "Tilfeldighetskort: et mislykket forsøk i en annen avdeling blir kreftmedisin.",
+   "leads_to": [
+    "targeted_pill"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Cisplatin",
+   "fiction": false
+  },
+  {
+   "id": "contaminated_factor",
+   "name_en": "The Tainted Supply",
+   "kind": "mistake",
+   "from": 1978,
+   "to": 1986,
+   "region": "USA, Frankrike, Storbritannia, Canada, Japan",
+   "what_no": "Blodmedisin laget av store samleposer smittet tusenvis med hiv og hepatitt C.",
+   "game_no": "Store billige samlelagre gir fart, men én feil sprer seg til alle; små partier er tregere og tryggere.",
+   "leads_to": [
+    "haemophilia",
+    "hepatitis_c_found"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Contaminated_haemophilia_blood_products (noe detalj eller årstall ikke bekreftet)",
+   "fiction": false
+  },
+  {
+   "id": "keyhole_surgery",
+   "name_en": "Keyhole Surgery",
+   "kind": "practice",
+   "from": 1980,
+   "to": null,
+   "region": "Kiel, Tyskland",
+   "what_no": "Kurt Semm fjernet en blindtarm gjennom små hull og ble møtt med motstand.",
+   "game_no": "Halverer sengetiden, men alle kirurger må på skolebenken først, så køen vokser en stund.",
+   "leads_to": [
+    "surgical_robot"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Kurt_Semm",
+   "fiction": false
+  },
+  {
+   "id": "artificial_skin",
+   "name_en": "Grown Cover",
+   "kind": "tool",
+   "from": 1981,
+   "to": null,
+   "region": "Boston, USA",
+   "what_no": "Burke og Yannas viste at kunstig hud hjalp pasienter med svært store brannskader.",
+   "game_no": "Ark med ny hud vokser i egne skuffer; planlegg lageret før ulykken kommer.",
+   "leads_to": [
+    "organ_printer"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Artificial_skin",
+   "fiction": false
+  },
+  {
+   "id": "baby_fae",
+   "name_en": "The Baboon Heart",
+   "kind": "mistake",
+   "from": 1984,
+   "to": null,
+   "region": "California, USA",
+   "what_no": "Et spedbarn fikk et bavianhjerte, og saken skapte stor debatt.",
+   "game_no": "Bare i historieboken: starter spørsmålet om hvor langt senteret bør gå.",
+   "leads_to": [
+    "pig_kidney"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Xenotransplantation",
+   "fiction": false
+  },
+  {
+   "id": "stent",
+   "name_en": "The Little Cage",
+   "kind": "tool",
+   "from": 1986,
+   "to": null,
+   "region": "Toulouse og Lausanne",
+   "what_no": "Et lite metallnett holdt hjerteåren åpen etter ballongen.",
+   "game_no": "Liten gjenstand som folder seg ut med et klikk og gjør at reparasjonen varer.",
+   "leads_to": [
+    "valve_by_catheter"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Stent",
+   "fiction": false
+  },
+  {
+   "id": "organ_trade",
+   "name_en": "The Organ Market",
+   "kind": "mistake",
+   "from": 1988,
+   "to": null,
+   "region": "Iran og et globalt svart marked",
+   "what_no": "Iran tillot betalt nyregiving i 1988, mens salg ellers er forbudt; Istanbul-erklæringen kom i 2008.",
+   "game_no": "Aldri spillbar handel: et lovforslag i byen der du velger å bygge giverregister i stedet.",
+   "leads_to": [
+    "organ_donation_spain",
+    "kidney_chain"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Organ_trade",
+   "fiction": false
+  },
+  {
+   "id": "organ_donation_spain",
+   "name_en": "The Coordinators",
+   "kind": "practice",
+   "from": 1990,
+   "to": null,
+   "region": "Spania",
+   "what_no": "Spania fikk svært høye givertall, og eksperter peker på koordinatorer på sykehusene mer enn på loven.",
+   "game_no": "Ansett en koordinator: en rolig samtale gir mer enn en ny regel.",
+   "leads_to": [
+    "kidney_chain"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Organ_donation",
+   "fiction": false
+  },
+  {
+   "id": "mirror_box",
+   "name_en": "The Mirror Box",
+   "kind": "discovery",
+   "from": 1990,
+   "to": null,
+   "region": "USA",
+   "what_no": "Et vanlig speil kan hjelpe noen med smerter i en arm som ikke lenger er der.",
+   "game_no": "Billigste oppgradering i spillet mot en av de merkeligste smertene.",
+   "leads_to": [
+    "feeling_limb"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Mirror_therapy",
+   "fiction": false
+  },
+  {
+   "id": "brca1",
+   "name_en": "The Family Gene",
+   "kind": "discovery",
+   "from": 1990,
+   "to": 1994,
+   "region": "USA",
+   "what_no": "Mary-Claire King fant hvor et arvelig brystkreftgen lå, og det ble isolert i 1994.",
+   "game_no": "Valg: hold genet åpent for alle, eller ta patent og tjen mer på færre.",
+   "leads_to": [
+    "targeted_antibody"
+   ],
+   "source": "https://en.wikipedia.org/wiki/BRCA1",
+   "fiction": false
+  },
+  {
+   "id": "kidney_chain",
+   "name_en": "The Kidney Chain",
+   "kind": "practice",
+   "from": 1991,
+   "to": null,
+   "region": "Sør-Korea",
+   "what_no": "Par som ikke passer sammen, kan bytte givere med hverandre.",
+   "game_no": "Kjedepuslespill: koble fire par riktig og fem grønne lys tennes samtidig.",
+   "leads_to": [
+    "pig_kidney"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Kidney_paired_donation",
+   "fiction": false
+  },
+  {
+   "id": "combat_care",
+   "name_en": "The New Field Rules",
+   "kind": "practice",
+   "from": 1996,
+   "to": null,
+   "region": "USA",
+   "what_no": "Nye regler for skadde i felt brakte stroppen tilbake som førstevalg ved store blødninger.",
+   "game_no": "Gammelt redskap får ny verdi når noen leser dataene på nytt.",
+   "leads_to": [
+    "blood_drones"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Tactical_Combat_Casualty_Care",
+   "fiction": false
+  },
+  {
+   "id": "hand_transplant",
+   "name_en": "Another's Hand",
+   "kind": "event",
+   "from": 1998,
+   "to": null,
+   "region": "Lyon, Frankrike",
+   "what_no": "Et internasjonalt lag satte en hånd fra en avdød giver på en pasient, etter et mislykket forsøk i Ecuador i 1964.",
+   "game_no": "Får du hånden på plass, må pasienten også trene og ønske den: samtale før operasjon.",
+   "leads_to": [
+    "face_transplant"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Hand_transplantation",
+   "fiction": false
+  },
+  {
+   "id": "targeted_antibody",
+   "name_en": "The Matching Key",
+   "kind": "medicine",
+   "from": 1998,
+   "to": null,
+   "region": "USA",
+   "what_no": "Trastuzumab virker på brystkreft med et bestemt merke, så testen må tas først.",
+   "game_no": "Lås og nøkkel: test riktig først, ellers sløser du dyr medisin.",
+   "leads_to": [
+    "targeted_pill",
+    "trained_cells"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Trastuzumab",
+   "fiction": false
+  },
+  {
+   "id": "blockbuster_withdrawn",
+   "name_en": "The Withdrawn Bestseller",
+   "kind": "mistake",
+   "from": 1999,
+   "to": 2004,
+   "region": "USA",
+   "what_no": "Smertemiddelet rofecoxib ble trukket tilbake på grunn av økt hjerterisiko etter å ha nådd 80 millioner mennesker.",
+   "game_no": "Overvåkingspad som virker kjedelig og dyr, helt til dagen den redder senteret. Andre ideer: Bestselgeren blinker rødt: trekk den nå, eller vent og tap mer.",
+   "leads_to": [
+    "surgery_checklist",
+    "signal_radar",
+    "open_trial_registry"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Rofecoxib ; https://en.wikipedia.org/wiki/List_of_withdrawn_drugs",
+   "fiction": false
+  },
+  {
+   "id": "surgical_robot",
+   "name_en": "Surgical Robot",
+   "kind": "machine",
+   "from": 2000,
+   "to": null,
+   "region": "USA",
+   "what_no": "Kirurgen sitter ved en konsoll og styrer robotarmer med små bevegelser.",
+   "game_no": "Fire armer følger spillerens egne bevegelser; imponerende, men ikke alltid bedre enn kikkhull. Andre ideer: Fire armer i dans; presis, dyr og avhengig av opplæring.",
+   "leads_to": [
+    "auto_surgeon"
+   ],
+   "source": "docs/research/08-historie-1945-i-dag.md",
+   "fiction": false
+  },
+  {
+   "id": "telesurgery",
+   "name_en": "The Lindbergh Operation",
+   "kind": "event",
+   "from": 2001,
+   "to": null,
+   "region": "New York og Strasbourg",
+   "what_no": "Kirurger i New York opererte en pasient i Strasbourg via robot.",
+   "game_no": "Kontrollrom som sender dyktighet til andre byer og senere til romstasjoner. Andre ideer: Dine kirurger kan hjelpe et annet sted mens de står hjemme.",
+   "leads_to": [
+    "surgical_robot",
+    "orbit_clinic",
+    "orbital_ward"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Lindbergh_operation",
+   "fiction": false
+  },
+  {
+   "id": "targeted_pill",
+   "name_en": "The Targeted Pill",
+   "kind": "medicine",
+   "from": 2001,
+   "to": null,
+   "region": "Sveits og USA",
+   "what_no": "Imatinib stenger ett bestemt feilsignal i en type blodkreft.",
+   "game_no": "Gjør en dødelig gjest til en frisk stamgjest med én pille om dagen, men prisen blir et valg.",
+   "leads_to": [
+    "checkpoint_drugs"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Imatinib",
+   "fiction": false
+  },
+  {
+   "id": "valve_by_catheter",
+   "name_en": "The Folding Valve",
+   "kind": "tool",
+   "from": 2002,
+   "to": null,
+   "region": "Rouen, Frankrike",
+   "what_no": "Alain Cribier satte inn en ny hjerteklaff gjennom en blodåre, uten å åpne brystet.",
+   "game_no": "Eldre som før ble sagt nei til, får en egen rolig kø.",
+   "leads_to": [
+    "self_healing_heart"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Transcatheter_aortic_valve_replacement",
+   "fiction": false
+  },
+  {
+   "id": "sugarcane_kidney",
+   "name_en": "The Cane Field Mystery",
+   "kind": "disease",
+   "from": 2002,
+   "to": null,
+   "region": "Nicaragua, El Salvador og Costa Rica",
+   "what_no": "Unge sukkerrørarbeidere fikk nyresvikt, og varme og væskemangel er trolig en del av forklaringen.",
+   "game_no": "Løsningen er ikke en maskin, men skygge, vann og pauser: løs saken ute, ikke inne.",
+   "leads_to": [
+    "scribner_shunt"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Mesoamerican_nephropathy",
+   "fiction": false
+  },
+  {
+   "id": "fake_blood_test",
+   "name_en": "One Drop Promise",
+   "kind": "mistake",
+   "from": 2003,
+   "to": 2022,
+   "region": "USA",
+   "what_no": "Theranos lovet raske og sikre svar fra svært lite blod, men teknologien virket ikke.",
+   "game_no": "Investor banker på med gull og en boks du ikke får åpne; krev bevis eller ta sjansen. Andre ideer: Glitrende selger på døra: invester, eller be om å få se bevis først. / Investorer gir enorm sum for et løfte: ta pengene eller vent på bevis. Bruk oppdiktet navn.",
+   "leads_to": [
+    "cancer_blood_screen",
+    "one_drop_lab",
+    "robot_screening"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Theranos ; https://www.justice.gov/usao-ndca/pr/elizabeth-holmes-sentenced-more-11-years-defrauding-theranos-investors-hundreds",
+   "fiction": false
+  },
+  {
+   "id": "faked_stem_cells",
+   "name_en": "The Faked Breakthrough",
+   "kind": "mistake",
+   "from": 2004,
+   "to": 2006,
+   "region": "Sør-Korea",
+   "what_no": "Forskeren Hwang Woo-suk meldte om klonede stamceller, men mye var oppdiktet.",
+   "game_no": "Rivalens nyhet får deg til å haste: kopier resultatet først, eller bygg på sand.",
+   "leads_to": [
+    "stem_cell_islets"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Hwang_Woo-suk",
+   "fiction": false
+  },
+  {
+   "id": "face_transplant",
+   "name_en": "A New Face",
+   "kind": "event",
+   "from": 2005,
+   "to": null,
+   "region": "Amiens, Frankrike",
+   "what_no": "Isabelle Dinoire fikk den første delvise ansiktstransplantasjonen.",
+   "game_no": "Vises bare som et rolig speiløyeblikk der pasienten smiler; ingen inngrep på skjermen.",
+   "leads_to": [
+    "organ_printer"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Face_transplant",
+   "fiction": false
+  },
+  {
+   "id": "hpv_vaccine",
+   "name_en": "A Vaccine Against Cancer",
+   "kind": "vaccine",
+   "from": 2006,
+   "to": null,
+   "region": "USA, senere hele verden",
+   "what_no": "HPV-vaksinen beskytter mot virus som kan gi livmorhalskreft.",
+   "game_no": "Investering med lang ventetid: kreftkøen i neste epoke blir mye mindre. Andre ideer: Treg investering som tømmer en hel kreftkø én epoke senere. / Belønningen kommer først flere epoker senere, men er stor.",
+   "leads_to": [
+    "pap_test",
+    "eradication_wall"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Gardasil ; https://en.wikipedia.org/wiki/HPV_vaccine ; https://www.who.int/news-room/spotlight/history-of-vaccination/a-brief-history-of-vaccination",
+   "fiction": false
+  },
+  {
+   "id": "surgery_checklist",
+   "name_en": "The One-Page Check",
+   "kind": "practice",
+   "from": 2009,
+   "to": null,
+   "region": "Hele verden",
+   "what_no": "WHO fikk operasjonslag til å stoppe og sjekke en liste; mange steder gikk komplikasjonene ned, men ikke overalt.",
+   "game_no": "Billigste papir i spillet: virker bare hvis laget har tid og tillit til å bruke det.",
+   "leads_to": [
+    "triage_arch"
+   ],
+   "source": "docs/research/08-historie-1945-i-dag.md",
+   "fiction": false
+  },
+  {
+   "id": "plastic_windpipe",
+   "name_en": "The Plastic Windpipe",
+   "kind": "mistake",
+   "from": 2011,
+   "to": 2016,
+   "region": "Sverige og Russland",
+   "what_no": "Kirurgen Macchiarini satte inn kunstige luftrør som ikke var godt nok prøvd, og flere pasienter døde.",
+   "game_no": "Stjernekirurg søker jobb: sjekk referansene, eller vinn overskrifter og tap tilliten. Andre ideer: Stjernekirurgen gir stor berømmelse med en gang, men regningen kommer senere.",
+   "leads_to": [
+    "organ_printer",
+    "safety_board",
+    "printed_windpipe"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Paolo_Macchiarini ; https://news.ki.se/macchiarini og https://revistapesquisa.fapesp.br/cirurgiao-paolo-macchiarini-recebe-sentenca-de-dois-anos-e-meio-na-suecia-por-lesoes-corporais-a-pacientes/",
+   "fiction": false
+  },
+  {
+   "id": "checkpoint_drugs",
+   "name_en": "Release the Brakes",
+   "kind": "medicine",
+   "from": 2011,
+   "to": null,
+   "region": "USA og Japan",
+   "what_no": "Medisiner som løsner bremsen på immunforsvaret, ble godkjent fra 2011 og ga Nobelpris i 2018.",
+   "game_no": "Kroppens egne vakter våkner på skjermen; sterk virkning, men de må også holdes i sjakk.",
+   "leads_to": [
+    "trained_cells",
+    "personal_cancer_vaccine"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Checkpoint_inhibitor",
+   "fiction": false
+  },
+  {
+   "id": "uterus_transplant",
+   "name_en": "The First Miracle Birth",
+   "kind": "event",
+   "from": 2014,
+   "to": null,
+   "region": "Sverige",
+   "what_no": "Det første barnet ble født etter en livmortransplantasjon.",
+   "game_no": "Flerleddet oppdrag på tvers av kirurgi, fertilitet og fødeavdeling.",
+   "leads_to": [
+    "organ_printer"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Uterus_transplantation",
+   "fiction": false
+  },
+  {
+   "id": "suspended_trauma",
+   "name_en": "The Cold Pause",
+   "kind": "practice",
+   "from": 2014,
+   "to": null,
+   "region": "USA",
+   "what_no": "Forskere prøver å kjøle ned hardt skadde for å vinne tid; det er fortsatt utprøving.",
+   "game_no": "Fryser klokken for én pasient, slik at kirurgene rekker fram.",
+   "leads_to": [
+    "sleep_travel"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Emergency_preservation_and_resuscitation",
+   "fiction": false
+  },
+  {
+   "id": "closed_loop",
+   "name_en": "The Automatic Pancreas",
+   "kind": "machine",
+   "from": 2016,
+   "to": null,
+   "region": "USA",
+   "what_no": "En måler og en pumpe som snakker sammen, ble godkjent for diabetes type 1 i 2016.",
+   "game_no": "Ekte idle-medisin: gjesten styrer seg selv og sender bare en hilsen når alt går bra. Andre ideer: To maskiner kobles sammen og blir et system som passer seg selv.",
+   "leads_to": [
+    "stem_cell_islets",
+    "smart_home_care"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Automated_insulin_delivery_system",
+   "fiction": false
+  },
+  {
+   "id": "glp1",
+   "name_en": "The Weekly Shot",
+   "kind": "medicine",
+   "from": 2017,
+   "to": null,
+   "region": "Danmark",
+   "what_no": "Semaglutid kom som diabetesmedisin i 2017 og ble senere brukt mot fedme.",
+   "game_no": "Etterspørselen eksploderer: gi til dem som trenger det mest, eller selg til dem som betaler mest. Andre ideer: Enorm etterspørsel: hvem får først når lageret er lite?",
+   "leads_to": [
+    "antibody_drugs",
+    "injection_pen"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Semaglutide ; docs/research/08-historie-1945-i-dag.md",
+   "fiction": false
+  },
+  {
+   "id": "trained_cells",
+   "name_en": "Trained Cells",
+   "kind": "cure",
+   "from": 2017,
+   "to": null,
+   "region": "USA",
+   "what_no": "Pasientens egne immunceller endres og lærer å kjenne igjen blodkreft.",
+   "game_no": "To turer med kjøleboks: hent cellene, tren dem i laben, og slipp dem løs som små figurer. Andre ideer: Celler på treningsleir før de sendes hjem i kroppen.",
+   "leads_to": [
+    "in_body_cell_factory",
+    "one_patient_gene_fix"
+   ],
+   "source": "https://en.wikipedia.org/wiki/CAR_T_cell",
+   "fiction": false
+  },
+  {
+   "id": "polypill",
+   "name_en": "Four in One",
+   "kind": "medicine",
+   "from": 2019,
+   "to": null,
+   "region": "Iran",
+   "what_no": "En billig samlepille mot hjertesykdom ble prøvd på 6800 mennesker i iranske landsbyer.",
+   "game_no": "Enkel løsning til mange: kjedelig på plakaten, enorm på statistikken.",
+   "leads_to": [
+    "glp1"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Polypill (noe detalj eller årstall ikke bekreftet)",
+   "fiction": false
+  },
+  {
+   "id": "cystic_fibrosis_pill",
+   "name_en": "The Third Key",
+   "kind": "medicine",
+   "from": 2019,
+   "to": null,
+   "region": "USA",
+   "what_no": "En trippelkur hjelper proteinet som svikter ved cystisk fibrose, og levealderen har økt.",
+   "game_no": "Tre nøkler må finnes hver for seg før døren går opp.",
+   "leads_to": [
+    "one_patient_gene_fix"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Cystic_fibrosis",
+   "fiction": false
+  },
+  {
+   "id": "gene_edited_blood",
+   "name_en": "The Edited Blood Cure",
+   "kind": "cure",
+   "from": 2023,
+   "to": null,
+   "region": "Storbritannia, Bahrain og USA",
+   "what_no": "En CRISPR-behandling mot sigdcellesykdom og talassemi ble godkjent.",
+   "game_no": "Avslutter familiehistorien fra 1910; så følger spørsmålet om hvem som har råd.",
+   "leads_to": [
+    "one_patient_gene_fix"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Exagamglogene_autotemcel",
+   "fiction": false
+  },
+  {
+   "id": "non_opioid",
+   "name_en": "A New Kind of Relief",
+   "kind": "medicine",
+   "from": 2025,
+   "to": null,
+   "region": "USA",
+   "what_no": "Suzetrigin ble godkjent mot akutt smerte og er ikke et opioid.",
+   "game_no": "Belønning til dem som valgte tregere smertegren: lindring uten avhengighetsmåler.",
+   "leads_to": [
+    "dream_theatre"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Suzetrigine",
+   "fiction": false
+  },
+  {
+   "id": "bone_setter",
+   "name_en": "Bone-Setter",
+   "kind": "profession",
+   "from": null,
+   "to": null,
+   "region": "Hele verden, blant annet Egypt, Japan og Wales",
+   "what_no": "Beinleggere rettet ledd og brudd lenge før fysioterapeuter fantes, og i Japan heter faget sekkotsu.",
+   "game_no": "Første spesialist man kan leie: billig, rask og god på brudd, men kan ikke lære nye maskiner.",
+   "leads_to": [
+    "thomas_splint",
+    "ilizarov_frame"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Bone-setting",
+   "fiction": false
+  },
+  {
+   "id": "nurse_anaesthetist",
+   "name_en": "The Sleep Nurse",
+   "kind": "profession",
+   "from": null,
+   "to": null,
+   "region": "Minnesota, USA",
+   "what_no": "Sykepleieren Alice Magaw ble kalt «Mother of Anesthesia» for sin dyktighet med eter.",
+   "game_no": "Ny yrkesrolle: én person vokter søvnen, så kirurgen kan betjene to bord.",
+   "leads_to": [
+    "curare_anaesthesia"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Alice_Magaw",
+   "fiction": false
+  },
+  {
+   "id": "early_cancer_net",
+   "name_en": "The Quiet Scan",
+   "kind": "machine",
+   "from": 2040,
+   "to": null,
+   "region": "Overalt",
+   "what_no": "Tenkt framtid: porten i inngangen finner kreft før noen merker den.",
+   "game_no": "Du må velge hva du forteller, for ikke alle funn blir farlige. Andre ideer: Kirurgifløyen tømmes. Hva bygger du om den til?",
+   "leads_to": [
+    "hospice",
+    "empty_ward"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": true
+  },
+  {
+   "id": "organ_print_hall",
+   "name_en": "Organ Print Hall",
+   "kind": "machine",
+   "from": 2045,
+   "to": null,
+   "region": "Overalt",
+   "what_no": "Tenkt framtid: nyrer, levere og hjerter vokser i tank etter bestilling.",
+   "game_no": "Sakte, vakker prosess som går mens du sover; donorkøen forsvinner.",
+   "leads_to": [
+    "organ_garden"
+   ],
+   "source": "docs/research/21-teknologikjeder.md",
+   "fiction": true
+  },
+  {
+   "id": "self_healing_heart",
+   "name_en": "The Heart That Heals",
+   "kind": "cure",
+   "from": 2060,
+   "to": null,
+   "region": "Overalt",
+   "what_no": "Tenkt framtid: et skadet hjerte bygger seg opp igjen av egne celler.",
+   "game_no": "Hele bygget får ny puls når du låser det opp.",
+   "leads_to": [
+    "renewal_pod"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": true
+  },
+  {
+   "id": "auto_surgeon",
+   "name_en": "Auto Surgeon",
+   "kind": "machine",
+   "from": 2070,
+   "to": null,
+   "region": "Overalt",
+   "what_no": "Tenkt framtid: robotarmer opererer selv mens kirurgen følger med på flere bord.",
+   "game_no": "Armer folder seg ut av gulvet som en blomst; valg om hvem som har siste ord. Andre ideer: Går hele natten. Jo færre mennesker, desto kaldere stemning.",
+   "leads_to": [
+    "orbit_clinic",
+    "micro_medics"
+   ],
+   "source": "docs/research/21-teknologikjeder.md ; docs/research/09-fremtid.md",
+   "fiction": true
+  },
+  {
+   "id": "blood_maker",
+   "name_en": "Blood Maker",
+   "kind": "machine",
+   "from": 2075,
+   "to": null,
+   "region": "Overalt",
+   "what_no": "Tenkt framtid: blod av alle typer lages på bånd uten givere.",
+   "game_no": "Gamle stamgivere inviteres til å trykke på startknappen.",
+   "leads_to": [
+    "orbit_clinic"
+   ],
+   "source": "docs/research/21-teknologikjeder.md",
+   "fiction": true
+  },
+  {
+   "id": "painless_world",
+   "name_en": "The Pain Dial",
+   "kind": "machine",
+   "from": 2090,
+   "to": null,
+   "region": "Overalt",
+   "what_no": "Tenkt framtid: smerte kan skrus ned som lyd, men smerte er også et varsel.",
+   "game_no": "Skrur du for langt ned, overser gjestene skader; finn riktig nivå.",
+   "leads_to": [
+    "hospice"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": true
+  },
+  {
+   "id": "regrown_limb",
+   "name_en": "The Regrown Arm",
+   "kind": "cure",
+   "from": 2100,
+   "to": null,
+   "region": "Overalt",
+   "what_no": "Tenkt framtid: en tapt arm vokser ut igjen, slik en salamander kan.",
+   "game_no": "Slutten på linjen fra tretåen: noen gjester velger likevel å beholde protesen sin.",
+   "leads_to": [
+    "renewal_pod"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": true
+  },
+  {
+   "id": "alien_anatomy",
+   "name_en": "Anatomy of Elsewhere",
+   "kind": "discovery",
+   "from": 2150,
+   "to": null,
+   "region": "Verdensrommet",
+   "what_no": "Tenkt framtid: gjester med tre hjerter, eller ingen, gjør at anatomien må tegnes på nytt.",
+   "game_no": "Vesalius om igjen: tegn ny kroppsbok for hver art og lær av egne feil.",
+   "leads_to": [
+    "orbit_clinic"
+   ],
+   "source": "ikke bekreftet",
+   "fiction": true
+  }
+ ]
+}

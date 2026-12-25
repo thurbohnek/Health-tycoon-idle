@@ -4,6 +4,7 @@
 //   node tools/sim-economy.mjs --seeds 5       færre frø
 //   node tools/sim-economy.mjs --log 1         kjøpslogg for æra 1 (aktiv, frø 1)
 //   node tools/sim-economy.mjs --sens        hva skjer om antakelsene er feil?
+//   node tools/sim-economy.mjs --houses      hus: tempo ved ulike valg, andel og nedbetaling
 //   node tools/sim-economy.mjs --check         bare kontrollene (feilkode 1 ved brudd)
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
@@ -26,7 +27,46 @@ export const newState = (knowledge = 0, trust = 0) => ({
   era: 0, coins: 0, value: 0, treated: 0, trust, knowledge,
   machine: {}, fee: 0, course: false, built: {},      // nullstilles ved ny æra
   hires: {}, ranks: {}, tracks: {},                    // beholdes
+  houses: {}, expansions: false,                       // beholdes: { staff, level, link } per hus
 });
+
+/** Alle hus i åpningsrekkefølge, med utvidelsene fylt ut fra malen. */
+const houseCache = new WeakMap();
+export function houseList(E) {
+  if (houseCache.has(E)) return houseCache.get(E);
+  const { houses, ...x } = E.institutions.expansion;
+  const all = [...E.institutions.core, ...houses.map(h => ({ ...x, ...h, expansion: true, link: { ...x.link, era: h.fromEra, step: h.step } }))];
+  houseCache.set(E, all);
+  return all;
+}
+/** Huset går selv når hver rolle har én ansatt. Før rollen finnes (tannteltet), driver spilleren det. */
+export function houseRuns(E, s, h, active) {
+  const x = s.houses[h.id];
+  if (!x) return false;
+  if (h.id !== 'dental') return x.staff >= h.hire.length;
+  return (s.hires.dentist || 0) > 0 || (active && s.era + 1 < E.staff.roles.find(r => r.id === 'dentist').fromEra);
+}
+const levelShare = (E, h, l) => h.share[0] + (h.share[1] - h.share[0]) * (l - 1) / (E.institutions.maxLevel - 1);
+/** Inntekt fra alle hus, som andel av sykehusets inntekt. */
+export function houseShare(E, s) {
+  const d = E.staff.dentistBonus;
+  let sum = d.perHire * (s.hires.dentist || 0) + d.perRank * (s.ranks.dentist || 0);
+  for (const h of houseList(E)) if (h.id !== 'dental' && houseRuns(E, s, h)) sum += levelShare(E, h, s.houses[h.id].level);
+  return Math.min(E.institutions.maxTotalShare, sum);
+}
+/** Hvor mye husene letter ett steg i sykehuset. */
+export function linkLift(E, s, step, active) {
+  let sum = 0;
+  for (const h of houseList(E)) if (h.link.step === step && s.houses[h.id]?.link && houseRuns(E, s, h, active)) sum += h.link.effect * s.houses[h.id].level;
+  return 1 + Math.min(E.institutions.maxLinkPerStep, sum);
+}
+/** Sykehuset først: høyeste husnivå er etasjer + 1. Etasjen kommer med æraens EXPAND. */
+export function houseLevelCap(E, s) {
+  const f = E.institutions.hospitalFloors, up = E.eras[s.era].keyBuildings.some(b => b.pad === 'EXPAND' && s.built[b.id]);
+  return Math.min(E.institutions.maxLevel, 1 + (f[up ? s.era : s.era - 1] ?? (s.era ? f.at(-1) : 0)));
+}
+/** Kjøp av et nytt nivå koster det samme uansett når: prisen i æraen der nivået først var lov. */
+const levelEra = (E, h, l) => Math.max(h.link.era, 1 + E.institutions.hospitalFloors.findIndex(f => f + 1 >= l));
 
 const rankFactor = (E, r) => {
   const k = E.staff.ranks;
@@ -38,13 +78,14 @@ export function stepCaps(E, s, active) {
   const era = E.eras[s.era], out = [];
   const lift = 1 + E.tracks.carry.supplyPerLevel * (s.tracks.carry || 0) + E.tracks.walk.supplyPerLevel * (s.tracks.walk || 0);
   era.steps.forEach((st, i) => {
-    if (st.build && !s.built[st.build]) return;
+    if (st.build && !st.openBeforeBuild && !s.built[st.build]) return;
     let c = st.basePerMin * E.formulas.machineEffect ** (s.machine[st.id] || 0);
     if (st.role) {
       const n = s.hires[st.role] || 0;
       c *= n ? E.staff.countFactor[n] * rankFactor(E, s.ranks[st.role] || 0) : active ? E.staff.countFactor[0] : E.staff.unstaffedAway;
     }
     if (st.id === 'supply') c *= lift;
+    c *= linkLift(E, s, st.id, active);
     if (i === 0 && era.courseCost && !s.course) c *= E.formulas.courseSpeed;
     out.push({ id: st.id, cap: c, role: st.role, soft: st.softFloor || 0 });
   });
@@ -67,8 +108,7 @@ export function feePerPatient(E, s) {
   let f = era.fee * E.formulas.feeEffect ** s.fee;
   for (const b of era.keyBuildings) if (s.built[b.id]) f *= b.feeMult;
   f *= E.staff.caseMix[s.ranks.healer || 0];
-  const d = E.staff.dentistBonus;
-  f *= 1 + d.perHire * (s.hires.dentist || 0) + d.perRank * (s.ranks.dentist || 0);
+  f *= 1 + houseShare(E, s);
   return f * (1 + E.formulas.trustPerStar * s.trust) * (1 + E.prestige.incomePerPoint * s.knowledge);
 }
 
@@ -83,16 +123,21 @@ export function nice(x) {
 /** Alle pads som kan kjøpes nå, utenom NEW ERA. */
 export function options(E, s) {
   const era = E.eras[s.era], no = s.era + 1, F = E.formulas, o = [];
-  const priced = (openNo, base) => costOf(E.eras[openNo - 1], base);
+  const priced = (openNo, base, growth, lvl) => costOf(E.eras[openNo - 1], base, growth, lvl);
+  const houses = houseList(E), allRun = houses.every(h => !s.houses[h.id] || houseRuns(E, s, h, true));
   if (era.courseCost && !s.course) o.push({ id: 'course', cost: costOf(era, era.courseCost), w: 6, step: era.steps[0].id, buy: () => { s.course = true; } });
   for (const b of era.keyBuildings) {
     if (s.built[b.id]) continue;
     if (s.treated < b.afterTreated) break; // målet er delt i trinn
-    o.push({ id: b.id, cost: costOf(era, b.cost), w: E.simulation.player.weights.build, buy: () => { s.built[b.id] = true; } });
+    if (b.institution && !s.houses[b.institution] && !allRun) break; // ett nytt hus om gangen
+    o.push({ id: b.id, cost: costOf(era, b.cost), w: E.simulation.player.weights.build, buy: () => {
+      s.built[b.id] = true;
+      if (b.institution) s.houses[b.institution] ??= { staff: 0, level: 1, link: false };
+    } });
     break; // bare ett bygg om gangen
   }
   for (const st of era.steps) {
-    if (st.build && !s.built[st.build]) continue;
+    if (st.build && !st.openBeforeBuild && !s.built[st.build]) continue;
     const l = s.machine[st.id] || 0;
     if (l < st.maxLevel) o.push({ id: `${st.id}_${l + 1}`, step: st.id, cost: costOf(era, st.cost, F.machineGrowth, l), buy: () => { s.machine[st.id] = l + 1; } });
   }
@@ -102,18 +147,30 @@ export function options(E, s) {
     if (!step && r.id !== 'dentist') continue; // ingen pad for roller som ikke har jobb i denne æraen
     if (n < 3 && no >= r.fromEra + E.staff.hireEraOffset[n]) {
       const at = r.fromEra + E.staff.hireEraOffset[n];
-      o.push({ id: `hire_${r.id}_${n + 1}`, step, w, cost: priced(at, r.hire[n]), buy: () => { s.hires[r.id] = n + 1; } });
+      o.push({ id: `hire_${r.id}_${n + 1}`, house: r.id === 'dentist' && 'hire', step, w, cost: priced(at, r.hire[n]), buy: () => { s.hires[r.id] = n + 1; } });
     }
     const k = s.ranks[r.id] || 0, next = E.staff.ranks[k + 1];
     if (n && next && (no === 1 ? s.built.teaching_fire : no > 2 || s.built.house_of_life)) {
       const at = Math.max(r.fromEra + E.staff.rankEraOffset[k + 1], next.fromEra);
-      if (no >= at) o.push({ id: `train_${r.id}_${next.id}`, step, w, cost: priced(at, (at === r.fromEra && r.train?.[next.id]) || next.cost), buy: () => { s.ranks[r.id] = k + 1; } });
+      if (no >= at) o.push({ id: `train_${r.id}_${next.id}`, house: r.id === 'dentist' && 'train', step, w, cost: priced(at, (at === r.fromEra && r.train?.[next.id]) || next.cost), buy: () => { s.ranks[r.id] = k + 1; } });
     }
   }
   for (const [id, t] of Object.entries(E.tracks)) {
     const l = s.tracks[id] || 0, lv = t.levels[l];
     if (t.step && !era.steps.some(x => x.id === t.step)) continue;
     if (lv && no >= lv.era) o.push({ id: `${id}_${l + 1}`, w: t.weight, step: t.step, cost: priced(lv.era, lv.cost), buy: () => { s.tracks[id] = l + 1; } });
+  }
+  const HW = E.simulation.player.weights.house, cap = houseLevelCap(E, s);
+  const coreWaits = E.institutions.core.some(h => h.fromEra <= no && !s.houses[h.id]);
+  const nextNew = s.expansions && allRun && !coreWaits && houses.find(h => h.expansion && h.fromEra <= no && !s.houses[h.id]);
+  if (nextNew) o.push({ id: `build_${nextNew.id}`, house: 'build', w: HW, cost: priced(nextNew.fromEra, nextNew.build), buy: () => { s.houses[nextNew.id] = { staff: 0, level: 1, link: false }; } });
+  for (const h of houses) {
+    const x = s.houses[h.id];
+    if (!x) continue;
+    if (Array.isArray(h.hire) && x.staff < h.hire.length) { o.push({ id: `hire_${h.id}_${x.staff + 1}`, house: 'hire', w: HW, cost: priced(h.fromEra, h.hire[x.staff]), buy: () => { x.staff++; } }); continue; }
+    if (!houseRuns(E, s, h, true)) continue;
+    if (!x.link) o.push({ id: `link_${h.id}`, house: 'link', w: HW, step: h.link.step, cost: priced(h.link.era, h.link.cost), buy: () => { x.link = true; } });
+    if (x.level < cap) o.push({ id: `upgrade_${h.id}_${x.level + 1}`, house: 'upgrade', w: HW, step: x.link ? h.link.step : null, cost: priced(levelEra(E, h, x.level + 1), h.upgrade, E.institutions.upgradeGrowth, x.level - 1), buy: () => { x.level++; } });
   }
   const guided = (era.guide || []).map(id => o.find(x => x.id === id)).find(Boolean); // pila styrer de første kjøpene, én pad om gangen
   return guided ? [guided] : o;
@@ -129,13 +186,13 @@ const staffCount = s => Object.values(s.hires).reduce((a, b) => a + b, 0);
 export function knowledgeGain(E, value) { return Math.floor(Math.sqrt(value / E.prestige.K)); }
 
 /** Ett spill. sched=null er sammenhengende spilling, ellers økter på faste klokkeslett. */
-export function play(E, { seed = 1, sched = null, boost = {}, knowledge = 0, trust = 0, stopEra = 15, onEra } = {}) {
+export function play(E, { seed = 1, sched = null, boost = {}, knowledge = 0, trust = 0, stopEra = 15, onEra, expansions = false, houses = 'arrow' } = {}) {
   const R = rng(seed), P = E.simulation.player, F = E.formulas;
-  const s = newState(knowledge, trust), log = [], eras = [];
+  const s = Object.assign(newState(knowledge, trust), { expansions }), log = [], eras = [];
   let play = 0, day = 0, clock = sched ? sched.sessions[0].at * 60 : 0; // sekunder
   let started = clock, sess = 0, sessLeft = sched ? (sched.firstMinutes ?? sched.sessions[0].minutes) * 60 : Infinity;
   let busy = 0, lastBuy = 0, nextRush = 240, rushLeft = 0, target = null, dirty = true, act, rate, idle = 0, floor = 0, raw = 0, eraAway = 0, eraEarned = 0;
-  let mark = { play: 0, clock, startIncome: 0, waits: [], neck: {}, buys: 0 };
+  let mark = { play: 0, clock, startIncome: 0, waits: [], neck: {}, buys: 0, spend: 0, houseSpend: 0 };
   const recalc = () => {
     act = flow(E, s, true); const fee = feePerPatient(E, s);
     raw = act.cap * F.load * fee;
@@ -144,11 +201,11 @@ export function play(E, { seed = 1, sched = null, boost = {}, knowledge = 0, tru
     dirty = false;
   };
   const choose = () => {
-    const era = E.eras[s.era], o = options(E, s);
+    const era = E.eras[s.era], o = options(E, s).filter(x => houses !== 'required' || !['upgrade', 'link'].includes(x.house));
     if (era.keyBuildings.every(b => s.built[b.id]) && s.treated >= era.goalTreated && era.nextEraCost != null)
       o.push({ id: 'NEW_ERA', cost: costOf(era, era.nextEraCost), w: P.weights.newEra });
     if (!o.length) return null;
-    const pri = x => x.cost / Math.max(x.w || 1, x.step === act.worst ? P.weights.bottleneck : 1);
+    const pri = x => (houses === 'first' && x.house ? 1e-3 : 1) * x.cost / Math.max(x.w || 1, x.step === act.worst ? P.weights.bottleneck : 1);
     o.sort((a, b) => pri(a) - pri(b) || (a.id < b.id ? -1 : 1));
     if (o[0].id !== 'NEW_ERA' && R() < P.wanderChance) { // spilleren velger noe annet enn pila
       const near = o.filter(x => x.cost <= 2 * o[0].cost).slice(0, 4);
@@ -180,15 +237,17 @@ export function play(E, { seed = 1, sched = null, boost = {}, knowledge = 0, tru
       if (target && s.coins >= target.cost) {
         s.coins -= target.cost;
         const wait = play - lastBuy; lastBuy = play; mark.waits.push(wait); mark.buys++;
-        log.push({ era: s.era + 1, t: play - mark.play, id: target.id, cost: target.cost, income: rate.coins, wait });
+        log.push({ era: s.era + 1, t: play - mark.play, id: target.id, cost: target.cost, income: rate.coins, wait, house: target.house });
+        if (target.house) mark.houseSpend += target.cost;
+        mark.spend += target.cost;
         busy = Math.round(P.secondsPerBuy[0] + R() * (P.secondsPerBuy[1] - P.secondsPerBuy[0]));
         if (target.id === 'NEW_ERA') {
-          eras.push({ ...mark, no: s.era + 1, endPlay: play, endClock: clock - started, endIncome: rate.coins, endPerMin: rate.perMin, value: s.value, idle, awayPart: eraAway / (eraEarned + eraAway), left: options(E, s).length });
+          eras.push({ ...mark, no: s.era + 1, endPlay: play, endClock: clock - started, endIncome: rate.coins, endPerMin: rate.perMin, value: s.value, idle, awayPart: eraAway / (eraEarned + eraAway), left: options(E, s).length, share: houseShare(E, s) });
           onEra?.(s, eras);
           if (s.era + 1 >= stopEra) return { s, eras, log, play, clock: clock - started };
           if (F.incomeFloorAtNewEra) floor = rate.coins;
           s.era++; s.machine = {}; s.fee = 0; s.course = false; s.built = {}; s.treated = 0; eraAway = eraEarned = idle = 0;
-          recalc(); mark = { play, clock: clock - started, startIncome: rate.coins, startPerMinA: rate.perMin, startNeck: act.worst, startRaw: raw, waits: [], neck: {}, buys: 0 };
+          recalc(); mark = { play, clock: clock - started, startIncome: rate.coins, startPerMinA: rate.perMin, startNeck: act.worst, startRaw: raw, waits: [], neck: {}, buys: 0, spend: 0, houseSpend: 0 };
         } else target.buy();
         target = null; dirty = true;
       }
@@ -217,12 +276,14 @@ export const short = x => { let i = 0; const u = ['', 'K', 'M', 'B', 'T', 'Qa'];
 const table = (head, rows) => { console.log('| ' + head.join(' | ') + ' |\n|' + head.map(() => '--:').join('|') + '|'); rows.forEach(r => console.log('| ' + r.join(' | ') + ' |')); console.log(''); };
 
 /** Høyeste mulige strøm: alt kjøpt i æraen. */
-export function maxed(E, i) {
-  const s = newState(); s.era = i; s.course = true; s.fee = E.eras[i].feeMax; s.trust = 5;
+export function maxed(E, i, expansions = false) {
+  const s = Object.assign(newState(), { expansions }); s.era = i; s.course = true; s.fee = E.eras[i].feeMax; s.trust = 5;
   E.eras[i].keyBuildings.forEach(b => (s.built[b.id] = true));
   E.eras[i].steps.forEach(x => (s.machine[x.id] = x.maxLevel));
   E.staff.roles.forEach(r => { s.hires[r.id] = E.staff.hireEraOffset.filter(o => i + 1 >= r.fromEra + o).length; if (s.hires[r.id]) s.ranks[r.id] = E.staff.ranks.filter((k, j) => i + 1 >= Math.max(k.fromEra, r.fromEra + E.staff.rankEraOffset[j])).length - 1; });
   for (const [id, t] of Object.entries(E.tracks)) s.tracks[id] = t.levels.filter(l => l.era <= i + 1).length;
+  const cap = houseLevelCap(E, s);
+  for (const h of houseList(E)) if (h.fromEra <= i + 1 && (expansions || !h.expansion)) s.houses[h.id] = { staff: Array.isArray(h.hire) ? h.hire.length : 0, level: cap, link: true };
   return s;
 }
 
@@ -254,6 +315,29 @@ function main() {
     }));
     return;
   }
+  const spent = (runs, a, b) => med(runs.map(r => { const q = r.eras.slice(a - 1, b); return q.reduce((x, e) => x + e.houseSpend / e.spend, 0) / q.length; })); // snitt per æra, fordi beløpene vokser x8
+  if (process.argv.includes('--houses')) {
+    const variants = { 'Følger pila': {}, 'Bare det som kreves (ingen UPGRADE eller LINK)': { houses: 'required' }, 'Hus alltid først': { houses: 'first' }, 'Pila, med H1–H9': { expansions: true }, 'H1–H9, hus alltid først': { expansions: true, houses: 'first' } };
+    const h = (q, n) => f1(at(q, n - 1, x => x.endPlay / 3600)), dd = (q, n) => f1(at(q, n - 1, x => x.endClock / 86400));
+    table(['Spiller', 'Æra 3 (t)', 'Æra 8 (t)', 'Æra 12 (t)', 'Æra 15 (t)', 'Lengste vent (min)', 'Blandet æra 8 (dag)', 'Blandet æra 12 (dag)'], Object.entries(variants).map(([n, o]) => {
+      const a = many(o), m = many({ ...o, sched: S.mixed });
+      return [n, h(a, 3), h(a, 8), h(a, 12), h(a, 15), f1(Math.max(...a.flatMap(r => r.eras.flatMap(x => x.waits))) / 60), dd(m, 8), dd(m, 12)];
+    }));
+    const a = many({}), x = many({ expansions: true });
+    table(['Etter æra', 'Husandel, kjerne', 'Kjøpesum til hus, kjerne', 'Husandel, med H1–H9', 'Kjøpesum til hus, med H1–H9'], E.eras.map((_, i) => [i + 1, f1(at(a, i, q => q.share) * 100) + ' %', f0(spent(a, i + 1, i + 1) * 100) + ' %', f1(at(x, i, q => q.share) * 100) + ' %', f0(spent(x, i + 1, i + 1) * 100) + ' %']));
+    // Nedbetaling: hva gir ett husnivå i neste æra, målt mot prisen? Bruker inntekten ved slutten av æraen, frø 1–n.
+    const rows = [];
+    for (const [id, n] of [['nursing_home', 4], ['prison_health', 6], ['nursing_home', 8], ['prison_health', 8]]) {
+      const H = houseList(E).find(q => q.id === id), l = Math.min(E.institutions.maxLevel, E.institutions.hospitalFloors[n - 1] + 1);
+      const cost = costOf(E.eras[n - 1], H.upgrade, E.institutions.upgradeGrowth, l - 2), add = levelShare(E, H, l) - levelShare(E, H, l - 1);
+      const min = i => cost / (at(a, i, q => q.endIncome / (1 + q.share)) * add);
+      rows.push([id, l, n, short(cost / E.eras[n - 1].displayUnit), f0(min(n - 1)), f0(min(n))]);
+    }
+    table(['Hus', 'Nivå', 'Æra', 'Pris (vist)', 'Nedbetalt (min), inntekt ved slutten av æraen', 'Det samme med neste æras inntekt'], rows);
+    const log = play(E, { seed: 1, stopEra: 8 }).log.filter(l => l.house || E.eras[l.era - 1].keyBuildings.some(b => b.id === l.id && b.institution));
+    table(['Æra', 'Minutt', 'Pad', 'Pris (vist)'], log.map(l => [l.era, f0(l.t / 60), l.id, short(l.cost / E.eras[l.era - 1].displayUnit)]));
+    return;
+  }
   const A = many({}), stuck = [];
   const checks = [], ck = (n, ok, v) => checks.push([ok ? 'OK' : 'BRUDD', n, v]);
   const jumpMax = [], feeX = [], peak = [];
@@ -266,7 +350,9 @@ function main() {
     }
   });
   const M = many({ sched: S.mixed }), L = many({ sched: S.light });
+  const XP = many({ expansions: true }), RQ = many({ houses: 'required' }), HF = many({ houses: 'first' });
   const X = E.prestige.opensAfterEra;
+  [XP, RQ, HF].forEach(q => q.forEach(r => r.stuck && stuck.push('hus')));
   [A, M, L].forEach((q, k) => q.forEach(r => r.stuck && stuck.push(['aktiv', 'blandet', 'lett'][k])));
 
   ck('Æra-id-ene er like fasiten', JSON.stringify(E.eras.map(e => e.id)) === JSON.stringify(DECIDED_ERAS), E.eras.length + ' æraer');
@@ -290,6 +376,25 @@ function main() {
   ck(`Borte-inntekt høyst ${f0(TG.maxAwayPart * 100)} % i æra 1–3`, Math.max(...aw) <= TG.maxAwayPart, `høyest ${f0(Math.max(...aw) * 100)} %`);
   const kn = A.map(r => knowledgeGain(E, r.eras[X - 1].value));
   ck('Første New Clinic gir 1–3 poeng', kn.every(k => k >= 1 && k <= 3), `${Math.min(...kn)}–${Math.max(...kn)}`);
+  // Hus
+  const I = E.institutions, all = houseList(E), db = E.staff.dentistBonus;
+  const sum = 3 * db.perHire + 3 * db.perRank + all.reduce((a, h) => a + (h.id === 'dental' ? 0 : h.share[1]), 0);
+  ck(`Alle hus gir høyst ${f0(I.maxTotalShare * 100)} % av sykehusets inntekt`, sum <= I.maxTotalShare, `${f0(sum * 100)} % fullt utbygd`);
+  const lift = {}; all.forEach(h => { if (h.link.step) lift[h.link.step] = (lift[h.link.step] || 0) + h.link.effect * I.maxLevel; });
+  ck(`LINK gir høyst ${f0(I.maxLinkPerStep * 100)} % per steg`, Object.values(lift).every(v => v <= I.maxLinkPerStep + 1e-9), Object.entries(lift).map(([k, v]) => `${k} ${f0(v * 100)}`).join(', '));
+  const order = XP.every(r => { const open = {}; for (const l of r.log) { const b = E.eras[l.era - 1].keyBuildings.find(q => q.id === l.id)?.institution ?? l.id.match(/^build_(.+)/)?.[1]; // bemannet før neste BUILD
+    if (b && !(b in open)) { if (Object.entries(open).some(([k, n]) => n > 0 && !(k === 'dental' && l.era < 3))) return false; open[b] = b === 'dental' ? 1 : all.find(h => h.id === b).hire.length; }
+    const m = l.id.match(/^hire_(.+)_\d$/)?.[1], k = m === 'dentist' ? 'dental' : m; if (k in open) open[k]--; } return Object.keys(open).length === all.length; });
+  ck('Høyst ett ubemannet hus om gangen, og alle 12 hus blir bygd', order, `${XP.length} spill med H1–H9`);
+  const time = (q, n) => at(q, n - 1, x => x.endPlay);
+  ck('Husnivå og LINK er verdt det: å la være koster minst 2 % tid til æra 8', time(RQ, 8) / time(A, 8) >= 1.02, `${f1((time(RQ, 8) / time(A, 8) - 1) * 100)} %`);
+  ck('Sykehuset er kjernen: hus alltid først er ikke raskere enn pila (æra 8)', time(HF, 8) >= time(A, 8), `${f1((time(HF, 8) / time(A, 8) - 1) * 100)} % tregere`);
+  const hs = [spent(A, 4, 8), spent(XP, 4, 15)];
+  ck('Pads i husene tar 5–35 % av pengene (æra 4–8, og 4–15 med H1–H9)', hs.every(v => v >= 0.05 && v <= 0.35), hs.map(v => f0(v * 100) + ' %').join(' og '));
+  const mxX = Math.max(...XP.flatMap(r => r.eras.flatMap(e => e.waits))) / 60;
+  ck('Ingen aktiv ventetid over 10 min med H1–H9', mxX <= 10, `lengst ${f1(mxX)} min`);
+  const pkX = Math.max(...E.eras.map((_, i) => flow(E, maxed(E, i, true), true).cap * E.formulas.load));
+  ck('Høyst 40 pasienter/min med H1–H9', pkX <= 40.05, `høyest ${f1(pkX)}`);
   const bad = checks.some(c => c[0] !== 'OK');
   if (!process.argv.includes('--check')) {
     console.log(`Frø 1–${seeds.length}, median der ikke annet står. Coins er interne, ikke vist beløp.\n\n## 1. Aktiv spilling\n`);
