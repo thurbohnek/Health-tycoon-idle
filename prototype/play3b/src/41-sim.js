@@ -1,7 +1,10 @@
 /* ===== the rules. Knows nothing about drawing. Fixed step: call step(1/30). ========================
    S            the whole state. S.stage 0..7, S.scene > 0 while a building goes up (S.sceneFrom, S.sceneT0)
    S.dept[k]    a treatment: { q:[people], pl:[places], open, on (somebody or you works there), busy 0..1 }
-   place        { i, x, y, who, next, p 0..1, working }    who.st: go -> sit -> treat
+   place        { i, x, y, wx, wy, who, next, p 0..1, working }    who.st: go -> sit -> treat.  x,y middle of the unit, wx,wy where they get on and off
+                Somebody who sits or is treated is still at wx,wy in the rules. Draw them at useOf(k, i).patient; who.t1 counts seconds since they came
+   useOf(k, i)  how unit i of station k is used just now: { k, g, i, x, y, front, walk, patient, staff } in metres of the world (lift in px)
+   staffAt(k)   where the hired people of station k stand: one for each unit, or EQUSE.hands of them
    S.h[place][good]  goods that lie at heart, wash, garden and in the rooms
    S.workers    hired people who walk. role gather | carry | coins; good, n = what they carry
    S.staffed    people who stand at a station: hired(k)
@@ -41,7 +44,7 @@ function newState() {
 
 /* ---------- walls and things in the way: a grid, and the shortest way round ---------- */
 const PC = .5, PW = WORLD.w / PC, PH = WORLD.h / PC, PGRID = new Uint8Array(PW * PH); let PCACHE = new Map(), PV = 1;
-const EQW = { medicine: [.95, .4], garden: [1.15, .55], wash: [1.2, .4], ward: [.55, .3], desk: [.75, .3], bench: [.95, .3], bones: [1.05, .4], teeth: [.8, .4], birth: [1.05, .4], eyes: [.9, .4], mind: [1.05, .4], surgery: [1, .4], rescue: [.9, .35], scan: [1.1, .4], vehicle: [1.6, .55] };
+const EQW = { medicine: [.95, .4], garden: [1.15, .55], wash: [1.2, .4], ward: [.55, .3], desk: [.75, .3], bench: [.95, .3], bones: [.8, .4], teeth: [.7, .4], birth: [.8, .4], eyes: [.8, .4], mind: [.45, .35], surgery: [.8, .4], rescue: [.8, .4], scan: [1.95, .4], vehicle: [1.6, .55] };
 /* walls as lines: [x0, y0, x1, y1] with the doors cut out */
 function wallLines(n) {
   const s = STAGES[n], L = [], cut = (x0, y0, x1, y1, D) => { const hor = y0 === y1, a = hor ? x0 : y0, b = hor ? x1 : y1; let c = a; for (const [p, w] of D.filter(d => hor ? abs(d[1] - y0) < .1 && d[0] > x0 && d[0] < x1 : abs(d[0] - x0) < .1 && d[1] > y0 && d[1] < y1).map(d => [hor ? d[0] : d[1], d[2] / 2]).sort((q, r) => q[0] - r[0])) { if (p - w > c) L.push(hor ? [c, y0, p - w, y0] : [x0, c, x0, p - w]); c = p + w; } if (b > c) L.push(hor ? [c, y0, b, y0] : [x0, c, x0, b]); };
@@ -53,7 +56,8 @@ function wallLines(n) {
 }
 function solids() {                                      // boxes [x0, y0, x1, y1]
   const s = ST_(), L = [[30 - s.heart[0], s.heart[1], 30 + s.heart[0], s.heart[2]]];
-  for (const k in s.spots) { const e = EQW[k]; if (!e || k in CARE && k !== 'ward' && !isOpen(k) || gen(k) < 0 && k in GENS) continue; const [x, y] = s.spots[k]; L.push([x - e[0], y - e[1], x + e[0], y + e[1]]); }
+  for (const [x, y] of s.metro || []) L.push([x - 1.3, y - 1, x + 1.3, y - .25]);
+  for (const k in s.spots) { const e = EQW[k]; if (!e || k in CARE && k !== 'ward' && !isOpen(k) || gen(k) < 0 && k in GENS) continue; for (const [x, y] of k in CARE && k !== 'ward' ? useGen(k, gen(k)).units.map((q, i) => unitAt(k, i)) : [s.spots[k]]) L.push(k === 'garden' && gen(k) > 1 ? [x - (gen(k) > 2 ? 1.6 : 1.15), y - (gen(k) > 2 ? 1.9 : 1.1), x + (gen(k) > 2 ? 1.6 : 1.15), y + .5] : [x - e[0], y - e[1], x + e[0], y + e[1]]); }
   for (let i = 0; i < S.c.beds; i++) { const [x, y] = s.beds[i]; L.push([x - .95, y - .4, x + .95, y + .4]); } return L;
 }
 function buildGrid() {
@@ -87,8 +91,9 @@ function findPath(x0, y0, x1, y1, exact) {
   if (bad && exact) out.push([x1, y1]); return out;
 }
 /* move e towards x,y. true when it is there */
+let WAYS = 0; /* a long way costs time to find: only a few in one step. The others stand still for a moment */
 function go(e, x, y, dt) {
-  if (e.gx !== x || e.gy !== y || e.pv !== PV) { e.gx = x; e.gy = y; e.pv = PV; e.path = hypot(x - e.x, y - e.y) < .9 ? [[x, y]] : findPath(e.x, e.y, x, y, 1) || [[x, y]]; e.pi = 0; }
+  if (e.gx !== x || e.gy !== y || e.pv !== PV) { if (hypot(x - e.x, y - e.y) >= .9 && ++WAYS > 4) { e.moving = 0; return false; } e.gx = x; e.gy = y; e.pv = PV; e.path = hypot(x - e.x, y - e.y) < .9 ? [[x, y]] : findPath(e.x, e.y, x, y, 1) || [[x, y]]; e.pi = 0; }
   let s = e.v * dt, mv = 0; while (s > 1e-6 && e.pi < e.path.length) { const q = e.path[e.pi], dx = q[0] - e.x, dy = q[1] - e.y, d = hypot(dx, dy); if (d < 1e-3) { e.pi++; continue; } const k = min(1, s / d); e.x += dx * k; e.y += dy * k; mv += min(s, d); if (abs(dx) > .08) e.f = dx > 0 ? 1 : -1; e.back = dy < -abs(dx) * .6 ? 1 : 0; s -= d; if (k === 1) e.pi++; }
   e.moving = mv > 1e-4 ? 1 : 0; e.ph += mv * 3.3; return e.pi >= e.path.length;
 }
@@ -117,8 +122,17 @@ function makeGoods(dt) {
 
 /* ---------- people who come ---------- */
 function person(o) { S.seq++; return { id: UID++, look: 1 + (S.seq * 5 + 1) % LOOKN, x: 0, y: 0, v: RULE.people + S.stage * .1, f: 1, back: 0, ph: Math.random() * 6, mood: .1 + Math.random() * .25, t0: Math.random() * 9, moving: 0, ...o }; }
-function qSpot(Q, i) { if (Q[5]) { const r = i >> 1; return [Q[0] + (i % 2 ? .48 : -.48) + Q[2] * r, Q[1] + Q[3] * r + (i % 2 ? .2 : 0)]; } return [Q[0] + Q[2] * i + (i ? ((i * 7) % 3 - 1) * .1 : 0), Q[1] + Q[3] * i]; }
-const placesOf = k => k === 'ward' ? S.c.beds : k === 'mind' ? (gen('mind') > 1 ? 3 : 2) : 1 + (gen(k) >= 2 ? 1 : 0);
+function qSpot(Q, i) { if (Q[5]) { const r = i >> 1; return [Q[0] + (Q[4] < 6 && i === 4 ? -.15 : i % 2 ? .52 : -.52) + Q[2] * r, Q[1] + Q[3] * r + (i % 2 ? .6 : 0)]; } return [Q[0] + Q[2] * i + (i ? ((i * 7) % 3 - 1) * .1 : 0), Q[1] + Q[3] * i]; }
+const placesOf = k => k === 'ward' ? S.c.beds : useGen(k, gen(k)).units.length;
+function unitAt(k, i) { const s = ST_(); if (k === 'ward') return s.beds[i]; const a = s.spots[k], u = useGen(k, gen(k)).units[i]; return [a[0] + u[0], a[1] + u[1]]; }
+/* the same answer until something is bought or built, so it is kept */
+let USES = new Map(), USEC = null, USES_ = -1; const keptUse = () => { if (USEC !== S.c || USES_ !== S.stage) { USES.clear(); USEC = S.c; USES_ = S.stage; } return USES; };
+function useOf(k, i, at, g) { if (at !== undefined || g !== undefined) return useOf_(k, i, at, g); const U = keptUse(); let L = U.get(k); if (!L) U.set(k, L = []); return L[i] || (L[i] = useOf_(k, i)); }
+function useOf_(k, i, at = unitAt(k, i), g = gen(k)) { const E = useGen(k, g), one = q => { q = Array.isArray(q) ? q[i % q.length] : q; return q && { lift: 0, f: 1, tool: 0, face: 0, ...q, x: at[0] + q.dx, y: at[1] + q.dy }; }, w = E.walk || [.35, .95]; return { k, g, i, x: at[0], y: at[1], front: E.front, walk: [at[0] + w[0], at[1] + w[1]], patient: one(E.patient), staff: one(E.staff) }; }
+const staffAt = k => { const U = keptUse(), q = 's|' + k; let L = U.get(q); if (!L) U.set(q, L = staffAt_(k)); return L; }, staffAt_ = k => { const n = placesOf(k), h = min(n, useGen(k, gen(k)).hands || n); return Array.from({ length: h }, (q, i) => useOf(k, i).staff); };
+/* the right people for each treatment. LOOKS: 3, 9 and 13 are children; 4, 6, 8 and 11 grown women */
+const KIDS = [3, 9, 13], WOMEN = [4, 6, 8, 11], GROWN = { surgery: 1, mind: 1, rescue: 1, scan: 1 };
+const lookFor = (k, n) => { if (k === 'birth') { S.mum = (S.mum || 0) + 1; return WOMEN[S.mum % 4]; } return GROWN[k] && KIDS.includes(n) ? [1, 5, 12][KIDS.indexOf(n)] : n; };
 const timeOf = k => { const c = CARE[k]; let t = c.time; if (k === 'ward') { t *= RULE.wardTime[S.stage] / (1 + RULE.wardGear * gen('ward')); if (route('ward') === 'rest') t *= 1.6; } else t *= (1 + .05 * S.stage) / (1 + RULE.gearFast * gen(k)); if (k === 'mind' && route('mind') === 'talk') t *= 1.25; return t; };
 const payOf = (k, x) => { const c = CARE[k]; let v = c.pay * RULE.mul[S.stage] * (1 + RULE.gearPay * gen(k)) * S.c.warm; if (x) v *= RULE.extraPay; if (c.use.med && route('medicine') === 'drops') v *= 1.4; if (k === 'ward' && route('ward') === 'rest') v *= 1.5; if (routeOpen('mind') && hired('musician')) { if (route('mind') === 'music') v *= 1.06; else if (k === 'mind') v *= 1.9; } return max(1, Math.round(v)); };
 const can = k => Object.entries(CARE[k].use).every(([g, n]) => here(k, g) >= n);
@@ -126,31 +140,36 @@ function pay(k, i, v) { const L = ST_().coins[k]; let a = L[0]; if (L.length > 1
   /* a long wait and nearly enough: this one is so thankful that it pays the rest. Once for each purchase */
   const G = RULE.gift; if (!S.gift && S.pads.length && S.t - S.buyT > (S.t < G[2] ? G[0] : G[1])) { const c = min(...S.pads.filter(d => !d.wait).map(d => d.cost - d.paid)), have = S.coins + v + S.piles.reduce((a, q) => a + q.v, 0); if (have < c && have >= c * G[3]) { const x = Math.ceil(c - have); v += x; S.gift = 1; p.gift = 1; emit('gift', { x: a[0], y: a[1], v: x }); } }
   p.v += v; p.t = 0; S.earned += v; S.ra += v; emit('pay', { k, i, x: a[0], y: a[1], v }); }
-const outAt = q => [q.x < 30 ? 30 - 6 - (q.id % 7) : 30 + 6 + (q.id % 7), 43.3];
+/* people come up the path and go back down it, past the lower edge of the world: nobody appears or vanishes in the open. With a busy road: through the door of the underground */
+const LANE = [.6, .8, 1.1, 1.3, 1.5, 1.7, 1.9, 0], EDGE_Y = 51.9, metroAt = q => { const L = ST_().metro; return L && L.reduce((a, b) => abs(b[0] - q.x) < abs(a[0] - q.x) ? b : a); };
+const outAt = q => { const m = metroAt(q); return m ? [m[0], m[1] + .1] : [30 + (q.x < 30 ? -1 : 1) * LANE[S.stage] * (.75 + (q.id % 5) * .1), EDGE_Y]; };
+const inAt = () => { const L = ST_().metro; if (L) { const m = L[S.seq % L.length]; return [m[0], m[1] + .1]; } return [30 + (Math.random() - .5) * LANE[S.stage], EDGE_Y]; };
+/* wagons on the road, told by the drawing: { x, dir, v }. People wait at the kerb, never in the road, until there is room to cross */
+let TRAFFIC = []; const waits = (q, d) => { if (!TRAFFIC.length) return false; const kerb = d < 0 ? 43.1 + q.id % 7 * .5 : 38.2 - q.id % 5 * .5, g = (q.y - kerb) * d; if (g < 0 || g > .3) return false; for (const b of TRAFFIC) { const r = (b.x - q.x) * b.dir; if (r < 2.8 && r > -2.8 - b.v * 6 / q.v) return true; } return false; };
 function leave(q) { q.st = 'out'; q.v = 4; q.to = outAt(q); }
 function people(dt) {
   const R = RULE;
   for (const k in CARE) {
-    if (!isOpen(k)) continue; const C = CARE[k], D = S.dept[k] || (S.dept[k] = { q: [], pl: [], at: .5 }), s = ST_(), Q = s.q[k], n = placesOf(k), spot = k === 'ward' ? s.beds : s.slots[k];
-    while (D.pl.length < n) D.pl.push({ k, i: D.pl.length, who: null, next: null, p: 0 }); for (const m of D.pl) if (spot[m.i]) { m.x = spot[m.i][0]; m.y = spot[m.i][1]; }
-    D.at -= dt; if (D.at <= 0) { if (D.q.length < Q[4]) { const x = 30 + (Math.random() - .5) * 14, q = person({ st: 'q', k, need: C.needs[floor(Math.random() * C.needs.length)], x, y: 43.4 }); if (k === 'rescue') { const v = s.spots.vehicle; q.x = v[0] - 1.6; q.y = v[1] + 1; } D.q.push(q); S.people.push(q); } D.at = C.every / (k === 'ward' ? 1 + S.stage * .22 : 1) * (.7 + Math.random() * .6); }
-    D.q.forEach((q, i) => { const a = qSpot(Q, i); if (go(q, a[0], a[1], dt)) { q.back = 1; q.ready = 1; } });
+    if (!isOpen(k)) continue; const C = CARE[k], D = S.dept[k] || (S.dept[k] = { q: [], pl: [], at: .5 }), s = ST_(), Q = s.q[k], n = placesOf(k);
+    while (D.pl.length < n) D.pl.push({ k, i: D.pl.length, who: null, next: null, p: 0 }); for (const m of D.pl) if (m.gen !== gen(k) || m.st !== S.stage) { const u = useOf(k, m.i); m.gen = gen(k); m.st = S.stage; m.x = u.x; m.y = u.y; [m.wx, m.wy] = u.walk; }
+    D.at -= dt; if (D.at <= 0) { if (D.q.length < Q[4]) { const [x, y] = inAt(), q = person({ st: 'q', k, need: C.needs[floor(Math.random() * C.needs.length)], x, y }); q.bx = x; q.by = y; q.look = lookFor(k, q.look); /* not two alike in one room */ if (k !== 'birth') for (let j = 0, l0 = q.look; j < LOOKN && (D.q.some(p => p.look === q.look) || D.pl.some(m => m.who && m.who.look === q.look || m.next && m.next.look === q.look)); j++) q.look = lookFor(k, 1 + (l0 + j) % LOOKN); if (k === 'rescue') { const v = s.spots.vehicle; q.x = v[0] - 1.6; q.y = v[1] + .9; q.by = 0; } D.q.push(q); S.people.push(q); } D.at = C.every / (k === 'ward' ? 1 + S.stage * .22 : 1) * (.7 + Math.random() * .6); }
+    D.q.forEach((q, i) => { const a = qSpot(Q, i); if (!q.ready && waits(q, -1)) q.moving = 0; else if (go(q, a[0], a[1], dt)) { q.back = 1; q.ready = 1; } });
     const me0 = k !== 'ward' && nearP(s.staff[k], R.near) && !S.p.moving, hiredN = staffOf(k), capW = k === 'ward' ? min(1, hiredN * R.carerBeds / max(1, D.pl.filter(m => m.who).length)) : hiredN ? 1 : 0; D.on = me0 || hiredN ? 1 : 0; D.busy = 0; const wt = payOf(k) / timeOf(k); let idle = 0;
     for (const m of D.pl) {
       const near = k === 'ward' ? nearP([m.x, m.y], 1.9) && !S.p.moving : me0, w = m.who; m.working = 0; let left = 9;
       if (w) {
-        if (w.st === 'go') { if (go(w, m.x, m.y, dt)) { w.st = 'sit'; w.t1 = 0; w.back = 0; w.f = m.x < Q[0] ? 1 : -1; } }
+        if (w.st === 'go') { if (go(w, m.wx, m.wy, dt)) { w.st = 'sit'; w.t1 = 0; w.back = 0; w.f = 1; w.i = m.i; } }
         else if (w.st === 'sit') { w.t1 += dt; if (w.t1 > .25) { if (can(k)) { for (const g in C.use) put_(k, g, -C.use[g]); m.x2 = 0; if (C.extra && here(k, 'linen') >= 1) { put_(k, 'linen', -1); m.x2 = 1; } w.st = 'treat'; m.p = 0; } } }
-        else if (w.st === 'treat') { const T = timeOf(k), sp = near ? (hiredN ? max(capW * R.help, R.alone) : R.alone) : S.stage < 1 && !hiredN && (S.served > 0 || S.t > 20) ? R.self : capW; if (near) { S.p.act = 'care'; S.p.actX = m.x; if (S.hint === 'help') S.hint = null; } else if (!sp && S.hint === 'bring') S.hint = 'help';
+        else if (w.st === 'treat') { w.t1 += dt; const T = timeOf(k), sp = near ? (hiredN ? max(capW * R.help, R.alone) : R.alone) : S.stage < 1 && !hiredN && (S.served > 0 || S.t > 20) ? R.self : capW; if (near) { S.p.act = 'care'; S.p.actX = m.x; if (S.hint === 'help') S.hint = null; } else if (!sp && S.hint === 'bring') S.hint = 'help';
           m.p += dt * sp / T; m.working = sp > R.self ? 1 : 0; if (sp > 0) D.busy = 1; w.mood = max(w.mood, .1 + m.p * .6); left = sp ? (1 - m.p) * T / sp : 9; if (sp < 1) lose(k, 'staff', null, wt * (1 - sp), dt); if (k === 'ward' && !m.x2 && S.stage >= 3) loseGood(k, 'linen', wt * .13, dt);
-          if (m.p >= 1) { m.who = null; m.p = 0; S.served++; S.count[k] = (S.count[k] || 0) + 1; w.mood = 1; w.well = 1; pay(k, m.i, payOf(k, m.x2)); emit('better', { x: w.x, y: w.y, k, n: S.served }); leave(w); } }
+          if (m.p >= 1) { m.who = null; m.p = 0; S.served++; S.count[k] = (S.count[k] || 0) + 1; w.mood = 1; w.well = 1; if (k === 'birth') w.baby = 1; pay(k, m.i, payOf(k, m.x2)); emit('better', { x: w.x, y: w.y, k, n: S.served }); leave(w); } }
       }
       if (!m.next && D.q.length && (!m.who || left < 1.6)) { const f = D.q.findIndex(q => q.ready); if (f >= 0) { m.next = D.q.splice(f, 1)[0]; m.next.v = 4 + S.stage * .1; } }
       if (m.next && !m.who) { m.who = m.next; m.who.st = 'go'; m.next = null; } if ((m.who && m.who.st === 'sit' && !can(k))) for (const g in C.use) if (here(k, g) < C.use[g]) loseGood(k, g, wt, dt);
     }
     if (S.c.fix[k] && D.pl.every(m => m.who && m.who.st === 'treat') && D.on && D.q.filter(q => q.ready).length > 2) lose(k, 'room', null, wt * .2 * D.pl.length, dt);
   }
-  for (const q of S.people) if (q.st === 'out' && go(q, q.to[0], q.to[1], dt)) q.gone = 1; S.people = S.people.filter(q => !q.gone);
+  for (const q of S.people) if (q.st === 'out') { if (waits(q, 1)) q.moving = 0; else if (go(q, q.to[0], q.to[1], dt)) q.gone = 1; } S.people = S.people.filter(q => !q.gone);
 }
 /* ---------- what holds everything up. Lost money a second is added up for each cause ---------- */
 function lose(k, why, g, v, dt) { const id = k + ':' + why, o = S.loss[id] || (S.loss[id] = { k, why, g, v: 0 }); o.v += v * dt; }
@@ -208,9 +227,9 @@ const helper = n => BUYS.find(b => b.kind !== 'build' && b.st <= S.stage && !has
 const fixes = d => { const n = S.neck; if (!n) return false; const b = BUY[d.id]; return b.kind === 'build' ? !helper(n) : helps(n, b); };
 const nextBuild = () => BUYS.find(b => b.kind === 'build' && b.what === S.stage + 1);
 function padList() { if (S.scene > 0) return []; const o = [], used = {}; const F = S.fix = (S.fix || []).filter(id => !has(id)); if (S.neck && F.length < 2) { const f = helper(S.neck); if (f && !F.includes(f.id)) F.push(f.id); } /* they stay out until they are bought, so that pads do not jump about */ for (const b of [...F.map(id => BUY[id]), ...BUYS]) { if (!b || b.kind === 'build' || has(b.id) || b.st > S.stage) continue; if (used[b.pad] || !ST_().pads[b.pad] || o.includes(b)) continue; used[b.pad] = 1; o.push(b); if (o.length >= RULE.show + (F.length > 1 ? 1 : 0)) break; } const n = nextBuild(); if (n) o.push(n); return o; }
+let PADK = { L: [] }; const padKept = () => { const o = PADK, sc = S.scene > 0, f = S.fix ? S.fix.length : 0; if (o.S !== S || o.c !== S.c || o.st !== S.stage || o.n !== S.neck || o.sc !== sc || o.f !== f) { const L = padList(); PADK = { S, c: S.c, st: S.stage, n: S.neck, sc, f: S.fix ? S.fix.length : 0, L, wait: nextBuild() ? max(0, BUYS.filter(b => b.st === S.stage && b.kind !== 'build' && !has(b.id)).length - RULE.gate[S.stage]) : 0 }; } return PADK; };
 function pads(dt) {
-  const L = padList(), p = S.p, P = ST_().pads; S.pads = L.map(b => S.pads.find(d => d.id === b.id && d.st === S.stage) || { id: b.id, st: S.stage, n: b.n, kind: b.kind, x: P[b.pad][0], y: P[b.pad][1], cost: b.cost, paid: S.paid[b.id] || 0, big: b.kind === 'build' ? 1 : 0, dw: 0, age: 0, acc: 0 });
-  const wait = nextBuild() ? max(0, BUYS.filter(b => b.st === S.stage && b.kind !== 'build' && !has(b.id)).length - RULE.gate[S.stage]) : 0;
+  const { L, wait } = padKept(), p = S.p, P = ST_().pads; S.pads = L.map(b => S.pads.find(d => d.id === b.id && d.st === S.stage) || { id: b.id, st: S.stage, n: b.n, kind: b.kind, x: P[b.pad][0], y: P[b.pad][1], cost: b.cost, paid: S.paid[b.id] || 0, big: b.kind === 'build' ? 1 : 0, dw: 0, age: 0, acc: 0 });
   for (const d of S.pads) { d.wait = d.big ? wait : 0; d.age += dt; const on = hypot(p.x - d.x, (p.y - d.y) * 1.1) < (d.big ? 1.35 : .8); if (!on) { d.dw = d.on = d.lock = 0; continue; } if (d.age < .1) d.lock = 1; else if (d.age > 2.2) d.lock = 0;     // a pad that comes up under your feet waits a moment, or until you tap it
     if (d.lock || p.moving || d.wait) { d.dw = 0; d.on = 0; continue; } d.on = 1; d.dw += dt; if (d.dw < RULE.padWait) continue; d.acc += d.cost * dt / RULE.padPay; const n = min(floor(d.acc), floor(S.coins), d.cost - d.paid); d.acc = min(d.acc - n, d.cost); if (n > 0) { S.coins -= n; d.paid += n; S.paid[d.id] = d.paid; emit('coinIn', { x: d.x, y: d.y, n, id: d.id }); } if (d.paid >= d.cost) { buy(d.id); return; } }
 }
@@ -249,7 +268,7 @@ function switches(dt) { let on = null; for (const r in ROUTES) if (routeOpen(r) 
 
 /* ---------- one step ---------- */
 const allDone = () => S.stage === 7 && BUYS.every(b => has(b.id));
-function step(dt) {
+function step(dt) { WAYS = 0;
   S.t += dt; S.rt += dt; if (S.rt >= 5) { const r = S.ra / S.rt; S.rate = S.rate ? lerp(S.rate, r, .2) : r; S.rt = S.ra = 0; } if (S.scene > 0) { sceneStep(dt); S.rt = S.ra = 0; return; }
   firstSteps(); movePlayer(dt); makeGoods(dt); people(dt); workers(dt); yourHands(dt); neck(dt); pads(dt); if (S.scene <= 0) switches(dt);
   if (allDone() && !S.ended) { S.endT += dt; if (S.endT > RULE.endAfter) { S.ended = 1; emit('end'); } }

@@ -9,13 +9,12 @@
                 buy: 'id' = it stands only after that purchase
      spots      { station: [x,y] }  middle of the equipment on the floor
      beds       [[x,y]...] beds of the ward, in the order they are filled
-     slots      { station: [[x,y]...] } where patients sit or lie at a station
-     staff      { station: [x,y] } where the hired person (or the player) stands
+     staff      { station: [x,y] } where the player stands to help. Where patients lie and hired people stand: EQUSE below
      drop       { station: [x,y] } where goods are put down or picked up
      coins      { station: [[x,y]...] } where the money piles up
      q          { station: [x, y, dx, dy, most, inTwoRows] } waiting line, first spot first
      pads       { key: [x,y] } where things are bought. build = the large pad
-     sw         { route: [x,y] } walk-on switches
+     sw         { route: [x,y] } walk-on switches     metro: [[x,y]...] where people come from and go to when there is a busy road
      door       [x,y,width] the way in     gates: more gaps in the front wall [x,y,width]
      heart      [half width, y0, y1] what is solid around the fire's spot                                   */
 const WORLD = { w: 60, h: 44 };
@@ -23,66 +22,66 @@ const FIRE = [30, 22];
 
 /* a treatment room: always the same inside, so people always know where to go. x,y top left */
 const roomSet = (x, y, w) => { const c = x + w / 2, k = w / 2, r = v => Math.round(v * 100) / 100, p = (a, b) => [r(c + a), r(y + 1.35 + b)];
-  return { spot: p(0, 0), slots: [p(-1.6, .55), p(1.6, .55), p(-1.6, -.45)], staff: p(0, 1.15), drop: p(k - .6, 1.95), coins: [p(-k + .65, 1.95)], q: [r(c), r(y + 3.7), 0, .8, 5], A: p(-k + 1.05, 3.3), B: p(k - 1.05, 3.3) }; };
+  return { spot: p(0, 0), staff: p(-.5, 1.1), drop: p(k - .6, 1.95), coins: [p(-k + .65, 1.95)], q: [r(c), r(y + 3.75), 0, 1.2, 5, 1], A: p(-k + 1.05, 3.3), B: p(k - 1.05, 3.3) }; };
 
 const STAGES = [
   { id: 'fire', n: 'Open fire', w: 0, d: 0, heart: [1, 21.5, 22.6], door: [30, 26, 0],
     rooms: [], houses: [],
     spots: { heart: [30, 22], medicine: [27.6, 21.9], garden: [23.6, 21.4], ward: [31.9, 25.5], light: [33, 21.4] },
     beds: [[28, 25], [34, 25], [28, 27.4], [34, 27.4]], drop: { heart: [29.4, 23.5], garden: [24.9, 22.9], ward: [30.7, 25.4] }, coins: { ward: [[29.7, 26.1], [32.5, 26.6]] },
-    q: { ward: [30.9, 28.7, 0, .85, 8, 1] }, pads: { ward: [36.4, 24.4], staff: [26, 26.2], heart: [27, 23.9], carry: [32.6, 23.2], garden: [23.4, 24], hall: [34.4, 22.8], build: [37.4, 27.6] }, sw: {} },
+    q: { ward: [30.9, 28.7, 0, 1.2, 8, 1] }, pads: { ward: [36.4, 24.4], staff: [26, 26.2], heart: [25.7, 24.2], carry: [32.6, 23.2], garden: [23.4, 24], hall: [34.4, 22.8], build: [37.4, 27.6] }, sw: {} },
 
   { id: 'hut', n: 'Hut', w: 9, d: 7, heart: [1.55, 21.4, 22.75], door: [30, 25.5, 2.4],
     rooms: [{ id: 'bones', x: 36.4, y: 18.9, w: 5, d: 5.8, door: [38.9, 24.7], open: 1, out: 1 }], houses: [],
     spots: { heart: [30, 22], medicine: [27, 24.5], garden: [21.4, 21], ward: [33.4, 22.3], light: [26, 22] },
-    beds: [[26.9, 19.9], [33.1, 19.9], [30, 19.7], [33.2, 24.5]], drop: { heart: [29.2, 23.6], garden: [22.6, 22.6], ward: [32.3, 23.3] }, coins: { ward: [[27.3, 21.3], [32.2, 21.2]] },
-    q: { ward: [30.2, 25, 0, .85, 8, 1] }, pads: { ward: [27.4, 28.2], staff: [24.6, 28.2], heart: [23, 26.3], carry: [33.2, 28], garden: [21.3, 24], hall: [36, 27.4], build: [35, 30.6] }, sw: {} },
+    beds: [[27.1, 19.9], [32.9, 19.9], [30, 19.7], [33.2, 24.5]], drop: { heart: [29.2, 23.6], garden: [22.6, 22.6], ward: [32.3, 23.3] }, coins: { ward: [[27.3, 21.3], [32.2, 21.2]] },
+    q: { ward: [30.2, 25, 0, 1.2, 8, 1] }, pads: { ward: [27.4, 28.2], staff: [24.6, 28.2], heart: [23, 26.3], carry: [33.2, 28], garden: [21.3, 24], hall: [36, 27.4], build: [35, 30.6] }, sw: {} },
 
   { id: 'house', n: 'House', w: 13, d: 10, heart: [1.95, 21.4, 22.75], door: [30, 27, 2.8],
     rooms: [{ id: 'teeth', x: 23.5, y: 17, w: 4.5, d: 5.6, door: [25.75, 22.6] }, { id: 'bones', x: 32, y: 17, w: 4.5, d: 5.6, door: [34.25, 22.6], open: 1 }], houses: [],
-    spots: { heart: [30, 22], medicine: [28, 25.3], garden: [18.6, 21.6], ward: [32.9, 26.2], light: [30, 20.3], bench: [27, 28.6] },
-    beds: [[25, 24.4], [35.1, 24.4], [25, 26.2], [35.1, 26.2], [30, 18.2]], drop: { heart: [29.4, 23.7], garden: [20, 23.2], ward: [32.6, 24.9] }, coins: { ward: [[26.6, 25.3], [33.4, 25.4], [31.5, 19]] },
-    q: { ward: [30.3, 26.5, 0, .85, 8, 1] }, pads: { ward: [38.4, 25.4], staff: [38.4, 28], heart: [22, 28], carry: [24.6, 29.4], garden: [18.6, 24.8], hall: [33.6, 29], build: [36, 32] }, sw: {} },
+    spots: { heart: [30, 22], medicine: [28, 25.3], garden: [18.6, 21.6], ward: [32.5, 26.2], light: [30, 20.3], bench: [27, 28.6] },
+    beds: [[25.1, 24], [35.1, 24], [25.1, 25.7], [35.1, 25.7], [30, 18.2]], drop: { heart: [29.4, 23.7], garden: [20, 23.2], ward: [32.6, 24.9] }, coins: { ward: [[26.6, 25.3], [33.4, 25.4], [31.5, 19]] },
+    q: { ward: [30.3, 26.5, 0, 1.2, 8, 1] }, pads: { ward: [38.4, 25.4], staff: [38.4, 28], heart: [22, 28], carry: [24.6, 29.4], garden: [18.6, 24.8], hall: [33.6, 29], build: [36, 32] }, sw: {} },
 
   { id: 'hall', n: 'Long hall', w: 18, d: 12, heart: [2.35, 21.4, 22.75], door: [30, 28, 3.2],
     rooms: [{ id: 'teeth', x: 21, y: 16, w: 5, d: 5.8, door: [23.5, 21.8] }, { id: 'bones', x: 34, y: 16, w: 5, d: 5.8, door: [36.5, 21.8] }, { id: 'wash', x: 21, y: 23.4, w: 4.4, d: 4.6, door: [25.4, 25.4], open: 1 }], houses: [],
     spots: { heart: [30, 22], desk: [32.8, 27.1], medicine: [27.4, 25.3], garden: [16.6, 22.4], ward: [33.2, 23.6], wash: [22.8, 24.9], light: [30, 20.2], bench: [26.6, 29.8] },
-    beds: [[27.4, 17.4], [32.6, 17.4], [35.2, 24], [37.8, 24], [35.2, 26.6], [37.8, 26.6], [30, 17.4]], drop: { heart: [29.4, 23.8], garden: [18, 24], ward: [33.2, 24.8], wash: [23.4, 26.3] }, coins: { ward: [[28.7, 18.9], [31.3, 18.9], [36.5, 25.3]] }, staff: { wash: [22.6, 26.1] },
-    q: { ward: [30.3, 27.5, 0, .85, 9, 1] }, pads: { ward: [40.8, 25.4], staff: [40.8, 28], heart: [23.6, 30.4], carry: [20.4, 29.8], garden: [16.8, 25.6], wash: [18.6, 27.6], wash2: [25.2, 27.2], hall: [34, 30], build: [37, 33.2] }, sw: { medicine: [26.6, 23.4] } },
+    beds: [[27.5, 17.4], [32.7, 17.4], [35.2, 24], [37.8, 24], [35.2, 26.6], [37.8, 26.6], [30.1, 17.4]], drop: { heart: [29.4, 23.8], garden: [18, 24], ward: [33.2, 24.8], wash: [23.4, 26.3] }, coins: { ward: [[28.7, 18.9], [31.3, 18.9], [36.5, 25.3]] }, staff: { wash: [22.6, 26.1] },
+    q: { ward: [30.3, 27.5, 0, 1.2, 9, 1] }, pads: { ward: [40.8, 25.4], staff: [40.8, 28], heart: [23.6, 30.4], carry: [20.4, 29.8], garden: [16.8, 25.6], wash: [18.6, 27.6], wash2: [25.2, 27.2], hall: [34, 30], build: [37, 33.2] }, sw: { medicine: [25.7, 23.1] } },
 
   { id: 'cloister', n: 'Hall with side houses', w: 22, d: 14, heart: [2.95, 21.4, 22.85], door: [30, 29, 3.4],
     rooms: [{ id: 'teeth', x: 19, y: 15, w: 5.4, d: 5.8, door: [21.7, 20.8] }, { id: 'bones', x: 35.6, y: 15, w: 5.4, d: 5.8, door: [38.3, 20.8] }, { id: 'wash', x: 19, y: 23.4, w: 5, d: 5.6, door: [24, 25.8], open: 1 }],
     houses: [{ id: 'birth', x: 11.2, y: 21, w: 6, d: 6, door: [11.2, 24] }, { id: 'eyes', x: 48.8, y: 21, w: 6, d: 6, door: [48.8, 24], buy: 'eyehouse' }],
     spots: { heart: [30, 22], desk: [33.4, 27.8], medicine: [26.6, 25.6], garden: [15.2, 28.4], ward: [33.8, 23.4], wash: [21, 25.2], light: [30, 19.8], bench: [26, 30.8] },
     beds: [[26, 16.5], [28.7, 16.5], [31.4, 16.5], [34, 16.5], [36.4, 23.8], [39.2, 23.8], [36.4, 26.8], [39.2, 26.8]], drop: { heart: [29.2, 23.9], garden: [16.4, 30], ward: [34, 24.8], wash: [22.4, 26.7] }, coins: { ward: [[27.3, 18.1], [32.7, 18.1], [37.8, 25.3]] }, staff: { wash: [21.2, 26.5] },
-    q: { ward: [30.3, 28.5, 0, .85, 10, 1] }, pads: { ward: [43, 27], staff: [43, 29.8], heart: [23.2, 31.4], carry: [20, 31.4], garden: [15.6, 31.8], wash: [20.4, 28.2], wash2: [23.6, 28.2], hall: [34.2, 31], house: [48.8, 25.8], build: [38, 34.2] }, sw: { medicine: [25.6, 23.5] } },
+    q: { ward: [30.3, 28.5, 0, 1.2, 10, 1] }, pads: { ward: [43, 27], staff: [43, 29.8], heart: [23.2, 31.4], carry: [20, 31.4], garden: [15.6, 31.8], wash: [20.4, 28.2], wash2: [23.6, 28.2], hall: [34.2, 31], house: [48.8, 25.8], build: [38, 34.2] }, sw: { medicine: [24.7, 23.2] } },
 
   { id: 'infirmary', n: 'Infirmary', w: 28, d: 16, heart: [2.95, 21.4, 22.85], door: [30, 30, 3.6],
     rooms: [{ id: 'teeth', x: 16, y: 14, w: 5.6, d: 5.9, door: [18.8, 19.9] }, { id: 'bones', x: 38.4, y: 14, w: 5.6, d: 5.9, door: [41.2, 19.9] }, { id: 'wash', x: 16, y: 23.6, w: 6, d: 6.4, door: [22, 26], open: 1 }],
     houses: [{ id: 'birth', x: 11.2, y: 21, w: 6, d: 6, door: [11.2, 24] }, { id: 'eyes', x: 48.8, y: 21, w: 6, d: 6, door: [48.8, 24] }, { id: 'mind', x: 3.8, y: 22.4, w: 6, d: 6, door: [3.8, 25.4], buy: 'mindhouse' }, { id: 'surgery', x: 56.2, y: 22.4, w: 6, d: 6, door: [56.2, 25.4] }],
     spots: { heart: [30, 22], desk: [34, 28.7], medicine: [25.4, 25.8], garden: [20.6, 33.6], ward: [34.6, 23.4], wash: [18.4, 25.4], light: [30, 19.6], bench: [26, 32] },
     beds: [[24, 15.6], [26.6, 15.6], [29.2, 15.6], [31.8, 15.6], [34.4, 15.6], [37, 23.8], [39.8, 23.8], [42.6, 23.8], [37, 27.2], [39.8, 27.2]], drop: { heart: [29.2, 23.9], garden: [22, 35.2], ward: [34.6, 24.9], wash: [20, 27] }, coins: { ward: [[25.3, 17.3], [30.5, 17.3], [38.4, 25.5], [41.2, 25.5]] }, staff: { wash: [18.6, 26.8] },
-    q: { ward: [30.3, 29.5, 0, .85, 10, 1] }, pads: { ward: [40, 32.2], staff: [37.4, 32.2], heart: [23.4, 28.6], carry: [26.2, 28.4], garden: [18, 35.8], wash: [17.6, 28.9], wash2: [20.6, 28.9], hall: [34.6, 32], house: [3.8, 27.4], build: [39, 35.8] }, sw: { medicine: [24.6, 23.6], ward: [35.6, 21.6], wash: [22.6, 24.4] } },
+    q: { ward: [30.3, 29.5, 0, 1.2, 10, 1] }, pads: { ward: [40, 32.2], staff: [37.4, 32.2], heart: [23.4, 28.6], carry: [26.2, 28.4], garden: [18, 35.8], wash: [17.6, 28.9], wash2: [20.6, 28.9], hall: [34.6, 32], house: [3.8, 27.4], build: [39, 35.8] }, sw: { medicine: [23.7, 26.2], ward: [36.6, 21.3], wash: [22.9, 23.4] } },
 
   { id: 'hospital', n: 'Hospital', w: 36, d: 20, heart: [3.7, 21.3, 22.95], door: [30, 32, 4.2],
     rooms: [{ id: 'mind', x: 12, y: 12, w: 6, d: 6, door: [15, 18] }, { id: 'birth', x: 18, y: 12, w: 6, d: 6, door: [21, 18] }, { id: 'eyes', x: 36, y: 12, w: 6, d: 6, door: [39, 18] }, { id: 'surgery', x: 42, y: 12, w: 6, d: 6, door: [45, 18] },
       { id: 'teeth', x: 12, y: 19.9, w: 6, d: 6, door: [15, 25.9] }, { id: 'bones', x: 42, y: 19.9, w: 6, d: 6, door: [45, 25.9] }, { id: 'wash', x: 12, y: 27.4, w: 6.4, d: 4.6, door: [18.4, 29.4], open: 1 }, { id: 'rescue', x: 39.6, y: 32.9, w: 6, d: 5.6, door: [42.6, 38.5], open: 1, out: 1 }], houses: [],
-    spots: { heart: [30, 22], desk: [34.5, 30.7], medicine: [24.6, 25.8], garden: [18.6, 35], ward: [35, 24.6], wash: [14.4, 28.7], light: [30, 19.2], bench: [26, 34], tubes: [26.8, 20.4], vehicle: [48.6, 36.4] },
+    spots: { heart: [30, 22], desk: [34.5, 30.7], medicine: [24.6, 25.8], garden: [18.6, 35], ward: [35, 24.6], wash: [14.4, 28.7], light: [30, 19.2], bench: [26, 34], tubes: [26.8, 20.4], vehicle: [48, 35.2] },
     beds: [[25.6, 13.7], [28.4, 13.7], [31.2, 13.7], [34, 13.7], [25.6, 16.4], [28.4, 16.4], [31.2, 16.4], [34, 16.4], [36.6, 21.6], [39.4, 21.6], [36.6, 27.4], [39.4, 27.4], [36.6, 30], [39.4, 30]], drop: { heart: [29.2, 24], garden: [20, 36.6], ward: [35, 26], wash: [16.2, 30.3] }, coins: { ward: [[27, 15.1], [32.6, 15.1], [38, 23], [38, 28.7]] }, staff: { wash: [14.6, 30.1] },
-    q: { ward: [30.3, 31.4, 0, .85, 12, 1] }, pads: { ward: [42.4, 29.6], staff: [45, 29.6], heart: [22.4, 28.2], carry: [25.2, 28.4], garden: [15.8, 36.4], wash: [19.8, 27.4], wash2: [19.8, 30], hall: [34.4, 34], build: [35.4, 36.6] }, sw: { medicine: [22.6, 23.4], ward: [35.4, 19.3], wash: [19.6, 24.8], mind: [17.2, 18.95] } },
+    q: { ward: [30.3, 28, 0, 1.2, 12, 1] }, pads: { ward: [42.4, 29.6], staff: [45, 29.6], heart: [22.4, 28.2], carry: [25.2, 28.4], garden: [15.8, 36.4], wash: [19.8, 27.4], wash2: [19.8, 30], hall: [34.4, 34], build: [35.4, 36.6] }, sw: { medicine: [22.6, 23.4], ward: [35.4, 19.3], wash: [19.6, 24.8], mind: [17.2, 18.6] } },
 
   { id: 'modern', n: 'Big hospital', w: 46, d: 26, heart: [4.35, 21.2, 23.1], door: [30, 35, 5], gates: [[49.75, 35, 2.4]],
     rooms: [{ id: 'mind', x: 7, y: 9, w: 6.5, d: 6.2, door: [10.25, 15.2] }, { id: 'birth', x: 13.5, y: 9, w: 6.5, d: 6.2, door: [16.75, 15.2] }, { id: 'eyes', x: 40, y: 9, w: 6.5, d: 6.2, door: [43.25, 15.2] }, { id: 'surgery', x: 46.5, y: 9, w: 6.5, d: 6.2, door: [49.75, 15.2] },
       { id: 'teeth', x: 7, y: 17.4, w: 6.5, d: 6.2, door: [10.25, 23.6] }, { id: 'store', x: 13.5, y: 17.4, w: 6.5, d: 6.2, door: [16.75, 23.6] }, { id: 'scan', x: 40, y: 17.4, w: 6.5, d: 6.2, door: [43.25, 23.6] }, { id: 'bones', x: 46.5, y: 17.4, w: 6.5, d: 6.2, door: [49.75, 23.6] },
       { id: 'wash', x: 7, y: 26, w: 7, d: 9, door: [14, 29], open: 1 }, { id: 'rescue', x: 46.5, y: 26, w: 6.5, d: 6, door: [49.75, 32] }], houses: [],
-    spots: { heart: [30, 22], desk: [33.5, 33.5], medicine: [23.6, 26], garden: [16.75, 19], ward: [36, 25.6], wash: [9.8, 28], light: [30, 18.8], bench: [25.6, 37], tubes: [25.4, 20.2], vehicle: [44, 37.6] },
+    spots: { heart: [30, 22], desk: [33.5, 33.5], medicine: [23.6, 26], garden: [16.75, 19], ward: [36, 25.6], wash: [9.8, 28], light: [30, 18.8], bench: [25.6, 37], tubes: [25.4, 20.2], vehicle: [43.6, 36.9] },
     beds: [[22.2, 10.7], [25, 10.7], [27.8, 10.7], [30.6, 10.7], [33.4, 10.7], [36.2, 10.7], [22.2, 13.6], [25, 13.6], [27.8, 13.6], [30.6, 13.6], [33.4, 13.6], [36.2, 13.6], [38.2, 27.8], [41, 27.8], [43.8, 27.8], [38.2, 31], [41, 31], [43.8, 31]], drop: { heart: [29.2, 24.2], garden: [16.75, 20.8], ward: [36, 27], wash: [11.8, 29.7] }, coins: { ward: [[23.6, 12.2], [29.2, 12.2], [34.8, 12.2], [39.6, 29.4], [42.4, 29.4]] }, staff: { wash: [10, 29.5] },
-    q: { ward: [30.3, 34.4, 0, .85, 12, 1] }, pads: { ward: [35.4, 30], staff: [35.4, 33], heart: [22, 29], carry: [25, 29], garden: [18.7, 22.3], wash: [9, 32.6], wash2: [12, 32.6], hall: [22, 32.4] }, sw: { medicine: [22.2, 23.6], ward: [37.4, 24.4], wash: [15.2, 27.4], mind: [12.4, 16.3] } }
+    q: { ward: [30.3, 29.2, 0, 1.2, 12, 1] }, pads: { ward: [35.4, 30], staff: [35.4, 33], heart: [22, 29], carry: [25, 29], garden: [18.7, 22.3], wash: [9, 32.6], wash2: [12, 32.6], hall: [22, 32.4] }, sw: { medicine: [21.2, 25], ward: [37.9, 24.4], wash: [15.2, 27.4], mind: [12.4, 15.95] }, metro: [[21.4, 36.4], [35.6, 36.4]] }
 ];
 /* fill in what is the same in every treatment room */
 const ROOMSET = ['bones', 'teeth', 'birth', 'eyes', 'mind', 'surgery', 'rescue', 'scan'];
-for (const s of STAGES) { for (const k of ['slots', 'staff']) s[k] = s[k] || {}; const L = s.rooms.concat(s.houses.map(h => ({ ...h, x: h.x - h.w / 2, y: h.y - h.d / 2 })));
-  for (const r of L) if (ROOMSET.includes(r.id)) { const c = roomSet(r.x, r.y, r.w); s.spots[r.id] = c.spot; s.slots[r.id] = c.slots; s.staff[r.id] = c.staff; s.drop[r.id] = c.drop; s.coins[r.id] = c.coins; s.q[r.id] = c.q; s.pads[r.id + 'A'] = c.A; s.pads[r.id + 'B'] = c.B; }
+for (const s of STAGES) { for (const k of ['staff']) s[k] = s[k] || {}; const L = s.rooms.concat(s.houses.map(h => ({ ...h, x: h.x - h.w / 2, y: h.y - h.d / 2 })));
+  for (const r of L) if (ROOMSET.includes(r.id)) { const c = roomSet(r.x, r.y, r.w); s.spots[r.id] = c.spot; s.staff[r.id] = c.staff; s.drop[r.id] = c.drop; s.coins[r.id] = c.coins; s.q[r.id] = r.out ? [c.q[0], c.q[1] - .25, 0, .75, c.q[4], c.q[5]] : c.q; /* out in the yard they stand closer: behind them is the road */ s.pads[r.id + 'A'] = c.A; s.pads[r.id + 'B'] = c.B; }
   s.spots.store = s.spots.ward; }                      // the shelf with medicine for the beds stands where the ward's goods are put down
 
 /* ---------- what can be bought at one spot, oldest first. art: [kind, number] in Equip.LIB; new: still to be drawn ----------
@@ -195,13 +194,13 @@ const DOES = Object.fromEntries(Object.entries(HIRES).filter(h => h[1].of).map((
 /* the prices are set with  node bot.mjs tune  so that the pace is right. By hand is fine too */
 const PRICE = {/*PRICE*/
   mat2: 5, carer1: 17, mortar: 16, gather1: 22, mat3: 20, hut: 36,
-  bonesetter: 38, bed_1: 120, lamps: 120, porter1: 120, shelf: 140, herbs1: 145, bed4: 150, basket1: 145, carer2: 140, house: 212,
-  toothhealer: 410, bed_2: 380, drill: 390, recipes: 400, gather2: 410, bed5: 560, frame: 570, herbs2: 580, bench1: 590, porter2: 600, basket2: 600, hall: 930,
-  washer: 800, lantern: 2400, keeper: 2100, still: 2600, bed_3: 2300, soap: 2800, bed7: 2900, carer3: 3000, tools: 3100, herbs3: 3200, porter3: 3300, cloister: 4800,
-  midwife: 1500, eyehouse: 3100, chair: 3900, eyehealer: 9000, bed_4: 10000, tub: 16000, glasses: 16000, jars: 18000, bed8: 18000, cart: 18000, carer4: 18000, infirmary: 29000,
+  bonesetter: 39, bed_1: 122, lamps: 122, porter1: 122, shelf: 143, herbs1: 148, bed4: 153, basket1: 148, carer2: 143, house: 210,
+  toothhealer: 422, bed_2: 391, drill: 402, recipes: 412, gather2: 422, bed5: 577, frame: 587, herbs2: 597, bench1: 608, porter2: 618, basket2: 618, hall: 958,
+  washer: 824, lantern: 2500, keeper: 2200, still: 2700, bed_3: 2200, soap: 2900, bed7: 2900, carer3: 3100, tools: 3200, herbs3: 3300, porter3: 3400, cloister: 4500,
+  midwife: 1600, eyehouse: 3300, chair: 4100, eyehealer: 9400, bed_4: 10000, tub: 17000, glasses: 17000, jars: 19000, bed8: 19000, cart: 19000, carer4: 19000, infirmary: 30000,
   surgeon: 3800, mindhouse: 3400, gas: 22000, ether: 23000, musician: 22000, handwash: 43000, bed_5: 45000, press: 55000, plaster: 70000, carer5: 70000, bed10: 70000, chart: 70000, birthbed: 65000, porter4: 70000, hospital: 110000,
-  bearers: 41000, steam: 110000, birthroom: 100000, spray: 100000, xray: 130000, bed_6: 200000, tubes: 240000, motor: 280000, pedal: 300000, couch: 310000, bed14: 310000, carer6: 310000, slit: 310000, seats: 310000, modern: 500000,
-  radiographer: 120000, keyhole: 490000, tanks: 500000, bed_7: 550000, airdrill: 500000, incubator: 950000, bed18: 1200000, carer7: 1300000, group: 1600000, laser: 2000000, mri: 2000000, heli: 1800000, robotstore: 2100000, magnet: 2000000, robot: 2100000
+  bearers: 43000, steam: 120000, birthroom: 110000, spray: 110000, xray: 140000, bed_6: 210000, tubes: 250000, motor: 300000, pedal: 320000, couch: 330000, bed14: 330000, carer6: 330000, slit: 330000, seats: 330000, modern: 530000,
+  radiographer: 130000, keyhole: 530000, tanks: 540000, bed_7: 590000, airdrill: 540000, incubator: 1000000, bed18: 1300000, carer7: 1400000, group: 1700000, laser: 2200000, mri: 2200000, heli: 1900000, robotstore: 2300000, magnet: 2200000, robot: 2300000
 /*END*/};
 const BUYS = [
   ['mat2',      0, 'beds',  1,          'ward',     'Second mat',      'a second mat is rolled out, and the next person lies down on it'],
@@ -321,7 +320,7 @@ const ROUTES = {
 
 /* ---------- numbers of the rules ---------- */
 const RULE = {
-  mul: [1, 1.86, 3.2, 8.8, 26, 63, 168, 575],               // what everything pays, by stage: bigger place, harder work
+  mul: [1, 1.76, 3.06, 8.3, 25.2, 62.5, 170, 640],               // what everything pays, by stage: bigger place, harder work
   gearPay: .3, gearFast: .14, warmPay: .1,                // one generation up: pays more, works faster. Lamps, benches, shelf: everything pays more
   wardTime: [1, 1.2, 1.35, 1.6, 1.9, 2.2, 2.6, 2.9], wardGear: .16,
   walk: [5, 5.4, 5.8, 6.2, 7.2, 8.2, 8.8, 9.2], people: 3.4, worker: [3, 3.1, 3.3, 3.6, 4.1, 4.6, 5.2, 6],
@@ -336,3 +335,69 @@ const RULE = {
   self: .3, selfEvery: 7,                                  // at the fire, before there is a nurse: people get well slowly by themselves
   scene: 4.6, show: 3, endAfter: 8, awayAfter: 60, awayShare: .5, awayCap: 7200, start: 0
 };
+
+/* ---------- how every thing is used: the contract between the drawing and the rules ----------
+   EQUSE[station][generation] = {
+     units   [[dx, dy]...]   metres from spots[station]: a whole set of the thing stands at each. As many places as units
+     patient { dx, dy, pose, lift, f, face, tool }   metres from the unit's middle. lift: PIXELS up from there to what they sit or lie on.
+             face: 'ah' open mouth, 'sleep' closed eyes, 'patch' ... (o.face of drawPerson). An array: one for each unit
+     staff   { dx, dy, pose, tool, f, lift }          the same for the one who treats. dy < 0: stands behind, drawn before the thing
+             stool: 1 a stool, 2 an armchair: drawPerson draws it below them (o.stool, with o.drop = lift). back: 1 seen from behind
+     hands   how many of the staff work here (nothing: one for each unit)
+     front   1: drawEquip(..., 'front') has something that lies over the patient: blanket, chair arm, ring of the machine
+     walk    [dx, dy]  where the patient gets on and off (nothing: just in front)
+   }
+   Station 'rescue' is the table in the rescue room: draw it as 'stretcher'. 'rescue' for drawEquip is the vehicle at spots.vehicle.
+   Order on screen: staff with dy < 0, back, patient, front, staff with dy >= 0. All sizes are right as they are: never scale a unit.      */
+const PAIR = [[-1.4, 0], [1.4, 0]], NEST = [[-1.6, 0], [1.2, 0]], ONE = [[0, 0]];
+const EQUSE = (() => {
+  const u = (units, patient, staff, front = 0, o = {}) => ({ units, patient, staff, front, ...o });
+  const lie = (lift, o = {}) => ({ dx: 0, dy: 0, pose: 'lie', lift, f: 1, ...o }), rec = (dx, lift, o = {}) => ({ dx, dy: 0, pose: 'recline', lift, f: 1, ...o }), sit = (dx, lift, o = {}) => ({ dx, dy: 0, pose: 'chair', lift, f: 1, ...o });
+  const st = (dx, dy, pose, tool, f = 1, o = {}) => ({ dx, dy, pose, tool, f, ...o });
+  const bed = (g, lift) => u(ONE, lie(lift), g ? st(-1.32, .32, 'tend', g > 4 ? 'spoon' : 'cup') : st(-1.2, .15, 'kneel', 'cup'), g ? 1 : 0, { walk: [.2, .95] });
+  return {
+    ward: [bed(0, -3), bed(1, -2), bed(2, 0), bed(3, 0), bed(4, 1), bed(5, 2), bed(6, 3), bed(7, 5)],
+    bones: [
+      u(ONE, sit(-.3, 22), st(.75, .06, 'tend', 'splint', -1)),
+      u(ONE, lie(38), st(1.3, .1, 'crank', 0, -1), 1),
+      u(PAIR, lie(36), st(.12, -.42, 'tend', 'plaster', 1)),
+      u(PAIR, lie(36), st(-.35, -.42, 'tend', 'plate', 1), 0)],
+    teeth: [
+      u(ONE, sit(-.2, 20, { face: 'ah' }), st(.6, .05, 'reach', 'pick', -1)),
+      u(ONE, rec(-.05, 30, { face: 'ah' }), st(.14, -.42, 'tend', 'bow', -1), 1),
+      u([[-1.2, 0], [1.2, 0]], rec(-.05, 30, { face: 'ah' }), st(.14, -.42, 'tend', 'pick', -1), 1),
+      u(PAIR, rec(-.05, 32, { face: 'ah' }), st(.16, -.42, 'tend', 'drill', -1), 1),
+      u(PAIR, rec(-.05, 34, { face: 'ah' }), st(.16, -.42, 'tend', 'drill', -1), 1)],
+    birth: [
+      u(ONE, rec(-.1, 8), st(1.05, .08, 'kneel', 'cloth', -1), 1),
+      u(ONE, { dx: -.25, dy: 0, pose: 'leanback', lift: 24, f: 1 }, st(.85, .1, 'kneel', 'cloth', -1), 1),
+      u(NEST, rec(-.35, 30), st(0, -.42, 'tend', 'cloth', -1), 1),
+      u(NEST, rec(-.35, 32), st(0, -.42, 'tend', 'cloth', -1), 1),
+      u(NEST, rec(-.35, 34), st(0, -.42, 'tend', 'cloth', -1), 1)],
+    eyes: [
+      u(ONE, rec(-.1, 26), st(.3, -.42, 'tend', 'jug', -1), 1),
+      u(ONE, sit(-.55, 22), st(.95, .04, 'tend', 'glasses', -1)),
+      u(PAIR, sit(-.6, 24), st(.16, .06, 'point', 'pointer', 1)),
+      u(PAIR, sit(-.6, 24), st(.95, .04, 'lookin', 0, -1), 1),
+      u(PAIR, lie(36), st(.6, -.42, 'press', 0, -1), 1)],
+    mind: [
+      u(PAIR, sit(0, 20), st(1.4, .4, 'play', 'lute', -1, { lift: 18, stool: 1 }), 0, { hands: 1 }),
+      u(PAIR, rec(-.25, 26), st(.95, .5, 'write', 'pad', -1, { lift: 20, stool: 2 }), 0),
+      u([[-1.75, 0], [0, -.15], [1.75, 0]], [sit(0, 24, { pose: 'play', tool: 'shaker' }), sit(0, 24, { pose: 'play', tool: 'drum' }), sit(0, 24, { pose: 'play', tool: 'shaker', f: -1 })], st(.88, .6, 'play', 'lute', 1, { lift: 18, stool: 1 }), 0, { hands: 1 }),
+      u([[-1.95, 0], [0, 0], [1.95, 0]], sit(-.1, 26), st(.5, -.42, 'press', 0, -1), 1, { hands: 1 })],
+    surgery: [
+      u(ONE, lie(36), st(.15, -.42, 'tend', 'needle', 1), 1),
+      u(ONE, lie(36, { face: 'sleep' }), st(-.1, -.42, 'tend', 'mask', -1), 1),
+      u(PAIR, lie(38, { face: 'sleep' }), st(.1, -.42, 'tend', 'needle', 1), 1),
+      u(PAIR, lie(38, { face: 'sleep' }), st(.1, -.42, 'tend', 'scope', 1), 1),
+      u(PAIR, lie(38, { face: 'sleep' }), st(1.5, .1, 'press', 0, -1), 1)],
+    rescue: [u(ONE, lie(30), st(-.1, -.42, 'tend', 'bandage', 1), 1), u(ONE, lie(34), st(-.1, -.42, 'tend', 'bandage', 1), 1), u(PAIR, lie(34), st(-.1, -.42, 'tend', 'bandage', 1), 1)],
+    scan: [u(ONE, lie(36), st(1.7, .3, 'press', 0, -1), 1), u(ONE, lie(36), st(1.7, .3, 'press', 0, -1), 1)],
+    wash: [0, 1, 2, 3, 4].map(g => u(ONE, null, g === 3 ? st(0, .42, 'scrub', 0, 1, { back: 1 }) : g === 4 ? st(.72, .25, 'press', 0, -1) : st([-.75, -.95, -1.22][g], .12, g ? 'scrub' : 'kneel', 'cloth'))),
+    bench: [u(ONE, [sit(-.45, 18), sit(.45, 18)], null), u(ONE, [sit(-.75, 20), sit(0, 20), sit(.75, 20)], null)]
+  };
+})();
+/* one round of movement of drawEquip(station, generation), in seconds: at t and t + this it looks the same. When busy is 0 nothing moves at all,
+   except 'heart': the fire in the middle never goes out */
+const EQLOOP = { ward: [1, 1, 1, 1, 1, 1, 1, 2], bones: [1, 2, 1, 2], teeth: [1, 1, 1, 1, 1], birth: [1, 2, 2, 2, 2], eyes: [2, 1, 1, 2, 2], mind: [1, 1, 1, 2], surgery: [1, 2, 2, 2, 2], stretcher: [1, 2, 2], rescue: [1, 1, 1], scan: [4, 4], wash: [2, 2, 2, 1, 2], medicine: [1, 1, 2, 2, 2], store: [1, 1, 1, 8], garden: [2, 2, 2, 2], light: [1, 1, 1], bench: [1, 1], desk: [1], tubes: [2], heart: [2, 2, 2, 2, 2, 2, 2, 2] };
+const useGen = (k, g) => EQUSE[k][clamp(g, 0, EQUSE[k].length - 1)];

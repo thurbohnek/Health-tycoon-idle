@@ -30,32 +30,113 @@ const BIGP = rrect(-80, -54, 160, 108, 20);
 const bigS = () => spr('bigpad', [-96, -72, 100, 82], c => { soft(c, BIGP, '#3a1c26', .7, 8, 1, 8); c.save(); c.translate(0, 8); c.fillStyle = '#6E5246'; c.fill(BIGP); c.restore(); clay(c, BIGP, '#D8B98A', { d: 9 }); c.save(); c.clip(BIGP); for (let y = -54; y < 54; y += 18) stroke(c, line(-84, y, 84, y + 1), '#8A6242', 1.6, .55); for (let i = 0; i < 26; i++) { const x = -78 + (i * 61 % 156), y = -46 + (i * 18 % 100); stroke(c, line(x, y, x + 16, y + .6), '#8A6242', 1, .35); } c.restore(); stroke(c, rrect(-71, -45, 142, 90, 13), '#FFF0D2', 2.6, .85); for (const x of [-72, 72]) for (const y of [-46, 46]) { clay(c, oval(x, y, 5, 4.4), '#8B5E3C', { d: 2, g: 0 }); } });
 const ringE = (c, x, y, r, a, col = '#FFF4E2', w = 2.2, k = .62) => { if (a <= .01 || r <= 0) return; c.strokeStyle = rgba(col, min(1, a)); c.lineWidth = w; c.beginPath(); c.ellipse(x, y, r, r * k, 0, 0, TAU); c.stroke(); };
 
-/* ---------- clothes change with the times ---------- */
+/* ---------- clothes change with the times ----------
+   0 fire and hut, 1 house, 2 hall and cloister (European middle ages), 3 infirmary (1800s), 4 hospital (1930s to 50s), 5 today, an ordinary Nordic city.
+   Up to 2 people wear robes and tunics (cut), from 3 on cut and sewn clothes (top, see fitBody in 20-people.js) */
 const AGE = [0, 0, 1, 2, 2, 3, 4, 5], CL = {};
 const WHO = {                                           // who they are; what they wear comes from the age below
   me: LOOKS[0],
-  carer: [STAFF.helper1, STAFF.helper2, { ...STAFF.helper1, skin: 1, hair: '#241A1C', hs: 'bun' }, { ...STAFF.helper2, skin: 5, hair: '#8A5A34', beard: '#8A5A34' }, { ...STAFF.helper1, skin: 2, hair: '#1E1717', hs: 'puffs' }, { ...STAFF.helper2, skin: 3, hair: '#4A2E22', hs: 'mop' }, { ...STAFF.helper1, skin: 4, hair: '#A55A2C', hs: 'long' }],
-  gatherer: [{ ...STAFF.herbT, seeds: 0 }, { ...STAFF.herbT, seeds: 0, skin: 1, beard: 0, wrap: '#B98A3E' }],
-  porter: [STAFF.runner, { ...STAFF.runner, skin: 0, hair: '#1E1717', hs: 'short' }, { ...STAFF.runner, skin: 5, hair: '#B4582E' }, { ...STAFF.runner, skin: 3, hs: 'braids' }],
+  carer: [STAFF.helper1, STAFF.helper2, { ...STAFF.helper1, skin: 1, hair: '#241A1C', hs: 'bun' }, { ...STAFF.helper2, skin: 5, hair: '#8A5A34', beard: '#8A5A34', bs: 'short' }, { ...STAFF.helper1, skin: 5, hair: '#B98A4E', hs: 'bun' }, { ...STAFF.helper2, skin: 3, hair: '#4A2E22', hs: 'mop' }, { ...STAFF.helper1, skin: 4, hair: '#A55A2C', hs: 'long' }],
+  gatherer: [{ ...STAFF.herbT, seeds: 0 }, { ...STAFF.herbT, seeds: 0, skin: 1, hair: '#2A1B1A', beard: 0, hatc: '#C99A52' }],
+  porter: [STAFF.runner, { ...STAFF.runner, skin: 0, hair: '#1E1717', hs: 'short' }, { ...STAFF.runner, skin: 5, hair: '#B4582E' }, { ...STAFF.runner, skin: 3, hs: 'braids', fem: 1 }],
   keeper: { ...STAFF.helper2, skin: 4, hair: '#D9D2C8', hs: 'bald', beard: '#E9E4DC', old: 1, belt: '#D9A54E' },
-  bonesetter: { ...STAFF.helper2, s: 1.1, w: 1.2, skin: 2, hs: 'bald', hair: '#2A1B1A', beard: '#2A1B1A' }, toothhealer: { ...STAFF.helper1, skin: 0, hair: '#1E1717', hs: 'bun' }, washer: { ...STAFF.waterT, jug: 0 }, midwife: { ...STAFF.helper1, skin: 1, w: 1.1, hs: 'wrap', wrap: '#B5523F', hair: '#241A1C' },
-  eyehealer: { ...STAFF.helper2, skin: 5, hair: '#CFC7BE', hs: 'long', beard: '#CFC7BE', old: 1 }, surgeon: { ...STAFF.helper2, skin: 3, hair: '#3A2620' }, musician: { ...STAFF.helper1, skin: 2, hs: 'long', hair: '#2A1B1A' }, bearers: { ...STAFF.runner, basket: 0, skin: 4, hair: '#6E4A32', hs: 'short', s: 1.04 }, radiographer: { ...STAFF.helper1, skin: 0, hs: 'puffs', hair: '#1E1717' }
+  bonesetter: { ...STAFF.helper2, s: 1.1, w: 1.2, skin: 2, hs: 'bald', hair: '#2A1B1A', beard: '#2A1B1A' }, toothhealer: { ...STAFF.helper1, skin: 4, hair: '#5A3626', hs: 'bun' }, washer: { ...STAFF.waterT, jug: 0 }, midwife: { ...STAFF.helper1, skin: 3, w: 1.1, hs: 'wrap', wrap: '#B5523F', hair: '#4A2E22' },
+  eyehealer: { ...STAFF.helper2, skin: 5, hair: '#CFC7BE', hs: 'bald', beard: '#CFC7BE', old: 1 }, surgeon: { ...STAFF.helper2, skin: 3, hair: '#3A2620' }, musician: { ...STAFF.helper1, skin: 2, hs: 'long', hair: '#2A1B1A' }, bearers: { ...STAFF.runner, basket: 0, skin: 4, hair: '#6E4A32', hs: 'short', s: 1.04 }, radiographer: { ...STAFF.helper1, skin: 1, hs: 'bun', hair: '#1E1717' }
+};
+/* the staff from the 1800s on: skin and hair as in a Nordic town, about one in four brown or black */
+const TEAM = {
+  carer: [{ skin: 6, hair: '#D8B26A', hs: 'updo' }, { skin: 6, hair: '#9A7048', hs: 'side' }, { skin: 1, hair: '#241A1C', hs: 'updo' }, { skin: 5, hair: '#A8683A', hs: 'crop', beard: '#A8683A', bs: 'short' }, { skin: 6, hair: '#7A5236', hs: 'bob' }, { skin: 2, hair: '#2A1C1A', hs: 'side' }, { skin: 7, hair: '#B4582E', hs: 'updo' }],
+  gatherer: [{ skin: 5, hair: '#A07848', beard: '#A07848', bs: 'short', hs: 'side' }, { skin: 6, hair: '#C9C0B4', beard: '#C9C0B4', bs: 'stache', hs: 'side' }],
+  porter: [{ skin: 6, hair: '#C8A05A', hs: 'side' }, { skin: 0, hair: '#1E1717', hs: 'crop' }, { skin: 7, hair: '#B4582E', hs: 'mop' }, { skin: 5, hair: '#8A6040', hs: 'pony' }],
+  keeper: { skin: 6, bs: 'stache' }, bonesetter: { skin: 1, bs: 'short' }, toothhealer: { skin: 6, hair: '#9A6A40', hs: 'updo' }, washer: { skin: 6, hair: '#C99A56', hs: 'updo' }, midwife: { skin: 5, hair: '#6E452E', hs: 'updo' },
+  eyehealer: { skin: 7, bs: 'short', specs: '#6E5240' }, surgeon: { skin: 6, hair: '#8A6242', hs: 'side' }, musician: { skin: 2, hair: '#2E1E1A', hs: 'curly' }, bearers: { skin: 5, hair: '#7A5236', hs: 'crop' }, radiographer: { skin: 3, hair: '#2A1C1A', hs: 'bob' }
 };
 const WEARS = [null,
   { cut: 'robe', cloth: '#F2E7CE', trim: '#2F86A3', belt: '#2F86A3' },
-  { cut: 'robe', cloth: '#7F9476', trim: '#EAD9B4', belt: '#5A3B28', apron: '#F4EAD6' },
-  { cut: 'robe', cloth: '#4E6A86', trim: '#E8EEF0', belt: 0, apron: '#FFFDF6', cap: '#FFFDF6' },
-  { cut: 'tunic', cloth: '#F4F6F2', trim: '#5FA8A0', belt: '#5FA8A0', pants: '#5E7A8E', cap: '#F4F6F2' },
-  { cut: 'tunic', cloth: '#4FA79C', trim: '#DDF3EE', belt: 0, pants: '#3E8A82' }];
-const SPEC = { surgeon: { 3: { cloth: '#6FA96B' }, 4: { cloth: '#7FB98A', pants: '#5E8F6B' }, 5: { cloth: '#5E9FC4', pants: '#4A82A8' } }, keeper: { 2: { cloth: '#8A6A4A', apron: 0 }, 3: { cloth: '#5A4A5E', apron: 0, cap: 0 }, 4: { cloth: '#8C6F88', cap: 0 }, 5: { cloth: '#D9A54E', pants: '#5E4A3E' } }, porter: { 2: { cut: 'tunic', cloth: '#B98652', pants: '#6E5240', apron: 0 }, 3: { cut: 'tunic', cloth: '#8A6A4A', pants: '#4A3E3E', apron: 0 }, 5: { cloth: '#F2A06A', pants: '#4E6A78' } }, gatherer: { 2: { cloth: '#8FA94E' }, 3: { cut: 'tunic', cloth: '#7FA653', pants: '#5E4A3E', apron: 0, cap: 0 }, 4: { cloth: '#8FB45E', cap: 0 }, 5: { cloth: '#8FC05E', pants: '#5E7A3E' } }, radiographer: { 5: { cloth: '#4E7FB4', pants: '#3E6A98' } }, bearers: { 4: { cloth: '#E8734E', trim: '#FFF4E2' }, 5: { cloth: '#FF7F50', trim: '#FFF4E2', pants: '#2E4A5E' } } };
-const MEW = [{}, { cloth: '#F6F0DF', trim: '#2F86A3', belt: '#2F86A3' }, { cloth: '#EFE4CB', trim: '#6B4A34', belt: '#6B4A34' }, { cut: 'tunic', cloth: '#5A6E8E', trim: '#F0E4CC', belt: '#3A2E34', pants: '#3E3A48' }, { cut: 'robe', cloth: '#FDFBF4', trim: '#5FA8A0', belt: '#5FA8A0', pants: '#4A5A6A' }, { cut: 'tunic', cloth: '#FFFFFF', trim: '#FF8F70', belt: 0, pants: '#35617A' }];
+  { cut: 'robe', cloth: '#7F9476', trim: '#EAD9B4', belt: '#5A3B28', apron: '#F4EAD6' }];
+/* 3 to 5: what a woman and what a man wears at work */
+const DUTY = { 3: { fem: { top: 'dress', cloth: '#5E7C9C', skirt: '#5E7C9C', long: 1, collar: '#FFFDF6', apron: '#FFFDF6', cap: '#FFFDF6', shoe: '#3E2E2A' }, man: { top: 'vest', cloth: '#5E6A78', under: '#F4EEE0', sleeve: '#F4EEE0', bare: 1, tuck: 1, pants: '#4A4650', apron: '#FFFDF6', shoe: '#3E2E2A' } },
+  4: { fem: { top: 'dress', cloth: '#F7F8F3', skirt: '#F7F8F3', bare: 1, button: 1, belt: '#5FA8A0', collar: '#FFFFFF', cap: '#FFFFFF', capline: '#5FA8A0', sock: '#E9DCCB', shoe: '#F1EEE4' }, man: { top: 'coat', cloth: '#FBFBF6', under: '#A9C4D4', tie: '#3F6B7E', tuck: 1, pants: '#5A6472', bot: 11, shoe: '#4A342A' } },
+  5: { fem: { top: 'scrub', cloth: '#3FA097', pants: '#37908A', trim: '#BFE6DF', bare: 1, bot: 3, badge: '#4E86A8', shoe: '#F4F4EE', sole: '#B9C7C4' }, man: { top: 'scrub', cloth: '#3FA097', pants: '#37908A', trim: '#BFE6DF', bare: 1, bot: 3, badge: '#4E86A8', shoe: '#E9EDEC', sole: '#9FB2B0' } } };
+const COAT4 = DUTY[4].man, SCRUB = (cloth, pants, o = {}) => ({ cloth, pants, trim: lit(cloth, .6), ...o });
+const SPEC = {
+  surgeon: { 3: { top: 'shirt', cloth: '#F4EEE0', apron: '#DCE8DC', brace: '#5A4A42', pants: '#4E4A46' }, 4: { top: 'scrub', cloth: '#8CC0A0', trim: '#DDEFE2', tie: 0, bot: 7, bare: 1, tuck: 0, pants: '#74A888', hat: 'surgeon', hatc: '#8CC0A0', shoe: '#F1EEE4' }, 5: SCRUB('#4F92BC', '#4585AE', { hat: 'surgeon', hatc: '#4F92BC' }) },
+  bonesetter: { 4: { top: 'shirt', cloth: '#FBFBF6', tie: 0, bare: 1, tuck: 0, bot: 6, openneck: 1 }, 5: SCRUB('#3E7E9A', '#36708A') },
+  toothhealer: { 4: { ...COAT4, under: '#E9C9BC', tie: 0, skirt: '#6E7F8E', pants: 0, belt: 0, cap: 0, sock: 0, bare: 0, shoe: '#4A342A' }, 5: { ...COAT4, top: 'coat', bot: 10, under: '#6FB8B0', tie: 0, tuck: 0, bare: 0, collar: 0, pants: '#3E5A6A', shoe: '#F4F4EE' } },
+  eyehealer: { 3: { top: 'jacket', cloth: '#4A5464', sleeve: 0, bare: 0, under: '#F7F2E6', tie: '#7A3E48', apron: 0, bot: 6 }, 5: { ...COAT4, under: '#8FB4CE', tie: '#4A5E86', tuck: 0, bare: 0, pants: '#4A5464', shoe: '#5A4032', sole: 0 } },
+  midwife: { 3: { cloth: '#8A5A64', skirt: '#8A5A64' }, 4: { cloth: '#DCE9EE', skirt: '#DCE9EE', belt: '#B5707A', capline: '#B5707A' }, 5: SCRUB('#A8527A', '#96486C') },
+  washer: { 3: { top: 'blouse', cloth: '#E6DCC8', skirt: '#6E7F8E', bare: 1, tuck: 1, cap: 0, hat: 'bonnet', hatc: '#F4EEE0' }, 4: { cloth: '#9CC3D6', skirt: '#9CC3D6', apron: '#FFFDF6', belt: 0, cap: 0, sock: 0, shoe: '#5A4032' }, 5: { top: 'polo', cloth: '#5B93B8', pants: '#3E4E5E', trim: 0, badge: 0 } },
+  musician: { 3: { top: 'blouse', cloth: '#EADBC0', skirt: '#7A4E5E', tuck: 1, apron: 0, cap: 0, shawl: '#B07A4A' }, 4: { top: 'cardigan', cloth: '#C9883E', under: '#F4EEE0', skirt: '#5A6E7E', tuck: 1, belt: 0, cap: 0, bare: 0, button: 0, sock: 0, shoe: '#5A4032' }, 5: { top: 'knit', cloth: '#C9883E', yoke: '#FFF4E2', bare: 0, pants: '#44587A', denim: 1, badge: 0, shoe: '#7A4A32' } },
+  radiographer: { 5: SCRUB('#5470A8', '#4A6498') },
+  keeper: { 2: { cloth: '#8A6A4A', apron: 0 }, 3: { cloth: '#6E4A3E', under: '#F4EEE0', chain: 1, bare: 0, apron: 0, hat: 'bowler', hatc: '#3E383C' }, 4: { top: 'cardigan', cloth: '#7E5F4A', under: '#F4EEE0', tie: '#4F6E6A', bot: 2, specs: '#5A4032' }, 5: { top: 'cardigan', cloth: '#5A6E86', under: '#E9EEF0', bare: 0, tuck: 0, pants: '#6E6254', bot: 2, badge: 0, specs: '#3E4A52', shoe: '#5A4032', sole: 0 } },
+  porter: { 2: { cut: 'tunic', cloth: '#B98652', pants: '#6E5240', apron: 0 }, 3: { cloth: '#8A6A4A', pants: '#4A3E3E', apron: 0, hat: 'flat', hatc: '#6E5F52' }, 4: { top: 'shirt', cloth: '#B9C9CC', tie: 0, bare: 1, brace: '#6E4A36', pants: '#54606A', skirt: 0, belt: 0, cap: 0, tuck: 1, button: 0, sock: 0, shoe: '#4A342A', openneck: 1, bot: 1 }, 5: { top: 'polo', cloth: '#E8A24E', pants: '#3E4C5A', badge: 0, trim: 0, bot: 1.6, shoe: '#4A4A50', sole: '#D9DEDC' } },
+  gatherer: { 2: { cloth: '#8FA94E' }, 3: { top: 'vest', cloth: '#6E8A4A', under: '#EFE4CB', sleeve: '#EFE4CB', apron: 0, pants: '#5E4A3E', hat: 'straw', hatc: '#D9B466' }, 4: { top: 'shirt', cloth: '#C9D2A0', tie: 0, bare: 1, brace: 0, bib: 1, tuck: 0, pants: '#5E7A4E', bot: 1, shoe: '#5E4432', hat: 'straw', hatc: '#D9B466' }, 5: { top: 'tee', cloth: '#8FC05E', bib: 1, pants: '#4E6A4A', badge: 0, bot: 1, shoe: '#4E6A4A', sole: 0, hat: 0 } },
+  bearers: { 4: { top: 'jacket', cloth: '#4E6078', under: '#F4EEE0', tie: '#2E3A48', bot: 4, pants: '#3E4A5A', shoe: '#3A2E2A' }, 5: { top: 'rain', cloth: '#E8743E', pants: '#2E4A5E', bare: 0, badge: 0, trim: 0, bot: 3, shoe: '#3A3E46', sole: 0 } }
+};
+/* you. Always with coral: first the scarf, then a neckerchief, a pullover, a shirt */
+const ME3 = { hs: 'side', bs: 'short', scarf: 2, cut: 'tunic', belt: 0 };
+const MEW = [{}, { cloth: '#F6F0DF', trim: '#2F86A3', belt: '#2F86A3' }, { cloth: '#EFE4CB', trim: '#6B4A34', belt: '#6B4A34' },
+  { ...ME3, top: 'vest', cloth: '#34586A', under: '#FBF6EA', sleeve: '#FBF6EA', cravat: P.coral, chain: 1, tuck: 1, pants: '#4A4048', shoe: '#3E2E2A' },
+  { ...ME3, top: 'coat', cloth: '#FFFFFF', under: P.coral, collar: '#FFFDF6', tie: '#34586A', tuck: 1, pants: '#4A5A6A', bot: 11, scope: 1, shoe: '#4A342A' },
+  { ...ME3, hs: 'crop', top: 'coat', cloth: '#FFFFFF', under: P.coral, pants: '#35546E', bot: 11, scope: 1, badge: '#4E86A8', shoe: '#F4F4EE', sole: '#FF8F70' }];
 const packs = () => S.c && S.c.hands === 1 ? 1 : 0;
 function wear(who, i = 0) {
-  const a = AGE[V.era ?? S.stage], pk = who === 'porter' || who === 'me' || who === 'gatherer' ? packs() : 0, k = who + i + a + pk; if (CL[k]) return CL[k]; let b = WHO[who]; if (Array.isArray(b)) b = b[i % b.length];
-  const o = { ...b, ...(who === 'me' ? MEW[a] : { ...(WEARS[a] || {}), ...((SPEC[who] || {})[a] || {}) }), v: 'w' + k, basket: pk || who === 'gatherer' && a < 3 ? 1 : 0 }; if (o.cap && o.hs === 'wrap') o.hs = 'bun'; return CL[k] = o;
+  const a = AGE[V.era ?? S.stage], pk = who === 'porter' || who === 'me' || who === 'gatherer' ? packs() : 0, k = who + i + a + pk; if (CL[k]) return CL[k]; let b = WHO[who]; if (Array.isArray(b)) b = b[i % b.length]; const add = who !== 'me' && (SPEC[who] || {})[a] || {};
+  const o = who === 'me' ? { ...b, ...MEW[a] } : a < 3 ? { ...b, ...WEARS[a], ...add } : { ...b, cut: 'tunic', belt: 0, wrap: 0, hat: 0, ...[TEAM[who]].flat()[i % [TEAM[who]].flat().length], ...DUTY[a][b.fem && who !== 'porter' ? 'fem' : 'man'], ...add }; o.v = 'w' + k; o.basket = pk || who === 'gatherer' && a < 3 ? 1 : 0;
+  if (a === 2 && who === 'carer' && b.fem) { o.hs = 'updo'; o.hat = 'coif'; o.hatc = '#F7F0E0'; } if (a === 2 && o.hs === 'wrap') { o.hs = 'updo'; o.hat = 'coif'; o.hatc = '#E9D9B8'; } if (a === 5 && o.hs === 'updo') o.hs = i === 2 || who === 'midwife' ? 'bun' : 'pony'; return CL[k] = o;
 }
-const DYE = [0, 0, 0, ['#6E5A7E', '#8A5A4A', '#4F6E6A', '#A07A3E', '#7A3E48', '#5A6E4A', '#54688E'], ['#C76A4E', '#4E86A8', '#6FA06A', '#D9A54E', '#8A6FA8', '#E8E2D0', '#557A8C'], ['#FF8F70', '#4FB0C4', '#F2C14E', '#8C7FD0', '#6CC08A', '#F6F1E6', '#E86A8A']], PANTS = [0, 0, 0, '#4A3E3E', '#4A5468', '#3A5068'];
-function patient(n) { const a = AGE[V.era ?? S.stage], k = 'p' + n + a; if (CL[k]) return CL[k]; const b = LOOKS[n]; if (a < 3) return CL[k] = b; const o = { ...b, v: k, cloth: DYE[a][n % 7], trim: lit(DYE[a][n % 7], .55), pants: [PANTS[a], '#6E5A4A', '#8A9AA8'][n % 3] }; if (a > 3) { o.cut = 'tunic'; o.belt = 0; if (n % 3) o.shawl = 0; if (o.hs === 'wrap' && n % 2 === 0) o.hs = 'bun'; } return CL[k] = o; }
+/* the middle ages: hose under the tunic, a hood, a linen cap. The others keep their robes and tunics */
+const MED = { 2: { pants: '#6E5A48' }, 5: { pants: '#4E4A56', hat: 'hood', hatc: '#8A4A3E', bs: 'short' }, 10: { pants: '#7A4A3E' }, 12: { hs: 'updo', hat: 'coif', hatc: '#F4EEE0', skin: 5, cloth: '#8A6E7E', trim: '#EAD9B4' } };
+/* who comes, from the 1800s on: as one meets them in a Nordic town. 2, 6 and 9 are brown or black, dressed like everybody else */
+const FOLK = [0, { skin: 6, hair: '#E4DED6', hs: 'updo' }, { skin: 0, hair: '#1E1717', hs: 'crop', bs: 'short' }, { skin: 7, hair: '#C2622E', hs: 'mop' }, { skin: 6, hair: '#DDB868', hs: 'long' }, { skin: 5, hair: '#9A6A42', beard: '#9A6A42', bs: 'short' }, { skin: 1, hair: '#241A1C', hs: 'curly' }, { skin: 6, bs: 'stache', stick: 1 }, { skin: 5, hair: '#8A5E3C', hs: 'bob' }, { skin: 2, hair: '#2A1C1A', hs: 'braids' }, { skin: 5, hair: '#4E3626', hs: 'side', beard: 0 }, { skin: 7, hair: '#B4582E', hs: 'updo' }, { skin: 5, hair: '#BDB6AE', hs: 'bob' }, { skin: 6, hair: '#D9AE62', hs: 'pigtails', ribbon: '#C7705A' }];
+const shoe3 = { shoe: '#4A3428', tuck: 1 }, shoe4 = { shoe: '#5A3E2E', tuck: 1 }, J1 = '#4F6E96', J2 = '#34465E', J3 = '#7E97B4', snk = (shoe, sole = '#FFFDF6') => ({ shoe, sole });
+/* no hats that would look silly in a bed: caps and bowlers are for those who work here */
+const DRESS = { 3: [0,
+    { top: 'dress', cloth: '#5E5668', skirt: '#5E5668', long: 1, collar: '#EFE6D6', shawl: '#A9B0B4', hat: 'bonnet', hatc: '#F4EEE0', fillet: '#8A8296', ...shoe3 },
+    { top: 'vest', cloth: '#7A5A3A', under: '#F1E8D6', sleeve: '#F1E8D6', chain: 1, pants: '#4E4A52', ...shoe3 },
+    { top: 'shirt', cloth: '#E6DCC6', brace: '#6E4A36', pants: '#6A5A4C', ...shoe3 },
+    { top: 'blouse', cloth: '#F1E6D4', skirt: '#4F7F86', long: 1, belt: '#3E3A40', hs: 'updo', ...shoe3 },
+    { top: 'vest', cloth: '#5A6A4E', under: '#D9CDB6', sleeve: '#D9CDB6', bare: 1, pants: '#5E4E44', ...shoe3 },
+    { top: 'dress', cloth: '#A0693E', skirt: '#A0693E', long: 1, collar: '#F4EAD6', button: 1, hs: 'updo', ...shoe3 },
+    { top: 'jacket', cloth: '#4E4A5A', under: '#F4EEE0', cravat: '#7A6A8A', bs: 'chops', bot: 7, pants: '#6E6862', ...shoe3 },
+    { top: 'blouse', cloth: '#C9D6D8', skirt: '#7A4A56', long: 1, shawl: '#B98A5A', hs: 'updo', ...shoe3 },
+    { top: 'dress', cloth: '#6E8A7A', skirt: '#6E8A7A', long: 0, collar: '#F4EEE0', apron: '#F7F0E0', sock: '#4A4448', ...shoe3 },
+    { top: 'jacket', cloth: '#7A6248', under: '#E9E0CC', pants: '#4A4A54', beard: '#4E3626', bs: 'stache', ...shoe3 },
+    { top: 'blouse', cloth: '#E4D2B0', skirt: '#5E7048', long: 1, shawl: '#A8604A', ...shoe3 },
+    { top: 'dress', cloth: '#7A3E48', skirt: '#7A3E48', long: 1, shawl: '#5A5662', hs: 'updo', ...shoe3 },
+    { top: 'dress', cloth: '#C98A72', skirt: '#C98A72', collar: '#F7F0E0', belt: '#7A4A4E', sock: '#F1E8D8', ...shoe3 }],
+  4: [0,
+    { top: 'cardigan', cloth: '#8296A8', under: '#F1E6DA', skirt: '#6A6474', specs: '#8A6A4A', sock: '#D9BFA6', ...shoe4 },
+    { top: 'shirt', cloth: '#EFF0EA', tie: '#B5523F', brace: '#4A3A36', pants: '#5E5A56', ...shoe4 },
+    { top: 'shirt', cloth: '#A9C4D4', brace: '#6E4A36', bare: 1, openneck: 1, pants: '#6E6048', shorts: 1, sock: 0, ...shoe4 },
+    { top: 'dress', cloth: '#C7584E', skirt: '#C7584E', dots: '#FFF4E2', collar: '#FFF4E2', belt: '#7A3230', bare: 1, hs: 'waves', ...shoe4 },
+    { top: 'vest', cloth: '#6E7E5A', under: '#EDE6D2', sleeve: '#EDE6D2', pants: '#5A4E46', tie: '#7A4A32', ...shoe4 },
+    { top: 'dress', cloth: '#2F8088', skirt: '#2F8088', collar: '#F7F0E0', button: 1, belt: '#1F5A62', bare: 1, ...shoe4 },
+    { top: 'jacket', cloth: '#8A7458', under: '#F4EEE0', tie: '#5A6E4A', bot: 5, pants: '#6A6460', specs: '#5A4032', ...shoe4 },
+    { top: 'coat', cloth: '#C79A62', under: '#F4EEE0', collar: '#F4EEE0', skirt: '#6E4A56', bot: 6.4, hs: 'waves', ...shoe4 },
+    { top: 'blouse', cloth: '#F7F0E0', bib: 1, pants: '#B5523F', skirt: '#B5523F', sock: '#F7F2E6', ribbon: '#F2C14E', ...shoe4 },
+    { top: 'jacket', cloth: '#5A6A7E', under: '#F1EEE4', tie: '#C98A3E', bot: 5, pants: '#4A5464', ...shoe4 },
+    { top: 'cardigan', cloth: '#5E8A5A', under: '#F4E9D2', skirt: '#8A6242', hs: 'waves', ...shoe4 },
+    { top: 'coat', cloth: '#7E5A78', under: '#E9DCCB', skirt: '#4E4652', bot: 7, hs: 'waves', sock: '#D9BFA6', ...shoe4 },
+    { top: 'dress', cloth: '#E9A6A0', skirt: '#E9A6A0', collar: '#FFFDF6', bare: 1, sock: '#FFFDF6', ribbon: '#FFFDF6', ...shoe4 }],
+  5: [0,
+    { top: 'cardigan', cloth: '#8F7FB4', under: '#F6F1E6', bot: 3, pants: '#5E6472', specs: '#7A4A6A', hs: 'bob', ...snk('#8A8F9A') },
+    { top: 'hoodie', cloth: '#E3AE3E', pants: J2, denim: 1, bot: 2, ...snk('#F4F4EE', '#B9C4CC') },
+    { top: 'tee', cloth: '#F4F1E6', stripe: '#3E7FA8', neck: '#3E7FA8', bare: 1, pants: J1, denim: 1, ...snk('#D9503E') },
+    { top: 'knit', cloth: '#3E6E8E', yoke: '#FFF4E2', bot: 2.4, pants: J3, denim: 1, ...snk('#F4F4EE', '#C9B8A4') },
+    { top: 'shirt', cloth: '#B5483E', check: '#4A2A32', openneck: 1, bot: 3, pants: J1, denim: 1, shoe: '#8A5A34', sole: '#E9DCC0' },
+    { top: 'hoodie', cloth: '#3FA58C', pants: '#3A3E4C', denim: 1, bot: 2, ...snk('#F4F4EE', '#3FA58C') },
+    { top: 'cardigan', cloth: '#6E7F5E', under: '#DCE4EA', tuck: 0, bot: 3, pants: '#A08C6C', specs: '#3E4A52', shoe: '#6E4A32' },
+    { top: 'puffer', cloth: '#5B7FC0', pants: '#3A3E4C', denim: 1, bot: 2.4, shoe: '#5A4032', sole: '#D9C7A6' },
+    { top: 'tee', cloth: '#F2C14E', bare: 1, pants: J3, denim: 1, bot: 1.6, ribbon: '#3FA0B4', ...snk('#8C6FC0') },
+    { top: 'jacket', cloth: '#4A5A52', under: '#F4F2EA', collar: 0, bot: 1.6, pants: J2, denim: 1, ...snk('#F4F4EE', '#A9B4B8') },
+    { top: 'knit', cloth: '#7DB07A', bot: 4, pants: '#3E4658', denim: 1, hs: 'bun', shoe: '#7A4A32', sole: '#D9C7A6' },
+    { top: 'rain', cloth: '#C4567A', bot: 5, pants: J1, denim: 1, hs: 'side', ...snk('#6E7480') },
+    { top: 'tee', cloth: '#F7D9D2', stripe: '#6FB8C4', bib: 1, bare: 1, pants: J1, denim: 1, ...snk('#E8B93E') }] };
+function patient(n) {
+  const a = AGE[V.era ?? S.stage]; if (a > 2 && !n) n = LOOKN; /* number 0 is you: in the crowd of the last scene somebody else stands there */ const k = 'p' + n + a; if (CL[k]) return CL[k]; const b = LOOKS[n]; if (a < 3) return CL[k] = a === 2 && MED[n] ? { ...b, ...MED[n], v: k } : b;
+  return CL[k] = { ...b, cut: 'tunic', belt: 0, shawl: 0, wrap: 0, stick: 0, ...FOLK[n], ...DRESS[a][n], v: k };
+}
 
 /* what somebody needs, as a small picture */
 function needIcon(c, n) {

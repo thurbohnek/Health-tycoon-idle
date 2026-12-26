@@ -1,6 +1,6 @@
 # Krav fra eieren (BINDENDE, går foran alt annet)
 
-Sist oppdatert 24.12.2026. Nyeste krav vinner over eldre dokumenter.
+Sist oppdatert 26.12.2026. Nyeste krav vinner over eldre dokumenter.
 
 ## Tilbakemelding på prøveutgave 3, 26.12.2026 (ALLER NYEST)
 Spilt på ekte Android-telefon, med tre skjermbilder.
@@ -8,6 +8,8 @@ Spilt på ekte Android-telefon, med tre skjermbilder.
 - **Utstyret blir ikke brukt.** Pasienten skal ligge eller sitte på utstyret, den ansatte skal bruke det, og maskinen skal gå.
 - **Spillet hakker fryktelig.** Flyt på en vanlig telefon er et krav, ikke et ønske.
 - Sett i de samme bildene av oss: en skjeggete mann som føder, og oldtidsklær på et moderne sykehus.
+- **Utviklingen fra bål til sykehus er riktig** (svaret var ja). Behold den.
+- **«Et moderne sykehus er ikke i India.»** Folkene og klærne må passe stedet og tiden. Vår tolkning: turbaner, kjortler, sjal, skjerf og toppknute fra oldtiden hang igjen helt til i dag, og nesten alle var mørkhårede. Det moderne sykehuset skal se ut som et vanlig nordeuropeisk sykehus i dag: bukser, jakker, gensere, uniformer og frakker, og en blandet befolkning slik man møter i en nordisk by.
 
 ## Tilbakemelding på prøveutgave 2, 25.12.2026 
 - **Prøveutgave 2 ble for kjedelig.** Spillet må ligne mer på Molten Mill i måten ting utvikler seg på.

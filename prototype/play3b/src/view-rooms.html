@@ -1,0 +1,37 @@
+<!doctype html><meta charset="utf-8"><title>Every room, every generation, with people</title>
+<style>html,body{margin:0;background:#12343B}canvas{display:block}</style><canvas id="v"></canvas>
+<!-- opens straight from disk. ?k=teeth,birth which stations, &t=.4 moment, &busy=0 nobody there, &z=2 sharpness, &poses=1 all poses and tools instead, &stage=5 the whole floor from the rules (pads red, drops blue) -->
+<script src="05-math.js"></script><script src="10-kit.js"></script><script src="20-people.js"></script><script src="30-buildings.js"></script><script src="31-equipment.js"></script><script src="32-ground.js"></script><script src="35-props.js"></script><script src="40-data.js"></script><script src="41-sim.js"></script>
+<script>
+const V = { era: 0 }, Q = new URLSearchParams(location.search), z = +(Q.get('z') || 2), t = +(Q.get('t') || .4), busy = +(Q.get('busy') ?? 1), cv = document.getElementById('v'), c = cv.getContext('2d'); let T = t; SCALE = z; startGame();
+/* the first stage in which each generation can be seen */
+const FIRST = { ward: [0, 1, 2, 3, 4, 5, 6, 7], bones: [1, 2, 5, 6], teeth: [2, 2, 3, 6, 7], birth: [4, 4, 5, 6, 7], eyes: [4, 4, 5, 6, 7], mind: [5, 6, 7, 7], surgery: [5, 5, 6, 7, 7], rescue: [6, 6, 7], scan: [7, 7], wash: [3, 3, 4, 5, 6], bench: [2, 6] };
+const LVL = { light: [-1, 0, 0, 1, 1, 2, 2, 2], store: [0, 0, 1, 1, 2, 2, 2, 3], bench: [-1, -1, 0, 0, 0, 0, 1, 1], medicine: [0, 1, 1, 2, 2, 3, 3, 4], wash: [0, 0, 0, 1, 2, 3, 4, 4] };
+const NEED = { belly: 'belly', bone: 'arm', tooth: 'tooth' };
+function shadow(x, y, w) { c.fillStyle = 'rgba(66,34,44,.26)'; c.beginPath(); c.ellipse(x, y, w, w * .44, 0, 0, TAU); c.fill(); }
+function who(l, p, o = {}) { const P = POSES[p.pose]; if (!P.seat && !P.lie) shadow(p.x * M, p.y * MY, 12 * l.w); drawPerson(c, l, { x: p.x * M, y: p.y * MY - p.lift, f: p.f, pose: p.pose, tool: p.tool, face: p.face, stool: p.stool, back: p.back, drop: p.lift || 24, t, mood: 1, ...o }); }
+function room(k, g, W) {
+  const n = FIRST[k][g]; V.era = n; const r = STAGES[n].rooms.find(r => r.id === k) || STAGES[n].houses.find(r => r.id === k) || { w: 6.2 }, w = min(r.w, 6.5) * M, c0 = W / 2; c.save(); c.translate(W / 2, 0);
+  c.fillStyle = '#D9C7A6'; c.fillRect(-w / 2, 0, w, 190); c.fillStyle = '#C9A98A'; c.fillRect(-w / 2, 190, w, 5.6 * MY); c.fillStyle = 'rgba(60,30,40,.25)'; c.fillRect(-w / 2, 186, w, 6);
+  const at = k === 'ward' ? [0, 190 / MY + 1.6] : [0, 190 / MY + 1.35], L = [], pat = i => patient(lookFor(k, 1 + (i * 5 + g * 3 + 1) % 13)), units = k === 'ward' ? [[-1.4, 0], [1.3, 0]] : useGen(k, g).units;
+  units.forEach((q, i) => { const a = [at[0] + q[0], at[1] + q[1]], u = useOf(k, i, a, g), id = k === 'rescue' ? 'stretcher' : k, b = busy, dr = part => () => { c.save(); c.translate(a[0] * M, a[1] * MY); drawEquip(c, id, g, t, b, part); c.restore(); };
+    L.push([a[1], dr('back')]); if (u.patient && b) L.push([a[1] + .01, () => who(pat(i), u.patient, { mood: .35, need: NEED[CARE[k] && CARE[k].needs[0]] })]); L.push([a[1] + .02, dr('front')]);
+    if (u.staff && i < (useGen(k, g).hands || 9)) L.push([u.staff.dy < 0 ? a[1] - .1 : u.staff.y + .03, () => who(wear(k === 'ward' ? 'carer' : DOES[k], i), b ? u.staff : { ...u.staff, tool: 0, pose: u.staff.stool ? 'chair' : 'idle' })]); });
+  if (Q.get('q') !== '0' && k !== 'ward' && CARE[k]) for (let i = 0; i < 3; i++) { const y = 190 / MY + 3.75 + (i >> 1) * 1.2 + (i % 2 ? .6 : 0); L.push([y, () => who(pat(i + 4), { x: i % 2 ? .52 : -.52, y, pose: 'idle', lift: 0, f: 1, back: 1 })]); }
+  L.sort((a, b) => a[0] - b[0]).forEach(q => q[1]()); c.fillStyle = '#12343B'; c.font = '700 13px system-ui'; c.fillText(`${k} ${g}  ${GENS[k][g].n}  stage ${n}`, -w / 2 + 4, 14); c.restore();
+}
+const ks = (Q.get('k') || 'teeth').split(','), tiles_ = ks.flatMap(k => FIRST[k].map((q, g) => [k, g])), CW = 372, CH = 460, cols = +(Q.get('cols') || 3);
+const size = (w, h) => { cv.width = w * z; cv.height = h * z; cv.style.width = w + 'px'; cv.style.height = h + 'px'; c.scale(z, z); };
+if (Q.has('poses')) { size(1200, 760); c.fillStyle = '#C9A98A'; c.fillRect(0, 0, 1200, 760); V.era = +(Q.get('era') || 0); const L = [...Object.keys(POSES).map(p => [p, 0]), ...TOOLS.map(k => [k === 'lute' || k === 'drum' || k === 'shaker' ? 'play' : k === 'pad' ? 'write' : 'tend', k])]; L.forEach(([p, k], i) => { const x = 60 + i % 12 * 95, y = 130 + floor(i / 12) * 155, l = i % 3 ? i % 3 > 1 ? wear('carer', i) : patient(1 + i % 13) : wear('me'); drawPerson(c, l, { x, y: y - (POSES[p].seat ? 24 : 0), t, ph: 1, pose: p, tool: k, f: 1, mood: .9, stool: POSES[p].seat && POSES[p].act ? 1 : 0 }); c.fillStyle = '#12343B'; c.font = '700 11px system-ui'; c.fillText(p + ' ' + (k || ''), x - 34, y + 18); }); }
+else if (Q.has('stage')) { /* the whole floor of a stage, everything full, straight from the rules: who stands on whom? &gen=0 the first generation, else the best. &at=x,y,w,h in metres */
+  const n = +Q.get('stage'), s = STAGES[n], [ax, ay, aw, ah] = (Q.get('at') || '0,8,60,36').split(',').map(Number); S.stage = n; V.era = n; size(aw * M, ah * MY); c.translate(-ax * M, -ay * MY); Ground.draw(c, n, t, [ax * M, ay * MY, (ax + aw) * M, (ay + ah) * MY]); Build.back(c, n, t, { live: 0 });
+  const L = [...Build.items(n, s.houses)].map(q => [q.y, () => q.draw(c, t)]), kk = Object.keys(CARE).filter(k => k === 'ward' ? 1 : s.spots[k]);
+  for (const [k, p] of Object.entries(s.spots)) if (!CARE[k] && k !== 'heart' && k !== 'garden') L.push([p[1], () => { c.save(); c.translate(p[0] * M, p[1] * MY); drawEquip(c, k, Q.get('gen') === '0' ? 0 : LVL[k] ? LVL[k][n] : 0, t, 1); c.restore(); }]);
+  for (const k of kk) { const g = k === 'ward' ? n : Q.get('gen') === '0' ? FIRST[k].findIndex(f => f <= n) : FIRST[k].filter(f => f <= n).length - 1, us = k === 'ward' ? s.beds : useGen(k, g).units.map(u => [s.spots[k][0] + u[0], s.spots[k][1] + u[1]]);
+    us.forEach((a, i) => { const u = useOf(k, i, a, g), dr = part => () => { c.save(); c.translate(a[0] * M, a[1] * MY); drawEquip(c, k === 'rescue' ? 'stretcher' : k, g, t, 1, part); c.restore(); }; L.push([a[1], dr('back')], [a[1] + .01, () => who(patient(lookFor(k, 1 + (i * 5 + n * 3) % 13)), u.patient, { mood: .35 })], [a[1] + .02, dr('front')]); if (i < (useGen(k, g).hands || 9) && (k !== 'ward' || i % 3 === 0)) L.push([u.staff.dy < 0 ? a[1] - .1 : u.staff.y + .03, () => who(wear(k === 'ward' ? 'carer' : DOES[k], i), u.staff)]); });
+    for (let i = 0; i < s.q[k][4]; i++) { const [x, y] = qSpot(s.q[k], i); L.push([y, () => who(patient(lookFor(k, 1 + (i * 5 + n) % 13)), { x, y, pose: 'idle', lift: 0, f: 1, back: 1 })]); } }
+  for (const m of [s.pads, s.drop]) for (const p of Object.values(m || {})) if (Array.isArray(p) && typeof p[0] === 'number') L.unshift([-1, () => { c.strokeStyle = m === s.pads ? '#FF6A4A' : '#1F6F8B'; c.lineWidth = 3; c.strokeRect(p[0] * M - 30, p[1] * MY - 24, 60, 48); }]);
+  L.sort((a, b) => a[0] - b[0]).forEach(q => q[1]()); }
+else { size(cols * CW, Math.ceil(tiles_.length / cols) * CH); tiles_.forEach(([k, g], i) => { c.save(); c.translate(i % cols * CW, floor(i / cols) * CH); c.beginPath(); c.rect(0, 0, CW - 4, CH - 4); c.clip(); c.fillStyle = '#EADFC8'; c.fillRect(0, 0, CW, CH); room(k, g, CW - 4); c.restore(); }); }
+window.READY = 1;
+</script>

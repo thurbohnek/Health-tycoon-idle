@@ -1,5 +1,6 @@
 /* viewer for the buildings only; not part of the game */
 const Q_ = new URLSearchParams(location.search), V = { s: +(Q_.get('s') ?? 3), p: Q_.has('p') ? +Q_.get('p') : null, x: +(Q_.get('x') ?? 30), y: +(Q_.get('y') ?? 20), z: +(Q_.get('z') ?? 0), t: Q_.has('t') ? +Q_.get('t') : null };
+Object.defineProperty(V, 'era', { get: () => V.s, set() {} });
 const cvs = document.getElementById('v'), ctx = cvs.getContext('2d'); let DPR = min(2, devicePixelRatio || 1); SCALE = 1.6;
 const HOUSES = n => typeof STAGES !== 'undefined' ? STAGES[n].houses : [];
 function view3(c, W, H, s, p, x, y, z, t, o = {}) {      // W, H css px; z css px per world px
