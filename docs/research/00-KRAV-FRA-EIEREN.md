@@ -2,7 +2,14 @@
 
 Sist oppdatert 24.12.2026. Nyeste krav vinner over eldre dokumenter.
 
-## Tilbakemelding på prøveutgave 2, 25.12.2026 (ALLER NYEST, går foran alt under)
+## Tilbakemelding på prøveutgave 3, 26.12.2026 (ALLER NYEST)
+Spilt på ekte Android-telefon, med tre skjermbilder.
+- **Folk henger i lufta på sykehusveggen.** Alle må stå på et gulv, inne i et rom eller bak et vindu.
+- **Utstyret blir ikke brukt.** Pasienten skal ligge eller sitte på utstyret, den ansatte skal bruke det, og maskinen skal gå.
+- **Spillet hakker fryktelig.** Flyt på en vanlig telefon er et krav, ikke et ønske.
+- Sett i de samme bildene av oss: en skjeggete mann som føder, og oldtidsklær på et moderne sykehus.
+
+## Tilbakemelding på prøveutgave 2, 25.12.2026 
 - **Prøveutgave 2 ble for kjedelig.** Spillet må ligne mer på Molten Mill i måten ting utvikler seg på.
 - **Stedet skal vokse synlig.** Molten Mill starter med en enkel ovn og utvikler seg derfra. Her: et bål, så et hus, et større hus, et enda større, så kanskje flere hus med forskjellige behandlinger, til det er et sykehus.
 - **Rytmen er: oppgrader for hjelp, oppgrader for nytt utstyr, bygg større, og så videre.** Alt blir bedre og bedre, og utstyret fortsetter å utvikle seg, til det er et stort bygg med alt av utstyr.
