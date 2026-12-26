@@ -39,3 +39,25 @@ The end scene moves to after the last of them. The fire stays at (30, 22) and is
 
 ## 4. Done means
 Looked at, not only measured: every new room and generation, facades, zoomed fully out, building scenes, on 360 and 412 wide; a full played run from stage 7 to the end by touch; hold on at least 150 different things; no floating, no unused equipment, nobody in the wrong clothes or the wrong bed.
+
+## 5. Look: the owner's inspiration pictures (added 26.12.2026, for the art, join and check agents)
+He sent 14 pictures and said: *inspiration, do not conclude that it must look like this, but use it where you have not already solved it.* So: take the feeling and the ideas, keep our own drawn style, and keep the plan's rooms, sizes and ids. Look at the pictures themselves if they are on this machine (the join and check agents too). They are other people's work: never trace, copy or put them in the repo.
+
+**Buildings from above**
+- A round, curved main building with solar panels on the whole roof ring, balconies full of plants, and a park with paths and glass roofs in the middle; canals and small bridges around it. A fine idea for the skyline of stages 8-9 and for the zoomed-out picture.
+- A huge low building as a grid of many green courtyards, warm light glowing out of each at dusk. This is what stage 11 should feel like fully zoomed out: endless, calm, lit from within.
+- A real hospital city: one long flat base with many towers standing on it, coloured tower ends, green slopes and roads around.
+
+**Inside, a huge hall**
+- Several open floors with curved balconies around a tall light well with a great ring of light in the roof. People on every floor, department signs in clear letters on each balcony, a waterfall and a garden winding through the ground floor, a big slanted information desk with a glowing body on the screen, helper robots walking among people. This is the best picture of the mega centre: use it for the north skyline side and the front hall of stage 11 (people behind railings, on real floors, never floating).
+
+**Rooms, stages 9-11**
+- White, rounded walls that curve into the ceiling, wall frames like soft arches between the beds, round windows with a thick lit rim, wide windows with a view of the city.
+- Thin lines of light in floor, wall and ceiling, mostly turquoise and mint; lines in the floor that lead the way; soft islands of colour in the floor around each bed; shiny floors with calm reflections.
+- Beds that stand on one foot with light under them; screens on arms with curves and body pictures.
+- **Glass capsules**: a rounded bed under a clear lid on one strong foot with a lit round base; big capsules with a padded turquoise bed and a heavy lid that swings open; a white ring that the bed slides through. Use them for the latest generations (for example dream domes, micro medics, ring of light, solo robot): the lid opens, the patient lies down, it closes, lights run, it opens and they get up well.
+- A fine net of light points on the floor that shows how everything talks together: a hint of it around the Great Heart and the helper robots.
+
+**Colour**: stage 8 white and pale wood in daylight; stage 9 wood, glass and mint light; stage 10 white with turquoise lines and living green; stage 11 white, gold and deep green with turquoise light. Always warm because of people, plants and the fire: never cold, empty or dark. Our own coral is the accent.
+
+**Not from the pictures**: crosses, snakes on a staff or any such sign (our mark is the flame). Views of planets and stars, and the giant ship, belong to a later part of the game: nothing of it here.
