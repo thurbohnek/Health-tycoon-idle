@@ -2,7 +2,12 @@
 
 Sist oppdatert 26.12.2026. Nyeste krav vinner over eldre dokumenter.
 
-## Tilbakemelding på prøveutgave 3, 26.12.2026 (ALLER NYEST)
+## Tilbakemelding på prøveutgave 3b, 26.12.2026 (ALLER NYEST)
+- **Den går jevnt på telefonen nå.** Flyten skal ikke bli dårligere igjen.
+- **Bygg videre på megabygget.**
+- **Hold inne på hva som helst for å få vite hva det er**, akkurat som i Molten Mill. Det må finnes her også.
+
+## Tilbakemelding på prøveutgave 3, 26.12.2026
 Spilt på ekte Android-telefon, med tre skjermbilder.
 - **Folk henger i lufta på sykehusveggen.** Alle må stå på et gulv, inne i et rom eller bak et vindu.
 - **Utstyret blir ikke brukt.** Pasienten skal ligge eller sitte på utstyret, den ansatte skal bruke det, og maskinen skal gå.
