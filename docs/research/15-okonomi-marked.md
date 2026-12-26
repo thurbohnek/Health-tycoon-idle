@@ -220,3 +220,12 @@ Alle hentet 2026-12-24. Lenker står ved tallene. Forbehold:
 - Star Stable-saken og Digital Fairness Act er lest hos advokatfirmaer, ikke i EUs egen tekst.
 - Molten Mill: `src/1_core.js`, `src/3_sim.js`, `src/6b_money.js` (bare lest).
 - **Ikke bekreftet:** søkevolum, reklameandel i arcade idle, virkning av borte-tak på hvor lenge folk blir, og ferske tall for idle alene.
+
+## Penger gjennom historien (til spillteksten i `prototype/play4`)
+
+Lagt til 2026-12-26. Brukes i «hold for å se hva det er».
+
+- **Mynter:** De første myntene ble trolig laget i Lydia, i dagens Tyrkia, rundt 650 f.Kr. De var av elektrum og hadde fast vekt. Kilde: [British Museum, opphavet til myntene](https://www.britishmuseum.org/explore/themes/money/the_origins_of_coinage.aspx) og [teksten til pengesalen](https://www.britishmuseum.org/sites/default/files/2021-05/Money_Gallery_LPG_2020_Room_68.pdf).
+- **Kassaapparat:** James og John Ritty i Dayton, USA, fikk patent på et mekanisk kassaapparat 4. november 1879. Kilde: [Smithsonian](https://www.si.edu/object/nmah_694231) og [Wikipedia om James Ritty](https://en.wikipedia.org/wiki/James_Ritty).
+- **Betaling med kort og telefon:** ikke bekreftet årstall, så spillet nevner ingen.
+- Oppgjør ved døren (steg 9) og lystråder til bålet (steg 10 og 11) er oppdiktet.
