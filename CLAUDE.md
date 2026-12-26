@@ -1,6 +1,6 @@
 # Til agenter
 
-**Start med `docs/00-VIS-FREM.md`.** Retningen er valgt 25.12.2026 og står øverst i `docs/research/00-KRAV-FRA-EIEREN.md`. Den vinner over alt annet. Nyeste prøve: `prototype/play2/`. Oppgavelista og `docs/01-BESLUTNINGER.md` hører til en eldre plan, så følg dem ikke før de er skrevet om.
+**Start med `docs/00-VIS-FREM.md`.** Retningen er valgt 25.12.2026 og står øverst i `docs/research/00-KRAV-FRA-EIEREN.md`. Den vinner over alt annet. Nyeste prøve: `prototype/play3/`, oppskrift i `docs/ideas/SPILLPROVE-3.md`. Oppgavelista og `docs/01-BESLUTNINGER.md` hører til en eldre plan, så følg dem ikke før de er skrevet om.
 
 Bare plan, data og prøveutgaver så langt. Ingen spillkode før `M0-01` er besvart.
 
