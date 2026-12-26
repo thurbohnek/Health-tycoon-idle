@@ -7,6 +7,7 @@ Sist oppdatert 26.12.2026. Nyeste krav vinner over eldre dokumenter.
 - **Bygg videre på megabygget.**
 - **Hold inne på hva som helst for å få vite hva det er**, akkurat som i Molten Mill. Det må finnes her også.
 - **Hold inne virker** på telefonen (bekreftet samme dag).
+- **Kontanter skal forsvinne etter hvert**, og så går det videre til kort og det som kommer etter kort. Betalingen skal utvikle seg med tiden som alt annet.
 - **14 bilder til inspirasjon for megabygget og det som kommer etter.** De er **ikke en fasit**: «Ikke konkludere med at det er slik det skal være.» Bruk stemningen der vi ikke alt har løst det bedre. Beskrevet i `docs/ideas/SPILLPROVE-4.md`, kapittel 5. Bildene er andres verk, så de legges aldri i repoet og tegnes aldri av.
 
 ## Tilbakemelding på prøveutgave 3, 26.12.2026

@@ -61,3 +61,24 @@ He sent 14 pictures and said: *inspiration, do not conclude that it must look li
 **Colour**: stage 8 white and pale wood in daylight; stage 9 wood, glass and mint light; stage 10 white with turquoise lines and living green; stage 11 white, gold and deep green with turquoise light. Always warm because of people, plants and the fire: never cold, empty or dark. Our own coral is the accent.
 
 **Not from the pictures**: crosses, snakes on a staff or any such sign (our mark is the flame). Views of planets and stars, and the giant ship, belong to a later part of the game: nothing of it here.
+
+## 6. Money changes with the times (owner's wish, added 26.12.2026)
+His words: cash should disappear in time, and then on to cards and further. Payment develops like everything else. The number at the top stays one number, never converted, so nothing gets confusing. What changes is **what lies there, what people hand over, the icon at the top, and how it reaches you**.
+
+| Stage | People pay with | What you see | How it reaches you |
+|---|---|---|---|
+| 0-1 | gifts: fish, berries, furs, shells, grain | small heaps of goods | walk through |
+| 2 | pieces of silver, weighed | small bits of silver and a scale | walk through |
+| 3-5 | coins | piles, as today | walk through |
+| 6 | notes and coins, a cash register | bundles and coins | walk through |
+| 7 | the card arrives as a purchase: card readers | cash piles until then; afterwards a reader on a post that blinks and shows a green tick | by itself, a small spark flies to the number |
+| 8 | phone and watch | a soft ring on the counter | by itself |
+| 9 | nobody stops to pay; it is settled when you go home well | a short glow at the door | by itself |
+| 10-11 | nobody pays at all: the city gives for every person who gets well | threads of light run along the floor to the fire | by itself |
+
+- **Losing cash is an upgrade you feel**: no more sweeping. Two purchases at most (stage 7 `Card readers`, stage 8 `Tap to pay`), inside the present pace. Keep one good thing to gather by hand after that, such as thank-you gifts (flowers, drawings, cakes) that give a small extra; never needed to get on. The `heads` and the coin tower from the plan stay, but the tower fills with light instead of coins from stage 9.
+- The amount flying up (`+140k`) must still be seen and feel good, with a sound that fits each kind.
+- Old saves: cash lying on the floor when the readers come is paid in. No money is ever lost. `bot.mjs check` must hold its pace again.
+- Hold for information covers every kind, with true years only when a source is in `docs/research` or `docs/atlas`. If the year is not there, find a good source, add it to `docs/research/15-okonomi-marked.md` with the link, or leave the year out.
+- No real brands, cards, bank names or currencies. No face scanning or watching people.
+- **Who does it:** the equipment and people agent draws all of it (heaps, readers, register, icon for each kind, gifts). The join agent wires it into the rules, the pictures, the top icon and the texts. The check agents test it in every stage.
