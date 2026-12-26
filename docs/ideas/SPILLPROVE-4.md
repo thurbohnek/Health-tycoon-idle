@@ -41,7 +41,7 @@ The end scene moves to after the last of them. The fire stays at (30, 22) and is
 Looked at, not only measured: every new room and generation, facades, zoomed fully out, building scenes, on 360 and 412 wide; a full played run from stage 7 to the end by touch; hold on at least 150 different things; no floating, no unused equipment, nobody in the wrong clothes or the wrong bed.
 
 ## 5. Look: the owner's inspiration pictures (added 26.12.2026, for the art, join and check agents)
-He sent 14 pictures and said: *inspiration, do not conclude that it must look like this, but use it where you have not already solved it.* So: take the feeling and the ideas, keep our own drawn style, and keep the plan's rooms, sizes and ids. Look at the pictures themselves if they are on this machine (the join and check agents too). They are other people's work: never trace, copy or put them in the repo.
+He sent 14 pictures and said: *inspiration, do not conclude that it must look like this, but use it where you have not already solved it.* So: take the feeling and the ideas, keep our own drawn style, and keep the plan's rooms, sizes and ids. Look at the pictures themselves if they are on this machine (folder `p4/inspiration` in the scratch folder named in your job) (the join and check agents too). They are other people's work: never trace, copy or put them in the repo.
 
 **Buildings from above**
 - A round, curved main building with solar panels on the whole roof ring, balconies full of plants, and a park with paths and glass roofs in the middle; canals and small bridges around it. A fine idea for the skyline of stages 8-9 and for the zoomed-out picture.
